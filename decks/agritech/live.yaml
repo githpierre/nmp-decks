@@ -2,7 +2,7 @@ ed058:
   type: pp_pains
   title: 'What are the unsolved
 
-    pain points in agritech?'
+    pain points in AgriTech?'
   auds:
   - Row-crop growers
   - Orchard growers
@@ -50,7 +50,7 @@ ed058:
   - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
   - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
 ed099p:
-  title: 'Which agritech giant has the
+  title: 'Which AgriTech giant has the
 
     most complete tech today?'
   companies:
@@ -120,7 +120,7 @@ ed099p:
 ed142p:
   title: 'What are the biggest
 
-    threats to agritech?'
+    threats to AgriTech?'
   events:
   - odds: 45
     impact: 3
@@ -145,12 +145,12 @@ ed142p:
     text: EU gene-edited crop rules and FAA drone rules turn out stricter than expected and delay product launches
   - odds: 10
     impact: 2
-    text: Deere and AGCO dealers refuse to sell or service third-party retrofit kits, blocking agritech startups from farmers
+    text: Deere and AGCO dealers refuse to sell or service third-party retrofit kits, blocking AgriTech startups from farmers
   note:
-  - We listed the events that could slow agritech down, from company news, regulators and analysts
+  - We listed the events that could slow AgriTech down, from company news, regulators and analysts
   - Odds and impact are our own estimates, and all the sources we used are listed at the end of the report
 ed148p:
-  title: 'What pushed agritech
+  title: 'What pushed AgriTech
 
     forward, year after year?'
   events:
@@ -170,7 +170,7 @@ ed148p:
     text: CRISPR makes crop editing fast and cheap
     impact: 2
   - year: '2013'
-    text: Monsanto buys Climate Corp for $1B
+    text: Monsanto buys Climate Corp for $932M
     impact: 2.5
   - year: '2015'
     text: Drought pushes California to water sensors
@@ -245,16 +245,82 @@ ed148p:
     text: Hormuz shock makes precise fertilizing pay
     impact: 1.5
   note:
-  - We kept the events we believe pushed agritech forward the most
+  - We kept the events we believe pushed AgriTech forward the most
   - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
-  handle: agritech
-  title: 'Where did agritech investors
+  handle: AgriTech
+  title: 'Where did AgriTech investors
 
     put their money this past year?'
   note:
-  - We added up every equity round of agritech startups in our tracker over the last twelve months
+  - We added up every equity round of AgriTech startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Animal tech
+    names:
+    - Halter
+    - Innovafeed
+    v: $373M
+    pct: 29% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/halter.png
+    - src: ../../assets/logos/innovafeed.png
+    - src: ../../assets/logos/aviwell.png
+  - name: Inputs and genetics
+    names:
+    - Tropic Biosciences
+    - Moa Technology
+    v: $325M
+    pct: 25% of total
+    w: 87.1
+    logos:
+    - src: ../../assets/logos/tropic-biosciences.png
+    - src: ../../assets/logos/moa-technology.png
+    - src: ../../assets/logos/fav/traitomic.png
+  - name: Farm software
+    names:
+    - Ambrook
+    - Breedr
+    v: $187M
+    pct: 14% of total
+    w: 50.2
+    logos:
+    - src: ../../assets/logos/ambrook.png
+    - src: ../../assets/logos/breedr.png
+    - src: ../../assets/logos/rize.png
+  - name: Irrigation and sensing
+    names:
+    - Hydrosat
+    - Stenon
+    v: $173M
+    pct: 13% of total
+    w: 46.5
+    logos:
+    - src: ../../assets/logos/hydrosat.png
+    - src: ../../assets/logos/stenon.png
+    - src: ../../assets/logos/fav/ranchbot.png
+  - name: Farm robotics
+    names:
+    - Hippo Harvest
+    - BloomX
+    v: $126M
+    pct: 10% of total
+    w: 33.8
+    logos:
+    - src: ../../assets/logos/hippo-harvest.png
+    - src: ../../assets/logos/fav/bloomx.png
+    - src: ../../assets/logos/eternal.png
+  - name: Indoor farming
+    names:
+    - Oishii
+    - hexafarms
+    v: $118M
+    pct: 9% of total
+    w: 31.7
+    logos:
+    - src: ../../assets/logos/oishii.png
+    - src: ../../assets/logos/fav/hexafarms.png
 ed171p:
   title: 'Who are the top companies
 
@@ -360,12 +426,12 @@ ed171p:
   - Automation & robotics
   - Input innovation
   note:
-  - We placed farm-focused agritech specialists by the farm type they serve and their main approach
+  - We placed farm-focused AgriTech specialists by the farm type they serve and their main approach
   - We left out food processing and generic software, and all our sources are at the end of the report
 ed201:
   type: pp_killers
   mode: dead
-  title: 'What broke these agritech
+  title: 'What broke these AgriTech
 
     startups, and how did they end?'
   causes:
@@ -440,7 +506,7 @@ ed201:
     slug: fifthseason
     domain: fifthseasonfresh.com
   note:
-  - We tracked the agritech startups that shut down, went bankrupt or were sold for little
+  - We tracked the AgriTech startups that shut down, went bankrupt or were sold for little
   - We used court filings and the press, and all the sources are included at the end of the report
 ed209p:
   title: 'Why is John Deere winning
@@ -521,7 +587,7 @@ ed007p:
   type: pp_radar
   title: 'What is actually included
 
-    in the agritech market?'
+    in the AgriTech market?'
   TL:
     name: Planet Labs
     src: ../../assets/logos/pp_live/agritech/s01-00.png
@@ -529,15 +595,15 @@ ed007p:
   TR:
     name: HelloFresh
     src: ../../assets/logos/pp_live/agritech/s01-01.png
-    text: buys its ingredients from farms, but it sells meal kits to households, far past the farm gate where agritech stops
+    text: buys its ingredients from farms, but it sells meal kits to households, far past the farm gate where AgriTech stops
   BL:
-    name: Oishii
-    src: ../../assets/logos/pp_live/agritech/s01-10.png
-    text: grows strawberries in robotic indoor farms, but it sells them under its own brand, so it is a farm more than a supplier
+    name: Beyond Meat
+    src: ../../assets/logos/beyond-meat.png
+    text: makes plant-based burgers for shoppers, a substitute for meat sold in stores, not a tool that helps farms grow crops or animals
   BR:
-    name: John Deere
-    src: ../../assets/logos/pp_live/agritech/s01-11.png
-    text: puts See & Spray ona third of new sprayers in North America, but it is a machinery giant that also sells bulldozers
+    name: Caterpillar
+    src: ../../assets/logos/cat.png
+    text: builds bulldozers and mining trucks, and it sold its farm tractor line to AGCO in 2002, so its machines now work far from farms
   caption:
   - Distance to the center reflects how much a product improves farm production itself, rather than what happens after harvest
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -576,30 +642,30 @@ ed007p:
     x: 521.1
     y: 452.8
 ed039p:
+  caption_period: November 2021 to July 2025
+  csv: assets/trends/agritech/agricultural-drone.csv
+  cut: '2025-07-27'
+  date: From late 2021 to mid-2025.
+  expl: Searches rose as cheaper spray drones from DJI and XAG reached farms in China, Brazil and the US, and as regulators began to let one pilot fly larger drones over fields.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   pill: SIGNAL
   signal: google-trends
-  window: 5y
-  title: 'More and more people look at indoor
+  term: agricultural drone
+  title: 'Searches for agricultural drones more
 
-    farming, as food prices and heat hit crops'
-  date: In recent months.
-  expl: After big vertical farm startups went bankrupt, indoor farming came back in a smaller, smarter way. Food prices, crop failures from heatwaves and
-    viral videos of home grow boxes pushed people to look at growing food indoors again.
-  term: agritech
-  note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
-  csv: assets/trends/agritech/agritech.csv
+    than doubled from 2022 to mid-2025'
+  window: 5y
 ed052p:
   type: pp_cagr
-  title: 'Is the agritech market
+  title: 'Is the AgriTech market
 
     still growing fast?'
   lead: ''
-  condition: Yes, but the market must bring robots, drones, and smart sprayers to mid-size farms, not just to the largest ones. It must also prove a clear
-    return every season and work across machines from every brand.
+  condition: Yes, but the market must bring robots, drones, and smart sprayers to mid-size farms, not just to the largest ones. It must also prove a clear return every season and work across machines from every brand.
   note:
-  - We compared forecasts from The Business Research Company, Ken Research, Grand View and 6Wresearch
+  - We compared forecasts from The Business Research Company, Compare, Econ Market Research and Emergen
   - We adjusted each one to our market definition to build a realistic range, with all the sources at the end of the report
   size: 35
   cagr: 11

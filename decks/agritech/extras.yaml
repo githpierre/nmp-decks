@@ -1,10 +1,11 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104 YEARS OF FIELD DATA and MIXED FLEET FIT, and how each business model gets paid for them
   slide:
     id: pp_s06
     type: pp_value
     section: Value creation
-    title: 'How do agritech companies
+    title: 'How do AgriTech companies
+
 
       actually make money?'
     axes:
@@ -46,3 +47,385 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  slide:
+    id: xa_halter
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'One in five New Zealand dairy cows
+
+      now wears a Halter collar'
+    'on': Wear a collar
+    'off': No collar
+    unit: cows
+    years:
+    - x: NOVEMBER 2026
+      k: 21
+      n: 100
+      p: 21
+    big: 21%
+    kicker: WHY IT IS HOT
+    story: 'Virtual fences are already a mainstream purchase in a major dairy country, a sign of a hot market.
+
+      One million cows wear the collar, out of a national herd of about 4.7 million.'
+    note:
+    - We used the Farmers Weekly report of November 16, 2026, on Halter’s milestone
+    - of one million collared cows. The share is rounded, out of a herd of 4.72 million
+  sources:
+  - claim: Current national dairy herd penetration
+    url: https://www.farmersweekly.co.nz/news/halter-collars-now-on-one-million-nz-dairy-cows/
+    date: '2026-11-16'
+    quote: Halter collars are now worn by 1 million New Zealand dairy cows, representing around 21% of the national herd
+- after: xa_halter
+  link: ed032, signal 2 of the list
+  slide:
+    id: xa_india
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-10
+    title: 'India has created 110 million digital
+
+      farmer IDs in a little over a year'
+    t:
+      9: '70'
+      10: AUG 2025
+      12: '110'
+      13: OCT 2026
+      15: ×1.6
+      16: WHY IT IS HOT
+      17: 'Verified farmer IDs make credit, insurance and farm apps far easier to sell, a sign of a hot market for tools built on them.
+
+
+
+        The bars count farmer IDs in millions. IDs are not paying customers of any app.'
+    vbars:
+    - 70.45
+    - 110
+    note: We used the progress releases of India’s Ministry of Agriculture from August 2025 to October 2026, converted from crore
+  sources:
+  - claim: August 2025 baseline
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154178&lang=2&reg=48
+    date: 2025-08
+    quote: As of 04.08.2025, a total of 7,04,49,809 Farmer IDs have been generated.
+  - claim: February 2026 milestone
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225978&lang=1&reg=3
+    date: 2026-02
+    quote: As of 04.02.2026, more than 8.48 Crore Farmer IDs have been generated across the country.
+  - claim: July 2026 milestone
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289025&lang=1&reg=3
+    date: 2026-07
+    quote: As of 20th July, 2026, more than 10.18 Crore Farmer IDs have been created
+  - claim: October 2026 milestone
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327905&lang=1&reg=48
+    date: '2026-10-24'
+    quote: the creation of 11 crore Farmer IDs was successfully completed by the night of October 23.
+- after: xa_india
+  link: ed032, signal 3 of the list
+  slide:
+    id: xa_brazil
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-07
+    title: 'Microbes now treat 8.9M hectares of
+
+      Brazil’s second corn crop each season'
+    t:
+      9: '3.4'
+      10: 2020/21
+      12: '8.9'
+      13: 2025/26
+      15: ×2.6
+      16: WHY IT IS HOT
+      17: 'Biological inputs have moved from niche crops into one of the largest grain crops in the world, a sign of a hot market.
+
+
+
+        The bars show hectares treated with a single bacterial inoculant, in millions.'
+    vbars:
+    - 3.37
+    - 8.91
+    note: We used the Kynetec FarmTrak series for Azospirillum inoculants on Brazil’s second corn crop, in a study of October 2026
+  sources:
+  - claim: Baseline and next season
+    url: https://link.springer.com/article/10.1007/s42729-026-03647-1
+    date: 2026-10
+    quote: from 3,374.2 to 5,239.0 thousand hectares in second crop
+  - claim: Subsequent seasons
+    url: https://link.springer.com/article/10.1007/s42729-026-03647-1
+    date: 2026-10
+    quote: 7,595.6 thousand hectares in 2023/24 before receding to 6,989.2 thousand hectares in 2024/25.
+  - claim: Latest season
+    url: https://link.springer.com/article/10.1007/s42729-026-03647-1
+    date: 2026-10
+    quote: 8,909.8 thousand hectares in second crop
+- after: xa_brazil
+  link: ed032, signal 4 of the list
+  slide:
+    id: xa_dji
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2025-12
+    title: 'DJI has put more than 600,000
+
+      farm drones to work around the world'
+    items:
+    - value: 600K+
+      label: Farm drones deployed by DJI worldwide by the end of 2025, up from 400K
+    - value: 3,500
+      label: Service and repair centers that keep these drones flying in the field
+    - value: 100+
+      label: Countries and regions where DJI farm drones now spray and map crops
+    why: This is a sign of a hot market because drones grew about 50% in a single year and now come with a repair network that farmers can rely on.
+    note: We used the DJI agriculture industry report of April 2026. These are company figures, not audited sales
+  sources:
+  - claim: Deployment and geographic coverage
+    url: https://www.dji.com/media-center/announcements/dji-global-adoption-51mt-saves-410mts-farmers
+    date: '2026-04-29'
+    quote: over 600,000 DJI Agricultural Drones Now Deployed in 100+ Countries and regions.
+  - claim: Service network
+    url: https://www.dji.com/media-center/announcements/dji-global-adoption-51mt-saves-410mts-farmers
+    date: '2026-04-29'
+    quote: 3,500 service and repair centers worldwide
+  - claim: Prior-year installed base
+    url: https://www.dji.com/media-center/announcements/dji-agricultural-annual-report-2025
+    date: '2025-05-06'
+    quote: At the end of 2024, 400,000 DJI Agriculture drones were estimated to be in use globally
+- after: xa_dji
+  link: ed032, signal 5 of the list
+  slide:
+    id: xa_genai
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: half
+      end: 2026-07
+    title: '17% of farmers already use
+
+      generative AI for farm tasks'
+    'on': Use generative AI
+    'off': Do not use it
+    unit: farmers
+    years:
+    - x: 2026 SURVEY
+      k: 17
+      n: 100
+      p: 17
+    big: 17%
+    kicker: WHY IT IS HOT
+    story: 'Farmers try AI assistants far faster than they adopt new machines, a sign of a hot market for farm-specific tools.
+
+      Use does not mean they pay, and general chatbots are included.'
+    note:
+    - We used the McKinsey Global Farmer Insights survey of 2026, fielded April to July
+    - among 5,500 farmers in ten countries. The share counts use, not paid subscriptions
+  sources:
+  - claim: Generative AI usage
+    url: https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights?trk=public_post_comment-text
+    date: '2026-09-08'
+    quote: Already, 17 percent use gen AI for farm-related tasks, although only 4 percent are paying for solutions
+- after: xa_genai
+  link: ed032, signal 6 of the list
+  slide:
+    id: xa_deals
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'Farm tech buyers made five buyouts
+
+      from March to November 2026'
+    headline: Acquisitions of farm technology firms announced in 2026
+    stats:
+    - v: '5'
+      l: Buyouts by BASF, CropX, Source.ag, Deere and StoneX this year
+    - v: '4'
+      l: Of them announced in the last four months, from August to November
+    - v: '2'
+      l: Bought in November alone, Orchard AI by Deere and GrainFox by StoneX
+    story: Equipment groups and farm platforms now buy data, automation and crop protection startups, a sign of a hot market and of real exit routes for founders.
+    note:
+    - We used the five buyer announcements from March to November 2026. Prices were not
+    - disclosed, and the timeline does not claim that all farm tech deals have increased
+  sources:
+  - claim: Biological insect control acquisition closed
+    url: https://www.basf.com/global/en/media/news-releases/2026/03/p-26-029
+    date: '2026-04-01'
+    quote: On March 31, 2026, BASF Agricultural Solutions successfully closed its acquisition of AgBiTech.
+  - claim: Crop-quality sensing acquisition
+    url: https://cropx.com/cropx-acquires-scio/
+    date: '2026-08-26'
+    quote: announced today the acquisition of SCIO, a global leader in portable near-infrared (NIR) spectroscopy for agriculture and the food industry.
+  - claim: Greenhouse AI acquisition
+    url: https://www.source.ag/news/press-release
+    date: '2026-10-09'
+    quote: Source.ag acquires Optimal, the London AI startup that puts greenhouses on autopilot
+  - claim: Specialty crop intelligence acquisition
+    url: https://www.deere.com/en-us/john-deere-news/john-deere-acquires-orchard-ai
+    date: '2026-11-19'
+    quote: announced today the acquisition of Orchard Robotics, which operates as Orchard AI
+  - claim: Farmer-facing grain management and marketing tools acquisition
+    url: https://www.stonex.com/en-us/media-room/press-releases/stonex-group-inc-acquires-grainfox-expanding-agricultural-technology-and-market-intelligence-capabilities/
+    date: '2026-11-23'
+    quote: today announced the acquisition of GrainFox Corp. (“GrainFox”), a Canadian agricultural technology and grain marketing platform.
+- after: xa_deals
+  link: ed032, signal 7 of the list
+  slide:
+    id: xa_source
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-10
+    title: 'Source.ag’s AI now helps run more
+
+      than 500 commercial greenhouses'
+    items:
+    - value: 500+
+      label: Commercial greenhouses using its AI, up from 300+ in March 2025
+    - value: '25'
+      label: Countries where growers use it to plan crops and steer the climate
+    - value: '13'
+      label: Of the 25 largest high-tech growers in the world are its customers
+    why: This is a sign of a hot market because large growers now pay for AI that runs their existing greenhouses instead of building new indoor farms.
+    note: We used the Source.ag release of October 2026 on its purchase of Optimal and its March 2025 release
+  sources:
+  - claim: Current greenhouse and country footprint
+    url: https://www.source.ag/optimal
+    date: 2026-10
+    quote: Now it joins Source, already running in more than 500 greenhouses in 25 countries.
+  - claim: Largest grower coverage
+    url: https://www.source.ag/optimal
+    date: 2026-10
+    quote: works with 13 of the world’s 25 largest high-tech growers.
+  - claim: Earlier commercial footprint
+    url: https://www.source.ag/news/source-ag-launches-new-product-tiers-to-accelerate-ai-adoption-in-greenhouse-operations
+    date: '2025-03-11'
+    quote: more than 300 commercial greenhouses covering over 1800 hectares in 19 countries rely on Source.ag’s AI solutions
+- after: ed095
+  link: ed095, farm size and local conditions decide how fast farms adopt new tools
+  slide:
+    id: xa_europe
+    type: sx_stat_strip
+    section: Tech and infra
+    title: 'French farmers use farm tech at
+
+      more than twice the rate of Spain'
+    headline: Farmers who use at least one farm technology, 2026
+    stats:
+    - v: 65%
+      l: Of surveyed farmers in France use at least one farm technology
+    - v: 50%
+      l: Of surveyed farmers in Germany, in the same survey
+    - v: 27%
+      l: Of surveyed farmers in Spain, less than half the French share
+    story: Neighbors in Europe adopt farm technology at very different speeds. Sales plans, channels and training must follow each country, not a single European average.
+    note:
+    - We used the 2026 McKinsey Global Farmer Insights survey and its November
+    - analysis of Europe. Adoption means using at least one farm technology
+  sources:
+  - claim: France and Germany adoption
+    url: https://www.mckinsey.com/industries/energy-and-materials/our-insights/blog/global-farmer-insights-2026-a-closer-look-at-europe
+    date: 2026-11
+    quote: Adoption is highest in France, at 65 percent, followed by Germany, at 50 percent.
+  - claim: Spain adoption
+    url: https://www.mckinsey.com/industries/energy-and-materials/our-insights/blog/global-farmer-insights-2026-a-closer-look-at-europe
+    date: 2026-11
+    quote: Spain is at an earlier stage, with 27 percent of farmers reporting agtech use.
+  - claim: Survey period and scope
+    url: https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights
+    date: '2026-09-08'
+    quote: This edition of the survey gathered responses from 5,500 farmers across ten countries.
+- after: pp_s06
+  link: pp_s06, greenhouse produce sales, one of the business models on the money map
+  slide:
+    id: xa_bounti_gap
+    type: sx_faceoff
+    section: Value creation
+    title: 'Local Bounti still loses $1.07 from
+
+      operations for every $1 of sales'
+    cards:
+    - name: 2026, 9 months
+      hl: true
+      stats:
+      - v: −$1.07
+        l: operating result per $1 of sales
+      - v: $39.6M
+        l: sales over the first nine months
+    - name: 2025, 9 months
+      stats:
+      - v: −$1.38
+        l: operating result per $1 of sales
+      - v: $35.9M
+        l: sales over the first nine months
+    story: Selling produce from indoor farms brings revenue, but not yet profit. Even with higher sales, the costs of buildings, energy and staff still exceed what grocers pay.
+    note:
+    - We divided the loss from operations by sales in the SEC filing of November 2026
+    - These are operating losses, not net losses, and the ratios are our own arithmetic
+  sources:
+  - claim: Nine-month sales
+    url: https://www.sec.gov/Archives/edgar/data/1840780/000162828026075497/earningsrelease-20260930.htm
+    date: '2026-11-23'
+    quote: Sales | $ | 12,378 | $ | 12,200 | $ | 39,565 | $ | 35,908
+  - claim: Nine-month GAAP operating losses
+    url: https://www.sec.gov/Archives/edgar/data/1840780/000162828026075561/locl-20260930.htm
+    date: '2026-11-23'
+    quote: Loss from operations | (14,541) | (18,221) | (42,423) | (49,405)
+- after: ed200
+  link: ed200 COSTLY SCALE and ENERGY COSTS, they fail when new farms add costs faster than sales
+  slide:
+    id: xa_bounti_fall
+    type: sx_faceoff
+    section: Startup killers
+    title: 'Local Bounti fell from $138.06 a share
+
+      to $0.75 as indoor farms lost favor'
+    cards:
+    - name: Nov 2026
+      hl: true
+      stats:
+      - v: $0.75
+        l: closing price on November 27, 2026
+      - v: −99.5%
+        l: fall from its all-time closing high
+    - name: Nov 2021
+      stats:
+      - v: $138.06
+        l: all-time closing high, November 24, 2021
+      - v: Peak
+        l: at the height of the indoor farm boom
+    story: Public investors erased almost all the value of a listed indoor farm. Growing food indoors did not remove the high cost of buildings, energy and labor.
+    note:
+    - We compared split-adjusted closing prices from Macrotrends and Quiver Quantitative
+    - The 99.5% fall is 1 minus 0.75 divided by 138.06, our own arithmetic on these prices
+  sources:
+  - claim: Split-adjusted historical closing peak
+    url: https://www.macrotrends.net/stocks/charts/LOCL/local-bounti/stock-price-history
+    date: '2026-08-07'
+    quote: The all-time high Local Bounti stock closing price was 138.06 on November 24, 2021.
+  - claim: Latest closing price
+    url: https://www.quiverquant.com/stock/LOCL/historical-prices/
+    date: '2026-11-27'
+    quote: Local Bounti Corporation (LOCL) closed at $0.7500 on November 27, 2026.
+  - claim: Independent peak confirmation
+    url: https://www.quotelinks.com/chart/locl.html
+    date: '2026-10-16'
+    quote: The highest closing price for LOCL was $138.06 on November 24, 2021 (adjusted for stock splits).

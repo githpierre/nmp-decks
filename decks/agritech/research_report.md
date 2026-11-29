@@ -1,0 +1,103 @@
+# Research import re, jsonport
+
+152 answers parsed, 0 YAML errors, 99 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 13 vs 20; no sources
+- **ed010**: length 14: 13 vs 20; no sources
+- **ed011**: no sources
+- **ed012**: status no_data: products and their names change too often to group them reliably without fresh research
+- **ed012**: dropped: no data
+- **ed013**: status no_data: prices depend on the farm, the crop and the dealer and are rarely published
+- **ed013**: dropped: no data
+- **ed014**: no sources
+- **ed015**: no sources
+- **ed016**: no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: length 10: 45 vs 62; length 28: 74 vs 58; no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed041**: no sources
+- **ed044**: length 6: 48 vs 74
+- **ed047p**: status no_data: The template has three categories but the defined market has eight. No consistent public revenue breakdown was found for all eight categories, a
+- **ed047p**: dropped: no data
+- **ed048**: status no_data: The companion category split cannot be populated consistently with the fixed three-category template and the eight-category taxonomy.
+- **ed048**: dropped: no data
+- **ed049**: status no_data: Regional shares located are for narrower digital agritech or individual input markets, not the specified full market. A five-region split would 
+- **ed049**: dropped: no data
+- **ed050**: length 6: 16 vs 22
+- **ed054**: no sources
+- **ed055**: length 7: 90 vs 65; length 10: 86 vs 58; length 16: 86 vs 67; length 19: 83 vs 59; length 22: 88 vs 60; no sources
+- **ed056**: length 6: 19 vs 30; length 29: 29 vs 23; length 10: 22 vs 30; length 31: 21 vs 31; length 16: 24 vs 34; length 18: 21 vs 29; no sources
+- **ed057**: length 25: 22 vs 31; length 23: 23 vs 36; length 6: 21 vs 32; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 14: 12 vs 20; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 13 vs 20; no sources
+- **ed064-s2**: no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 13 vs 20; length 17: 12 vs 21; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 17: 15 vs 21; no sources
+- **ed064-s4**: length 15: 48 vs 65; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 17: 10 vs 21; no sources
+- **ed064-s5**: length 15: 47 vs 65; no sources
+- **ed065-s5**: no sources
+- **ed090**: status no_data: No evidence supports the fixed 80% value claim across the full AgriTech scope. Input economics, machinery and software have different value pool
+- **ed090**: dropped: no data
+- **iv_pipeline**: status no_data: Eight qualifying product launches or named scale deployments across all eight specified product types could not be verified, particularly the ge
+- **iv_pipeline**: dropped: no data
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 7: 96 vs 72; length 15: 86 vs 63; no sources
+- **ed104**: length 9: 15 vs 22; length 7: 86 vs 63; length 10: 89 vs 68; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: length 8: 14 vs 20; no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 8: 37 vs 26; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 8: 37 vs 26; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 13 vs 20; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 8: 34 vs 26; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 8: 13 vs 20; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 12: 26 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 13 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 8: 37 vs 26; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: length 8: 13 vs 20; no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 8: 34 vs 26; no sources
+- **ed136**: length 8: 46 vs 65
+- **ed143**: length 18: 13 vs 20; length 10: 11 vs 21
+- **ed144**: length 14: 11 vs 21; length 10: 11 vs 20
+- **ed152**: length 11: 57 vs 43
+- **ed172**: length 12: 63 vs 50; length 10: 59 vs 44
+- **ed173**: status no_data: The model has five unnamed company columns and no supplied logo mapping. A fully supported yes/no product matrix could not be verified.
+- **ed173**: dropped: no data
+- **ed190**: status no_data: Four complete comparable historical valuation series were not established. A line chart would imply unsupported intermediate valuations.
+- **ed190**: dropped: no data
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3
