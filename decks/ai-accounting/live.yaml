@@ -156,7 +156,7 @@ ed142p:
     impact: 2
     text: Deloitte, EY, PwC and KPMG build their own AI accounting tools and stop buying from startups
   note:
-  - We listed the events that could slow ai accounting down, from company news, regulators and analysts
+  - We listed the events that could slow AI accounting down, from company news, regulators and analysts
   - Odds and impact are our own estimates, and all the sources we used are listed at the end of the report
 ed148p:
   title: 'What pushed AI accounting
@@ -254,7 +254,7 @@ ed148p:
     text: France e-invoice mandate forces firms online
     impact: 2.5
   note:
-  - We kept the events we believe pushed ai accounting forward the most
+  - We kept the events we believe pushed AI accounting forward the most
   - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
   handle: ai-accounting
@@ -262,8 +262,75 @@ ed168p:
 
     put their money this past year?'
   note:
-  - We added up every equity round of ai accounting startups in our tracker over the last twelve months
+  - We added up every equity round of AI accounting startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Accounting copilots
+    names:
+    - Pennylane
+    - Basis
+    v: $435M
+    pct: 28% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/pennylane.png
+    - src: ../../assets/logos/basis--symbol.png
+    - src: ../../assets/logos/fav/hyphenate.png
+  - name: AI bookkeeping
+    names:
+    - Rillet
+    - Dougs
+    v: $371M
+    pct: 24% of total
+    w: 85.4
+    logos:
+    - src: ../../assets/logos/rillet.png
+    - src: ../../assets/logos/fav/dougs.png
+    - src: ../../assets/logos/fav/collective.png
+  - name: Tax AI
+    names:
+    - Fonoa
+    - Numeral
+    v: $286M
+    pct: 19% of total
+    w: 65.9
+    logos:
+    - src: ../../assets/logos/fonoa.png
+    - src: ../../assets/logos/numeral.png
+    - src: ../../assets/logos/onshore.png
+  - name: Audit and compliance
+    names:
+    - Fieldguide
+    - Andera
+    v: $187M
+    pct: 12% of total
+    w: 42.9
+    logos:
+    - src: ../../assets/logos/fieldguide.png
+    - src: ../../assets/logos/andera.png
+    - src: ../../assets/logos/circit.png
+  - name: Bills and invoices
+    names:
+    - Stuut
+    - Monk
+    v: $165M
+    pct: 11% of total
+    w: 37.9
+    logos:
+    - src: ../../assets/logos/stuut.png
+    - src: ../../assets/logos/monk.png
+    - src: ../../assets/logos/fav/biller-genie.png
+  - name: Month-end close
+    names:
+    - Cryptio
+    - Stacks AI
+    v: $86M
+    pct: 6% of total
+    w: 19.7
+    logos:
+    - src: ../../assets/logos/fav/cryptio.png
+    - src: ../../assets/logos/stacks-ai.png
+    - src: ../../assets/logos/double.png
 ed171p:
   title: 'Who are the top players
 
@@ -366,8 +433,8 @@ ed171p:
   - Newcomers
   rows:
   - Ledgers
-  - Lill a LpERE My ob
-  - ee aitedeMahaicr at sta
+  - Close & tax
+  - Audit & AR
   note:
   - We left out listed companies and incumbents like Intuit, BlackLine and Avalara
   - We placed each one by its focus, and all our sources are at the end of the report
@@ -462,11 +529,11 @@ ed007p:
   BL:
     name: Pilot
     src: ../../assets/logos/pp_live/ai-accounting/s01-10.png
-    text: keeps startups’ books with what it €alls'50/50 people and software) so it ‘ sits between software and an accounting firm
+    text: keeps startups’ books with what it calls 50/50 people and software, so it sits between software and an accounting firm
   BR:
     name: Ramp
     src: ../../assets/logos/pp_live/ai-accounting/s01-11.png
-    text: is a corporate card and spend platform first, but its AI agents now do the bookkeeping behind spend, so it is , on the edge
+    text: is a corporate card and spend platform first, but its AI agents now do the bookkeeping behind spend, so it is on the edge
   caption:
   - Distance to the center reflects how much AI does the accounting work itself, rather than storing the books or moving the money
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -505,31 +572,32 @@ ed007p:
     x: 521.1
     y: 452.8
 ed039p:
+  caption_period: November 2021 to July 2025
+  csv: assets/trends/ai-accounting/ai-accounting.csv
+  cut: '2025-07-27'
+  date: From 2023 to mid-2025.
+  expl: Bookkeeping, invoices and tax prep are the kind of work AI handles well, so accountants and small business owners started searching for software that does the boring part for them.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   pill: SIGNAL
   signal: google-trends
-  window: 5y
-  title: 'More and more accountants
-
-    look for AI accounting software'
-  date: Lately.
-  expl: Bookkeeping, invoices and tax prep are the kind of work AI handles well. Accountants and small business owners started searching for software that
-    does the boring part for them.
   term: ai accounting
-  note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
-  csv: assets/trends/ai-accounting/ai-accounting.csv
+  title: 'Searches for AI accounting peaked in
+
+
+    mid-2025 at 15 times their usual level'
+  window: 5y
 ed052p:
   type: pp_cagr
   title: 'Is AI accounting
 
     still growing fast?'
   lead: ''
-  condition: Yes, but agents must move from drafting work to finishing it, and accuracy must rise enough that firms let them post entries and file returns.
-    Startups must also keep winning mid-market ledgers from NetSuite, while regulators keep a human responsible without banning the machine.
+  condition: Yes, but agents must move from drafting work to finishing it, and accuracy must rise enough that firms let them post entries and file returns. Startups must also keep winning mid-market ledgers from NetSuite, while regulators keep a human responsible without banning the machine.
   note:
-  - We compared three analyst forecasts with the growth of the listed incumbents to build a realistic range
-  - We weighted them by today's revenue mix, and all the sources we used are listed at the end of the report
-  size: 11
-  cagr: 20
-  y0: 2028
+  - We rebuilt the 2026 size from license volumes and prices, then compared four analyst growth forecasts
+  - Only one forecast runs to 2036, so we kept a cautious 25%, and all our sources are at the end of the report
+  size: 6.2
+  cagr: 25
+  y0: 2026

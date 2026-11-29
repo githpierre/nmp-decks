@@ -1,0 +1,95 @@
+# Research import re, jsonport
+
+152 answers parsed, 0 YAML errors, 91 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 13 vs 20; no sources
+- **ed010**: length 17: 14 vs 22; no sources
+- **ed011**: length 8: 14 vs 25; no sources
+- **ed012**: status no_data: products and their names change too often to group them reliably without fresh research
+- **ed012**: dropped: no data
+- **ed013**: status no_data: prices depend on the firm, the volume and the contract and are rarely published
+- **ed013**: dropped: no data
+- **ed014**: no sources
+- **ed015**: no sources
+- **ed016**: length 13: 141 vs 109; length 16: 142 vs 112; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: length 28: 75 vs 58; no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed043**: EdTech words: market research
+- **ed044**: length 6: 49 vs 74
+- **ed045**: EdTech words: market research
+- **ed048**: length 10: 13 vs 21
+- **ed054**: no sources
+- **ed055**: length 7: 89 vs 65; length 10: 80 vs 58; length 19: 77 vs 59; length 22: 83 vs 60; no sources
+- **ed056**: length 23: 21 vs 30; length 6: 21 vs 30; length 27: 24 vs 34; length 10: 19 vs 30; length 35: 21 vs 30; no sources
+- **ed057**: length 23: 23 vs 36; length 6: 21 vs 32; length 37: 21 vs 34; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 13 vs 20; length 17: 13 vs 21; no sources
+- **ed064-s2**: length 15: 47 vs 65; length 17: 43 vs 58; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: no sources
+- **ed064-s3**: length 15: 48 vs 65; no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 14 vs 20; no sources
+- **ed064-s4**: length 17: 43 vs 58; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 17: 13 vs 21; no sources
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed095**: length 30: 76 vs 60
+- **ed096**: length 13: 92 vs 72
+- **iv_pipeline**: status no_data: Recent launches are documented, but eight distinct rows with product-level paid use, a named pilot or documented scale across every required use
+- **iv_pipeline**: dropped: no data
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 7: 94 vs 72; length 15: 85 vs 63; no sources
+- **ed104**: length 9: 14 vs 22; length 7: 80 vs 63; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 12: 28 vs 41; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 13 vs 20; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 8: 35 vs 26; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 8: 34 vs 26; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 8: 11 vs 20; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 8: 35 vs 26; length 12: 29 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 12 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 8: 34 vs 26; length 12: 30 vs 41; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 8: 34 vs 26; no sources
+- **ed143**: length 18: 10 vs 20; length 10: 13 vs 21
+- **ed144**: length 10: 13 vs 20
+- **ed189**: length 21: 34 vs 47
+- **ed190**: status no_data: Four comparable multi-round valuation histories could not be established from the verified primary and reputable sources. A historical line char
+- **ed190**: dropped: no data
+- **ed199p**: status no_data: Could not substantiate six distinct in-scope companies with concrete adverse warning signs. Bench and Botkeeper are documented failures, while K
+- **ed199p**: dropped: no data

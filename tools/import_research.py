@@ -550,6 +550,10 @@ def main():
     for y in S:                  # one icon per category on a slide (18 Nov 2026, HAI buyers: 🧪 twice)
         _em = [c.get('emoji') for c in (y.get('categories') or []) if isinstance(c, dict) and c.get('emoji')]
         if len(_em) != len(set(_em)): print('ICON TWICE', y.get('id'), ' '.join(_em))
+    for y in S:                  # one icon per step on the money flow (AI accounting, 29 Nov 2026: 🔍 on steps 1 and 7)
+        if y.get('type') == 'x/money_flow_case' and isinstance(y.get('t'), dict):
+            _em = [v.split('\n')[0] for k, v in y['t'].items() if isinstance(v, str) and '\n' in v and not any(c.isalnum() for c in v.split('\n')[0])]
+            if len(_em) != len(set(_em)): print('ICON TWICE', y.get('id'), ' '.join(_em))
     _ids = [y.get('id') for y in S]   # « What is behind these categories? » explains the split by category just before it: without that slide it has nothing to explain (Pierre, 18 Nov 2026, Longevity)
     if 'ed048' in _ids and not any(i in _ids for i in ('ed047p', 'ed047')):
         S[:] = [y for y in S if y.get('id') != 'ed048']; print('slide dropped (no category split before it): ed048')
@@ -636,6 +640,35 @@ def main():
         for k, r in ((x.get('regions') or {}).items() if x.get('type') == 'worldmap' else []):
             nm = str(r.get('name') or '').upper().split(' - ')[0].strip()
             if nm and nm not in _PLC and not r.get('at'): print('MAP PLACE', x.get('id'), k, nm, ': name a known place or give `at: [x, y]`')
+    def _strs(o):
+        if isinstance(o, str): yield o
+        elif isinstance(o, dict):
+            for v in o.values(): yield from _strs(v)
+        elif isinstance(o, list):
+            for v in o: yield from _strs(v)
+    _n = lambda t: re.sub(r'\s+', ' ', str(t or '')).strip().lower()
+    _tw = {x.get('id'): x for x in S}
+    if 'iv_safety' in _tw and 'ed142p' in _tw and _n(_tw['iv_safety'].get('title')) == _n(_tw['ed142p'].get('title')):
+        _tw['iv_safety']['title'] = 'Which warning signs have\n\nalready shown up?'   # the live S07 twin took « What could go wrong for X? » (AI accounting, 29 Nov 2026)
+    _seen = {}
+    for x in S:                  # two slides of one deck never share a title, except the pages of a series and the segment slides
+        t = _n(x.get('title'))
+        if not t or x.get('page') or re.search(r'-s\d', str(x.get('id'))): continue
+        if t in _seen: print('TITLE TWICE', _seen[t], x.get('id'), ':', t)
+        _seen[t] = x.get('id')
+    for x in S:                  # the signals list reads left to right as keys 5, 9, 11, 7, 13, 15, 19: its numbers must read 1 to 7 in that order (AI accounting, 29 Nov 2026: 1, 3, 4, 2)
+        if x.get('id') == 'ed032' and isinstance(x.get('t'), dict):
+            got = [str(x['t'].get(k, '')).strip() for k in (6, 10, 12, 8, 14, 16, 20)]
+            if any(got) and got != [str(i) for i in range(1, 8)][:len(got)]: print('SIGNAL ORDER ed032 : the numbers read', got, 'left to right, expected 1 to 7')
+    for x in S:                  # text read from a live slide image keeps OCR debris (« what it €alls'50/50 », « so it is , on the edge »): AI accounting, 29 Nov 2026
+        _twin = str(x.get('id', '')).endswith('p') or str(x.get('id', '')).startswith('pp_')
+        for v in _strs(x):
+            if re.search(r"€[a-z]|[a-z]'\d| , |‘ |\s[,.;:](?=\s)|\s\d \d\s", v) or (_twin and re.search(r"\b[A-Z][a-z][A-Z]{3}", v)): print('OCR GARBLE', x.get('id'), ':', v[:90])
+    if a.name != a.name.lower():  # the market name keeps its capitals in every sentence (« ai accounting » in 3 notes of the prepared twins, 29 Nov 2026)
+        _lo = re.compile(r"(?<![\w/.'‘-])" + re.escape(a.name.lower()) + r"(?![\w/.-])")
+        for x in S:
+            for v in _strs(x):
+                if _lo.search(v) and not v.startswith(('http', '../')) and v != a.name.lower(): print('MARKET CASE', x.get('id'), ':', v[:90])
     for x in S:                  # the stage pill of the pipeline slide holds one short word (« PH 1 », « PERMIT »): « PHASE 1 » wrapped to two lines (Longevity, 18 Nov 2026)
         if x.get('type') == 'x/likely_each_risk' and x.get('id') == 'iv_pipeline':
             for k, v in (x.get('t') or {}).items():

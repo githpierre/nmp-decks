@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104 FAST SWITCHING and TRUST OF BIG FIRMS, and how each business model gets paid for them
   slide:
     id: pp_s06
     type: pp_value
@@ -47,3 +47,380 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed200
+  link: ed200, the failures that the live survivors table names one by one
+  slide:
+    id: pp_s11b
+    type: pp_survivors
+    section: Startup killers
+    title: 'What separates AI accounting
+
+
+      survivors from the failures?'
+    rows:
+    - failed_company: ScaleFactor
+      ini: S
+      why_it_failed: Humans performed work sold as automation
+      explanation: Human work could not support the promised scale
+      lesson: Make software do the actual bookkeeping
+    - failed_company: Bench
+      ini: B
+      src: ../../assets/logos/bench.png
+      why_it_failed: Bad automation delayed client books
+      explanation: Bad automation delayed books and drove customers away
+      lesson: Check automated books before tax deadlines
+    - failed_company: Botkeeper
+      ini: B
+      src: ../../assets/logos/botkeeper.png
+      why_it_failed: Customer mergers wiped out major revenue
+      explanation: Large accounting firm mergers removed crucial revenue
+      lesson: Spread sales across many accounting firms
+    - failed_company: FINNX
+      ini: F
+      why_it_failed: Ran out of runway before launch
+      explanation: Interested firms waited but the product remained unfinished
+      lesson: Launch before the funding runs out
+    - failed_company: Bench
+      ini: B
+      src: ../../assets/logos/bench.png
+      why_it_failed: Shut down days before tax season
+      explanation: Clients need their records even if you close
+      lesson: Never leave clients stuck without their books
+    note:
+    - We tracked the AI accounting startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  slide:
+    id: xa_rillet
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Rillet grew from 100 to nearly 1,000
+
+      customers in less than two years'
+    t:
+      9: '100'
+      10: DEC 2024
+      12: ~1,000
+      13: NOV 2026
+      15: ×10
+      16: WHY IT IS HOT
+      17: 'Companies now move their core books onto an AI-native ledger, including listed firms, instead of adding one more AI tool, a sign of a hot market.
+
+
+
+        The bars count customers reported by Rillet. They are not revenue figures.'
+    vbars:
+    - 100
+    - 1000
+    note: We used Rillet’s funding update of August 2026 and its London office release of November 9, 2026, where it reports nearly 1,000 customers
+  sources:
+  - claim: 100 customers at the end of 2024
+    url: https://www.rillet.com/news/100m-series-c
+    date: 2026-08
+    quote: We closed the year at 100 customers with an unheard-of NPS of 70.
+  - claim: More than 600 customers in August
+    url: https://www.rillet.com/news/rillet-raises-100m-series-c-at-1b-valuation-to-build-accounting-superintelligence
+    date: '2026-08-17'
+    quote: Rillet doubled new ARR in the last three months and now serves more than 600 customers
+  - claim: Nearly 1,000 customers in November
+    url: https://www.rillet.com/blog/rillet-opens-london-office
+    date: '2026-11-09'
+    quote: Rillet now serves nearly 1,000 customers across 75 countries, including publicly listed enterprises and some of the fastest-growing companies globally.
+- after: xa_rillet
+  link: ed032, signal 2 of the list
+  slide:
+    id: xa_taxai
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-03
+    title: 'Firms using AI for tax research rose
+
+      from 33% to 60% in a single year'
+    t:
+      9: 33%
+      10: '2025'
+      12: 60%
+      13: '2026'
+      15: ×1.8
+      16: WHY IT IS HOT
+      17: 'Tax firms are adopting specialist AI tools almost twice as widely as a year ago, a sign of a hot market.
+
+
+
+        The bars show the share of surveyed tax professionals whose firm has adopted AI tax research.'
+    vbars:
+    - 33
+    - 60
+    note: We used the CPA.com and Blue J survey of 1,000 US tax professionals in March 2026, as reported by the NJCPA. The panel changed between the two years
+  sources:
+  - claim: 33% in 2025 and 60% in 2026
+    url: https://njcpa.org/article/2026/09/29/ai-powered-tax-research-has-passed-the-tipping-point.-is-your-firm-ready
+    date: '2026-09-29'
+    quote: Last year, only 33% of respondents said their firm had adopted AI-powered tax research. This year, that number has climbed to 60%.
+  - claim: Original report publisher
+    url: https://www.cpa.com/whitepapers/ai-tax-research-solution-outlook-report/
+    date: 2026-06
+    quote: AI adoption among accounting firms has nearly doubled in a single year, and the firms still on the sidelines are running out of time.
+- after: xa_taxai
+  link: ed032, signal 3 of the list
+  slide:
+    id: xa_bluej
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Blue J’s recurring revenue grew 165%
+
+      in 15 months as tax firms adopt it'
+    items:
+    - value: 165%
+      label: Growth of its recurring revenue in the 15 months since its Series D
+    - value: 6,500+
+      label: Organizations that use it, including Big Four and Fortune 100 firms
+    - value: 14M+
+      label: Tax questions answered by its research engine since it launched
+    why: This is a sign of a hot market because a specialist tax AI turns heavy daily use by accountants into fast growing revenue from large and small firms.
+    note: We used Blue J’s release of November 10, 2026 and its Series E page. These are company figures, not audited results
+  sources:
+  - claim: 165% growth, 6,500+ organizations and 14M+ questions
+    url: https://www.bluej.com/series-e
+    date: 2026-11
+    quote: 165% Growth in annual recurring revenue in the 15 months since our Series D
+  - claim: More than 6,500 organizations
+    url: https://www.cpapracticeadvisor.com/2026/11/10/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/193567/
+    date: '2026-11-10'
+    quote: more than 6,500 organizations now use Blue J, including Big Four firms and Fortune 100 companies.
+  - claim: More than 14 million questions answered
+    url: https://www.cpapracticeadvisor.com/2026/11/10/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/193567/
+    date: '2026-11-10'
+    quote: Workflows builds on the research engine that has answered more than 14 million tax questions.
+- after: xa_bluej
+  link: ed032, signal 4 of the list
+  slide:
+    id: xa_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'AI accounting startups closed {db.big_2026} rounds
+
+      of $100M or more in 2026, up from {db.big_2025}'
+    cards:
+    - name: '2025'
+      stats:
+      - v: '{db.big_2025}'
+        l: rounds of $100M or more
+      - v: '{db.total_2025}'
+        l: raised in all, in {db.n_2025} rounds
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+    story: Investors now write much bigger checks to the leaders, a sign of a hot market. {db.big1_name} raised {db.big1_amt} in {db.big1_year}, the biggest round since 2024.
+    note:
+    - We added up every equity round raised by AI accounting startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+  sources: []
+- after: xa_funding
+  link: ed032, signal 5 of the list
+  slide:
+    id: xa_deals
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'Buyers announced six AI accounting
+
+      deals from June to November 2026'
+    headline: Acquisitions of AI accounting businesses announced in 2026
+    stats:
+    - v: '6'
+      l: Deals by MoonPay, Accrual, Inkle, Intuit, AAB and Mercer Advisors
+    - v: '3'
+      l: Of them announced in three weeks, from mid-October to early November
+    - v: '2'
+      l: Bought by accounting and advisory groups, AAB and Mercer Advisors
+    story: Payment firms, software vendors and accounting groups now buy AI accounting teams instead of building them, a sign of a hot market and of real exit routes for founders.
+    note:
+    - We used the six buyer announcements from June 22 to November 5, 2026. Intuit’s deal is an
+    - agreement, Inkle bought a division, and the list does not claim to count every deal
+  sources:
+  - claim: MoonPay / Entendre
+    url: https://www.moonpay.com/newsroom/moonpay-acquires-entendre
+    date: '2026-06-22'
+    quote: We're pleased to announce the acquisition of Entendre, an AI-enabled finance operations platform built for companies moving, settling, or holding value onchain.
+  - claim: Accrual / Puzzle
+    url: https://site-srv.accrual.com/insights/puzzle
+    date: '2026-09-02'
+    quote: Why we're acquiring Puzzle, and what it takes to build for the whole accounting firm.
+  - claim: Inkle / Finally bookkeeping division
+    url: https://www.inkle.ai/blog/inkle-has-acquired-finallys-bookkeeping-division
+    date: '2026-09-14'
+    quote: We're delighted to announce that Inkle has acquired Finally's bookkeeping division!
+  - claim: Intuit / Sequence agreement
+    url: https://www.intuit.com/blog/global-stories/intuit-to-acquire-ai-native-revenue-management-platform-sequence/
+    date: '2026-10-15'
+    quote: We built Sequence to automate the entire process, from contract to revenue recognition, with AI agents automating daily tasks
+  - claim: AAB / Abacai
+    url: https://aabgroup.com/news/aab-strengthens-office-of-the-cfo-offering/
+    date: '2026-11-04'
+    quote: AAB has announced the acquisition of Abacai, an innovative AI native finance delivery firm
+  - claim: Mercer / Fifteenth
+    url: https://www.merceradvisors.com/press/mercer-advisors-acquires-ai-native-tax-firm-fifteenth-adding-proprietary-technology-and-top-ai-tax-talent-to-its-partnership/
+    date: '2026-11-05'
+    quote: today announced the acquisition of Fifteenth, an artificial intelligence (AI)-native tax and accounting firm
+- after: xa_deals
+  link: ed032, signal 6 of the list
+  slide:
+    id: xa_anz
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-11
+    title: '68% of surveyed firms in Australia and
+
+      New Zealand use built-in AI every week'
+    'on': Use it daily or weekly
+    'off': Less often or never
+    unit: firms
+    years:
+    - x: 2026 SURVEY
+      k: 68
+      n: 100
+      p: 68
+    big: 68%
+    kicker: WHY IT IS HOT
+    story: 'AI inside tax, audit and accounting software is already part of the routine of most firms, a sign of a hot market.
+
+      This counts use of AI built into their software, not paid add-ons.'
+    note:
+    - We used the Wolters Kluwer release of November 2026 on its Future Ready
+    - Accountant report. Australia and New Zealand are pooled, use is self-reported
+  sources:
+  - claim: 68% frequent embedded AI usage
+    url: https://www.wolterskluwer.com/en-au/news/ai-use-accelerates-across-australian-accounting-firms
+    date: '2026-11-18'
+    quote: Frequent use reaches 68% for AI embedded within tax, audit and accounting software
+- after: xa_anz
+  link: ed032, signal 7 of the list
+  slide:
+    id: xa_bdo
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-11
+    title: '99% of surveyed finance leaders use AI
+
+      in figures that their auditors review'
+    'on': Use AI in reviewed figures
+    'off': Do not
+    unit: leaders
+    years:
+    - x: 2026 SURVEY
+      k: 99
+      n: 100
+      p: 99
+    big: 99%
+    kicker: WHY IT IS HOT
+    story: 'AI has moved into the numbers that auditors check, such as estimates and tax provisions, a sign of a hot market for tools with clear trails.
+
+      It means at least one use, not full automation.'
+    note:
+    - We used BDO’s third Audit Innovation Survey, published November 4, 2026. The share counts
+    - leaders using AI for at least one estimate or judgment reviewed by an external auditor
+  sources:
+  - claim: 99% use AI for at least one externally reviewed financial estimate or judgment
+    url: https://www.bdo.com/insights/press-releases/bdo-research-ai-moves-into-high-stakes-financial-judgments-raising-the-bar-for-governance
+    date: '2026-11-04'
+    quote: Nearly every finance leader surveyed (99%) reports that their organization uses AI to generate or inform at least one financial estimate or judgment
+- after: ed136
+  link: ed136, teams must test new tools before switching over, so few firms reach full use
+  slide:
+    id: xa_maturity
+    type: sx_stat_strip
+    section: Market challenges
+    title: 'Only 18% of surveyed accounting firms
+
+      have reached mature AI adoption'
+    headline: Accounting firm leaders by stage of AI adoption, 2026
+    stats:
+    - v: 90%
+      l: Of firm leaders have at least started to use AI in their work
+    - v: 56%
+      l: Use AI actively in their daily work, beyond first trials
+    - v: 18%
+      l: Have reached mature adoption, with AI built into how they work
+    story: Almost every firm has tried AI, but few run it at scale. Vendors still have to help firms change how they work, not just sell access to a tool.
+    note:
+    - We used the BILL and NewtonX survey of 207 accounting firm leaders, reported by CPA.com
+    - in March 2026. The shares add up the four stages of adoption, so they are cumulative
+  sources:
+  - claim: Sample size
+    url: https://www.cpa.com/news/ai-in-focus-ai-ambition-vs-ai-reality/
+    date: 2026-03
+    quote: BILL partnered with NewtonX to survey 207 accounting firm leaders on how they're approaching AI in 2026.
+  - claim: Four exclusive stages
+    url: https://www.cpa.com/news/ai-in-focus-ai-ambition-vs-ai-reality/
+    date: 2026-03
+    quote: 'Firms cluster into four adoption stages: awareness (10%), early adoption (34%), active adoption (38%) and mature adoption (18%).'
+- after: pp_s06
+  link: pp_s06, close software for big teams, one of the business models on the money map
+  slide:
+    id: xa_blackline
+    type: sx_faceoff
+    section: Value creation
+    title: 'BlackLine went from an operating loss
+
+      to an 8.6% margin in three years'
+    cards:
+    - name: Q3 2026
+      hl: true
+      stats:
+      - v: 8.6%
+        l: GAAP operating margin
+      - v: 4.3%
+        l: margin a year earlier, in Q3 2025
+    - name: Q3 2023
+      stats:
+      - v: −0.7%
+        l: GAAP operating margin
+      - v: 5.0%
+        l: margin a year later, in Q3 2024
+    story: Close software sold to large finance teams can turn a solid profit once it reaches scale. The margin covers the whole company, not only its AI products.
+    note:
+    - We compared the same quarter from 2023 to 2026 in BlackLine’s earnings releases and
+    - its 10-Q filing of November 2026. BlackLine is a listed incumbent, not a startup
+  sources:
+  - claim: Q3 2023 and Q3 2024 margins
+    url: https://investors.blackline.com/news-releases/news-release-details/blackline-announces-third-quarter-financial-results-7/
+    date: 2024-11
+    quote: GAAP operating margin of 5.0%, compared to (0.7)%
+  - claim: Q3 2025 and Q3 2026 margins
+    url: https://www.globenewswire.com/news-release/2026/11/05/3397077/0/en/blackline-announces-third-quarter-financial-results.html
+    date: '2026-11-05'
+    quote: GAAP operating margin of 8.6%, compared to 4.3% in the third quarter of 2025.
+  - claim: Filed confirmation, GAAP operating margin table
+    url: https://www.sec.gov/Archives/edgar/data/1666134/000162828026071672/bl-20260930.htm
+    date: 2026-11
+    quote: GAAP operating margin 8.6 % 4.3 %

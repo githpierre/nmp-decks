@@ -435,3 +435,14 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
   nor for the survivors slide, so AgriTech carries them as extras pp_s11 and pp_s11b after ed200. CHECK: « live.yaml: slide not in
   deck » is now printed by rebuild.sh and blocks --png.
 - nmp-logos: an id must name the company of its domain (« kalera » held the 80 Acres Farms logo, 80acresfarms.com); renamed.
+
+## AI accounting, first build (29 Nov 2026)
+- A product-page twin copies the words of the live slide, never its OCR debris. The S01 corner texts of AI accounting read « what it €alls'50/50 » and « so it is , on the edge », AI drug discovery's Schrodinger corner was unreadable, and the row labels of the AI accounting S10 twin read « Lill a LpERE My ob ». The import now prints OCR GARBLE and blocks `--png`. Fix the text by reading the live image.
+- A map region named with a short form the map does not know (« NZ ») puts its dot on the default region (East Asia). Keep the short name and give `at: [x, y]` (New Zealand: 713, 535).
+- Research text fixes in `research_fix.py` must run on the original result files: copy them again from the uploads before each run, or a new fix whose old text was already changed silently does nothing.
+- Segment and buyer labels: words of 11 letters or fewer (« SOLOPRENEURS » and « AUDITORS » in a narrow box were cut), and sibling labels on the same number of lines (one-word labels get a qualifier: « SOLO FREELANCERS », « CLOSE CONTROLLERS »).
+- Pain rows of the priority table: 50 characters or more each, so every row wraps to 2 lines (rows of 44 to 48 characters broke on 1 or 2 lines at random).
+- The signals list (ed032) reads left to right as keys 5, 9, 11, 7, then 13, 15, 19: signal 1 goes in key 5, 2 in key 9, 3 in key 11, 4 in key 7. The import prints SIGNAL ORDER when the numbers do not read 1 to 7.
+- One icon per step on a money-flow slide (ed109): the import prints ICON TWICE (AI accounting had 🔍 on two steps of the close and audit flows).
+- Two slides of a deck never share a title (series pages and segment slides apart): the import prints TITLE TWICE. When the live S07 twin (ed142p) takes « What could go wrong for X? », iv_safety becomes « Which warning signs have already shown up? » (AI accounting, AI drug discovery and Stablecoin payments had both).
+- The market name keeps its capitals in every sentence: the prepared twins wrote « ai accounting » in the notes of S07, S08 and S09 (138 lines fixed across live.yaml files). The import prints MARKET CASE.
