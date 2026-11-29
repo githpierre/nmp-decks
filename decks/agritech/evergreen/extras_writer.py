@@ -59,12 +59,26 @@ new=[
          dict(name='2025, 9 months',stats=[dict(v='−$1.38',l='operating result per $1 of sales'),dict(v='$35.9M',l='sales over the first nine months')])],
   story='Selling produce from indoor farms brings revenue, but not yet profit. Even with higher sales, the costs of buildings, energy and staff still exceed what grocers pay.',
   note=['We divided the loss from operations by sales in the SEC filing of November 2026','These are operating losses, not net losses, and the ratios are our own arithmetic']),sources=S(7)),
- dict(after='ed200',link='ed200 COSTLY SCALE and ENERGY COSTS, they fail when new farms add costs faster than sales',slide=dict(id='xa_bounti_fall',type='sx_faceoff',section='Startup killers',
+ dict(after='pp_s11b',link='pp_s11b, indoor farms whose costs outran what grocers paid',slide=dict(id='xa_bounti_fall',type='sx_faceoff',section='Startup killers',
   title='Local Bounti fell from $138.06 a share\nto $0.75 as indoor farms lost favor',
   cards=[dict(name='Nov 2026',hl=True,stats=[dict(v='$0.75',l='closing price on November 27, 2026'),dict(v='−99.5%',l='fall from its all-time closing high')]),
          dict(name='Nov 2021',stats=[dict(v='$138.06',l='all-time closing high, November 24, 2021'),dict(v='Peak',l='at the height of the indoor farm boom')])],
   story='Public investors erased almost all the value of a listed indoor farm. Growing food indoors did not remove the high cost of buildings, energy and labor.',
   note=['We compared split-adjusted closing prices from Macrotrends and Quiver Quantitative','The 99.5% fall is 1 minus 0.75 divided by 138.06, our own arithmetic on these prices']),sources=S(3)),
 ]
+LV=yaml.safe_load(open(D+'live.yaml'))
+K=LV.pop('ed201',None) or yaml.safe_load(open(D+'pp_s11.yaml'))
+yaml.safe_dump(K,open(D+'pp_s11.yaml','w'),allow_unicode=True,sort_keys=False,width=1000)
+yaml.safe_dump(LV,open(D+'live.yaml','w'),allow_unicode=True,sort_keys=False,width=1000)
+K=dict(K); K['id']='pp_s11'; K['section']='Startup killers'
+SV=dict(id='pp_s11b',type='pp_survivors',section='Startup killers',title='What separates AgriTech\n\nsurvivors from failures?',
+ rows=[dict(failed_company='AppHarvest',ini='A',src='../../assets/logos/appharvest.png',why_it_failed='Crop losses and turnover hurt yields',explanation='Skilled pickers cut waste and raise harvest yields',lesson='Train growers before you expand'),
+       dict(failed_company='Bowery Farming',ini='B',src='../../assets/logos/boweryfarming.png',why_it_failed='High farm costs outpaced produce prices',explanation='Shoppers must pay enough to cover indoor costs',lesson='Grow crops worth premium prices'),
+       dict(failed_company='Fifth Season',ini='FS',src='../../assets/logos/pp_live/agritech/s11-04.png',why_it_failed='Lead investor quit before the round closed',explanation='Big builds need committed money before work starts',lesson='Lock in funding before building'),
+       dict(failed_company='Kalera',ini='K',why_it_failed='Operating losses forced asset liquidation',explanation='Power costs keep climbing while farms grow greens',lesson='Budget for indoor lighting costs'),
+       dict(failed_company='80 Acres Farms',ini='8',src='../../assets/logos/80-acres-farms.png',why_it_failed='Expansion ended when funding ran out',explanation='Each acquired site adds workers and running costs',lesson='Keep farm mergers within cash limits')],
+ note=['We compared AgriTech companies that failed or hit a major setback with the ones that survived','We used company statements and the press, and all our sources are listed at the end of the report'])
+new=[dict(after='ed200',link='ed200 COSTLY SCALE and CASH RUNWAY, shown company by company',slide=K),
+     dict(after='pp_s11',link='pp_s11, what the survivors did instead of the failures above',slide=SV)]+new
 yaml.safe_dump(X+new,open(P,'w'),allow_unicode=True,sort_keys=False,width=1000)
 print(len(X+new))

@@ -431,3 +431,7 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - Market size with no full-scope study: our own estimate is the midpoint of the two estimates whose scope is closest to the
   definition, the narrower and wider ones framing it in the text (AgriTech $35B = Compare $34B and Econ $36B, Emergen $25B too
   narrow, TBRC $39B too wide). The CAGR range is the lowest and highest published rates around the base case.
+- Every live slide has its twin in the deck. The reference deck has no slot for S11 (pp_killers, « What broke these startups »)
+  nor for the survivors slide, so AgriTech carries them as extras pp_s11 and pp_s11b after ed200. CHECK: « live.yaml: slide not in
+  deck » is now printed by rebuild.sh and blocks --png.
+- nmp-logos: an id must name the company of its domain (« kalera » held the 80 Acres Farms logo, 80acresfarms.com); renamed.

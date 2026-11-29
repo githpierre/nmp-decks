@@ -47,6 +47,133 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed200
+  link: ed200 COSTLY SCALE and CASH RUNWAY, shown company by company
+  slide:
+    type: pp_killers
+    mode: dead
+    title: 'What broke these AgriTech
+
+      startups, and how did they end?'
+    causes:
+    - High|costs
+    - Ran out|of cash
+    - Could not|scale
+    - Crop|problems
+    rows:
+    - name: AppHarvest
+      ending: Went bankrupt
+      start: '2017'
+      end: '2023'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/agritech/s11-00.png
+      ini: A
+      slug: appharvest
+      domain: appharvest.com
+    - name: AeroFarms
+      ending: Went bankrupt
+      start: '2004'
+      end: '2023'
+      causes:
+      - 1
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/agritech/s11-01.png
+      ini: A
+      slug: aerofarms
+      domain: aerofarms.com
+    - name: Bowery
+      ending: Shut down
+      start: '2015'
+      end: '2024'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/agritech/s11-02.png
+      ini: B
+      slug: bowery
+      domain: boweryfarming.com
+    - name: Plenty
+      ending: Went bankrupt
+      start: '2014'
+      end: '2025'
+      causes:
+      - 1
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/agritech/s11-03.png
+      ini: P
+      slug: plenty
+      domain: plenty.ag
+    - name: Fifth Season
+      ending: Shut down
+      start: '2016'
+      end: '2022'
+      causes:
+      - 0
+      - 1
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/agritech/s11-04.png
+      ini: F
+      slug: fifthseason
+      domain: fifthseasonfresh.com
+    note:
+    - We tracked the AgriTech startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+    id: pp_s11
+    section: Startup killers
+- after: pp_s11
+  link: pp_s11, what the survivors did instead of the failures above
+  slide:
+    id: pp_s11b
+    type: pp_survivors
+    section: Startup killers
+    title: 'What separates AgriTech
+
+
+      survivors from failures?'
+    rows:
+    - failed_company: AppHarvest
+      ini: A
+      src: ../../assets/logos/appharvest.png
+      why_it_failed: Crop losses and turnover hurt yields
+      explanation: Skilled pickers cut waste and raise harvest yields
+      lesson: Train growers before you expand
+    - failed_company: Bowery Farming
+      ini: B
+      src: ../../assets/logos/boweryfarming.png
+      why_it_failed: High farm costs outpaced produce prices
+      explanation: Shoppers must pay enough to cover indoor costs
+      lesson: Grow crops worth premium prices
+    - failed_company: Fifth Season
+      ini: FS
+      src: ../../assets/logos/pp_live/agritech/s11-04.png
+      why_it_failed: Lead investor quit before the round closed
+      explanation: Big builds need committed money before work starts
+      lesson: Lock in funding before building
+    - failed_company: Kalera
+      ini: K
+      why_it_failed: Operating losses forced asset liquidation
+      explanation: Power costs keep climbing while farms grow greens
+      lesson: Budget for indoor lighting costs
+    - failed_company: 80 Acres Farms
+      ini: '8'
+      src: ../../assets/logos/80-acres-farms.png
+      why_it_failed: Expansion ended when funding ran out
+      explanation: Each acquired site adds workers and running costs
+      lesson: Keep farm mergers within cash limits
+    note:
+    - We compared AgriTech companies that failed or hit a major setback with the ones that survived
+    - We used company statements and the press, and all our sources are listed at the end of the report
 - after: ed032
   link: ed032, signal 1 of the list
   slide:
@@ -389,8 +516,8 @@
     url: https://www.sec.gov/Archives/edgar/data/1840780/000162828026075561/locl-20260930.htm
     date: '2026-11-23'
     quote: Loss from operations | (14,541) | (18,221) | (42,423) | (49,405)
-- after: ed200
-  link: ed200 COSTLY SCALE and ENERGY COSTS, they fail when new farms add costs faster than sales
+- after: pp_s11b
+  link: pp_s11b, indoor farms whose costs outran what grocers paid
   slide:
     id: xa_bounti_fall
     type: sx_faceoff
