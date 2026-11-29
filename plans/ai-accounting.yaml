@@ -1,0 +1,137 @@
+name: AI Accounting
+handle: ai-accounting
+uuid: 77
+date: '2026-11-29'
+today: 29 November 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum,
+  sensor, market research, EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and filings (Intuit QuickBooks, Xero, Sage, Oracle NetSuite, SAP, Workday, BlackLine, FloQast, HighRadius, Bill.com, AvidXchange, Coupa, Avalara, Vertex,
+  Thomson Reuters, Wolters Kluwer, CCH Axcess, Caseware, DataSnipper, MindBridge, Pennylane, Rillet, Campfire, Digits, Basis, Pilot, Bench, Botkeeper, Vic.ai, Stampli, Xelix, AppZen,
+  Tabs, Numeric, Fieldguide, Trullion, Anrok, Fonoa, Dext, Karbon, Canopy, Kintsugi, Juno, Black Ore, Filed), professional bodies and regulators (AICPA, IFAC, ICAEW, ACCA, PCAOB, IAASB,
+  FRC, IRS, HMRC, EU ViDA e-invoicing, US Bureau of Labor Statistics on accountants), industry reports (CPA.com, Thomson Reuters Institute, Gartner finance surveys, Karbon State of AI
+  in Accounting, Intuit QuickBooks surveys, Big Four AI announcements), peer-reviewed studies, market research firms with a named method, and reputable press (Reuters, Bloomberg, Financial
+  Times, Wall Street Journal, Accounting Today, CPA Practice Advisor, Going Concern, CFO Dive, TechCrunch, Sifted, Business Insider).
+pain_segments:
+- Small businesses and solopreneurs
+- Accounting and tax firms
+- Startup and mid-market finance teams
+- Enterprise finance teams
+- Auditors
+value_segments:
+- AI bookkeeping
+- Close and reconciliation
+- Payables and receivables
+- Audit and compliance
+- Tax AI
+- Accounting copilots
+reask:
+- ed012
+- ed013
+- ed190
+- ed207
+- ed208
+pierre_dropped:
+- ed046
+- ed105p
+- ed220
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+- pp_s06
+retarget:
+  iv_pipeline:
+    title: Which AI accounting products launched recently?
+    brief: 8 rows = 8 real AI accounting products of startups or young companies launched or expanded in the last 12 months (an AI-native general ledger, an AI bookkeeping agent, a close
+      or reconciliation agent, an AP or AR agent, an audit AI tool, a tax preparation or tax research AI, a copilot for accounting firms, an e-invoicing or VAT compliance tool). Rows
+      read "product" + "COMPANY · USE" + stage (BETA / LAUNCH / SCALE, 6 characters at most, BETA = pilots with a few firms, LAUNCH = sold in the last 12 months, SCALE = used by a named
+      large customer, a named number of firms or a named transaction volume). Only products named in a company release or reputable press.
+  iv_deals:
+    title: Which corporate deals shaped the market?
+    brief: 6 dated deals around AI accounting companies (acquisitions by accounting software groups such as Intuit, Xero, Sage, Wolters Kluwer, Thomson Reuters or BlackLine, by ERP vendors
+      such as Oracle, SAP or Workday, by the Big Four or private-equity-backed accounting firm roll-ups, take-privates such as Avalara or Coupa, mergers, large strategic investments),
+      newest first, with the amount when public.
+  iv_fda:
+    title: What does it take to win a finance team?
+    brief: 5 steps from a pilot to software a finance team or accounting firm relies on for its books (for example a pilot on one entity or a few clients, integration with the ERP, bank
+      feeds and existing ledger, security and SOC 2 review, auditor acceptance of the AI-prepared work and controls, then rollout to every entity or client and renewal). Each step in
+      plain words with who decides and a typical duration or cost.
+  iv_safety:
+    title: What could go wrong for AI accounting?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (for example AI errors in financial statements or tax returns, auditor and regulator caution
+      such as PCAOB or FRC guidance, liability when an AI-prepared return is wrong, data security and client confidentiality, incumbents such as Intuit, Xero or Sage adding the same
+      AI features, pricing pressure on firms that bill by the hour). Real studies, filings, reports or reported cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals
+    on 2 lines, one-line description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals,
+    users, contracts, sales or use instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds of AI accounting startups (AI-native ledgers, bookkeeping agents, close, AP and AR, audit AI, tax AI), revenue and customer counts of private and listed
+  companies, adoption figures from AICPA, CPA.com, Karbon or Thomson Reuters surveys, acquisitions by accounting software groups, ERP vendors, the Big Four and private-equity-backed
+  firm roll-ups, e-invoicing mandates (EU ViDA, Germany, France, Poland), the accountant shortage (AICPA and BLS data). Never Google searches (Google changed how it counts search terms
+  in mid-2025, so recent search curves are not real interest).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, sales of
+  the company for little, products pulled, lawsuits, regulators'' actions. Scope: companies whose core product is accounting software with AI or AI-enabled bookkeeping, tax or audit,
+  startups first (for example Bench Accounting, Botkeeper, Zeni, Osome, Pilot, Kruze, Fyle, Finally, and any accounting startup that closed or was sold cheaply).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}.
+  Dates as YYYY (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, shut down, clients stranded, sold cheaply). Each cell is two short
+  lines separated by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why AI accounting startups fail.
+
+
+
+  - survivors (for the slide « What separates AI accounting survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one
+  company of ed199p or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: AI Accounting
+label: AI Accounting
+keep_together:
+- AI Accounting
+- month-end close
+- accounts payable
+- accounts receivable
+- general ledger
+- Big Four
+examples:
+  jargon_bad: An agentic subledger orchestration layer with continuous close, auto-matching and accrual automation across multi-entity GLs.
+  jargon_good: Software that matches each bank payment to the right invoice and closes the books at month end with less manual work.
+  jargon_why: the reader is not an accountant
+  proof_rule: 'Pilots, waitlists or "transactions processed" are not proof that a product sells: say how many paying firms or businesses, the revenue or ARR when public, and who reported
+    it.'
+  proof_bad: Company X is used by thousands of accountants.
+  proof_good: Company X had 5,000 paying firms and $50M of ARR in 2026, per its release.
+  proof_why: free users and pilots are not buyers
+  fresh_bad: Company X raised $15M in 2024
+  fresh_good: Company X raised $70M in October 2026, its biggest round
+  fresh_est: Company X should reach about $40M of ARR in 2026, against $15M in 2025
+  fresh_method: latest company releases, filings and funding announcements, AICPA and CPA.com surveys, press reports as a cross-check
+  not_proof: pilots are not sales
+trends_csv: assets/trends/ai-accounting/ai-accounting.csv
