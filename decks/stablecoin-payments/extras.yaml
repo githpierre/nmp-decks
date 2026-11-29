@@ -1,4 +1,3 @@
-# Stablecoin payments extra slides (22 Nov 2026): 7 SIGNAL slides after ed032 + 2 others, from the signals file
 - after: ed104
   link: ed104 page 2/2 « Where is value created today? », followed by how firms make money from it
   slide:
@@ -433,9 +432,105 @@
     url: https://www.circle.com/blog/the-economics-of-usdc-and-why-our-partners-win
     date: '2026-10-16'
     quote: Circle made 7 cents of net profit from every dollar of revenue earned.
-# S11-02 of the product page (24 Nov 2026): the live slide still showed Terraform, Basis and Diem; rebuilt from the companies of ed199p
-- after: ed199p
-  link: ed199p « Which stablecoin payments companies have shown warning signs? », followed by what the survivors do instead
+- after: ed200
+  link: ed200, the risks shown company by company on the live product page
+  slide:
+    type: pp_killers
+    mode: dead
+    title: 'What broke these stablecoin
+
+      startups, and how did they end?'
+    causes:
+    - Regulator|pressure
+    - Depeg or|hack
+    - Ran out|of cash
+    - Buyer|walked away
+    rows:
+    - name: Terraform Labs
+      ending: Went bankrupt
+      start: '2018'
+      end: '2024'
+      causes:
+      - 1
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-00.png
+      ini: T
+      slug: terraform-labs
+      domain: terra.money
+    - name: Basis
+      ending: Shut down
+      start: '2017'
+      end: '2018'
+      causes:
+      - 1
+      - 0
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-01.png
+      ini: B
+      slug: basis-io
+      domain: basis.io
+    - name: Fei Protocol
+      ending: Shut down
+      start: '2020'
+      end: '2022'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-02.png
+      ini: F
+      slug: fei-protocol
+      domain: fei.money
+    - name: Prime Trust
+      ending: Went bankrupt
+      start: '2016'
+      end: '2023'
+      causes:
+      - 1
+      - 0
+      - 1
+      - 1
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-03.png
+      ini: P
+      slug: prime-trust
+      domain: primetrust.com
+    - name: Wyre
+      ending: Shut down
+      start: '2013'
+      end: '2023'
+      causes:
+      - 0
+      - 0
+      - 1
+      - 1
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-04.png
+      ini: W
+      slug: wyre
+      domain: sendwyre.com
+    - name: Diem
+      ending: Sold to Silvergate
+      start: '2019'
+      end: '2022'
+      causes:
+      - 1
+      - 0
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/stablecoin-payments/s11-05.png
+      ini: D
+      slug: diem
+      domain: diem.com
+    note:
+    - We tracked the stablecoin payments startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+    id: pp_s11
+    section: Startup killers
+- after: pp_s11
+  link: pp_s11, what the survivors did instead of the failures above
   slide:
     id: xs_survivors
     type: pp_survivors

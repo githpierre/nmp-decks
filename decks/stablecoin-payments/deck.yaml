@@ -3557,7 +3557,10 @@ slides:
 - id: iv_safety
   type: x/pain_points_yesterday_vs_today
   section: Market challenges
-  title: What could go wrong for stablecoin payments?
+  title: 'Which warning signs have
+
+
+    already shown up?'
   note: We selected documented reserve, banking, licensing, compliance and competition events. These are scenarios, not predictions of how often a provider will fail.
   src: 54
   t:
@@ -5024,6 +5027,135 @@ slides:
   note:
   - We traced six payment companies through verified bank exits, breaches, service cuts and acquisitions.
   - We excluded unverified insolvency rumors and treated planned service closures as announced, not completed.
+- id: ed200
+  type: x/why_startups_fail
+  section: Startup killers
+  title: Why do stablecoin payments startups fail?
+  note: We drew these common failure modes from documented card shutdowns, payment breaches, regulator decisions and issuer economics. They are risks, not outcomes for every startup.
+  src: 200
+  t:
+    0: They fail when a bank or card issuer cuts off access
+    2: 'BANK
+
+      PARTNERS'
+    3: They fail when licenses are lost or checks are too weak
+    5: 'RULES
+
+      AND FINES'
+    6: They fail when one outside card provider stops working
+    8: 'CARD
+
+      NETWORKS'
+    9: They fail when payments outrun the cash on hand
+    11: 'CASH
+
+      BUFFERS'
+    12: They fail when hackers steal funds or expose user records
+    14: 'DATA
+
+      SAFETY'
+    15: They fail when fees cannot pay for service and support
+    17: USER DEMAND
+    24: 💀
+    25: 💀
+    26: 💀
+    27: 💀
+    28: 💀
+    29: 💀
+- type: pp_killers
+  mode: dead
+  title: 'What broke these stablecoin
+
+    startups, and how did they end?'
+  causes:
+  - Regulator|pressure
+  - Depeg or|hack
+  - Ran out|of cash
+  - Buyer|walked away
+  rows:
+  - name: Terraform Labs
+    ending: Went bankrupt
+    start: '2018'
+    end: '2024'
+    causes:
+    - 1
+    - 1
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-00.png
+    ini: T
+    slug: terraform-labs
+    domain: terra.money
+  - name: Basis
+    ending: Shut down
+    start: '2017'
+    end: '2018'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-01.png
+    ini: B
+    slug: basis-io
+    domain: basis.io
+  - name: Fei Protocol
+    ending: Shut down
+    start: '2020'
+    end: '2022'
+    causes:
+    - 0
+    - 1
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-02.png
+    ini: F
+    slug: fei-protocol
+    domain: fei.money
+  - name: Prime Trust
+    ending: Went bankrupt
+    start: '2016'
+    end: '2023'
+    causes:
+    - 1
+    - 0
+    - 1
+    - 1
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-03.png
+    ini: P
+    slug: prime-trust
+    domain: primetrust.com
+  - name: Wyre
+    ending: Shut down
+    start: '2013'
+    end: '2023'
+    causes:
+    - 0
+    - 0
+    - 1
+    - 1
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-04.png
+    ini: W
+    slug: wyre
+    domain: sendwyre.com
+  - name: Diem
+    ending: Sold to Silvergate
+    start: '2019'
+    end: '2022'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/stablecoin-payments/s11-05.png
+    ini: D
+    slug: diem
+    domain: diem.com
+  note:
+  - We tracked the stablecoin payments startups that shut down, went bankrupt or were sold for little
+  - We used court filings and the press, and all the sources are included at the end of the report
+  id: pp_s11
+  section: Startup killers
 - id: xs_survivors
   type: pp_survivors
   section: Startup killers
@@ -5064,41 +5196,6 @@ slides:
   note:
   - We compared stablecoin payments companies that failed or hit a major setback with the ones that survived
   - We used company statements and the press, and all the sources we used are listed at the end of the report
-- id: ed200
-  type: x/why_startups_fail
-  section: Startup killers
-  title: Why do stablecoin payments startups fail?
-  note: We drew these common failure modes from documented card shutdowns, payment breaches, regulator decisions and issuer economics. They are risks, not outcomes for every startup.
-  src: 200
-  t:
-    0: They fail when a bank or card issuer cuts off access
-    2: 'BANK
-
-      PARTNERS'
-    3: They fail when licenses are lost or checks are too weak
-    5: 'RULES
-
-      AND FINES'
-    6: They fail when one outside card provider stops working
-    8: 'CARD
-
-      NETWORKS'
-    9: They fail when payments outrun the cash on hand
-    11: 'CASH
-
-      BUFFERS'
-    12: They fail when hackers steal funds or expose user records
-    14: 'DATA
-
-      SAFETY'
-    15: They fail when fees cannot pay for service and support
-    17: USER DEMAND
-    24: 💀
-    25: 💀
-    26: 💀
-    27: 💀
-    28: 💀
-    29: 💀
 - id: ed203
   type: agenda
   section: Startup strategies

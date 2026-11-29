@@ -1,36 +1,36 @@
 ed156:
   13: 2026 (NOV)
-  14: Torus raised a $500M Series C led by Magnetar. It manufactures and operates foundry {1|Torus}
+  14: Mavria raised a $100M seed round led by Paradigm for its modular AI centers {1|Mavria}
   15: 2026 (NOV)
-  16: Mavria raised a $100M seed round led by Paradigm for its modular AI centers {1|Mavria}
-  17: 2026 (NOV)
-  18: Atomarine raised a $19M seed round led by Y Combinator for its modular AI centers {1|DatacenterDynamics}
-  19: 2026 (OCT)
-  20: KONST raised a $30M Series B led by ADATA Technology for its AI cloud operators {1|TechNode Global}
+  16: Atomarine raised a $19M seed round led by Y Combinator for its modular AI centers {1|DatacenterDynamics}
+  17: 2026 (OCT)
+  18: KONST raised a $30M Series B led by ADATA Technology for its AI cloud operators {1|TechNode Global}
+  19: 2026 (SEP)
+  20: Crusoe raised a $3.9B late-stage round led by Atreides for its energy-integrated AI compute infrastructure {1|TPG}
   21: 2026 (SEP)
-  22: Crusoe raised a $3.9B late-stage round led by Atreides for its energy-integrated AI compute infrastructure {1|TPG}
+  22: Rune Energy raised a $40M Series A led by Spark for its solar-powered modular data centers {1|Business Wire}
   23: 2026 (SEP)
-  24: Rune Energy raised a $40M Series A led by Spark for its solar-powered modular data centers {1|Business Wire}
+  24: Fluidstack raised a $1.5B growth equity round led by Jane Street for its cloud infrastructure for AI labs {1|Forbes}
   note: We list the latest equity rounds of AI data center startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
 ed157:
-  14: 2026 (SEP)
-  15: Fluidstack raised a $1.5B growth equity round led by Jane Street for its cloud infrastructure for AI labs {1|Forbes}
+  14: 2026 (AUG)
+  15: Lancium raised a $2B growth equity round led by NVIDIA for its energy-powered AI data center campuses {1|Lancium}
   16: 2026 (AUG)
-  17: Lancium raised a $2B growth equity round led by NVIDIA for its energy-powered AI data center campuses {1|Lancium}
+  17: Starcloud raised a $250M Series A led by Manhattan West for its orbital data centers for AI computing {1|TechCrunch}
   18: 2026 (AUG)
-  19: Starcloud raised a $250M Series A led by Manhattan West for its orbital data centers for AI computing {1|TechCrunch}
-  20: 2026 (AUG)
-  21: Firmus raised a $2B strategic round led by Blackstone for its energy-efficient AI factory infrastructure {1|Firmus}
+  19: Firmus raised a $2B strategic round led by Blackstone for its energy-efficient AI factory infrastructure {1|Firmus}
+  20: 2026 (JUL)
+  21: StratGrid raised $1.8M for its modular data centers for AI workloads {1|SEC filing}
   22: 2026 (JUL)
-  23: StratGrid raised $1.8M for its modular data centers for AI workloads {1|SEC filing}
-  24: 2026 (JUL)
-  25: Cardinal Data Power raised a $70M Series A led by Hood River for its energy-backed AI data campuses {1|SEC filing}
+  23: Cardinal Data Power raised a $70M Series A led by Hood River for its energy-backed AI data campuses {1|SEC filing}
+  24: 2026 (JUN)
+  25: DayOne Data Centers raised a $4.5B Series C led by Coatue for its AI campuses {1|DayOne}
   note: We list the latest equity rounds of AI data center startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
 ed158:
   bars:
   - x: 2025 H1
-    v: 640
-    ann: Lambda, $480M top round, in 3 rounds
+    v: 532
+    ann: Lambda, $480M top round, in 2 rounds
   - x: 2025 H2
     v: 4909
     ann: Lambda, $1.5B top round, in 8 rounds
@@ -38,8 +38,8 @@ ed158:
     v: 8434
     ann: DayOne, $4.5B top round, in 10 rounds
   - x: 2026 H2
-    v: 10411
-    ann: Crusoe, $3.9B top round, in 12 rounds
+    v: 9911
+    ann: Crusoe, $3.9B top round, in 11 rounds
   note:
   - We add up the disclosed equity rounds of AI data center startups in our tracker, by half-year
   - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
@@ -51,11 +51,11 @@ ed159:
     v: 4713
     ann: DayOne, $1.2B top round, in 17 rounds
   - x: '2025'
-    v: 5550
-    ann: Lambda, $1.5B top round, in 11 rounds
+    v: 5441
+    ann: Lambda, $1.5B top round, in 10 rounds
   - x: '2026'
-    v: 18845
-    ann: DayOne, $4.5B top round, in 22 rounds
+    v: 18345
+    ann: DayOne, $4.5B top round, in 21 rounds
   note:
   - We add up the disclosed equity rounds of AI data center startups in our database, which is complete from January 2024
   - IPOs, debt and grants are left out, 2026 runs to mid-November, and rounds with no public amount count as zero
@@ -68,11 +68,11 @@ ed164:
     v: 25
     ann: DayOne, $1.2B top round, out of 17 rounds
   - x: '2025'
-    v: 27
-    ann: Lambda, $1.5B top round, out of 11 rounds
+    v: 28
+    ann: Lambda, $1.5B top round, out of 10 rounds
   - x: 2026 (YTD)
-    v: 24
-    ann: DayOne, $4.5B top round, out of 22 rounds
+    v: 25
+    ann: DayOne, $4.5B top round, out of 21 rounds
   note:
   - We divide, for each year, the largest round by all the disclosed capital in our tracker
   - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
@@ -99,6 +99,10 @@ ed165p:
   - We used company announcements and the press, and all our sources are at the end of the report
 ed166p:
   rounds:
+  - name: Lambda
+    amt: 1500000000
+    date: '2025'
+    stage: late-stage
   - name: Crusoe
     amt: 1375000000
     date: '2025'
@@ -111,10 +115,6 @@ ed166p:
     amt: 1100000000
     date: '2024'
     stage: Series C
-  - name: Nscale
-    amt: 1100000000
-    date: '2025'
-    stage: Series B
   note:
   - We listed the biggest equity rounds raised by AI data center startups before the last twelve months
   - We used our tracker of rounds, company announcements and the press, with sources at the end
@@ -128,10 +128,10 @@ ed167:
   15: $11.3B
   19: DayOne Data Centers, Lancium, Fluidstack
   8: MODULAR AI CENTERS
-  12: '16'
-  16: $1.5B
-  20: Torus, Armada, Panthalassa, Metrobloks, Mavria, Nautilus Data
-  note: We used our tracker of 50 AI data center equity rounds announced since January 2024, worth about $29.1B. IPOs, debt and grants are left out
+  12: '14'
+  16: $856M
+  20: Armada, Panthalassa, Mavria, Nautilus Data, Eclairion, ECL
+  note: We used our tracker of 48 AI data center equity rounds announced since January 2024, worth about $28.5B. IPOs, debt and grants are left out
 ed169:
   7: COATUE
   10: '4'
@@ -153,7 +153,7 @@ ed169:
   29: '2'
   31: $3.1B
   33: Nscale (twice)
-  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 50 rounds
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 48 rounds
 ed205:
   14: 2025 (NOV)
   15: Lambda raised a $1.5B late-stage round led by TWG Global for its AI GPU cloud infrastructure {1|Lambda}
@@ -169,13 +169,13 @@ ed205:
   25: Crusoe raised a $3.9B late-stage round led by Atreides for its energy-integrated AI compute infrastructure {1|TPG}
   note: We picked the biggest disclosed rounds of AI data center startups since 2024, from our tracker of rounds
 ed160:
-  6: AI cloud operators took about 54% of the capital raised since 2024, ahead of AI campuses with about 39%
-  7: 49 of the 50 rounds since 2024 disclosed an amount, and the median disclosed round was $155M
-  8: US startups closed 32 of the 50 rounds and raised $16.3B, ahead of startups based in Singapore with $6.4B
-  9: 31 rounds of $100M or more made up about 98% of all the capital raised in the market since 2024
+  6: AI cloud operators took about 55% of the capital raised since 2024, ahead of AI campuses with about 40%
+  7: 47 of the 48 rounds since 2024 disclosed an amount, and the median disclosed round was $155M
+  8: US startups closed 30 of the 48 rounds and raised $15.7B, ahead of startups based in Singapore with $6.4B
+  9: 29 rounds of $100M or more made up about 98% of all the capital raised in the market since 2024
   10: The $4.5B Series C round of DayOne Data Centers is the biggest since 2024, ahead of the $3.9B round of Crusoe
-  11: Startups raised $18.8B in 22 rounds so far in 2026, against $5.5B in 11 rounds in all of 2025
-  note: We drew these insights from our tracker of 50 AI data center equity rounds announced since January 2024, worth about $29.1B
+  11: Startups raised $18.3B in 21 rounds so far in 2026, against $5.4B in 10 rounds in all of 2025
+  note: We drew these insights from our tracker of 48 AI data center equity rounds announced since January 2024, worth about $28.5B
 ed162:
   6: 'BEFORE
 
@@ -186,5 +186,5 @@ ed162:
 
 
 
-    Since 2024, 50 rounds raised $29.1B. AI cloud operators take the biggest share, led by Crusoe and Nscale, and gigawatt campuses now go live.'
+    Since 2024, 48 rounds raised $28.5B. AI cloud operators take the biggest share, led by Crusoe and Nscale, and gigawatt campuses now go live.'
   note: We used our tracker of AI data center equity rounds, complete from January 2024, and company releases and the press

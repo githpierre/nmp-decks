@@ -421,6 +421,90 @@
     date: '2026-11-20'
     quote: The highest closing price for LMND was $183.26 on January 11, 2021 (adjusted for stock splits).
 - after: ed200
+  link: ed200, the failures that the live product page shows company by company
+  slide:
+    type: pp_killers
+    mode: dead
+    title: 'What broke these insurtech AI
+
+      startups, and how did they end?'
+    causes:
+    - Owner|pulled plug
+    - Ran out|of cash
+    - Could not|scale
+    - Value|collapsed
+    rows:
+    - name: Assurance IQ
+      ending: Shut by Prudential
+      start: '2016'
+      end: '2024'
+      causes:
+      - 1
+      - 0
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/ai-in-insurance/s11-00.png
+      ini: A
+      slug: assurance-iq
+      domain: assurance.com
+    - name: Sproutt
+      ending: Went insolvent
+      start: '2018'
+      end: '2024'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/ai-in-insurance/s11-01.png
+      ini: S
+      slug: sproutt
+      domain: sproutt.com
+    - name: DigiSure
+      ending: Shut down
+      start: '2018'
+      end: '2024'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/ai-in-insurance/s11-02.png
+      ini: D
+      slug: digisure
+      domain: digisure.ai
+    - name: InsurStaq.ai
+      ending: Shut down
+      start: '2022'
+      end: '2024'
+      causes:
+      - 0
+      - 0
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/ai-in-insurance/s11-03.png
+      ini: I
+      slug: insurstaq
+      domain: ''
+    - name: Verikai
+      ending: Shut by owner
+      start: '2018'
+      end: '2025'
+      causes:
+      - 1
+      - 0
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/ai-in-insurance/s11-04.png
+      ini: V
+      slug: verikai
+      domain: verikai.com
+    note:
+    - We tracked the AI in insurance startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+    id: pp_s11
+    section: Startup killers
+- after: ed200
   link: ed200 card « They fail when poor risk prices cannot cover real claims » (RISK PRICING)
   slide:
     id: xi_profit
