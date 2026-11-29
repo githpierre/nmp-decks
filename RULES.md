@@ -420,3 +420,14 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - A logo sent as a wide wordmark also needs its square symbol in nmp-logos (`add_logo.py --symbol`), or deck tiles fall back to
   initials (10 of Pierre's 28 Nov logos). find_logo now returns a symbol-only company when a symbol is asked (Relay, Exscientia
   drew initials). After a logo batch: rebuild every deck whose logos_missing.txt names one, and check that list is empty.
+
+## AgriTech, first build (29 Nov 2026)
+- The live S01 radar must follow the current market definition: v3 includes technology-led indoor farms (Oishii) and farm
+  machinery with tech (Deere), so both left the corners for clearly outside companies (Beyond Meat, Instacart). OUTSIDE PLAYER found it.
+- A corner company named in a sentence elsewhere must not contradict its corner text (Caterpillar « machines far from farms »
+  while S11 said it bought Monarch Tractor's assets). CHECK: OUTSIDE MENTION (check_outside.py, printed by rebuild.sh, for the eye).
+- Google Trends: when every term falls back to its 2021 level after mid-2026 (all five AgriTech terms did, by 3 to 5 times), the
+  cut at July 2025 stays the rule; the term kept is the one with the clearest rise up to the cut (agricultural drone, x2.5).
+- Market size with no full-scope study: our own estimate is the midpoint of the two estimates whose scope is closest to the
+  definition, the narrower and wider ones framing it in the text (AgriTech $35B = Compare $34B and Econ $36B, Emergen $25B too
+  narrow, TBRC $39B too wide). The CAGR range is the lowest and highest published rates around the base case.

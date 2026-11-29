@@ -15,7 +15,7 @@ grep -E "LABEL SPLIT|FAVICON SHARED|CATEGORIES MISMATCH|MODEL MARKET LEFT|MODEL 
 # or a PDF. While drafting, --fast builds anyway and only lists them.
 if [ "$2" = "--png" ] && grep -qE "CATEGORIES MISMATCH|MODEL MARKET LEFT|MODEL ICON LEFT|MODEL SOURCES LEFT|NO ANSWER|FIXED CHART|SERIES MIXED|SERIES GEOMETRY|STAGE LABEL|ICON TWICE|TRENDS TEXT" /tmp/import_$H.log; then echo "REFERENCE MARKET LEFT: fix the lines above (or build a draft with --fast)"; exit 1; fi
 # a company placed outside the market on S01 never shows as a player elsewhere (Stablecoin payments, 22 Nov 2026): blocks --png
-python3 tools/check_outside.py "$H" > /tmp/outside_$H.log; grep "OUTSIDE PLAYER" /tmp/outside_$H.log
+python3 tools/check_outside.py "$H" > /tmp/outside_$H.log; grep -E "OUTSIDE (PLAYER|MENTION)" /tmp/outside_$H.log
 python3 tools/check_article.py "$H" > /tmp/article_$H.log; cat /tmp/article_$H.log; [ "$2" = "--png" ] && [ -s /tmp/article_$H.log ] && { echo "ARTICLE AMOUNT: fix the lines above"; exit 1; }
 if [ "$2" = "--png" ] && grep -q "OUTSIDE PLAYER" /tmp/outside_$H.log; then echo "OUTSIDE PLAYER: rewrite these slides before the full build"; exit 1; fi
 python3 tools/atelier2/make_decisions.py "$D" > /dev/null || { echo "DECISIONS FAILED"; exit 1; }

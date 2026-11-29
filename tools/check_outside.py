@@ -29,3 +29,17 @@ for s in slides:
     for nm in set(names(s)) & OUT:
         print(f"OUTSIDE PLAYER: {s.get('id')} shows {nm}, placed outside the market on S01 (ed007p): rewrite with players from inside"); n += 1
 print(f'{n} outside players ({", ".join(sorted(OUT)) or "no S01 twin"})')
+# OUTSIDE MENTION (AgriTech, 29 Nov 2026): an S01 corner company named in a sentence elsewhere is allowed, but the corner text must
+# not contradict it (Caterpillar « machines far from farms » while S11 said it bought Monarch Tractor's assets). Printed for the eye.
+def texts(x):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k not in ('name', 'short', 'firm', 'company', 'src', 'url', 'sources'): yield from texts(v)
+    elif isinstance(x, list):
+        for v in x: yield from texts(v)
+    elif isinstance(x, str): yield x
+for s in slides:
+    if not isinstance(s, dict) or s.get('id') == 'ed007p': continue
+    for t in texts(s):
+        for nm in OUT:
+            if nm.split()[0] in t: print(f"OUTSIDE MENTION: {s.get('id')} names {nm}: check the S01 corner text does not contradict | {t[:110]}")
