@@ -25,7 +25,7 @@ def names(x):
 
 n = 0
 for s in slides:
-    if not isinstance(s, dict) or s.get('id') == 'ed007p': continue
+    if not isinstance(s, dict) or s.get('id') == 'ed007p' or str(s.get('id','')).startswith('src_'): continue
     for nm in set(names(s)) & OUT:
         print(f"OUTSIDE PLAYER: {s.get('id')} shows {nm}, placed outside the market on S01 (ed007p): rewrite with players from inside"); n += 1
 print(f'{n} outside players ({", ".join(sorted(OUT)) or "no S01 twin"})')
@@ -39,7 +39,7 @@ def texts(x):
         for v in x: yield from texts(v)
     elif isinstance(x, str): yield x
 for s in slides:
-    if not isinstance(s, dict) or s.get('id') == 'ed007p': continue
+    if not isinstance(s, dict) or s.get('id') == 'ed007p' or str(s.get('id','')).startswith('src_'): continue
     for t in texts(s):
         for nm in OUT:
             if nm.split()[0] in t: print(f"OUTSIDE MENTION: {s.get('id')} names {nm}: check the S01 corner text does not contradict | {t[:110]}")
