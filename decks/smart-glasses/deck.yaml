@@ -818,16 +818,19 @@ slides:
   pill: SIGNAL
   signal: google-trends
   window: 5y
-  title: 'More and more people look up Meta
+  title: 'Searches for Meta Ray-Ban nearly
 
-    Ray-Ban, as smart glasses go mainstream'
-  date: Recently.
+
+    doubled from 2023 to mid-2025'
+  date: From 2023 to mid-2025.
   expl: Camera glasses with built-in AI went from gadget to something people actually wear. Meta’s Ray-Ban glasses led the way, and shoppers started searching for them by name.
   term: meta ray-ban
   note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   csv: assets/trends/smart-glasses/meta-ray-ban-REDRAWN-from-live-slide.csv
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
 - id: ed040
   type: agenda
   section: Market size
@@ -2530,8 +2533,6 @@ slides:
     src: ../../assets/logos/pp_live/smart-glasses/s05-02.png
   - name: Even
     src: ../../assets/logos/pp_live/smart-glasses/s05-03.png
-  - name: Xiaomi
-    src: ../../assets/logos/pp_live/smart-glasses/s05-04.png
   - name: RayNeo
     src: ../../assets/logos/pp_live/smart-glasses/s05-05.png
   features:
@@ -2541,7 +2542,6 @@ slides:
     - 1
     - 1
     - 1
-    - 0
     - 1
   - header: Built-in|camera
     values:
@@ -2550,7 +2550,6 @@ slides:
     - 1
     - 0
     - 1
-    - 1
   - header: Wrist or|ring input
     values:
     - 1
@@ -2558,20 +2557,17 @@ slides:
     - 0
     - 1
     - 0
-    - 0
   - header: Own AI|model
     values:
     - 1
     - 0
     - 0
     - 0
-    - 1
     - 0
   - header: Own|chip
     values:
     - 0
     - 1
-    - 0
     - 0
     - 0
     - 0
@@ -2581,7 +2577,6 @@ slides:
     - 1
     - 1
     - 1
-    - 0
     - 1
   - header: Own retail|stores
     values:
@@ -2589,7 +2584,6 @@ slides:
     - 0
     - 0
     - 0
-    - 1
     - 0
   note:
   - We checked each company’s website, filings and press releases, feature by feature
@@ -3506,7 +3500,10 @@ slides:
 - id: iv_safety
   type: x/pain_points_yesterday_vs_today
   section: Market challenges
-  title: What could go wrong for smart glasses?
+  title: 'Which warning signs have
+
+
+    already shown up?'
   note: We kept only risks backed by a documented case, a company filing or a measured figure. Data on how long buyers keep wearing their glasses remain scarce, so the weight of each risk is still uncertain.
   src: 54
   t:
@@ -4046,7 +4043,7 @@ slides:
     20: 2026 (JUL)
     21: RealWear raised $7.7M for its industrial hands-free wearable computers {1|SEC filing}
     22: 2026 (JUL)
-    23: ENGO raised a $5.6M seed round led by Ventech for its sport glasses displaying real time performance data {1|Ventech}
+    23: ENGO raised a $5.9M seed round led by Ventech for its sport glasses displaying real time performance data {1|Ventech}
     24: 2026 (JUL)
     25: Even Realities raised a $150M Series A led by Meituan for its minimalist AI display smart glasses {1|TechCrunch}
 - id: iv_deals
@@ -4076,13 +4073,13 @@ slides:
     evolved recently?'
   bars:
   - x: 2025 H1
-    v: 45
+    v: 44
     ann: XREAL, $28M top round, in 6 rounds
   - x: 2025 H2
     v: 158
     ann: VITURE, $100M top round, in 13 rounds
   - x: 2026 H1
-    v: 294
+    v: 296
     ann: XREAL, $100M top round, in 16 rounds
   - x: 2026 H2
     v: 222
@@ -4109,7 +4106,7 @@ slides:
     v: 203
     ann: VITURE, $100M top round, in 19 rounds
   - x: '2026'
-    v: 516
+    v: 518
     ann: Even Realities, $150M top round, in 28 rounds
 - id: ed160
   type: x/stands_out_funding
@@ -4117,12 +4114,12 @@ slides:
   title: 'What stands out in
 
     smart glasses funding?'
-  note: We drew these insights from our tracker of 63 smart glasses equity rounds announced since January 2024, worth about $938M
+  note: We drew these insights from our tracker of 63 smart glasses equity rounds announced since January 2024, worth about $940M
   src: 160
   t:
     6: Screen glasses took about 47% of the capital raised since 2024, just ahead of AR glasses with about 41%
     7: 44 of the 63 rounds since 2024 disclosed an amount, and the median disclosed round was $7.8M
-    8: Chinese startups closed 40 of the 63 rounds and took $638M, about 68% of all the money raised
+    8: Chinese startups closed 40 of the 63 rounds and took $640M, about 68% of all the money raised
     9: 4 rounds of $100M or more made up about 48% of all the capital raised in the market since 2024
     10: The $150M round of Even Realities in 2026 is the biggest since 2024, ahead of VITURE with $100M
     11: Seed was the most common round, with 25 of the 63 rounds, ahead of Series A with 10 and Series B with 7
@@ -4142,7 +4139,7 @@ slides:
     7: 'AFTER
 
 
-      Since 2024, 63 rounds raised $938M. Screen and AR glasses take most of it, led by XREAL, VITURE and Even Realities, mostly in China.'
+      Since 2024, 63 rounds raised $940M. Screen and AR glasses take most of it, led by XREAL, VITURE and Even Realities, mostly in China.'
 - id: ed164
   type: fundbars
   section: Investor bets
@@ -4232,7 +4229,7 @@ slides:
   title: 'Where did most
 
     of the capital go?'
-  note: We used our tracker of 63 smart glasses equity rounds announced since January 2024, worth about $938M. IPOs, debt and grants are left out
+  note: We used our tracker of 63 smart glasses equity rounds announced since January 2024, worth about $940M. IPOs, debt and grants are left out
   src: 167
   t:
     6: SCREEN GLASSES
@@ -4246,7 +4243,7 @@ slides:
     14: '
 
       RAISED ($)'
-    15: $380M
+    15: $381M
     16: $77M
     17: VITURE, XREAL, Unseen Reality, NIMO, INAIR, Mtaitech
     18: EXAMPLES OF STARTUPS
@@ -4322,39 +4319,6 @@ slides:
     pct: under 1% of total
     w: 0.0
     logos: []
-- id: ed169
-  type: x/most_active_investors
-  section: Investor bets
-  title: 'Who are the most
-
-    active investors?'
-  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 63 rounds
-  src: 169
-  t:
-    7: MEITUAN
-    8: TENCENT
-    9: LEGEND
-    10: '1'
-    11: DEALS
-    12: '1'
-    13: '1'
-    14: $150M
-    15: FUNDED ($)
-    16: $150M
-    17: $100M
-    18: Even Realities
-    19: EXAMPLES OF STARTUPS
-    20: Even Realities
-    21: VITURE
-    25: SINCE 2024
-    26: HEFEI GOVERNMENT
-    27: SINGTEL INNOV8
-    28: '1'
-    29: '1'
-    30: $70M
-    31: $30M
-    32: Rokid
-    33: VITURE
 - id: ed170
   type: agenda
   section: Top players
@@ -4974,17 +4938,6 @@ slides:
     - ''
     - ''
     src: ../../assets/logos/fav/envision.png
-  - name: Google
-    slug: google
-    ini: G
-    domain: google.com
-    cells:
-    - AR team|Jan 2024
-    - Glass|ended 2023
-    - ''
-    - ''
-    - ''
-    src: ../../assets/logos/google.png
   - name: Innovative Eyewear
     slug: innovative-eyewear
     ini: I
@@ -5034,6 +4987,87 @@ slides:
     27: 💀
     28: 💀
     29: 💀
+- type: pp_killers
+  mode: dead
+  title: 'What broke these smart glasses
+
+    startups, and how did they end?'
+  causes:
+  - Ran out|of cash
+  - Backer or|buyer quit
+  - Weak|demand
+  - Assets|sold off
+  rows:
+  - name: ODG
+    ending: Assets sold
+    start: '1999'
+    end: '2019'
+    causes:
+    - 1
+    - 1
+    - 0
+    - 1
+    src: ../../assets/logos/pp_live/smart-glasses/s11-00.png
+    ini: O
+    slug: odg
+    domain: osterhoutgroup.com
+  - name: Meta Company
+    ending: Assets sold
+    start: '2012'
+    end: '2019'
+    causes:
+    - 1
+    - 1
+    - 0
+    - 1
+    src: ../../assets/logos/pp_live/smart-glasses/s11-01.png
+    ini: M
+    slug: meta-company
+    domain: metavision.com
+  - name: Daqri
+    ending: Shut down
+    start: '2010'
+    end: '2019'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 1
+    src: ../../assets/logos/pp_live/smart-glasses/s11-02.png
+    ini: D
+    slug: daqri
+    domain: daqri.com
+  - name: North
+    ending: Sold to Google
+    start: '2012'
+    end: '2020'
+    causes:
+    - 0
+    - 0
+    - 1
+    - 0
+    src: ../../assets/logos/pp_live/smart-glasses/s11-03.png
+    ini: N
+    slug: north
+    domain: bynorth.com
+  - name: CastAR
+    ending: Shut down
+    start: '2013'
+    end: '2017'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/smart-glasses/s11-04.png
+    ini: C
+    slug: castar
+    domain: castar.com
+  note:
+  - We tracked the smart glasses startups that shut down, went bankrupt or were sold for little
+  - We used court filings and the press, and all the sources are included at the end of the report
+  id: pp_s11
+  section: Startup killers
 - id: ed203
   type: agenda
   section: Startup strategies
@@ -5062,9 +5096,7 @@ slides:
 - id: ed205
   type: x/rounds_were_announced_last_2
   section: Startup strategies
-  title: 'Which startups
-
-    scored big recently?'
+  title: Which smart glasses startups scored big recently?
   page: 2/2
   note: We picked the biggest disclosed rounds of smart glasses startups since 2024, from our tracker of rounds
   src: 205

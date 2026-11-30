@@ -1,0 +1,128 @@
+name: RL Environments
+handle: rl-environments
+uuid: 218
+date: '2026-11-30'
+today: 30 November 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum,
+  sensor, market research, EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, tax, audit, ledger
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and blogs (Prime Intellect, Mechanize, Matrices, Halluminate, Plato, Veris AI, Habitat, Bespoke Labs, Fleet, Turing, Surge AI, Mercor, Scale AI, Invisible
+  Technologies, Handshake AI, Snorkel AI, Labelbox, Datacurve, Deeptune, Hud, Kaizen, Applied Compute, Preference Model, Vmax, Silico, OpenAI, Anthropic, Google DeepMind, Meta, xAI,
+  Nvidia, Hugging Face, Unity, Epic), research papers with named benchmarks (SWE-bench, SWE-Gym, OSWorld, WebArena, tau-bench, Terminal-Bench, MLE-bench, Cybench, CTF suites), developer
+  platforms (Prime Intellect Environments Hub, OpenEnv, Gymnasium, verifiers), investor and lab commentary (a16z, Sequoia, Epoch AI, SemiAnalysis, Dwarkesh Podcast), and reputable press
+  (The Information, TechCrunch, Reuters, Bloomberg, Financial Times, Wall Street Journal, Business Insider, Forbes, Axios, VentureBeat).
+pain_segments:
+- Frontier AI labs
+- AI startups training agents
+- Big tech AI teams
+- Companies building agents
+- Academic labs
+value_segments:
+- Coding tasks
+- Computer use
+- Work tasks
+- Security and safety
+- Science and simulation
+- Platforms and human data
+reask:
+- ed012
+- ed013
+- ed190
+- ed207
+- ed208
+pierre_dropped:
+- ed039p
+- ed046
+- ed105p
+- ed220
+live_twins:
+- ed007p
+- ed052p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+retarget:
+  iv_pipeline:
+    title: Which RL environments launched recently?
+    brief: 8 rows = 8 real RL environments or environment products of startups or labs launched or expanded in the last 12 months (coding and software engineering, computer and browser
+      use, enterprise workflows such as CRM, finance or support, cybersecurity, science and math, games or physical simulation, an environments hub or platform). Rows read "product"
+      + "COMPANY · USE" + stage (BETA / LAUNCH / SCALE, 6 characters at most, BETA = shown or in private tests, LAUNCH = sold or open to users in the last 12 months, SCALE = a named
+      lab customer, a named number of environments or a named revenue). Only products named in a company release, paper or reputable press.
+  iv_deals:
+    title: Which deals shaped the market?
+    brief: 6 dated deals around RL environment and agent training data companies (acquisitions, acqui-hires, big lab contracts reported by the press, large strategic investments such
+      as Meta in Scale AI), newest first, with the amount when public.
+  iv_fda:
+    title: What does it take to sell to a frontier lab?
+    brief: 5 steps from a first environment to a recurring lab contract (for example a sample environment that a lab tests, a paid pilot batch of tasks, proof that training on it improves
+      the model on a benchmark, security and data review, then a yearly or per-task contract). Each step in plain words with who decides and a typical duration or price.
+  iv_safety:
+    title: What could go wrong for RL environments?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (for example reward hacking where models game the environment, labs building environments
+      in house, a few buyers making most of the revenue, benchmark contamination, falling prices per task, security of environments that run real code). Real papers, reports or reported
+      cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals
+    on 2 lines, one-line description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals,
+    users, contracts, revenue or use instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds and valuations of RL environment startups and of human data companies that build environments (Mercor, Surge AI, Scale AI, Turing, Invisible, Handshake),
+  revenue and ARR reported by them, lab spending on environments reported by the press (The Information), number of environments on public hubs (Prime Intellect Environments Hub, OpenEnv),
+  papers and benchmarks, acquisitions and acqui-hires by labs. Never Google searches (Google changed how it counts search terms in mid-2025, so recent search curves are not real interest).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, sales of
+  the company for little, products pulled, lawsuits, regulators'' actions. Scope: companies whose core product is RL environments, agent training tasks or the human data used to build
+  them, startups first (for example human data and labeling companies that lost lab customers, environment startups that closed, pivoted or were bought cheaply, and labs that moved the
+  work in house).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}.
+  Dates as YYYY (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, shut down, clients stranded, sold cheaply). Each cell is two short
+  lines separated by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why RL environments startups fail.
+
+
+
+  - survivors (for the slide « What separates RL environments survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one
+  company of ed199p or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: RL Environments
+label: RL Environments
+keep_together:
+- RL environments
+- reinforcement learning
+- computer use
+- frontier labs
+- SWE-bench
+examples:
+  jargon_bad: A verifiable multi-turn agentic RL gym with sandboxed rollouts, rubric-based reward models and long-horizon credit assignment.
+  jargon_good: A practice world where an AI agent tries a real task, like fixing code or filling in a form, and gets a score that tells it what worked.
+  jargon_why: the reader is not an AI researcher
+  proof_rule: 'Demos, waitlists or "environments built" are not proof that a product sells: say which labs pay, the revenue or ARR when public, and who reported it.'
+  proof_bad: Company X builds thousands of environments for top labs.
+  proof_good: Company X had $100M of ARR in 2026 from frontier labs, per The Information.
+  proof_why: environments built are not environments sold
+  fresh_bad: Company X raised $15M in 2024
+  fresh_good: Company X raised $80M in October 2026, its biggest round
+  fresh_est: Company X should reach about $40M of revenue in 2026, against $10M in 2025
+  fresh_method: latest company releases, funding announcements, The Information and lab statements, papers as a cross-check
+  not_proof: demos are not sales
+trends_csv: assets/trends/rl-environments/rl-environment.csv

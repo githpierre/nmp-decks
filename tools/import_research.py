@@ -664,7 +664,7 @@ def main():
         _twin = str(x.get('id', '')).endswith('p') or str(x.get('id', '')).startswith('pp_')
         for v in _strs(x):
             if re.search(r"€[a-z]|[a-z]'\d| , |‘ |\s[,.;:](?=\s)|\s\d \d\s", v) or (_twin and re.search(r"\b[A-Z][a-z][A-Z]{3}", v)): print('OCR GARBLE', x.get('id'), ':', v[:90])
-    if a.name != a.name.lower():  # the market name keeps its capitals in every sentence (« ai accounting » in 3 notes of the prepared twins, 29 Nov 2026)
+    if any(c.isupper() for c in a.name[1:]):  # the market name keeps its capitals (an acronym such as AI, not a capital at the start) in every sentence (« ai accounting » in 3 notes of the prepared twins, 29 Nov 2026)
         _lo = re.compile(r"(?<![\w/.'‘-])" + re.escape(a.name.lower()) + r"(?![\w/.-])")
         for x in S:
             for v in _strs(x):

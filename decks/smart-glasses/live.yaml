@@ -62,8 +62,6 @@ ed099p:
     src: ../../assets/logos/pp_live/smart-glasses/s05-02.png
   - name: Even
     src: ../../assets/logos/pp_live/smart-glasses/s05-03.png
-  - name: Xiaomi
-    src: ../../assets/logos/pp_live/smart-glasses/s05-04.png
   - name: RayNeo
     src: ../../assets/logos/pp_live/smart-glasses/s05-05.png
   features:
@@ -73,7 +71,6 @@ ed099p:
     - 1
     - 1
     - 1
-    - 0
     - 1
   - header: Built-in|camera
     values:
@@ -82,7 +79,6 @@ ed099p:
     - 1
     - 0
     - 1
-    - 1
   - header: Wrist or|ring input
     values:
     - 1
@@ -90,20 +86,17 @@ ed099p:
     - 0
     - 1
     - 0
-    - 0
   - header: Own AI|model
     values:
     - 1
     - 0
     - 0
     - 0
-    - 1
     - 0
   - header: Own|chip
     values:
     - 0
     - 1
-    - 0
     - 0
     - 0
     - 0
@@ -113,7 +106,6 @@ ed099p:
     - 1
     - 1
     - 1
-    - 0
     - 1
   - header: Own retail|stores
     values:
@@ -121,7 +113,6 @@ ed099p:
     - 0
     - 0
     - 0
-    - 1
     - 0
   note:
   - We checked each company’s website, filings and press releases, feature by feature
@@ -430,86 +421,6 @@ ed171p:
   note:
   - We left out Big Tech, eyewear groups and listed firms like Vuzix and TCL's RayNeo
   - We placed each one by its focus, and all our sources are at the end of the report
-ed201:
-  type: pp_killers
-  mode: dead
-  title: 'What broke these smart glasses
-
-    startups, and how did they end?'
-  causes:
-  - Ran out|of cash
-  - Backer or|buyer quit
-  - Weak|demand
-  - Assets|sold off
-  rows:
-  - name: ODG
-    ending: Assets sold
-    start: '1999'
-    end: '2019'
-    causes:
-    - 1
-    - 1
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/smart-glasses/s11-00.png
-    ini: O
-    slug: odg
-    domain: osterhoutgroup.com
-  - name: Meta Company
-    ending: Assets sold
-    start: '2012'
-    end: '2019'
-    causes:
-    - 1
-    - 1
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/smart-glasses/s11-01.png
-    ini: M
-    slug: meta-company
-    domain: metavision.com
-  - name: Daqri
-    ending: Shut down
-    start: '2010'
-    end: '2019'
-    causes:
-    - 1
-    - 0
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/smart-glasses/s11-02.png
-    ini: D
-    slug: daqri
-    domain: daqri.com
-  - name: North
-    ending: Sold to Google
-    start: '2012'
-    end: '2020'
-    causes:
-    - 0
-    - 0
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/smart-glasses/s11-03.png
-    ini: N
-    slug: north
-    domain: bynorth.com
-  - name: CastAR
-    ending: Shut down
-    start: '2013'
-    end: '2017'
-    causes:
-    - 1
-    - 0
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/smart-glasses/s11-04.png
-    ini: C
-    slug: castar
-    domain: castar.com
-  note:
-  - We tracked the smart glasses startups that shut down, went bankrupt or were sold for little
-  - We used court filings and the press, and all the sources are included at the end of the report
 ed209p:
   title: 'Why might RayNeo be winning
 
@@ -647,16 +558,19 @@ ed039p:
   pill: SIGNAL
   signal: google-trends
   window: 5y
-  title: 'More and more people look up Meta
+  title: 'Searches for Meta Ray-Ban nearly
 
-    Ray-Ban, as smart glasses go mainstream'
-  date: Recently.
+
+    doubled from 2023 to mid-2025'
+  date: From 2023 to mid-2025.
   expl: Camera glasses with built-in AI went from gadget to something people actually wear. Meta’s Ray-Ban glasses led the way, and shoppers started searching for them by name.
   term: meta ray-ban
   note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   csv: assets/trends/smart-glasses/meta-ray-ban-REDRAWN-from-live-slide.csv
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
 ed052p:
   type: pp_cagr
   title: 'How much room is left
@@ -679,22 +593,38 @@ ed047p:
   cats:
   - name: AI glasses
     p: 75
-    logos: [../../assets/logos/solos-technology.png, ../../assets/logos/lucyd.png, ../../assets/logos/xiaomi.png]
+    logos:
+    - ../../assets/logos/solos-technology.png
+    - ../../assets/logos/lucyd.png
+    - ../../assets/logos/xiaomi.png
   - name: Screen glasses
     p: 12
-    logos: [../../assets/logos/viture--symbol.png, ../../assets/logos/xreal--symbol.png, ../../assets/logos/rayneo.png]
+    logos:
+    - ../../assets/logos/viture--symbol.png
+    - ../../assets/logos/xreal--symbol.png
+    - ../../assets/logos/rayneo.png
   - name: AR glasses
     p: 7
-    logos: [../../assets/logos/even-realities.png, ../../assets/logos/inmo.png, ../../assets/logos/rokid.png]
+    logos:
+    - ../../assets/logos/even-realities.png
+    - ../../assets/logos/inmo.png
+    - ../../assets/logos/rokid.png
   - name: Heads-up glasses
     p: 2
-    logos: [../../assets/logos/brilliant-labs.png, ../../assets/logos/engo.png]
+    logos:
+    - ../../assets/logos/brilliant-labs.png
+    - ../../assets/logos/engo.png
   - name: Work glasses
     p: 2
-    logos: [../../assets/logos/realwear.png, ../../assets/logos/iristick.png]
+    logos:
+    - ../../assets/logos/realwear.png
+    - ../../assets/logos/iristick.png
   - name: Assistive glasses
     p: 2
-    logos: [../../assets/logos/dotlumen.png, ../../assets/logos/legato.png, ../../assets/logos/xander.png]
+    logos:
+    - ../../assets/logos/dotlumen.png
+    - ../../assets/logos/legato.png
+    - ../../assets/logos/xander.png
   note:
   - We estimate the split from units times prices, using IDC, Counterpoint and TrendForce data for 2026
   - No public source splits revenue this way, so these shares are our own best estimate, rounded

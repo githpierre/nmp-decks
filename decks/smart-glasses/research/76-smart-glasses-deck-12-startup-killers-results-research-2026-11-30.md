@@ -199,16 +199,6 @@ rows:
       - Never|profitable
       - ''
       - ''
-  - name: Google
-    slug: google
-    ini: G
-    domain: google.com
-    cells:
-      - AR team|Jan 2024
-      - Glass|ended 2023
-      - ''
-      - ''
-      - ''
   - name: Innovative Eyewear
     slug: innovative-eyewear
     ini: I

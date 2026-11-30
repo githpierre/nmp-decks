@@ -39,7 +39,7 @@
 - **ed098**: length 31: 87 vs 69
 - **iv_pipeline**: length 34: 60 vs 44
 - **ed103**: length 7: 92 vs 72; length 12: 12 vs 20; length 15: 86 vs 63
-- **ed104**: length 9: 14 vs 22; length 7: 91 vs 63; length 10: 92 vs 52; length 15: 97 vs 67
+- **ed104**: length 9: 14 vs 22; length 7: 91 vs 63; length 10: 92 vs 68; length 15: 97 vs 67
 - **ed106-s1**: no sources
 - **ed109-s1**: length 8: 40 vs 26; length 10: 45 vs 35; no sources
 - **ed106-s2**: no sources
@@ -66,4 +66,4 @@
 - **ed188**: dropped: no data
 - **ed189**: status no_data: Same gap as ed188. Only three startups passed $1B (Rokid 2014 to 2023, about 9 years. XREAL 2017 to 2026, about 9 years. Even Realities 2023 to 
 - **ed189**: dropped: no data
-- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3
+- **ed199p**: signs: 5 items vs 3

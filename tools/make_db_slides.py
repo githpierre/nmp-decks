@@ -28,7 +28,7 @@ def poss(n): return n + ('’' if n.endswith('s') else '’s')      # « Isomorp
 INV_TAIL = re.compile(r'(\s*,?\s+(Management(\s*&\s*Research)?(\s+Company)?|Private Capital|Private Equity|Venture Partners|Venture Capital|Ventures|Capital Partners|Capital Management|Partners|Capital|LLC|L\.?P\.?|Inc\.?))+$', re.I)
 def inv_short(x):   # « Fidelity Management & Research Company » -> « Fidelity », « Lightspeed Venture Partners » -> « Lightspeed »: the name people use (Longevity, 18 Nov 2026: names too long for the investor slide)
     if x.strip() in INV_ALIAS: return INV_ALIAS[x.strip()]
-    y = INV_TAIL.sub('', x).strip(); return y if len(y) >= 3 and y.lower() not in GENERIC_INV else x
+    y = INV_TAIL.sub('', re.sub(r'\s+Municipal(\s+People\'s)?\s+Government$', ' Government', x)).strip(); return y if len(y) >= 3 and y.lower() not in GENERIC_INV else x   # « Hefei Municipal Government » -> « Hefei Government » (Smart glasses, 30 Nov 2026)
 INV_ALIAS = {'QDNL Participations': 'QDNL', 'U.S. Venture Partners': 'USVP', 'RA Capital Management': 'RA Capital', 'Johnson & Johnson Innovation – JJDC': 'J&J Innovation', 'Johnson & Johnson Innovation': 'J&J Innovation', 'Elevage Medical Technologies': 'Elevage'}   # labels on 2 lines (in vivo CAR-T S09, MedTech, 28 Nov 2026)   # « U.S. Venture Partners » became « U.S. » (MedTech, 24 Nov 2026)
 GENERIC_INV = {'u.s.', 'us', 'blockchain', 'crypto', 'digital', 'global', 'general', 'growth', 'venture', 'first', 'new', 'tech', 'future'}   # « Blockchain Capital » stays whole: « led by Blockchain » reads as a technology (Stablecoin payments, 22 Nov 2026)
 CO_TAIL = re.compile(r'\s+(Biosciences|Pharmaceuticals|Therapeutics|Technologies|Biotechnology|Biotechnologies)$', re.I)

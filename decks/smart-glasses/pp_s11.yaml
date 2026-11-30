@@ -1,0 +1,79 @@
+type: pp_killers
+mode: dead
+title: 'What broke these smart glasses
+
+  startups, and how did they end?'
+causes:
+- Ran out|of cash
+- Backer or|buyer quit
+- Weak|demand
+- Assets|sold off
+rows:
+- name: ODG
+  ending: Assets sold
+  start: '1999'
+  end: '2019'
+  causes:
+  - 1
+  - 1
+  - 0
+  - 1
+  src: ../../assets/logos/pp_live/smart-glasses/s11-00.png
+  ini: O
+  slug: odg
+  domain: osterhoutgroup.com
+- name: Meta Company
+  ending: Assets sold
+  start: '2012'
+  end: '2019'
+  causes:
+  - 1
+  - 1
+  - 0
+  - 1
+  src: ../../assets/logos/pp_live/smart-glasses/s11-01.png
+  ini: M
+  slug: meta-company
+  domain: metavision.com
+- name: Daqri
+  ending: Shut down
+  start: '2010'
+  end: '2019'
+  causes:
+  - 1
+  - 0
+  - 0
+  - 1
+  src: ../../assets/logos/pp_live/smart-glasses/s11-02.png
+  ini: D
+  slug: daqri
+  domain: daqri.com
+- name: North
+  ending: Sold to Google
+  start: '2012'
+  end: '2020'
+  causes:
+  - 0
+  - 0
+  - 1
+  - 0
+  src: ../../assets/logos/pp_live/smart-glasses/s11-03.png
+  ini: N
+  slug: north
+  domain: bynorth.com
+- name: CastAR
+  ending: Shut down
+  start: '2013'
+  end: '2017'
+  causes:
+  - 1
+  - 0
+  - 0
+  - 0
+  src: ../../assets/logos/pp_live/smart-glasses/s11-04.png
+  ini: C
+  slug: castar
+  domain: castar.com
+note:
+- We tracked the smart glasses startups that shut down, went bankrupt or were sold for little
+- We used court filings and the press, and all the sources are included at the end of the report
