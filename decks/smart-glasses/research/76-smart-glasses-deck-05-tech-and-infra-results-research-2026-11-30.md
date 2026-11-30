@@ -37,7 +37,7 @@ title: What are the tech and infra layers?
 page: 2/2
 t:
   7: BATTERY
-  10: Batteries hidden in the temples must last a day in a frame that weighs a few dozen grams
+  10: Batteries hidden in the temples must last a full day in a very light frame
   9: CONTROLS
   11: Voice, touch strips and wristbands let you command the glasses without your phone
   21: LAYERS

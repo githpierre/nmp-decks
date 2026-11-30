@@ -7,11 +7,11 @@ section: Market challenges
 title: What do newcomers often miss here?
 note: We grouped the recurring issues in market trackers, company filings, regulator statements and press reports. Demand is growing fast, but selling glasses people keep and wear is still hard.
 t:
-  17: "A sale is not a wearer: in China, 30% to 70% of smart glasses get sent back"
+  17: "A sale is not a wearer: 30% to 70% of all glasses sold in China get returned"
   25: "One firm dominates: Meta held 94% of display-less AI glasses shipped in H1 2026"
   28: "Bystanders count too: courts, cruise lines and EU regulators now push back on cameras"
   21: "The leader still bleeds: Meta sees its AR and VR unit losing $18B to $19B in 2026"
-  23: "A screen in the lens costs weight and battery: Ray-Ban Display is 69 g, 6 hours"
+  23: "Screens add weight: Meta’s Display is 69 g and lasts six hours"
 sources:
   - claim: Return rate of smart glasses in China ranges from 30% to 70% (Runto data, August 2026)
     url: https://eu.36kr.com/en/p/3994303378397065

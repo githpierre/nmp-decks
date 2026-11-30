@@ -393,10 +393,10 @@ title: What does “maximum customer value” look like in practice?
 t:
   5: HEADS-UP GLASSES
   10: EXCEPTIONAL CUSTOMER EXPERIENCE
-  7: A small, bright screen sits just above your line of sight and shows only what matters, like your pace, a message or the next turn. The frame weighs about 40 grams, lasts all day and pairs with your watch or phone in seconds.
+  7: A small, bright screen sits just above your line of sight and shows only what matters, like your pace, a message or the next turn. The frame weighs about 40 grams and lasts a full day of normal use.
   12: VS
   9: BAD CUSTOMER EXPERIENCE
-  6: The tiny screen sits too close or at an odd angle, so you strain to read it. The frame feels flimsy, the AI features are half done, and you stop wearing it after a few runs or meetings.
+  6: The tiny screen sits too close or at an odd angle, so you strain to read it. The frame feels flimsy, the AI features are half done, the battery dies before lunch, and you stop wearing it after a few runs or meetings.
 logos_on_slide: 1
 logos:
   - name: Brilliant Labs

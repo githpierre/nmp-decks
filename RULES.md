@@ -459,3 +459,4 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - iv_pipeline stage labels: 6 characters at most (LIVE, SOON); iv_fda labels: one word when the text is long.
 - Research by agents (Pierre said yes, 30 Nov): one agent per chapter, a shared facts file with URLs to save searches,
   about 15 searches each; then check_results.py on every file and a read of each agent's doubts before importing.
+- Smart glasses finish (30 Nov 2026): a twin dropped on purpose in edits.yaml (`drop: true`) no longer counts as « slide not in deck ». The redrawn « meta ray-ban » curve (no real CSV) was flat up to the July 2025 cut, so ed039p is dropped from the deck until Pierre sends the CSV. A survivors or extra slide anchored on another extra comes after it in extras.yaml.

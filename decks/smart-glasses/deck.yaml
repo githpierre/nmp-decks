@@ -690,32 +690,28 @@ slides:
     15: 🎥
     16: 🤖
 - id: xs_stories
-  type: x/sig_key_trend
+  type: share_waffle
   section: Market opportunity
-  pill: SIGNAL
   title: 'Only 27,000 of 300,000 Ray-Ban Stories
 
 
     were still used each month'
-  t:
-    9: 300K
-    10: Pairs sold
-    12: 27K
-    13: USED MONTHLY
-    15: −91%
-    16: WHAT IT SHOWS
-    17: 'Meta''s first camera glasses lost more than 9 users in 10 within 18 months, according to internal figures reported by The Verge.
+  'on': Still used each month
+  'off': No longer used
+  unit: pairs
+  years:
+  - x: FEBRUARY 2023
+    k: 9
+    n: 100
+    p: 9
+  big: 9%
+  kicker: WHAT IT MEANS
+  story: 'Meta’s first camera glasses sold 300,000 pairs, but only about 27,000 were still used each month, according to an internal Meta note.
 
-
-
-      A camera on the face was not enough. People must want to wear the glasses every day.'
-  vbars:
-  - 0.3
-  - 0.027
-  note: We use internal Meta figures reported by The Verge for Ray-Ban Stories sold between September 2021 and February 2023
-  fresh:
-    period: total
-    end: 2023-02
+    The next generation had to be worth wearing every day.'
+  note:
+  - We used the internal Meta document reported by the Wall Street Journal, August 2023
+  - It counted about 27,000 monthly users for 300,000 pairs sold, so about 9 in 100
 - id: ed030
   type: x/happened_since_then
   section: Market opportunity
@@ -768,22 +764,22 @@ slides:
   type: x/signals_suggest_market_hot_right
   section: Market opportunity
   title: What signals suggest the market is hot right now?
-  note: We selected seven recent signals that combine sales, analyst counts, funding, public markets, state support and big tech moves. Each one is shown in detail on the next seven slides.
+  note: We selected seven recent signals across shipments, sales, market share, funding and forecasts. Each one is shown in detail on the next seven slides.
   src: 32
   t:
-    5: Meta glasses sales more than tripled to 7 million in 2025
+    5: No-screen glasses shipments rose 2.7x in a year
     6: '1'
-    7: Smart glasses shipments tripled in early 2026
-    8: '4'
-    9: Even Realities was valued at $1B after a $150M round
+    9: Shipment growth sped up from 110% to 212%
     10: '2'
-    11: XREAL filed for a Hong Kong IPO in April 2026
+    11: 7 million Meta glasses sold in 2025
     12: '3'
-    13: China now pays 15% of the price of smart glasses
+    7: Meta’s share of shipments rose to 84%
+    8: '4'
+    13: $518M raised by startups in 2026
     14: '5'
-    15: Alibaba's glasses sold out in three hours
+    15: AR display glasses shipments grew 449%
     16: '6'
-    19: Google, Samsung and Apple are all making glasses
+    19: IDC sees 13.6M no-screen glasses in 2026
     20: '7'
 - id: xs_ship
   type: x/sig_key_trend
@@ -812,25 +808,143 @@ slides:
   fresh:
     period: quarter
     end: 2026-03
-- id: ed039p
-  type: pp_trends
-  section: Market opportunity
+- id: xs_growth
+  type: sx_stat_strip
   pill: SIGNAL
-  signal: google-trends
-  window: 5y
-  title: 'Searches for Meta Ray-Ban nearly
+  section: Market opportunity
+  fresh:
+    period: half
+    end: 2026-06
+  title: 'Smart glasses shipments grew 212% a year,
 
-
-    doubled from 2023 to mid-2025'
-  date: From 2023 to mid-2025.
-  expl: Camera glasses with built-in AI went from gadget to something people actually wear. Meta’s Ray-Ban glasses led the way, and shoppers started searching for them by name.
-  term: meta ray-ban
+    faster than the 110% of a year earlier'
+  headline: Yearly growth of smart glasses shipped worldwide, by half-year
+  stats:
+  - v: 110%
+    l: Growth in the first half of 2025, against the year before
+  - v: 139%
+    l: Growth in the second half of 2025, on a larger base
+  - v: 212%
+    l: Growth in the first half of 2026, 215% in Q2 alone
+  story: Growth is speeding up on a base that is already much larger, the clearest sign that the market is hot right now. Ray-Ban Meta and new Chinese brands drove the jump.
   note:
-  - We tracked how often people worldwide googled this term from late 2021 to July 2025
-  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
-  csv: assets/trends/smart-glasses/meta-ray-ban-REDRAWN-from-live-slide.csv
-  cut: '2025-07-27'
-  caption_period: November 2021 to July 2025
+  - We used Counterpoint’s half-year smart glasses trackers, August 2025 to August 2026
+  - Growth rates are on units shipped, against the same half of the year before
+- id: xs_essilor
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: quarter
+    end: 2026-09
+  title: 'EssilorLuxottica sold 7 million Meta glasses
+
+    in 2025, and AI glasses sales nearly doubled'
+  items:
+  - value: 7M
+    label: Ray-Ban and Oakley Meta glasses sold in 2025 by the eyewear group
+  - value: ~2x
+    label: Growth of its AI glasses revenue in the second quarter of 2026
+  - value: +20%
+    label: Growth of its wearables revenue in the third quarter of 2026
+  why: This is a sign of a hot market because the largest eyewear group in the world now reports smart glasses as a growth engine in its own optical stores.
+  note: We used EssilorLuxottica’s 2025 disclosure, its H1 2026 release of July 28 and its Q3 2026 revenue of October 20. The group gives no euro amount for wearables
+- id: xs_meta
+  type: share_waffle
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: half
+    end: 2026-06
+  title: 'Meta''s share of smart glasses shipped
+
+
+    rose from 73% to 84% in a year'
+  'on': Meta
+  'off': All other brands
+  unit: pairs shipped
+  years:
+  - x: H1 2026
+    k: 84
+    n: 100
+    p: 84
+  big: 84%
+  kicker: WHY IT IS HOT
+  story: 'Chinese brands launched dozens of glasses, yet Meta’s share rose from 73% to 84% in a year, a sign of a hot market led by one giant.
+
+    A startup now competes with a leader that ships four pairs in five.'
+  note:
+  - We used Counterpoint’s smart glasses trackers for H1 2025 and H1 2026
+  - IDC gives a lower 69.2% for Q1 2026 with a different scope of brands
+- id: xs_funding
+  type: sx_faceoff
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-12
+  title: 'Smart glasses startups raised $518M
+
+    in 2026, against $203M in 2025'
+  cards:
+  - name: '2025'
+    stats:
+    - v: $203M
+      l: raised in all, in 19 rounds
+    - v: 1
+      l: rounds of $100M or more
+  - name: 2026 SO FAR
+    hl: true
+    stats:
+    - v: $518M
+      l: raised in all, in 28 rounds
+    - v: 3
+      l: rounds of $100M or more
+  story: Investors now write bigger checks to glasses startups, a sign of a hot market. Even Realities raised $150M in 2026, the biggest round since 2024.
+  note:
+  - We added up every equity round raised by smart glasses startups in our own database, and
+  - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- id: xs_ar
+  type: sx_stat_strip
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: half
+    end: 2026-06
+  title: 'Shipments of AR glasses with a display
+
+    grew 449% in a year'
+  headline: Glasses with a display in the lens, first half of 2026
+  stats:
+  - v: +449%
+    l: Growth of AR display glasses shipped, H1 2026
+  - v: +212%
+    l: Growth of all smart glasses shipped, H1 2026
+  - v: 4%
+    l: Share of AI glasses shipped with a display
+  story: Glasses with a screen grow faster than any other type, a sign that the next wave after camera glasses has started, led by Meta Ray-Ban Display and Chinese brands.
+  note:
+  - We used Counterpoint’s H1 2026 AI glasses tracker, reported by Mixed News
+  - Counterpoint gives growth rates and shares, not units, for this segment
+- id: xs_idc
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-12
+  title: 'IDC expects 13.6M glasses with no screen
+
+    in 2026, five times more than in 2024'
+  items:
+  - value: 2.7M
+    label: Glasses with no screen shipped worldwide in all of 2024, per IDC
+  - value: 13.6M
+    label: Pairs IDC expects to ship in 2026, after 2.25M in Q1 2026 alone
+  - value: 27.3M
+    label: Pairs IDC expects in 2030, as growth slows after the first wave
+  why: This is a sign of a hot market because camera and audio glasses should multiply by five in only two years, before growth slows down after 2026.
+  note: We used IDC’s shipment data and forecasts for smart glasses without displays, published June 15, 2026. The 2026 and 2030 figures are forecasts
 - id: ed040
   type: agenda
   section: Market size
@@ -1154,7 +1268,7 @@ slides:
     5: Early smart glasses looked like a strange gadget, so people felt odd in them
     7: Ray-Ban and Oakley frames now hide the camera and speakers in styles people already buy
     8: Google Glass cost $1,500, far more than most people pay for glasses
-    10: Ray-Ban Meta glasses start at $299, about a fifth of what Google Glass cost
+    10: Ray-Ban Meta glasses start at $299, about a fifth of what Google Glass cost in 2013
     11: Videos stopped after 60 seconds, too short for most real moments people film
     13: Ray-Ban Meta Gen 2 records 3K video for up to 3 minutes and lasts up to 8 hours on a charge
     14: First camera glasses did little more than take photos and play music
@@ -1393,7 +1507,7 @@ slides:
 
 
       We split the market by buyer type, because needs and budgets differ.'
-    8: '🧑‍🤝‍🧑
+    8: '👥
 
       SEGMENTS
 
@@ -1472,7 +1586,7 @@ slides:
     20: 🙋
     21: 👁️
     22: 🧭
-    23: 🧑‍🤝‍🧑
+    23: 👥
     24: 🔒
     27: EVERYDAY CONSUMERS
 - id: ed064-s1
@@ -1506,7 +1620,7 @@ slides:
   - 🙋
   - 👁️
   - 🧭
-  - 🧑‍🤝‍🧑
+  - 👥
   - 🔒
   rows:
   - pain: A price of $299 to $799 feels high for a second pair of glasses
@@ -2151,7 +2265,7 @@ slides:
   t:
     7: BATTERY
     9: CONTROLS
-    10: Batteries hidden in the temples must last a day in a frame that weighs a few dozen grams
+    10: Batteries hidden in the temples must last a full day in a very light frame
     11: Voice, touch strips and wristbands let you command the glasses without your phone
     12: FRAMES
     13: SOFTWARE
@@ -2770,7 +2884,7 @@ slides:
       l: of sales in the quarter, for a $4.1B operating loss
   story: Even the market leader still pays about nine dollars for each dollar of hardware sales. XREAL has cut its loss for each yuan of sales by more than half in two years.
   note:
-  - We divided each loss by sales, from XREAL's Hong Kong prospectus and Meta's Q3 2026 results
+  - We divided each loss by sales, from XREAL’s prospectus and Meta’s Q3 2026 results
   - Reality Labs also sells Quest VR headsets, so this is not a pure glasses comparison
 - id: ed106-s1
   type: x/divider_3
@@ -3000,8 +3114,8 @@ slides:
   src: 108
   t:
     5: HEADS-UP GLASSES
-    6: The tiny screen sits too close or at an odd angle, so you strain to read it. The frame feels flimsy, the AI features are half done, and you stop wearing it after a few runs or meetings.
-    7: A small, bright screen sits just above your line of sight and shows only what matters, like your pace, a message or the next turn. The frame weighs about 40 grams, lasts all day and pairs with your watch or phone in seconds.
+    6: The tiny screen sits too close or at an odd angle, so you strain to read it. The frame feels flimsy, the AI features are half done, the battery dies before lunch, and you stop wearing it after a few runs or meetings.
+    7: A small, bright screen sits just above your line of sight and shows only what matters, like your pace, a message or the next turn. The frame weighs about 40 grams and lasts a full day of normal use.
     8: 🤩
     9: BAD CUSTOMER EXPERIENCE
     10: EXCEPTIONAL CUSTOMER EXPERIENCE
@@ -3336,9 +3450,9 @@ slides:
   note: We grouped the recurring issues in market trackers, company filings, regulator statements and press reports. Demand is growing fast, but selling glasses people keep and wear is still hard.
   src: 132
   t:
-    17: 'A sale is not a wearer: in China, 30% to 70% of smart glasses get sent back'
+    17: 'A sale is not a wearer: 30% to 70% of all glasses sold in China get returned'
     21: 'The leader still bleeds: Meta sees its AR and VR unit losing $18B to $19B in 2026'
-    23: 'A screen in the lens costs weight and battery: Ray-Ban Display is 69 g, 6 hours'
+    23: 'Screens add weight: Meta’s Display is 69 g and lasts six hours'
     25: 'One firm dominates: Meta held 94% of display-less AI glasses shipped in H1 2026'
     28: 'Bystanders count too: courts, cruise lines and EU regulators now push back on cameras'
 - id: ed133
@@ -3742,7 +3856,6 @@ slides:
 - id: xs_gen
   type: x/sig_key_trend
   section: Growth drivers
-  pill: SIGNAL
   title: 'Ray-Ban Meta sold 2M pairs in 16 months,
 
 
@@ -3763,9 +3876,6 @@ slides:
   - 0.3
   - 2.0
   note: We compare units sold since launch for the two generations, from Meta documents reported by The Verge and EssilorLuxottica's results call of February 2025
-  fresh:
-    period: total
-    end: 2025-02
 - id: ed148p
   type: pp_drivers
   section: Growth drivers
@@ -4433,33 +4543,6 @@ slides:
   note:
   - We left out Big Tech, eyewear groups and listed firms like Vuzix and TCL's RayNeo
   - We placed each one by its focus, and all our sources are at the end of the report
-- id: xs_meta
-  type: x/sig_key_trend
-  section: Top players
-  pill: SIGNAL
-  title: 'Meta''s share of smart glasses shipped
-
-
-    rose from 73% to 84% in a year'
-  t:
-    9: 73%
-    10: H1 2025
-    12: 84%
-    13: H1 2026
-    15: +11 pts
-    16: WHAT IT MEANS
-    17: 'Xiaomi, Alibaba, Rokid and dozens of Chinese brands launched glasses, yet Meta kept gaining share, according to Counterpoint.
-
-
-
-      Any startup now competes with a leader that ships more than four pairs in five.'
-  vbars:
-  - 73
-  - 84
-  note: We use Counterpoint's smart glasses shipment tracker for H1 2025 and H1 2026. IDC gives a lower 69.2% for Q1 2026 with a different scope
-  fresh:
-    period: half
-    end: 2026-06
 - id: ed172
   type: x/different_types_startup
   section: Top players
@@ -5297,9 +5380,9 @@ slides:
   - We treated “a regular smart glasses startup” as a fictional baseline, shown only for the contrast
   right: EVEN REALITIES
   rows:
-  - - They hire mostly hardware engineers from consumer electronics
-    - Ex-Apple engineers founded it with people from Lindberg eyewear
-  - - They add a camera because every rival chases photos and video
+  - - They hire mostly hardware engineers from electronics
+    - Ex-Apple engineers founded it with Lindberg eyewear people
+  - - They add a camera because every rival chases video
     - Their Even G2 skips the camera entirely to protect privacy
   - - They make bulky frames that look like a gadget on the face
     - They say G1 was the lightest display glasses on sale in 2024
@@ -5335,7 +5418,7 @@ slides:
   - - They write their own software and hope app makers follow
     - Google made them a lead hardware partner for Android XR
   - - They market one generic device to every type of buyer
-    - They made 240Hz gaming glasses with Asus Republic of Gamers
+    - They made 240Hz gaming glasses with Asus for gamers
   - - They show prototypes at trade shows with little revenue
     - They booked about $72 million of revenue in 2025
   - - They raise only from funds that do not make any parts
@@ -5358,19 +5441,19 @@ slides:
   - - They try to build full AR glasses as their very first product
     - They sell glasses that plug into a phone or PC as a big screen
   - - They fight for share at home against dozens of other brands
-    - They ranked first in US XR glasses shipments, according to IDC
+    - They ranked first in US XR glasses shipments, per IDC
   - - They rely on a single model for every type of buyer
-    - Their Luma series has four models, from Luma up to The Beast
+    - Their Luma series has four models, up to The Beast
   - - They sell only online and hope that reviews bring buyers
     - They signed Best Buy, AT&T, Micro Center and B&H in 2025
   - - They sell a gadget with no link to what fans already love
     - They made a Cyberpunk 2077 edition with CD Projekt RED
   - - They pitch only entertainment and ignore any other use
-    - They started a joint project with NVIDIA and Stanford Medicine
+    - They started a project with NVIDIA and Stanford Medicine
   - - They raise one round and then go quiet for two years
     - They raised over $200 million in less than six months
   - - They raise only from financial funds with no industry ties
-    - Lenovo's Legend Capital and Bertelsmann are among investors
+    - Legend Capital and Bertelsmann are among investors
   section: Startup strategies
   src: 212
   title: How VITURE raised $200M in six months with screen glasses
@@ -5388,7 +5471,7 @@ slides:
     - A former Alibaba executive started the company in Hangzhou
   - - They enter smart glasses a year before their first round
     - They had spent twelve years building smart glasses by 2026
-  - - They design frames alone and ignore traditional eyewear makers
+  - - They design frames alone and ignore eyewear makers
     - They built Rokid Glasses with Chinese eyewear brand Bolon
   - - They build their own AI model before they have any users
     - They used Alibaba's Qwen AI model inside Rokid Glasses
@@ -5419,7 +5502,7 @@ slides:
     - Fosun Capital led their first round, over 100M yuan in 2023
   - - They sell only premium AR glasses to a few early adopters
     - They sold lower cost display glasses and took 3.4% share
-  - - They stay small in a market led by one US giant
+  - - They stay small in a market led by one US giant, Meta
     - IDC ranked them first in XR glasses with a 25.2% share
   - - They build glasses that still look like a lab prototype
     - Their iO glasses are designed to look like ordinary eyewear

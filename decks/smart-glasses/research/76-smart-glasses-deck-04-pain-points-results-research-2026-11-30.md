@@ -61,7 +61,7 @@ t:
   5: Early smart glasses looked like a strange gadget, so people felt odd in them
   7: Ray-Ban and Oakley frames now hide the camera and speakers in styles people already buy
   8: Google Glass cost $1,500, far more than most people pay for glasses
-  10: Ray-Ban Meta glasses start at $299, about a fifth of what Google Glass cost
+  10: Ray-Ban Meta glasses start at $299, about a fifth of what Google Glass cost in 2013
   11: Videos stopped after 60 seconds, too short for most real moments people film
   13: Ray-Ban Meta Gen 2 records 3K video for up to 3 minutes and lasts up to 8 hours on a charge
   14: First camera glasses did little more than take photos and play music
@@ -345,7 +345,7 @@ t:
   9: "😣\nPAIN POINTS\n\nWe list each group's main pains and score them to rank them."
   6: "🎯\nGOAL\n\nFind the pain points that matter most in smart glasses, and who feels them."
   7: "🏷️\nCATEGORIES\n\nWe split the market by buyer type, because needs and budgets differ."
-  8: "🧑‍🤝‍🧑\nSEGMENTS\n\nFor each buyer type, we list the main user groups and the people who pay."
+  8: "👥\nSEGMENTS\n\nFor each buyer type, we list the main user groups and the people who pay."
 ```
 
 ### ed061
@@ -400,7 +400,7 @@ t:
   20: 🙋
   21: 👁️
   22: 🧭
-  23: 🧑‍🤝‍🧑
+  23: 👥
   24: 🔒
   7: They need a fair price, a clear daily use and a look that does not mark them out as wearing a gadget
   10: They need their own prescription lenses at a fair cost, in a frame that feels like their usual pair
@@ -482,7 +482,7 @@ icons:
 - 🙋
 - 👁️
 - 🧭
-- 🧑‍🤝‍🧑
+- 👥
 - 🔒
 rows:
 - pain: A price of $299 to $799 feels high for a second pair of glasses

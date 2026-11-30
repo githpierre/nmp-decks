@@ -21,7 +21,7 @@
 - **ed047p**: cats: 6 items vs 3
 - **ed048**: length 10: 10 vs 21
 - **ed050**: length 6: 3 vs 22
-- **ed055**: length 7: 87 vs 65; length 10: 75 vs 58; length 13: 91 vs 67; length 16: 89 vs 67; length 19: 82 vs 59; length 22: 87 vs 60
+- **ed055**: length 7: 87 vs 65; length 10: 83 vs 58; length 13: 91 vs 67; length 16: 89 vs 67; length 19: 82 vs 59; length 22: 87 vs 60
 - **ed057**: length 35: 32 vs 25
 - **ed060**: no sources
 - **ed061**: no sources

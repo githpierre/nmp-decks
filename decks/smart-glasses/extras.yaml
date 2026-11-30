@@ -91,8 +91,43 @@
     url: https://www.rttnews.com/3527480/essilorluxottica-launches-nuance-audio-glasses.aspx
     date: '2025-02-25'
     quote: Nuance Audio Glasses are FDA-registered over-the-counter (OTC) hearing aids
+- after: ed029
+  link: 'ed029, 2022 - 2023: weak use of Ray-Ban Stories'
+  slide:
+    id: xs_stories
+    type: share_waffle
+    section: Market opportunity
+    title: 'Only 27,000 of 300,000 Ray-Ban Stories
+
+
+      were still used each month'
+    'on': Still used each month
+    'off': No longer used
+    unit: pairs
+    years:
+    - x: FEBRUARY 2023
+      k: 9
+      n: 100
+      p: 9
+    big: 9%
+    kicker: WHAT IT MEANS
+    story: 'Meta’s first camera glasses sold 300,000 pairs, but only about 27,000 were still used each month, according to an internal Meta note.
+
+      The next generation had to be worth wearing every day.'
+    note:
+    - We used the internal Meta document reported by the Wall Street Journal, August 2023
+    - It counted about 27,000 monthly users for 300,000 pairs sold, so about 9 in 100
+  sources:
+  - claim: 27,000 of 300,000 units still used monthly
+    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
+    date: 2023-08-03
+    quote: around 27,000 of the 300,000 units reportedly sold between September 2021 and February 2023
+  - claim: Over 90% of users stopped using the device
+    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
+    date: 2023-08-03
+    quote: over 90% of Ray Ban Stories users have stopped using the device
 - after: ed032
-  link: ed032, signal 2 of the list (shipments tripled)
+  link: ed032, signal 1 of the list
   slide:
     id: xs_ship
     type: x/sig_key_trend
@@ -130,13 +165,237 @@
     url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
     date: 2026-06-15
     quote: reaching approximately 2.25 million units in a single quarter
+- after: xs_ship
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: +110% in H1 2025
+    url: https://www.storyboard18.com/amp/digital/metas-share-of-the-global-smart-glasses-market-rise-to-73-in-h1-2025-78694.htm
+    date: '2025-08-12'
+    quote: The international smart glasses market’s shipments grew 110% YoY in H1 2025
+  - claim: +139% in H2 2025
+    url: https://www.counterpointresearch.com/en/insights/Global-Smart-Glasses-Shipments-Grew-139-Percent-YoY-in-H2-2025
+    date: '2026-02-26'
+    quote: Global smart glasses shipments grew 139% YoY in H2 2025
+  - claim: +212% in H1 2026
+    url: https://counterpointresearch.com/en/reports/global-smart-glasses-model-shipments-tracker-h1-2026-update
+    date: '2026-08-21'
+    quote: The global smart glasses market grew 212% YoY and 22% sequentially in H1 2026.
+  - claim: +215% in Q2 2026 (context)
+    url: https://counterpointresearch.com/key-takeaways.../reports/global-smart-glasses-country-shipments-tracker-q2-2026
+    date: '2026-09-07'
+    quote: Global smart glasses shipments grew 215% YoY and 30% sequentially in Q2 2026.
+  slide:
+    id: xs_growth
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: half
+      end: 2026-06
+    title: 'Smart glasses shipments grew 212% a year,
+
+      faster than the 110% of a year earlier'
+    headline: Yearly growth of smart glasses shipped worldwide, by half-year
+    stats:
+    - v: 110%
+      l: Growth in the first half of 2025, against the year before
+    - v: 139%
+      l: Growth in the second half of 2025, on a larger base
+    - v: 212%
+      l: Growth in the first half of 2026, 215% in Q2 alone
+    story: Growth is speeding up on a base that is already much larger, the clearest sign that the market is hot right now. Ray-Ban Meta and new Chinese brands drove the jump.
+    note:
+    - We used Counterpoint’s half-year smart glasses trackers, August 2025 to August 2026
+    - Growth rates are on units shipped, against the same half of the year before
+- after: xs_growth
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: 7M units in 2025
+    url: https://uploadvr.com/meta-essilorluxottica-sold-7-million-smart-glasses-in-2025/
+    date: '2026-02-11'
+    quote: sold 7 million units of Ray-Ban and Oakley smart glasses in 2025 alone.
+  - claim: AI glasses revenue almost doubled in Q2 2026
+    url: https://www.biospace.com/press-releases/essilorluxottica-q2-h1-2026-results-solid-revenue-trajectory-at-9-7-in-h1-with-q2-at-8-7-increasing-profitability-with-adj-operating-profit-15
+    date: '2026-07-28'
+    quote: AI glasses almost doubling in revenue in Q2
+  - claim: Wearables +20% in Q3 2026
+    url: https://mixed-news.com/en/essilorluxottica-q3-2026-wearables-revenue-up-20-percent/
+    date: '2026-10-21'
+    quote: Revenue from EssilorLuxottica's wearables grew 20% in the third quarter of 2026.
+  slide:
+    id: xs_essilor
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'EssilorLuxottica sold 7 million Meta glasses
+
+      in 2025, and AI glasses sales nearly doubled'
+    items:
+    - value: 7M
+      label: Ray-Ban and Oakley Meta glasses sold in 2025 by the eyewear group
+    - value: ~2x
+      label: Growth of its AI glasses revenue in the second quarter of 2026
+    - value: +20%
+      label: Growth of its wearables revenue in the third quarter of 2026
+    why: This is a sign of a hot market because the largest eyewear group in the world now reports smart glasses as a growth engine in its own optical stores.
+    note: We used EssilorLuxottica’s 2025 disclosure, its H1 2026 release of July 28 and its Q3 2026 revenue of October 20. The group gives no euro amount for wearables
+- after: xs_essilor
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: Meta 73% in H1 2025 (Counterpoint)
+    url: https://www.storyboard18.com/amp/digital/metas-share-of-the-global-smart-glasses-market-rise-to-73-in-h1-2025-78694.htm
+    date: 2025-08-12
+    quote: Meta’s share of the global smart glasses market rose to 73% in H1 2025
+  - claim: Meta 82% in H2 2025
+    url: https://www.counterpointresearch.com/en/insights/Global-Smart-Glasses-Shipments-Grew-139-Percent-YoY-in-H2-2025
+    date: 2026-02-26
+    quote: with its shipment share rising to 82% following new product launches.
+  - claim: Cross-check, 73% to 82%
+    url: https://heise.de/-11197067
+    date: 2026-02
+    quote: its share rose from 73 percent in the first half to 82 percent in the second half.
+  - claim: Meta about 84% in H1 2026
+    url: https://counterpointresearch.com/en/reports/global-smart-glasses-model-shipments-tracker-h1-2026-update
+    date: 2026-08-21
+    quote: Meta further strengthened its dominance in H1 2026, accounting for about 84% of global shipments.
+  slide:
+    id: xs_meta
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: half
+      end: 2026-06
+    title: 'Meta''s share of smart glasses shipped
+
+
+      rose from 73% to 84% in a year'
+    'on': Meta
+    'off': All other brands
+    unit: pairs shipped
+    years:
+    - x: H1 2026
+      k: 84
+      n: 100
+      p: 84
+    big: 84%
+    kicker: WHY IT IS HOT
+    story: 'Chinese brands launched dozens of glasses, yet Meta’s share rose from 73% to 84% in a year, a sign of a hot market led by one giant.
+
+      A startup now competes with a leader that ships four pairs in five.'
+    note:
+    - We used Counterpoint’s smart glasses trackers for H1 2025 and H1 2026
+    - IDC gives a lower 69.2% for Q1 2026 with a different scope of brands
+- after: xs_meta
+  link: ed032, signal 5 of the list
+  sources: []
+  slide:
+    id: xs_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'Smart glasses startups raised {db.total_2026}
+
+      in 2026, against {db.total_2025} in 2025'
+    cards:
+    - name: '2025'
+      stats:
+      - v: '{db.total_2025}'
+        l: raised in all, in {db.n_2025} rounds
+      - v: '{db.big_2025}'
+        l: rounds of $100M or more
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+    story: Investors now write bigger checks to glasses startups, a sign of a hot market. {db.big1_name} raised {db.big1_amt} in {db.big1_year}, the biggest round since 2024.
+    note:
+    - We added up every equity round raised by smart glasses startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- after: xs_funding
+  link: ed032, signal 6 of the list
+  sources:
+  - claim: AR glasses +449% YoY in H1 2026
+    url: https://mixed-news.com/en/?p=31827
+    date: '2026-09-22'
+    quote: grew 449% year on year and 18% sequentially.
+  - claim: Display glasses still 4% of shipments
+    url: https://mixed-news.com/en/?p=31827
+    date: '2026-09-22'
+    quote: The faster growth rate still leaves display glasses at 4% of shipments.
+  slide:
+    id: xs_ar
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: half
+      end: 2026-06
+    title: 'Shipments of AR glasses with a display
+
+      grew 449% in a year'
+    headline: Glasses with a display in the lens, first half of 2026
+    stats:
+    - v: +449%
+      l: Growth of AR display glasses shipped, H1 2026
+    - v: +212%
+      l: Growth of all smart glasses shipped, H1 2026
+    - v: 4%
+      l: Share of AI glasses shipped with a display
+    story: Glasses with a screen grow faster than any other type, a sign that the next wave after camera glasses has started, led by Meta Ray-Ban Display and Chinese brands.
+    note:
+    - We used Counterpoint’s H1 2026 AI glasses tracker, reported by Mixed News
+    - Counterpoint gives growth rates and shares, not units, for this segment
+- after: xs_ar
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: 2.7M units shipped in 2024
+    url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
+    date: '2026-06-15'
+    quote: the entire category shipped roughly the same number (2.7M) units in all of 2024
+  - claim: 13.6M units forecast for 2026
+    url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
+    date: '2026-06-15'
+    quote: will reach approximately 13.6 million units in full-year 2026
+  - claim: 27.3M units forecast for 2030
+    url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
+    date: '2026-06-15'
+    quote: growing to 27.3 million units by 2030
+  slide:
+    id: xs_idc
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'IDC expects 13.6M glasses with no screen
+
+      in 2026, five times more than in 2024'
+    items:
+    - value: 2.7M
+      label: Glasses with no screen shipped worldwide in all of 2024, per IDC
+    - value: 13.6M
+      label: Pairs IDC expects to ship in 2026, after 2.25M in Q1 2026 alone
+    - value: 27.3M
+      label: Pairs IDC expects in 2030, as growth slows after the first wave
+    why: This is a sign of a hot market because camera and audio glasses should multiply by five in only two years, before growth slows down after 2026.
+    note: We used IDC’s shipment data and forecasts for smart glasses without displays, published June 15, 2026. The 2026 and 2030 figures are forecasts
 - after: ed147
   link: ed147, phase 2021 - 2024 (Ray-Ban Stories, then Ray-Ban Meta)
   slide:
     id: xs_gen
     type: x/sig_key_trend
     section: Growth drivers
-    pill: SIGNAL
     title: 'Ray-Ban Meta sold 2M pairs in 16 months,
 
 
@@ -157,9 +416,6 @@
     - 0.3
     - 2.0
     note: We compare units sold since launch for the two generations, from Meta documents reported by The Verge and EssilorLuxottica's results call of February 2025
-    fresh:
-      period: total
-      end: 2025-02
   sources:
   - claim: Ray-Ban Stories sold about 300,000 units from Sep 2021 to Feb 2023
     url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
@@ -177,92 +433,6 @@
     url: https://uploadvr.com/meta-essilorluxottica-sold-7-million-smart-glasses-in-2025/
     date: 2026-02-11
     quote: sold 7 million units of Ray-Ban and Oakley smart glasses in 2025 alone.
-- after: ed029
-  link: 'ed029, 2022 - 2023: weak use of Ray-Ban Stories'
-  slide:
-    id: xs_stories
-    type: x/sig_key_trend
-    section: Market opportunity
-    pill: SIGNAL
-    title: 'Only 27,000 of 300,000 Ray-Ban Stories
-
-
-      were still used each month'
-    t:
-      9: 300K
-      10: Pairs sold
-      12: 27K
-      13: Used monthly
-      15: −91%
-      16: WHAT IT SHOWS
-      17: 'Meta''s first camera glasses lost more than 9 users in 10 within 18 months, according to internal figures reported by The Verge.
-
-
-
-        A camera on the face was not enough. People must want to wear the glasses every day.'
-    vbars:
-    - 0.3
-    - 0.027
-    note: We use internal Meta figures reported by The Verge for Ray-Ban Stories sold between September 2021 and February 2023
-    fresh:
-      period: total
-      end: 2023-02
-  sources:
-  - claim: 27,000 of 300,000 units still used monthly
-    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
-    date: 2023-08-03
-    quote: around 27,000 of the 300,000 units reportedly sold between September 2021 and February 2023
-  - claim: Over 90% of users stopped using the device
-    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
-    date: 2023-08-03
-    quote: over 90% of Ray Ban Stories users have stopped using the device
-- after: ed171p
-  link: 'ed171p note: we left out Big Tech, because Meta alone ships most pairs'
-  slide:
-    id: xs_meta
-    type: x/sig_key_trend
-    section: Top players
-    pill: SIGNAL
-    title: 'Meta''s share of smart glasses shipped
-
-
-      rose from 73% to 84% in a year'
-    t:
-      9: 73%
-      10: H1 2025
-      12: 84%
-      13: H1 2026
-      15: +11 pts
-      16: WHAT IT MEANS
-      17: 'Xiaomi, Alibaba, Rokid and dozens of Chinese brands launched glasses, yet Meta kept gaining share, according to Counterpoint.
-
-
-
-        Any startup now competes with a leader that ships more than four pairs in five.'
-    vbars:
-    - 73
-    - 84
-    note: We use Counterpoint's smart glasses shipment tracker for H1 2025 and H1 2026. IDC gives a lower 69.2% for Q1 2026 with a different scope
-    fresh:
-      period: half
-      end: 2026-06
-  sources:
-  - claim: Meta 73% in H1 2025 (Counterpoint)
-    url: https://www.storyboard18.com/amp/digital/metas-share-of-the-global-smart-glasses-market-rise-to-73-in-h1-2025-78694.htm
-    date: 2025-08-12
-    quote: Meta’s share of the global smart glasses market rose to 73% in H1 2025
-  - claim: Meta 82% in H2 2025
-    url: https://www.counterpointresearch.com/en/insights/Global-Smart-Glasses-Shipments-Grew-139-Percent-YoY-in-H2-2025
-    date: 2026-02-26
-    quote: with its shipment share rising to 82% following new product launches.
-  - claim: Cross-check, 73% to 82%
-    url: https://heise.de/-11197067
-    date: 2026-02
-    quote: its share rose from 73 percent in the first half to 82 percent in the second half.
-  - claim: Meta about 84% in H1 2026
-    url: https://counterpointresearch.com/en/reports/global-smart-glasses-model-shipments-tracker-h1-2026-update
-    date: 2026-08-21
-    quote: Meta further strengthened its dominance in H1 2026, accounting for about 84% of global shipments.
 - after: pp_s06
   link: 'pp_s06: how makers make money, and how much they still lose'
   slide:
@@ -289,7 +459,7 @@
         l: of sales in the quarter, for a $4.1B operating loss
     story: Even the market leader still pays about nine dollars for each dollar of hardware sales. XREAL has cut its loss for each yuan of sales by more than half in two years.
     note:
-    - We divided each loss by sales, from XREAL's Hong Kong prospectus and Meta's Q3 2026 results
+    - We divided each loss by sales, from XREAL’s prospectus and Meta’s Q3 2026 results
     - Reality Labs also sells Quest VR headsets, so this is not a pure glasses comparison
   sources:
   - claim: Reality Labs revenue $443M vs $470M (primary)

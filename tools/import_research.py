@@ -449,8 +449,9 @@ def main():
         LV = yaml.safe_load(lf.read_text()) or {}
         for j, y in enumerate(S):
             if y['id'] in LV: S[j] = {**{k: y[k] for k in ('id', 'type', 'section') if k in y}, **LV[y['id']]}
-        for k in LV:
-            if not any(y['id'] == k for y in S): print('live.yaml: slide not in deck', k)
+        _dropped = {k for k, v in ((yaml.safe_load((out / 'edits.yaml').read_text()) or {}) if (out / 'edits.yaml').exists() else {}).items() if isinstance(v, dict) and v.get('drop')}
+        for k in LV:   # a twin dropped on purpose in edits.yaml (data still missing) is not a twin left out
+            if k not in _dropped and not any(y['id'] == k for y in S): print('live.yaml: slide not in deck', k)
     def _strs(x, k=''):                          # « ai » written in lower case is an acronym lost by a reading of the live page (AI in drug discovery, 20 Nov 2026:
         if isinstance(x, dict):                  # « slow ai drug discovery down » in two notes)
             for kk, v in x.items():

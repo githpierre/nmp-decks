@@ -280,9 +280,9 @@ note:
 - We used TechCrunch's July 2026 report on Even Realities' funding, with figures given by its CEO
 - We treated “a regular smart glasses startup” as a fictional baseline, shown only for the contrast
 rows:
-- - They hire mostly hardware engineers from consumer electronics
-  - Ex-Apple engineers founded it with people from Lindberg eyewear
-- - They add a camera because every rival chases photos and video
+- - They hire mostly hardware engineers from electronics
+  - Ex-Apple engineers founded it with Lindberg eyewear people
+- - They add a camera because every rival chases video
   - Their Even G2 skips the camera entirely to protect privacy
 - - They make bulky frames that look like a gadget on the face
   - They say G1 was the lightest display glasses on sale in 2024
@@ -364,7 +364,7 @@ rows:
 - - They write their own software and hope app makers follow
   - Google made them a lead hardware partner for Android XR
 - - They market one generic device to every type of buyer
-  - They made 240Hz gaming glasses with Asus Republic of Gamers
+  - They made 240Hz gaming glasses with Asus for gamers
 - - They show prototypes at trade shows with little revenue
   - They booked about $72 million of revenue in 2025
 - - They raise only from funds that do not make any parts
@@ -425,19 +425,19 @@ rows:
 - - They try to build full AR glasses as their very first product
   - They sell glasses that plug into a phone or PC as a big screen
 - - They fight for share at home against dozens of other brands
-  - They ranked first in US XR glasses shipments, according to IDC
+  - They ranked first in US XR glasses shipments, per IDC
 - - They rely on a single model for every type of buyer
-  - Their Luma series has four models, from Luma up to The Beast
+  - Their Luma series has four models, up to The Beast
 - - They sell only online and hope that reviews bring buyers
   - They signed Best Buy, AT&T, Micro Center and B&H in 2025
 - - They sell a gadget with no link to what fans already love
   - They made a Cyberpunk 2077 edition with CD Projekt RED
 - - They pitch only entertainment and ignore any other use
-  - They started a joint project with NVIDIA and Stanford Medicine
+  - They started a project with NVIDIA and Stanford Medicine
 - - They raise one round and then go quiet for two years
   - They raised over $200 million in less than six months
 - - They raise only from financial funds with no industry ties
-  - Lenovo's Legend Capital and Bertelsmann are among investors
+  - Legend Capital and Bertelsmann are among investors
 sources:
   - claim: Phone/PC-tethered XR glasses
     url: https://www.roadtovr.com/xr-glasse-viture-100m-financing-2026/
@@ -493,7 +493,7 @@ rows:
   - A former Alibaba executive started the company in Hangzhou
 - - They enter smart glasses a year before their first round
   - They had spent twelve years building smart glasses by 2026
-- - They design frames alone and ignore traditional eyewear makers
+- - They design frames alone and ignore eyewear makers
   - They built Rokid Glasses with Chinese eyewear brand Bolon
 - - They build their own AI model before they have any users
   - They used Alibaba's Qwen AI model inside Rokid Glasses
@@ -562,7 +562,7 @@ rows:
   - Fosun Capital led their first round, over 100M yuan in 2023
 - - They sell only premium AR glasses to a few early adopters
   - They sold lower cost display glasses and took 3.4% share
-- - They stay small in a market led by one US giant
+- - They stay small in a market led by one US giant, Meta
   - IDC ranked them first in XR glasses with a 25.2% share
 - - They build glasses that still look like a lab prototype
   - Their iO glasses are designed to look like ordinary eyewear
