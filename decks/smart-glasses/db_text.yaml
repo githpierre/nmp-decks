@@ -1,0 +1,21 @@
+# Sentences on base figures (ed160, ed162): every figure is a {db.key} of db_facts.yaml, so a base update re-flows them
+ed160:
+  6: Screen glasses took about {db.cat1_pct}% of the capital raised since 2024, just ahead of AR glasses with about {db.cat2_pct}%
+  7: '{db.disclosed} of the {db.n} rounds since 2024 disclosed an amount, and the median disclosed round was {db.median}'
+  8: Chinese startups closed {db.cn_n} of the {db.n} rounds and took {db.ctry1_money}, about {db.cn_money_pct}% of all the money raised
+  9: '{db.big_n} rounds of $100M or more made up about {db.big_pct}% of all the capital raised in the market since 2024'
+  10: 'The {db.big1_amt} round of {db.big1_name} in {db.big1_year} is the biggest since 2024, ahead of {db.big2_name} with {db.big2_amt}'
+  11: Seed was the most common round, with {db.seed} of the {db.n} rounds, ahead of Series A with {db.series_a} and Series B with {db.series_b}
+  note: We drew these insights from our tracker of {db.n} smart glasses equity rounds announced since January 2024, worth about {db.total}
+ed162:
+  6: 'BEFORE
+
+
+
+    Before 2024, smart glasses startups such as North, maker of Focals, raised money on promises, and their glasses sold in small numbers.'
+  7: 'AFTER
+
+
+
+    Since 2024, {db.n} rounds raised {db.total}. Screen and AR glasses take most of it, led by XREAL, VITURE and Even Realities, mostly in China.'
+  note: We used our tracker of smart glasses equity rounds, complete from January 2024, and company releases and the press

@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: 'ed104, OPTICAL RETAIL: selling through optical stores leads to how each kind of maker really makes its money'
   slide:
     id: pp_s06
     type: pp_value
@@ -47,3 +47,280 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed048
+  link: 'ed048, page 1/2: the three other categories of the donut ed047p'
+  slide:
+    id: ed048-2
+    type: x/behind_these_categories
+    section: Market size
+    title: What is behind these categories?
+    page: 2/2
+    t:
+      5: 'HEADS-UP
+
+        GLASSES'
+      8: 'WORK
+
+        GLASSES'
+      10: 'ASSISTIVE
+
+        GLASSES'
+      11: 🧭
+      4: Glasses with a small screen in one lens for texts, maps or sport data, like the $799 Meta Ray-Ban Display or Engo glasses
+      12: 👷
+      7: Rugged glasses for technicians that show instructions and let a remote expert see what they see, like RealWear
+      13: 👁️
+      9: Glasses that help people hear, read live captions or move without sight, like Nuance Audio or .lumen
+      15: ''
+      17: ''
+      18: ''
+      19: ''
+      14: ''
+      16: ''
+    holes_ok: true
+  sources:
+  - claim: Meta Ray-Ban Display costs $799
+    url: https://www.neowin.net/amp/meta-launches-ray-ban-display-glasses-and-neural-band-for-799/
+    date: '2025-09-17'
+    quote: The Meta Ray-Ban Display, which includes both the glasses and the Meta Neural Band, will cost $799.
+  - claim: Meta Ray-Ban Display has a screen in one lens
+    url: https://www.neowin.net/amp/meta-launches-ray-ban-display-glasses-and-neural-band-for-799/
+    date: '2025-09-17'
+    quote: includes a private display integrated into the right lens of the glasses
+  - claim: Nuance Audio glasses are over-the-counter hearing aids
+    url: https://www.rttnews.com/3527480/essilorluxottica-launches-nuance-audio-glasses.aspx
+    date: '2025-02-25'
+    quote: Nuance Audio Glasses are FDA-registered over-the-counter (OTC) hearing aids
+- after: ed032
+  link: ed032, signal 2 of the list (shipments tripled)
+  slide:
+    id: xs_ship
+    type: x/sig_key_trend
+    section: Market opportunity
+    pill: SIGNAL
+    title: 'Glasses with no screen shipped 2.25M pairs
+
+
+      in one quarter, up from about 0.84M'
+    t:
+      9: 0.84M
+      10: Q1 2025
+      12: 2.25M
+      13: Q1 2026
+      15: ×2.7
+      16: WHY IT IS HOT
+      17: 'One quarter of 2026 shipped almost as many camera and audio glasses as all of 2024, according to IDC.
+
+
+
+        Shipments rose 167% in a year, led by Ray-Ban Meta. The Q1 2025 bar is our estimate, rebuilt from IDC''s growth rate.'
+    vbars:
+    - 0.84
+    - 2.25
+    note: We use IDC data published June 15, 2026 for smart glasses without displays. The Q1 2025 figure is 2.25M divided by 2.67, IDC's growth rate
+    fresh:
+      period: quarter
+      end: 2026-03
+  sources:
+  - claim: Display-less smart glasses up 167% YoY in Q1 2026
+    url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
+    date: 2026-06-15
+    quote: Smart glasses without displays, surged 167% year-over-year in Q1 2026
+  - claim: About 2.25M units in Q1 2026
+    url: https://www.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/
+    date: 2026-06-15
+    quote: reaching approximately 2.25 million units in a single quarter
+- after: ed147
+  link: ed147, phase 2021 - 2024 (Ray-Ban Stories, then Ray-Ban Meta)
+  slide:
+    id: xs_gen
+    type: x/sig_key_trend
+    section: Growth drivers
+    pill: SIGNAL
+    title: 'Ray-Ban Meta sold 2M pairs in 16 months,
+
+
+      Ray-Ban Stories only 300,000'
+    t:
+      9: 300K
+      10: Stories
+      12: 2M
+      13: Ray-Ban Meta
+      15: ×6.7
+      16: WHY IT MATTERS
+      17: 'The same partners, Meta and EssilorLuxottica, sold almost seven times more glasses once they added an AI assistant, better sound and a lower price.
+
+
+
+        They then sold more than 7 million pairs in 2025 alone.'
+    vbars:
+    - 0.3
+    - 2.0
+    note: We compare units sold since launch for the two generations, from Meta documents reported by The Verge and EssilorLuxottica's results call of February 2025
+    fresh:
+      period: total
+      end: 2025-02
+  sources:
+  - claim: Ray-Ban Stories sold about 300,000 units from Sep 2021 to Feb 2023
+    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
+    date: 2023-08-03
+    quote: around 27,000 of the 300,000 units reportedly sold between September 2021 and February 2023
+  - claim: Ray-Ban Meta sold 2M units by Feb 2025
+    url: https://www.uploadvr.com/ray-ban-meta-glasses-sold-2-units-production-to-be-vastly-increased/
+    date: 2025-02-13
+    quote: Ray-Ban Meta glasses have sold 2 million units so far
+  - claim: Ray-Ban Meta launched in October 2023
+    url: https://www.uploadvr.com/ray-ban-meta-glasses-sold-2-units-production-to-be-vastly-increased/
+    date: 2025-02-13
+    quote: The Ray-Ban Meta glasses launched in October 2023
+  - claim: Over 7M sold in 2025 (context for the note)
+    url: https://uploadvr.com/meta-essilorluxottica-sold-7-million-smart-glasses-in-2025/
+    date: 2026-02-11
+    quote: sold 7 million units of Ray-Ban and Oakley smart glasses in 2025 alone.
+- after: ed029
+  link: 'ed029, 2022 - 2023: weak use of Ray-Ban Stories'
+  slide:
+    id: xs_stories
+    type: x/sig_key_trend
+    section: Market opportunity
+    pill: SIGNAL
+    title: 'Only 27,000 of 300,000 Ray-Ban Stories
+
+
+      were still used each month'
+    t:
+      9: 300K
+      10: Pairs sold
+      12: 27K
+      13: Used monthly
+      15: −91%
+      16: WHAT IT SHOWS
+      17: 'Meta''s first camera glasses lost more than 9 users in 10 within 18 months, according to internal figures reported by The Verge.
+
+
+
+        A camera on the face was not enough. People must want to wear the glasses every day.'
+    vbars:
+    - 0.3
+    - 0.027
+    note: We use internal Meta figures reported by The Verge for Ray-Ban Stories sold between September 2021 and February 2023
+    fresh:
+      period: total
+      end: 2023-02
+  sources:
+  - claim: 27,000 of 300,000 units still used monthly
+    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
+    date: 2023-08-03
+    quote: around 27,000 of the 300,000 units reportedly sold between September 2021 and February 2023
+  - claim: Over 90% of users stopped using the device
+    url: https://www.socialmediatoday.com/news/ray-ban-stories-metas-first-foray-into-digital-wearables-fails-to-catch/689957/
+    date: 2023-08-03
+    quote: over 90% of Ray Ban Stories users have stopped using the device
+- after: ed171p
+  link: 'ed171p note: we left out Big Tech, because Meta alone ships most pairs'
+  slide:
+    id: xs_meta
+    type: x/sig_key_trend
+    section: Top players
+    pill: SIGNAL
+    title: 'Meta''s share of smart glasses shipped
+
+
+      rose from 73% to 84% in a year'
+    t:
+      9: 73%
+      10: H1 2025
+      12: 84%
+      13: H1 2026
+      15: +11 pts
+      16: WHAT IT MEANS
+      17: 'Xiaomi, Alibaba, Rokid and dozens of Chinese brands launched glasses, yet Meta kept gaining share, according to Counterpoint.
+
+
+
+        Any startup now competes with a leader that ships more than four pairs in five.'
+    vbars:
+    - 73
+    - 84
+    note: We use Counterpoint's smart glasses shipment tracker for H1 2025 and H1 2026. IDC gives a lower 69.2% for Q1 2026 with a different scope
+    fresh:
+      period: half
+      end: 2026-06
+  sources:
+  - claim: Meta 73% in H1 2025 (Counterpoint)
+    url: https://www.storyboard18.com/amp/digital/metas-share-of-the-global-smart-glasses-market-rise-to-73-in-h1-2025-78694.htm
+    date: 2025-08-12
+    quote: Meta’s share of the global smart glasses market rose to 73% in H1 2025
+  - claim: Meta 82% in H2 2025
+    url: https://www.counterpointresearch.com/en/insights/Global-Smart-Glasses-Shipments-Grew-139-Percent-YoY-in-H2-2025
+    date: 2026-02-26
+    quote: with its shipment share rising to 82% following new product launches.
+  - claim: Cross-check, 73% to 82%
+    url: https://heise.de/-11197067
+    date: 2026-02
+    quote: its share rose from 73 percent in the first half to 82 percent in the second half.
+  - claim: Meta about 84% in H1 2026
+    url: https://counterpointresearch.com/en/reports/global-smart-glasses-model-shipments-tracker-h1-2026-update
+    date: 2026-08-21
+    quote: Meta further strengthened its dominance in H1 2026, accounting for about 84% of global shipments.
+- after: pp_s06
+  link: 'pp_s06: how makers make money, and how much they still lose'
+  slide:
+    id: xs_profit
+    type: sx_faceoff
+    section: Value creation
+    title: 'Meta''s AR and VR unit lost $9.32 per $1 of sales,
+
+
+      XREAL lost 0.88 yuan per yuan'
+    cards:
+    - name: XREAL
+      stats:
+      - v: −0.88
+        l: net result for each yuan of sales, 2025
+      - v: 516M yuan
+        l: of sales in 2025, for a 456M yuan net loss
+    - name: REALITY LABS
+      hl: true
+      stats:
+      - v: −$9.32
+        l: operating result for each $1 of sales, Q3 2026
+      - v: $443M
+        l: of sales in the quarter, for a $4.1B operating loss
+    story: Even the market leader still pays about nine dollars for each dollar of hardware sales. XREAL has cut its loss for each yuan of sales by more than half in two years.
+    note:
+    - We divided each loss by sales, from XREAL's Hong Kong prospectus and Meta's Q3 2026 results
+    - Reality Labs also sells Quest VR headsets, so this is not a pure glasses comparison
+  sources:
+  - claim: Reality Labs revenue $443M vs $470M (primary)
+    url: https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx
+    date: 2026-10-21
+    quote: 'Reality Labs segment table: Revenue 443 | 470; Income (loss) from operations (4,129) | (4,432)'
+  - claim: Revenue cross-check
+    url: https://mixed-news.com/en/?p=38553
+    date: 2026-10-28
+    quote: Reality Labs brought in $443 million, compared with $470 million a year earlier.
+  - claim: Operating loss cross-check
+    url: https://mixed-news.com/en/?p=38553
+    date: 2026-10-28
+    quote: $4.13 billion Reality Labs operating loss for the quarter, down from $4.43 billion a year earlier.
+  - claim: Net losses 2023 to 2025
+    url: https://www1.hkexnews.hk/app/sehk/2026/108395/a131609/sehk26040104462.pdf
+    date: 2026-04-01
+    quote: net losses were narrowed from RMB881.8 million in 2023 to RMB708.6 million in 2024
+  - claim: 2025 net loss
+    url: https://www1.hkexnews.hk/app/sehk/2026/108395/a131609/sehk26040104462.pdf
+    date: 2026-04-01
+    quote: and further to RMB456.4 million in 2025
+  - claim: 2025 revenue RMB516.0M
+    url: https://www1.hkexnews.hk/app/sehk/2026/108395/a131609/sehk26040104462.pdf
+    date: 2026-04-01
+    quote: further grew by 30.8% to RMB516.0 million in 2025
+  - claim: Revenues 2023 to 2025
+    url: https://eu.36kr.com/en/p/3749265138156040
+    date: 2026-04-02
+    quote: From 2023 to 2025, XREAL's revenues were 390 million yuan, 394 million yuan, and 516 million yuan respectively
+  - claim: Number one in AR eyewear by revenue
+    url: https://www1.hkexnews.hk/app/sehk/2026/108395/a131609/sehk26040104462.pdf
+    date: 2026-04-01
+    quote: We ranked No. 1 globally in the AR eyewear market by sales revenue for each year from 2022 to 2025.

@@ -1,0 +1,69 @@
+# Research import re, jsonport
+
+170 answers parsed, 0 YAML errors, 65 slides with remarks.
+
+- **ed006**: no sources
+- **ed007p**: status no_data: taken from the live product page
+- **ed009**: length 10: 13 vs 20; no sources
+- **ed010**: length 14: 14 vs 20; no sources
+- **ed011**: length 8: 17 vs 25; length 24: 13 vs 25
+- **ed012**: length 37: 41 vs 31; length 38: 47 vs 37; length 39: 48 vs 35
+- **ed014**: no sources
+- **ed015**: length 7: 145 vs 109; length 16: 141 vs 110
+- **ed016**: length 7: 149 vs 114; length 12: 46 vs 35; length 10: 145 vs 108; length 13: 138 vs 109; length 16: 147 vs 112
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed022**: no sources
+- **ed023**: no sources
+- **ed032**: length 5: 57 vs 44
+- **ed041**: no sources
+- **ed047p**: cats: 6 items vs 3
+- **ed048**: length 10: 10 vs 21
+- **ed050**: length 6: 3 vs 22
+- **ed055**: length 7: 87 vs 65; length 10: 75 vs 58; length 13: 91 vs 67; length 16: 89 vs 67; length 19: 82 vs 59; length 22: 87 vs 60
+- **ed057**: length 35: 32 vs 25
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 26 vs 20
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed065-s5**: no sources
+- **ed089**: length 34: 88 vs 70
+- **ed098**: length 31: 87 vs 69
+- **iv_pipeline**: length 34: 60 vs 44
+- **ed103**: length 7: 92 vs 72; length 12: 12 vs 20; length 15: 86 vs 63
+- **ed104**: length 9: 14 vs 22; length 7: 91 vs 63; length 10: 92 vs 52; length 15: 97 vs 67
+- **ed106-s1**: no sources
+- **ed109-s1**: length 8: 40 vs 26; length 10: 45 vs 35; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 14 vs 20
+- **ed109-s2**: length 8: 39 vs 26
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 13 vs 20
+- **ed109-s3**: length 8: 39 vs 26
+- **ed106-s4**: no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 8: 42 vs 26; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 13 vs 20
+- **ed106-s6**: no sources
+- **ed109-s6**: length 8: 39 vs 26
+- **ed136**: length 13: 67 vs 45
+- **ed141**: no sources
+- **ed143**: length 22: 16 vs 22
+- **ed144**: length 22: 16 vs 22; length 14: 15 vs 21; no sources
+- **ed149**: length 9: 50 vs 38; length 21: 49 vs 37
+- **ed172**: length 10: 60 vs 44
+- **ed182**: length 20: 106 vs 80
+- **ed188**: status no_data: Only three smart glasses startups have a publicly reported valuation of $1B or more (Rokid $1B in Nov 2023, XREAL $1B in Jan 2026, Even Realitie
+- **ed188**: dropped: no data
+- **ed189**: status no_data: Same gap as ed188. Only three startups passed $1B (Rokid 2014 to 2023, about 9 years. XREAL 2017 to 2026, about 9 years. Even Realities 2023 to 
+- **ed189**: dropped: no data
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3

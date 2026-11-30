@@ -596,7 +596,7 @@ def main():
         def sw(v):
             if isinstance(v, str):
                 v = re.sub(re.escape(mn.upper()), nn.upper(), v); v = re.sub(re.escape(mn[0].upper() + mn[1:]), nn[0].upper() + nn[1:], v)
-                return re.sub(re.escape(mn), nn, v, flags=re.I)
+                return re.sub(re.escape(mn), lambda m_: nn[0].lower() + nn[1:] if m_.group(0)[0].islower() and not re.match(r'[A-Z]{2}', nn) else nn, v, flags=re.I)   # mid-sentence « in vivo CAR-T » -> « smart glasses », not « Smart glasses » (30 Nov 2026)
             if isinstance(v, list): return [sw(y) for y in v]
             if isinstance(v, dict): return {k: sw(y) for k, y in v.items()}
             return v

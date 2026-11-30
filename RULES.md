@@ -447,3 +447,15 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - Two slides of a deck never share a title (series pages and segment slides apart): the import prints TITLE TWICE. When the live S07 twin (ed142p) takes « What could go wrong for X? », iv_safety becomes « Which warning signs have already shown up? » (AI accounting, AI drug discovery and Stablecoin payments had both).
 - The market name keeps its capitals in every sentence: the prepared twins wrote « ai accounting » in the notes of S07, S08 and S09 (138 lines fixed across live.yaml files). The import prints MARKET CASE.
 - An extra slide whose anchor is missing is dropped: the import prints « extra slide: anchor not found » and now blocks `--png` (Stablecoin payments, 30 Nov 2026: the survivors slide vanished because its anchor came later in extras.yaml). An extra anchored on another extra comes after it in the file.
+
+## Smart glasses (30 Nov 2026, done in another conversation, merged 30 Nov)
+- live.yaml wins over the research. When Pierre changes what a product-page slide shows (new pain columns for ed058, new
+  donut categories for ed047p), rewrite that slide in live.yaml from the research at once, or the old live slide stays in
+  the deck (happened with ed058: old columns and maker problems instead of customer problems).
+- The market name replaces the model name in lower case in the middle of a sentence (« How much have smart glasses
+  startups raised »), unless it starts with an acronym (« AI in drug discovery »). Fixed in import_research.py.
+- ed061 labels (5 buyer groups under the pain table): about 7 letters per word at most, 2 lines (DAILY USERS, VIDEO
+  MAKERS, SPORT LOVERS, FIELD WORKERS, SENSORY LOSS); set them in edits.yaml when the segment names are longer.
+- iv_pipeline stage labels: 6 characters at most (LIVE, SOON); iv_fda labels: one word when the text is long.
+- Research by agents (Pierre said yes, 30 Nov): one agent per chapter, a shared facts file with URLs to save searches,
+  about 15 searches each; then check_results.py on every file and a read of each agent's doubts before importing.
