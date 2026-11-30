@@ -882,6 +882,48 @@ slides:
     12: ✅
     13: ❌
     14: ⚖️
+- id: ed047p
+  type: pp_donutv
+  section: Market size
+  variant: B
+  title: 'How is the RL environments market
+
+    split between its categories?'
+  cats:
+  - name: Coding tasks
+    p: 34
+    logos:
+    - ../../assets/logos/proximal.png
+    - ../../assets/logos/datacurve.png
+    - ../../assets/logos/bespoke-labs.png
+  - name: Work tasks
+    p: 19
+    logos:
+    - ../../assets/logos/fav/halluminate.png
+    - ../../assets/logos/patronus-ai.png
+  - name: Computer use
+    p: 17
+    logos:
+    - ../../assets/logos/plato.png
+    - ../../assets/logos/fav/deeptune.png
+  - name: Platforms and human data
+    p: 17
+    logos:
+    - ../../assets/logos/prime-intellect.png
+    - ../../assets/logos/mercor.png
+    - ../../assets/logos/snorkel-ai.png
+  - name: Science and simulation
+    p: 7
+    logos:
+    - ../../assets/logos/general-reasoning.png
+    - ../../assets/logos/phinity.png
+  - name: Security and safety
+    p: 6
+    logos:
+    - ../../assets/logos/gray-swan.png
+  note:
+  - We built this split ourselves from supplier revenue, contract prices and the kinds of tasks they sell
+  - We spread a market of about $1B in 2026, counting only environment sales, not all training data work
 - id: ed052p
   type: pp_cagr
   section: Market size
@@ -2268,6 +2310,76 @@ slides:
     34: 'Computer Work Val v1.0: simulated digital work'
     37: PLATO · OFFICE
     38: LAUNCH
+- id: ed099p
+  type: pp_tech
+  section: Tech and infra
+  title: 'Which RL environments maker has
+
+    the most complete tech today?'
+  companies:
+  - name: Scale AI
+    src: ../../assets/logos/scale-ai.png
+  - name: Turing
+    src: ../../assets/logos/fav/turing.png
+  - name: Snorkel AI
+    src: ../../assets/logos/snorkel-ai.png
+  - name: HUD
+    src: ../../assets/logos/hud.png
+  - name: Prime Intellect
+    src: ../../assets/logos/prime-intellect.png
+  features:
+  - header: Coding|worlds
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Computer|use
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+  - header: Work|tasks
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+  - header: Safety|tests
+    values:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+  - header: Graders|tooling
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Open|hub
+    values:
+    - 0
+    - 0
+    - 0
+    - 1
+    - 1
+  - header: Expert|network
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+  note:
+  - We checked each company’s product pages, technical guides and research posts
+  - A pink mark means the feature is there, with all the sources at the end of the report
 - id: ed100
   type: agenda
   section: Value creation

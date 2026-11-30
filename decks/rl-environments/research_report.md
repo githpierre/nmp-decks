@@ -1,6 +1,6 @@
 # Research import re, jsonport
 
-155 answers parsed, 0 YAML errors, 114 slides with remarks.
+155 answers parsed, 0 YAML errors, 111 slides with remarks.
 
 - **ed006**: no sources
 - **ed008**: no sources
@@ -32,8 +32,7 @@
 - **ed044**: dropped: no data
 - **ed045**: status no_data: The only located sector-wide estimate is roughly $1B in annual revenue in mid-2026, attributed secondhand to SemiAnalysis by Zylos. Its calculat
 - **ed045**: dropped: no data
-- **ed047p**: status no_data: No credible environment-only revenue shares were found. The eight defined categories also cannot be represented faithfully by the three slots wi
-- **ed047p**: dropped: no data
+- **ed047p**: cats: 6 items vs 3
 - **ed048**: status no_data: The market taxonomy has eight categories, while this layout has three populated category slots. No aggregation is specified, and the associated 
 - **ed048**: dropped: no data
 - **ed049**: status no_data: Procurement reporting identifies large US buyers and some Chinese demand, but no reliable regional environment-only spending shares were found. 
@@ -73,8 +72,6 @@
 - **ed090**: dropped: no data
 - **ed095**: length 30: 82 vs 60
 - **ed096**: length 13: 91 vs 72
-- **ed099p**: status no_data: A comparable seven-feature matrix across five suppliers cannot be verified without treating undisclosed capabilities as absent.
-- **ed099p**: dropped: no data
 - **ed101**: no sources
 - **ed102**: no sources
 - **ed103**: length 15: 86 vs 63; no sources

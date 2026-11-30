@@ -91,12 +91,6 @@ sources:
   quote: Anthropic had discussed spending over $1 billion on RL environments over the following year.
 ```
 
-### ed047p
-```yaml
-status: no_data
-title: How is the RL environments market split between its categories?
-comment: No credible environment-only revenue shares were found. The eight defined categories also cannot be represented faithfully by the three slots without an approved aggregation.
-```
 
 ### ed048
 ```yaml

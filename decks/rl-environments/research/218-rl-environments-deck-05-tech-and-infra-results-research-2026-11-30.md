@@ -656,11 +656,3 @@ sources:
   quote: 4x reward + 10% evaluation gain within hours of RL training
 ```
 
-### ed099p
-```yaml
-status: no_data
-title: 'Which RL environments maker has
-
-  the most complete tech today?'
-comment: A comparable seven-feature matrix across five suppliers cannot be verified without treating undisclosed capabilities as absent.
-```

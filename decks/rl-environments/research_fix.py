@@ -8,6 +8,11 @@ for f in glob.glob('research/*.md'):
     s = re.sub(r"(?m)^(\s+)'(\d+)':", r'\1\2:', s)          # quoted keys ('12':) break the import
     s = s.replace('RL Environments', 'RL environments')
     open(f, 'w').write(s)
+# ed047p and ed099p came back no_data in files 03 and 05: the redo file 13 answers them (30 Nov 2026), so their empty blocks go
+for f in glob.glob('research/*deck-03-*.md') + glob.glob('research/*deck-05-*.md'):
+    s = open(f).read()
+    s = re.sub(r'### (ed047p|ed099p)\n```yaml\nstatus: no_data.*?```\n', '', s, flags=re.S)
+    open(f, 'w').write(s)
 REP = [
  ('They cover tasks from games and code to interactive dialogue', 'They cover tasks from games and code to dialogue'),
  ('  12: Static tests that only rank models\n', '  12: Static tests that only rank models, with no training\n'),
