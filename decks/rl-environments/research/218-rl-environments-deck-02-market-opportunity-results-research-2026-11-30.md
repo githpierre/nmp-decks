@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Market opportunity
-title: When did the RL Environments market become real?
+title: When did the RL environments market become real?
 t:
   13: '2024'
   12: In late 2024, SWE-Gym turned real coding problems into a dedicated training environment for software agents.

@@ -66,7 +66,7 @@ t:
   8: Executable worlds let agents learn by doing tasks
   9: Short coding puzzles as the main practice format
   11: Real software projects and multi-step work now join
-  12: Static tests that only rank models
+  12: Static tests that only rank models, with no training
   14: Reusable tasks can support evaluation and training
   15: Custom-built closed environment tooling
   17: Open hubs and shared frameworks widen access

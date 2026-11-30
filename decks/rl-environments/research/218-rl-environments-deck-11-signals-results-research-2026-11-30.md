@@ -1,4 +1,4 @@
-# RL Environments | Signal research
+# RL environments | Signal research
 
 Research date: 2026-11-30. Ranked by total score (out of 20); ties favor direct market evidence. 10 candidates, including 6 Market opportunity candidates (one is an indirect demand signal). Broad data suppliers are included under the brief's star-test override; their company-level sales and payouts must not be described as RL-environment-only revenue. No funding-round research or Google Trends data is used.
 

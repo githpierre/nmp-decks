@@ -2,21 +2,21 @@
 ```yaml
 status: ok
 section: Startup strategies
-title: Which RL Environments startups scored big recently?
+title: Which RL environments startups scored big recently?
 page: 1/2
 t:
-  '12': 2025 (JUN)
-  '13': Meta invested a reported $14B for a 49% stake in Scale AI, expanding its commercial ties with the AI training data supplier {1|Meta}
-  '14': 2025 (OCT)
-  '15': Mercor raised $350M at a $10B valuation after moving from recruitment to supplying specialized human expertise to AI labs {1|Mercor}
-  '16': 2026 (JUL)
-  '17': Prime Intellect raised $130M at a reported $1B valuation to expand its open infrastructure for training AI agents {1|Prime Intellect}
-  '18': 2026 (SEP)
-  '19': Snorkel AI raised $350M at a $3.5B valuation after shifting from selling software to supplying data and simulated worlds {1|Snorkel AI}
-  '20': 2026 (OCT)
-  '21': Halluminate raised $30M and reported a mid-eight-figure revenue run rate while remaining profitable in its data business {1|Halluminate}
-  '22': 2026 (NOV)
-  '23': Mercor raised $750M at a $20B valuation to invest further in agent training, evaluations and practice environments {1|Mercor}
+  12: 2025 (JUN)
+  13: Meta invested a reported $14B for a 49% stake in Scale AI, expanding its commercial ties with the AI training data supplier {1|Meta}
+  14: 2025 (OCT)
+  15: Mercor raised $350M at a $10B valuation after moving from recruitment to supplying specialized human expertise to AI labs {1|Mercor}
+  16: 2026 (JUL)
+  17: Prime Intellect raised $130M at a reported $1B valuation to expand its open infrastructure for training AI agents {1|Prime Intellect}
+  18: 2026 (SEP)
+  19: Snorkel AI raised $350M at a $3.5B valuation after shifting from selling software to supplying data and simulated worlds {1|Snorkel AI}
+  20: 2026 (OCT)
+  21: Halluminate raised $30M and reported a mid-eight-figure revenue run rate while remaining profitable in its data business {1|Halluminate}
+  22: 2026 (NOV)
+  23: Mercor raised $750M at a $20B valuation to invest further in agent training, evaluations and practice environments {1|Mercor}
 note: We use announced or reported financing and strategic transactions. Company valuations include businesses beyond environments.
 sources:
 - claim: Meta stake in Scale AI, amount reported by Reuters
@@ -63,28 +63,28 @@ status: ok
 section: Startup strategies
 title: How does success look like in this market?
 t:
-  '9': 'REALISTIC
+  9: 'REALISTIC
 
     WORLDS'
-  '18': 'REPEATABLE
+  18: 'REPEATABLE
 
     TASKS'
-  '7': They win by making practice feel like actual work
-  '16': They win by letting agents repeat tasks safely
-  '12': 'EXPERT
+  7: They win by making practice feel like actual work
+  16: They win by letting agents repeat tasks safely
+  12: 'EXPERT
 
     INPUT'
-  '10': They win by capturing what experts know about work
-  '21': 'MODEL
+  10: They win by capturing what experts know about work
+  21: 'MODEL
 
     GAINS'
-  '19': They win by proving that practice improves agents
-  '15': 'TRUSTED
+  19: They win by proving that practice improves agents
+  15: 'TRUSTED
 
     GRADERS'
-  '13': They win by making scores hard for models to game
-  '24': COMMERCIAL PROOF
-  '22': They win when labs pay to use their training worlds
+  13: They win by making scores hard for models to game
+  24: COMMERCIAL PROOF
+  22: They win when labs pay to use their training worlds
 note: We infer recurring success criteria from company products, customer disclosures and published research on training reliability.
 sources:
 - claim: Plato lab training environments
@@ -122,35 +122,35 @@ title: 'How did the leaders
   get where they are?'
 page: 1/2
 t:
-  '9': '👥
+  9: '👥
 
 
     Mercor turned expert recruitment into AI training infrastructure'
-  '7': '🧪
+  7: '🧪
 
 
     Snorkel AI shifted from selling software to delivering finished data'
-  '6': '🖥️
+  6: '🖥️
 
 
     Scale AI added realistic simulated applications to its expert data business'
-  '8': '💻
+  8: '💻
 
 
     Turing repurposed its engineering network to supply coding data'
-  '13': '🌐
+  13: '🌐
 
 
     Prime Intellect opened a hub for sharing practice worlds'
-  '11': '💼
+  11: '💼
 
 
     Halluminate specialized in finance and found gaps in models'
-  '10': '🧰
+  10: '🧰
 
 
     HUD built a platform where others can create and sell environments'
-  '12': '🏢
+  12: '🏢
 
 
     Deeptune built realistic work simulations and sold to Mercor'
@@ -203,35 +203,35 @@ title: 'How did the leaders
   get where they are?'
 page: 2/2
 t:
-  '10': '🌐
+  10: '🌐
 
 
     Patronus AI moved from static evaluation toward digital world simulation'
-  '8': '🎯
+  8: '🎯
 
 
     Plato focused on repeatable simulated workplaces for model training'
-  '7': '🛡️
+  7: '🛡️
 
 
     Preference Model focused on environments that resist reward hacking'
-  '9': '🤝
+  9: '🤝
 
 
     Handshake AI partnered with Fireworks to bring environments to firms'
-  '14': '🔁
+  14: '🔁
 
 
     Plurai launched a simulation layer to improve agents through practice'
-  '12': '⚙️
+  12: '⚙️
 
 
     Veris AI brought simulated experience to enterprise agent training'
-  '11': '🔬
+  11: '🔬
 
 
     Bespoke Labs combined data research with realistic agent training worlds'
-  '13': '📊
+  13: '📊
 
 
     micro1 committed capital to license real company operating data'
@@ -413,7 +413,7 @@ rows:
 - - They focus on demonstrations instead of training tools
   - They offer an open stack for training and deploying models
 - - They focus on a single domain or application at launch
-  - They cover tasks from games and code to interactive dialogue
+  - They cover tasks from games and code to dialogue
 - - They depend on a small round to fund the next milestone
   - They raised $130M led by Radical Ventures in July 2026
 - - They count product usage without disclosing sales figures

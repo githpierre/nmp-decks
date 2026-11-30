@@ -62,7 +62,7 @@ JS2 = r"""() => { const out = []; const miss = [...new Set(window.__emojiMiss ||
     const c0 = kids[0].className; if (!c0 || typeof c0 !== 'string' || !kids.every(k => k.className === c0 && k.tagName === kids[0].tagName)) return;
     const W = kids.map(k => k.getBoundingClientRect().width); if (Math.max(...W) - Math.min(...W) > 3) return;
     const rows = kids.map(k => { const w = document.createTreeWalker(k, NodeFilter.SHOW_TEXT), t = new Set(); let x, len = 0;
-      while ((x = w.nextNode())) { const s = x.textContent.trim(); if (!s || (EMO.test(s.slice(0, 2)) && s.length < 4)) continue; len += s.length;
+      while ((x = w.nextNode())) { const s = x.textContent.trim(); if (!s || (EMO.test(s.slice(0, 2)) && s.length < 4) || /^[\p{Extended_Pictographic}\u200d\ufe0f]+$/u.test(s)) continue;   /* a ZWJ emoji (🧑‍💻, 5 code units) is an icon, not a line of text (RL environments, 30 Nov 2026) */ len += s.length;
         const g = document.createRange(); g.selectNodeContents(x); for (const r of g.getClientRects()) if (r.width > 1 && r.height > 1) t.add(Math.round(r.top / 4)); }
       return len >= 30 ? t.size : null; });
     const v = rows.filter(r => r != null); if (v.length >= 3 && new Set(v).size > 1) out.push([n, 'CARD_LINES', v.join(','), kids.map(k => k.textContent.trim().slice(0, 12)).join(' / ').slice(0, 90)]); });

@@ -617,7 +617,8 @@ def main():
                 if isinstance(t.get(k), str) and len(t[k]) < 30: t[k] = t[k].upper()
     S[:] = [tidy_all(x) for x in S]
     _DBIDS = set(yaml.safe_load((out / 'db.yaml').read_text()) or {}) if (out / 'db.yaml').exists() else set()
-    import spec as _spec          # method v2 (14 Nov 2026): every text against its range in specs/slides.yaml. Capitals are applied, lengths are reported
+    import spec as _spec; _spec.MARKET = a.name   # the market name itself is never « cut in two » (RL ENVIRONMENTS on the sources divider, 30 Nov 2026)
+    # (spec)          # method v2 (14 Nov 2026): every text against its range in specs/slides.yaml. Capitals are applied, lengths are reported
     for x in S:
         E = _spec.SPEC.get(_spec.tpl(x)) or {}
         if isinstance(x.get('t'), dict):

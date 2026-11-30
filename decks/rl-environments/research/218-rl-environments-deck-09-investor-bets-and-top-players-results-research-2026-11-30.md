@@ -4,18 +4,18 @@ status: ok
 section: Investor bets
 title: Which deals shaped the market?
 t:
-  '13': 2026 (NOV)
-  '14': Handshake AI partnered with Fireworks AI to build enterprise practice environments for its model training platform {1|Handshake AI}
-  '15': 2026 (OCT)
-  '16': micro1 committed $1B over the next 12 months to acquire and license company operating data for realistic training worlds {1|micro1}
-  '17': 2026 (SEP)
-  '18': Google completed a Mechanize talent deal after reported talks above $1.5B. Final terms were not disclosed {1|Google}
-  '19': 2026 (JUL)
-  '20': Mercor announced it would acquire Deeptune, its existing supplier of simulated work environments, for an undisclosed price {1|Mercor}
-  '21': 2026 (FEB)
-  '22': Mercor acquired Sepal AI, adding a team specializing in expert training data, evaluation and interactive practice environments {1|Mercor}
-  '23': 2025 (JUN)
-  '24': Meta took a reported 49% stake in Scale AI for about $14B, expanding its relationship with the AI data supplier {1|Meta}
+  13: 2026 (NOV)
+  14: Handshake AI partnered with Fireworks AI to build enterprise practice environments for its model training platform {1|Handshake AI}
+  15: 2026 (OCT)
+  16: micro1 committed $1B over the next 12 months to acquire and license company operating data for realistic training worlds {1|micro1}
+  17: 2026 (SEP)
+  18: Google completed a Mechanize talent deal after reported talks above $1.5B. Final terms were not disclosed {1|Google}
+  19: 2026 (JUL)
+  20: Mercor announced it would acquire Deeptune, its existing supplier of simulated work environments, for an undisclosed price {1|Mercor}
+  21: 2026 (FEB)
+  22: Mercor acquired Sepal AI, adding a team specializing in expert training data, evaluation and interactive practice environments {1|Mercor}
+  23: 2025 (JUN)
+  24: Meta took a reported 49% stake in Scale AI for about $14B, expanding its relationship with the AI data supplier {1|Meta}
 note: We use announced strategic transactions, partnerships and commitments. Reported values are not necessarily final deal prices.
 sources:
 - claim: Handshake Fireworks partnership
@@ -76,35 +76,35 @@ status: ok
 section: Top players
 title: What are the different types of startup?
 t:
-  '8': '💻
+  8: '💻
 
 
     Coding & software engineering: agents repair code'
-  '6': '🖥️
+  6: '🖥️
 
 
     Computer & browser use: agents operate apps'
-  '5': '💼
+  5: '💼
 
 
     Enterprise & professional workflows: real work'
-  '7': '🛡️
+  7: '🛡️
 
 
     Cybersecurity & safety: test safe agent behavior'
-  '12': '🧪
+  12: '🧪
 
 
     Science, mathematics & engineering: solve hard tasks'
-  '10': '🧰
+  10: '🧰
 
 
     RL environment platforms: build and run tasks'
-  '9': '🎮
+  9: '🎮
 
 
     Games, social & physical simulation: agents act'
-  '11': '👥
+  11: '👥
 
 
     Human-data-led RL environments: experts guide tasks'
@@ -144,23 +144,23 @@ status: ok
 section: Top players
 title: What have been the different waves of ‘hot’ startups over time?
 t:
-  '6': '2019 - 2022
+  6: '2019 - 2022
 
 
     Scale and Snorkel reached $1B valuations as training data became a valuable product. Turing began supplying coding data to OpenAI.'
-  '7': '2023 - 2024
+  7: '2023 - 2024
 
 
     Mercor emerged from recruiting. Halluminate was founded in 2024 around the gap between model reasoning and professional work.'
-  '8': '2025
+  8: '2025
 
 
     Mechanize launched virtual workplaces, Veris AI launched enterprise simulation, and Prime Intellect opened its Environments Hub.'
-  '9': 'TODAY
+  9: 'TODAY
 
 
     Mercor acquired Deeptune and raised $750M. Halluminate and Plato raised capital for simulated professional work.'
-  '10': '?
+  10: '?
 
 
     Future winners may create harder tasks without needing a human to write every one. They must also prove models cannot simply game their scoring rules.'
@@ -232,18 +232,18 @@ sources:
 ```yaml
 status: ok
 section: Top players
-title: Which RL Environments startups stand out?
+title: Which RL environments startups stand out?
 t:
-  '19': MERCOR
-  '18': It acquired Deeptune and raised $750M at a $20B valuation
-  '21': PLATO
-  '20': It raised $16M for repeatable simulated digital workplaces
-  '23': SNORKEL AI
-  '22': It raised $350M at a $3.5B valuation for its data business
-  '25': HUD
-  '24': It raised $16M to help anyone build and sell practice worlds
-  '27': PLURAI
-  '26': It raised $13M and launched its agent simulation platform
+  19: MERCOR
+  18: It acquired Deeptune and raised $750M at a $20B valuation
+  21: PLATO
+  20: It raised $16M for repeatable simulated digital workplaces
+  23: SNORKEL AI
+  22: It raised $350M at a $3.5B valuation for its data business
+  25: HUD
+  24: Standard Capital backed its platform where anyone can sell worlds
+  27: PLURAI
+  26: It raised $13M and launched its agent simulation platform
 note: We selected companies with recent funding, commercial traction or distinctive environment products. This is not a ranking.
 sources:
 - claim: Mercor announced $750M Series D at $20B
@@ -287,18 +287,18 @@ section: Top players
 title: Which startups are in the news lately?
 page: 1/2
 t:
-  '12': 2026 (NOV)
-  '13': Plurai launched its simulation platform and raised $13M in seed funding to help teams find and fix agent failures before deployment {1|Plurai}
-  '14': 2026 (NOV)
-  '15': Mercor raised $750M at a $20B valuation to expand its work on agent evaluations, model training and realistic practice worlds {1|Mercor}
-  '16': 2026 (NOV)
-  '17': Handshake AI joined the Fireworks ecosystem to build realistic enterprise environments for teams training AI agents {1|Handshake AI}
-  '18': 2026 (OCT)
-  '19': Plato raised $16M led by Nava Ventures to build repeatable simulated workplaces where agents can learn from feedback {1|Plato}
-  '20': 2026 (OCT)
-  '21': Labelbox announced over $100M in Series E financing, including equity and credit, at a $1.3B rounded pre-money valuation {1|Labelbox}
-  '22': 2026 (OCT)
-  '23': Halluminate raised $30M and said it built practice worlds with four of the five leading closed-source US labs {1|Halluminate}
+  12: 2026 (NOV)
+  13: Plurai launched its simulation platform and raised $13M in seed funding to help teams find and fix agent failures before deployment {1|Plurai}
+  14: 2026 (NOV)
+  15: Mercor raised $750M at a $20B valuation to expand its work on agent evaluations, model training and realistic practice worlds {1|Mercor}
+  16: 2026 (NOV)
+  17: Handshake AI joined the Fireworks ecosystem to build realistic enterprise environments for teams training AI agents {1|Handshake AI}
+  18: 2026 (OCT)
+  19: Plato raised $16M led by Nava Ventures to build repeatable simulated workplaces where agents can learn from feedback {1|Plato}
+  20: 2026 (OCT)
+  21: Labelbox announced over $100M in Series E financing, including equity and credit, at a $1.3B rounded pre-money valuation {1|Labelbox}
+  22: 2026 (OCT)
+  23: Halluminate raised $30M and said it built practice worlds with four of the five leading closed-source US labs {1|Halluminate}
 note: We selected recent company announcements tied directly to agent practice environments. Funding is not environment revenue.
 sources:
 - claim: Plurai $13M seed and launch
@@ -342,18 +342,18 @@ section: Top players
 title: Which startups are in the news lately?
 page: 2/2
 t:
-  '13': 2026 (SEP)
-  '14': Snorkel AI raised $350M at a $3.5B valuation as it expanded its business supplying expert data and simulated worlds to labs {1|Snorkel AI}
-  '15': 2026 (SEP)
-  '16': Google completed a talent deal for Mechanize after reported talks above $1.5B. The final terms were not publicly disclosed {1|Google}
-  '17': 2026 (JUL)
-  '18': Mercor announced a deal for Deeptune, whose simulated workplace software it had already used as a customer. Price was not disclosed {1|Mercor}
-  '19': 2026 (JUL)
-  '20': Prime Intellect raised $130M led by Radical Ventures to expand its open infrastructure for training and evaluating agents {1|Prime Intellect}
-  '21': 2026 (JUL)
-  '22': Bespoke Labs announced $40M across two funding rounds to build more realistic environments for reliable AI agents {1|Bespoke Labs}
-  '23': 2026 (JUN)
-  '24': Patronus AI raised $50M in Series B funding and previewed a Digital World Model for agent training and simulation {1|Patronus AI}
+  13: 2026 (SEP)
+  14: Snorkel AI raised $350M at a $3.5B valuation as it expanded its business supplying expert data and simulated worlds to labs {1|Snorkel AI}
+  15: 2026 (SEP)
+  16: Google completed a talent deal for Mechanize after reported talks above $1.5B. The final terms were not publicly disclosed {1|Google}
+  17: 2026 (JUL)
+  18: Mercor announced a deal for Deeptune, whose simulated workplace software it had already used as a customer. Price was not disclosed {1|Mercor}
+  19: 2026 (JUL)
+  20: Prime Intellect raised $130M led by Radical Ventures to expand its open infrastructure for training and evaluating agents {1|Prime Intellect}
+  21: 2026 (JUL)
+  22: Bespoke Labs announced $40M across two funding rounds to build more realistic environments for reliable AI agents {1|Bespoke Labs}
+  23: 2026 (JUN)
+  24: Patronus AI raised $50M in Series B funding and previewed a Digital World Model for agent training and simulation {1|Patronus AI}
 note: We selected recent funding and strategic milestones tied to interactive training environments, with deal estimates clearly distinguished.
 sources:
 - claim: Snorkel $350M at $3.5B
@@ -408,28 +408,28 @@ status: ok
 section: Top players
 title: Who are the current market leaders?
 t:
-  '9': 'EXPERT
+  9: 'EXPERT
 
     DATA'
-  '7': Mercor and Snorkel AI stand out for expert-led training data and worlds
-  '21': 'WORKPLACE
+  7: Mercor and Snorkel AI stand out for expert-led training data and worlds
+  21: 'WORKPLACE
 
     SIMULATION'
-  '19': Deeptune, now part of Mercor, and Plato recreate digital workplaces for AI
-  '12': 'OPEN
+  19: Deeptune, now part of Mercor, and Plato recreate digital workplaces for AI
+  12: 'OPEN
 
     PLATFORMS'
-  '10': Prime Intellect and HUD make environments easier to build and share
-  '24': 'FINANCE
+  10: Prime Intellect and HUD make environments easier to build and share
+  24: 'FINANCE
 
     WORKFLOWS'
-  '22': Halluminate serves four of the five leading closed-source US AI labs
-  '15': 'WORLD
+  22: Halluminate serves four of the five leading closed-source US AI labs
+  15: 'WORLD
 
     MODELS'
-  '13': Patronus AI is building digital world models for agent simulation
-  '27': STRATEGIC BACKING
-  '25': Scale AI attracted a reported $14B investment from Meta
+  13: Patronus AI is building digital world models for agent simulation
+  27: STRATEGIC BACKING
+  25: Scale AI attracted a reported $14B investment from Meta
 note: We use public commercial milestones, product positioning and strategic backing to identify visible contenders, not market-share leaders.
 sources:
 - claim: Mercor announced $750M Series D at $20B
@@ -474,18 +474,18 @@ sources:
 ```yaml
 status: ok
 section: Top players
-title: Who leads each RL Environments link, from tasks to training?
+title: Who leads each RL environments link, from tasks to training?
 t:
-  '11': TASK DESIGN
-  '12': WORLD BUILD
-  '13': GRADING
-  '14': TESTING
-  '15': TRAINING
-  '16': Mercor and Snorkel AI bring human expertise into training data and task design, including complex professional workflows.
-  '17': Deeptune and Plato build realistic digital workplaces where agents can practice using software without touching live systems.
-  '18': Scale AI combines expert-designed tasks with automated checks, while Preference Model focuses on preventing reward hacking.
-  '19': Halluminate benchmarks finance work and Patronus AI tests whether world models predict the next state correctly.
-  '20': Prime Intellect combines environments with training and deployment tools in an open stack.
+  11: TASK DESIGN
+  12: WORLD BUILD
+  13: GRADING
+  14: TESTING
+  15: TRAINING
+  16: Mercor and Snorkel AI bring human expertise into training data and task design, including complex professional workflows.
+  17: Deeptune and Plato build realistic digital workplaces where agents can practice using software without touching live systems.
+  18: Scale AI combines expert-designed tasks with automated checks, while Preference Model focuses on preventing reward hacking.
+  19: Halluminate benchmarks finance work and Patronus AI tests whether world models predict the next state correctly.
+  20: Prime Intellect combines environments with training and deployment tools in an open stack.
 note: We map representative suppliers to the part of the workflow where their public products stand out.
 sources:
 - claim: Mercor uses experts and enterprise workflows for evaluation and training
@@ -538,18 +538,18 @@ status: ok
 section: Top players
 title: Any new disruptive startups emerging recently?
 t:
-  '12': 2026 (NOV)
-  '13': Plurai launched a simulation platform for self-improving agents and announced $13M in seed funding {1|Plurai}
-  '14': 2026 (OCT)
-  '15': Plato raised $16M to build repeatable simulated workplaces for AI agents learning real tasks {1|Plato}
-  '16': 2026 (OCT)
-  '17': Preference Model emerged with an approach to building training worlds that resist reward hacking {1|Preference Model}
-  '18': 2026 (OCT)
-  '19': Halluminate raised $30M to expand its financial work environments into related professional fields {1|Halluminate}
-  '20': 2026 (JUL)
-  '21': Bespoke Labs announced $40M across two rounds to build realistic environments for more reliable agents {1|Bespoke Labs}
-  '22': 2026 (JUN)
-  '23': HUD raised $16M to build a platform where people can create and sell agent training environments {1|HUD}
+  12: 2026 (NOV)
+  13: Plurai launched a simulation platform for self-improving agents and announced $13M in seed funding {1|Plurai}
+  14: 2026 (OCT)
+  15: Plato raised $16M to build repeatable simulated workplaces for AI agents learning real tasks {1|Plato}
+  16: 2026 (OCT)
+  17: Preference Model emerged with an approach to building training worlds that resist reward hacking {1|Preference Model}
+  18: 2026 (OCT)
+  19: Halluminate raised $30M to expand its financial work environments into related professional fields {1|Halluminate}
+  20: 2026 (JUL)
+  21: Bespoke Labs announced $40M across two rounds to build realistic environments for more reliable agents {1|Bespoke Labs}
+  22: 2026 (JUN)
+  23: HUD raised $16M to build a platform where people can create and sell agent training environments {1|HUD}
 note: We selected younger specialists with publicly announced launches or financing milestones directly tied to environment design.
 sources:
 - claim: Plurai $13M seed and launch
@@ -596,16 +596,16 @@ status: ok
 section: Top players
 title: Which ones are disrupting the value chain?
 t:
-  '11': TASK DESIGN
-  '12': WORLD BUILD
-  '13': GRADING
-  '14': TESTING
-  '15': TRAINING
-  '16': Mercor and Snorkel AI move expert input beyond static examples toward tasks that agents can repeatedly attempt and learn from.
-  '17': Deeptune and Plato replace fragile training on live software with repeatable simulated workplaces where agents can practice.
-  '18': Preference Model tackles the risk that a model gets a high score without solving the task, while Scale AI uses automated checks.
-  '19': Halluminate starts with a benchmark to find gaps in model capabilities before designing practice tasks.
-  '20': Prime Intellect opens the infrastructure for training, evaluation and environment sharing so teams can improve their own models.
+  11: TASK DESIGN
+  12: WORLD BUILD
+  13: GRADING
+  14: TESTING
+  15: TRAINING
+  16: Mercor and Snorkel AI move expert input beyond static examples toward tasks that agents can repeatedly attempt and learn from.
+  17: Deeptune and Plato replace fragile training on live software with repeatable simulated workplaces where agents can practice.
+  18: Preference Model tackles the risk that a model gets a high score without solving the task, while Scale AI uses automated checks.
+  19: Halluminate starts with a benchmark to find gaps in model capabilities before designing practice tasks.
+  20: Prime Intellect opens the infrastructure for training, evaluation and environment sharing so teams can improve their own models.
 note: We use publicly described products and infer how they could change each step of the value chain.
 sources:
 - claim: Mercor uses experts and enterprise workflows for evaluation and training
@@ -652,35 +652,35 @@ status: ok
 section: Top players
 title: Which ones are working on moonshots?
 t:
-  '10': '🌐
+  10: '🌐
 
 
     Patronus AI aims to simulate the world of work with digital models'
-  '8': '⚙️
+  8: '⚙️
 
 
     Mechanize aims to automate ordinary work across the entire economy'
-  '7': '🧠
+  7: '🧠
 
 
     Prime Intellect wants to make open model training widely accessible'
-  '9': '💼
+  9: '💼
 
 
     Mercor aims to turn professional expertise into machine capabilities'
-  '14': '🎯
+  14: '🎯
 
 
     Preference Model aims to build tasks that advanced AI cannot game'
-  '12': '🔁
+  12: '🔁
 
 
     Plurai aims to make agents improve from simulated experience'
-  '11': '🧪
+  11: '🧪
 
 
     Bespoke Labs aims to make agents reliable on complex tasks'
-  '13': '🏢
+  13: '🏢
 
 
     Plato aims to give AI a safe practice world for real digital jobs'
@@ -724,16 +724,16 @@ sources:
 ```yaml
 status: ok
 section: Top players
-title: Which RL Environments startups passed $1B?
+title: Which RL environments startups passed $1B?
 t:
-  '7': SCALE AI
-  '17': MERCOR
-  '6': Scale AI grew from training data to simulated agent worlds and attracted a Meta investment at a valuation above $29B in 2025.
-  '9': Mercor raised $750M at a $20B valuation in 2026 after adding Deeptune to its expert data business.
-  '12': SNORKEL AI
-  '15': TURING
-  '11': Snorkel AI shifted from data software to finished data and environments, reaching a $3.5B valuation in 2026.
-  '14': Turing raised $111M at a $2.2B valuation in 2025 after growing from a talent platform into AI data.
+  7: SCALE AI
+  17: MERCOR
+  6: Scale AI grew from training data to simulated agent worlds and attracted a Meta investment at a valuation above $29B in 2025.
+  9: Mercor raised $750M at a $20B valuation in 2026 after adding Deeptune to its expert data business.
+  12: SNORKEL AI
+  15: TURING
+  11: Snorkel AI shifted from data software to finished data and environments, reaching a $3.5B valuation in 2026.
+  14: Turing raised $111M at a $2.2B valuation in 2025 after growing from a talent platform into AI data.
 note: We use publicly announced or reported company valuations. These cover the entire business, not just environment revenue.
 sources:
 - claim: Scale valuation and commercial relationship
@@ -784,12 +784,12 @@ status: ok
 section: Top players
 title: How long did it take them to pass $1B?
 t:
-  '19': '2016'
-  '8': '2025'
-  '20': Scale AI took about 3 years (2016 - 2019)
-  '21': Mercor took about 2 years (2023 - 2025)
-  '22': Snorkel AI took about 2 years (2019 - 2021)
-  '23': Turing took about 3 years (2018 - 2021)
+  19: '2016'
+  8: '2025'
+  20: Scale AI took about 3 years (2016 - 2019)
+  21: Mercor took about 2 years (2023 - 2025)
+  22: Snorkel AI took about 2 years (2019 - 2021)
+  23: Turing took about 3 years (2018 - 2021)
 note: We count from company founding to the first public valuation of at least $1B, including milestones before the move into environments.
 sources:
 - claim: Scale founded in 2016
@@ -830,37 +830,37 @@ sources:
 ```yaml
 status: ok
 section: Top players
-title: 'How fast are RL Environments
+title: 'How fast are RL environments
 
   startups growing?'
 comment: 'Chart labels are whole-company values. Series data for plotting: Scale AI 2019 >$1B, 2025 >$29B. Mercor 2025 $2B then $10B, 2026 $20B. Snorkel AI 2021 $1B, 2025 $1.3B, 2026 $3.5B. Turing 2021 $1.1B, 2025 $2.2B.'
 t:
-  '12': $30B
-  '41': Valuations are diverging. {1|Scale AI reached over $29B and Mercor $20B. Snorkel AI reached $3.5B and Turing $2.2B, all on a company-wide basis.}
-  '37': 'SCALE AI
+  12: $30B
+  41: Valuations are diverging. {1|Scale AI reached over $29B and Mercor $20B. Snorkel AI reached $3.5B and Turing $2.2B, all on a company-wide basis.}
+  37: 'SCALE AI
 
     >$29B'
-  '38': 'MERCOR
+  38: 'MERCOR
 
     $20B'
-  '10': $15B
-  '36': 'SNORKEL AI
+  10: $15B
+  36: 'SNORKEL AI
 
     $3.5B'
-  '39': 'TURING
+  39: 'TURING
 
     $2.2B'
-  '8': $0
-  '13': Founding
-  '14': Year 2
-  '15': Year 4
-  '16': Year 6
-  '17': Year 8
-  '18': Year 10
-  '19': Year 12
-  '20': Year 14
-  '21': Year 16
-  '22': YEARS SINCE FOUNDING
+  8: $0
+  13: Founding
+  14: Year 2
+  15: Year 4
+  16: Year 6
+  17: Year 8
+  18: Year 10
+  19: Year 12
+  20: Year 14
+  21: Year 16
+  22: YEARS SINCE FOUNDING
 note: We use disclosed private valuations, not environment revenue. Scale is plotted at $29B as a rounded lower bound.
 sources:
 - claim: Scale founded in 2016

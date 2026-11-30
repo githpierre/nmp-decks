@@ -94,7 +94,7 @@ ed148p:
     text: Offline worlds support frontier RL
     impact: 2.0
   note:
-  - We kept the events we believe pushed rl environments forward the most
+  - We kept the events we believe pushed RL environments forward the most
   - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
   handle: rl-environments
@@ -102,8 +102,60 @@ ed168p:
 
     put their money this past year?'
   note:
-  - We added up every equity round of rl environments startups in our tracker over the last twelve months
+  - We added up every equity round of RL environments startups in our tracker over the last year
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Platforms and human data
+    names:
+    - Snorkel AI
+    - Prime Intellect
+    v: $792M
+    pct: 73% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/snorkel-ai.png
+    - src: ../../assets/logos/prime-intellect.png
+    - src: ../../assets/logos/micro1.png
+  - name: Work tasks
+    names:
+    - Patronus AI
+    - Luel
+    v: $151M
+    pct: 14% of total
+    w: 19.1
+    logos:
+    - src: ../../assets/logos/patronus-ai.png
+    - src: ../../assets/logos/luel.png
+    - src: ../../assets/logos/fav/halluminate.png
+  - name: Computer use
+    names:
+    - Deeptune
+    - Plato
+    v: $59M
+    pct: 5% of total
+    w: 7.5
+    logos:
+    - src: ../../assets/logos/fav/deeptune.png
+    - src: ../../assets/logos/plato.png
+  - name: Coding tasks
+    names:
+    - Bespoke Labs
+    - Proximal
+    v: $55M
+    pct: 5% of total
+    w: 7.0
+    logos:
+    - src: ../../assets/logos/bespoke-labs.png
+    - src: ../../assets/logos/proximal.png
+    - src: ../../assets/logos/mechanize.png
+  - name: Science and simulation
+    names:
+    - Phinity
+    v: $21M
+    pct: 2% of total
+    w: 2.7
+    logos:
+    - src: ../../assets/logos/phinity.png
 ed171p:
   title: 'Who are the top players
 
@@ -168,16 +220,16 @@ ed171p:
     x: 772.1
     y: 504.9
   cols:
-  - fet pp Wf Eerie | | _
-  - '7 4 : Z'
-  - ''
+  - Leaders
+  - Challengers
+  - Newcomers
   rows:
   - Coding RL
   - Computer use
-  - Computer
+  - RL infra
   note:
-  - We placed private pure players by their main product and their stage, from funding news, company websites and the press
-  - We left out listed companies and incumbents like Meta, OpenAI, and all our sources are at the end of the report
+  - We placed private pure players by main product and stage, from funding news, websites and the press
+  - We left out listed companies like Meta and OpenAI, and all our sources are at the end of the report
 ed209p:
   title: 'Why might Prime Intellect lead
 
@@ -263,9 +315,9 @@ ed007p:
     src: ../../assets/logos/pp_live/rl-environments/s01-09.png
     text: tracks experiments and models and can support RL workflows, but does not primarily sell training environments
   BR:
-    name: Mercor
-    src: ../../assets/logos/pp_live/rl-environments/s01-10.png
-    text: supplies expert data and training work that can support RL, but also serves broader talent and data workflows
+    name: CoreWeave
+    src: ../../assets/logos/coreweave.png
+    text: rents the GPUs that labs train on and bought Weights & Biases and OpenPipe, but it does not build environments
   caption:
   - Distance to the center reflects how central each company is to RL environments
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -309,11 +361,61 @@ ed052p:
 
     RL environments get?'
   lead: ''
-  condition: To get that big, training environments must become more realistic, scalable and measurable so reinforcement learning transfers to production
-    tasks.
+  condition: To get that big, training environments must become more realistic, scalable and measurable so reinforcement learning transfers to production tasks.
   note:
-  - We compared forecasts from Grand View Research
-  - We adjusted each one to our definition, with all the sources at the end of the report
-  size: 28
-  cagr: 32
-  y0: null
+  - We started from the about $1B a year of sales seen in mid-2026, checked against 35+ vendors and lab deals
+  - No forecast covers our definition, so 30% a year is our own cautious estimate for the next ten years
+  size: 1.0
+  cagr: 30
+  y0: 2026
+ed058:
+  type: pp_pains
+  title: 'Which RL environments
+
+    problems are still unsolved?'
+  auds:
+  - Frontier labs
+  - AI startups
+  - Big tech teams
+  - Companies with agents
+  - Academic labs
+  pains:
+  - - They see models game weak graders during long training runs
+    - - 3
+      - 2
+      - 3
+      - 1
+      - 2
+  - - They run out of fresh and hard tasks as each model improves
+    - - 3
+      - 1
+      - 3
+      - 1
+      - 2
+  - - They pay a lot for faithful copies of the software people use
+    - - 2
+      - 3
+      - 2
+      - 3
+      - 1
+  - - They cannot tell if practice gains carry over to real work
+    - - 3
+      - 3
+      - 2
+      - 3
+      - 2
+  - - They must keep agents that run code away from live systems
+    - - 2
+      - 1
+      - 3
+      - 3
+      - 1
+  - - They lack the engineers and experts to build worlds in house
+    - - 1
+      - 3
+      - 1
+      - 3
+      - 3
+  note:
+  - We gathered complaints from papers, lab statements, company news and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report

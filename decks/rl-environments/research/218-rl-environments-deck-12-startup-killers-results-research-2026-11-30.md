@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Startup killers
-title: Which RL Environments startups stumbled lately?
+title: Which RL environments startups stumbled lately?
 page: 1/2
 note: We included earlier setbacks at human data suppliers that later built scored environments. We used company statements and credible reporting.
 t:
@@ -58,7 +58,7 @@ sources:
 ```yaml
 status: ok
 section: Startup killers
-title: Which RL Environments startups stumbled lately?
+title: Which RL environments startups stumbled lately?
 page: 2/2
 note: We used company disclosures, court records, technical reviews and reporting. Legal claims are allegations, not findings of wrongdoing.
 t:
@@ -122,7 +122,7 @@ sources:
 ```yaml
 status: ok
 section: Startup killers
-title: 'Which RL Environments companies
+title: 'Which RL environments companies
 
   have shown warning signs?'
 signs:
@@ -263,7 +263,7 @@ sources:
 ```yaml
 status: ok
 section: Startup killers
-title: Why do RL Environments startups fail?
+title: Why do RL environments startups fail?
 note: We drew on technical studies, company disclosures and reporting on lab buying. These are potential failure modes, not measured causes of company closures.
 t:
   2: 'TASK
@@ -319,7 +319,7 @@ sources:
 ```yaml
 status: ok
 section: Startup killers
-title: What separates RL Environments survivors from failures?
+title: What separates RL environments survivors from failures?
 rows:
 - lesson: Grow capacity with paid demand
   explanation: Keep fixed staffing aligned with work that customers actually buy.

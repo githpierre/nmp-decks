@@ -1,0 +1,5527 @@
+market: RL Environments
+label: RL Environments
+quarter: Q4 2026
+year: 2026
+slug: rl-environments
+chapters:
+- 'What is this
+
+  market about?'
+- 'Why this
+
+  market now?'
+- 'How big could this
+
+  market get?'
+- 'What are the pain
+
+  points, and for whom?'
+- 'What is the latest tech
+
+  and infrastructure?'
+- 'How is value created
+
+  and monetized?'
+- 'What could slow this
+
+  market down?'
+- 'What are the growth
+
+  drivers in this market?'
+- 'What are investors
+
+  betting on now?'
+- 'Who are the top startups
+
+  and companies?'
+- 'What could kill
+
+  a startup in this market?'
+- 'How do you win
+
+  in this market?'
+scripts:
+- decisions.js
+keep_together:
+- RL environments
+- reinforcement learning
+- computer use
+- frontier labs
+- SWE-bench
+slides:
+- id: ed001
+  type: cover
+  image: media/cover.jpg
+  big: 'RL
+
+    ENVIRONMENTS'
+  disclaimer: This report is for informational purposes only and is not financial, investment, or legal advice. Do your own due diligence, verify key facts, and consult qualified financial and legal professionals before investing. The author, publisher, and affiliates are not liable for any losses or claims from its use. This report does not consider individual objectives, financial situations, or risk tolerance.
+  src: 1
+  geo:
+    sub:
+      left: 51.9
+      top: 267.3
+      width: 856.2
+      height: 0
+      pt: 23
+    title:
+      left: 51.9
+      top: 75.2
+      width: 856.2
+      height: 0
+      pt: 51
+      lh: 1.197
+    disc:
+      left: 51.9
+      top: 329.6
+      width: 503.4
+      height: 71.8
+      pt: 7
+    copyright:
+      left: 51.9
+      top: 19.4
+      width: 856.2
+      height: 23.3
+      pt: 10
+- id: ed002
+  type: x/divider
+  src: 2
+  t:
+    0: 'In this deck, you’ll find numbers, charts, estimates and forecasts. Wherever possible, we’ve included source indications and short notes at the bottom of each slide as well as at the end of this document.
+
+
+      We want to be upfront about our approach. Markets are rarely perfectly measurable, and any attempt to describe them involves assumptions, judgment calls, and points that can be debated. We’re fully aware of that, and we don’t believe in pulling figures out of thin air.
+
+
+      Our goal is to do serious, thoughtful work as close to reality as possible, while being transparent about how we get there. That’s why you’ll frequently see footnotes explaining our reasoning, pointing to sources, or clarifying how a number or conclusion was constructed. We aim to give enough detail to make our thinking clear, without drowning you in unnecessary complexity.
+
+
+      Practically, our process starts with selecting sources we consider credible and authoritative. We rarely rely on a single reference. Instead, we compare multiple independent sources, often linking directly to them, and look for patterns and points of convergence. When several credible sources consistently point in the same direction, that’s where we start to form stronger convictions.'
+    1: INTRO
+- id: ed003
+  type: x/divider_2
+  src: 3
+  t:
+    0: 'Based on those convergences, we sometimes make the effort to quantify what would otherwise remain vague, through percentages, scores, or relative rankings. We’re fully aware that this introduces an element of subjectivity, and we openly acknowledge it. Absolute objectivity doesn’t exist in market analysis, and pretending otherwise would be misleading.
+
+
+      What matters to us is being honest about the nature of the data we present. When something is directional or indicative rather than precise, we clearly state it. We rely on recent sources, update this deck on a quarterly basis, and continuously revisit our assumptions as new information becomes available.
+
+      If anything feels unclear, debatable, or simply doesn’t make sense to you, we genuinely encourage you to reach out. We’re always happy to explain our reasoning in more detail. Ultimately, our goal is that you come away from this presentation feeling informed, confident in the data you’ve seen, and having learned something useful.
+
+      If you have constructive feedback for us, we’d love to hear it. We also make similar decks about other markets, which you can find {1|on our homepage}. And if you want another one, you can always use the code {2|NEWMARKET} to get 20% off (or {2|NEWMARKETMAX} for 30% off if you get 5+ of them).'
+    1: INTRO
+- id: ed004
+  type: agenda
+  section: RL environments market
+  current: 0
+  src: 4
+- id: ed005
+  type: agenda
+  section: Market definition
+  current: 1
+  src: 5
+- id: ed006
+  type: definition
+  section: Market definition
+  title: What are RL environments, in simple terms?
+  text: They are practice worlds where an AI agent tries real tasks, like fixing code or filling in a form, and gets a score that tells it what worked
+  note: We use a plain definition here because it makes the boundary with training data, benchmarks and compute easier to see.
+  src: 6
+  icon_tl: 🎮
+- id: ed007p
+  type: pp_radar
+  section: Market definition
+  title: 'Which companies really
+
+    belong in RL environments?'
+  TL:
+    name: Braintrust
+    src: ../../assets/logos/pp_live/rl-environments/s01-00.png
+    text: provides evaluations and traces but does not primarily supply interactive training environments.
+  TR:
+    name: Hugging Face
+    src: ../../assets/logos/pp_live/rl-environments/s01-02.png
+    text: hosts models and datasets broadly, while RL environment creation is not the core commercial product
+  BL:
+    name: Weights & Biases
+    src: ../../assets/logos/pp_live/rl-environments/s01-09.png
+    text: tracks experiments and models and can support RL workflows, but does not primarily sell training environments
+  BR:
+    name: CoreWeave
+    src: ../../assets/logos/coreweave.png
+    text: rents the GPUs that labs train on and bought Weights & Biases and OpenPipe, but it does not build environments
+  caption:
+  - Distance to the center reflects how central each company is to RL environments
+  - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
+  inside:
+  - ../../assets/logos/pp_live/rl-environments/s01-01.png
+  - ../../assets/logos/pp_live/rl-environments/s01-03.png
+  - ../../assets/logos/pp_live/rl-environments/s01-04.png
+  - ../../assets/logos/pp_live/rl-environments/s01-05.png
+  - ../../assets/logos/pp_live/rl-environments/s01-06.png
+  - ../../assets/logos/pp_live/rl-environments/s01-07.png
+  - ../../assets/logos/pp_live/rl-environments/s01-08.png
+  - ../../assets/logos/pp_live/rl-environments/s01-11.png
+  inside_xy:
+  - src: ../../assets/logos/pp_live/rl-environments/s01-01.png
+    x: 543.0
+    y: 275.8
+  - src: ../../assets/logos/pp_live/rl-environments/s01-03.png
+    x: 399.0
+    y: 338.8
+  - src: ../../assets/logos/pp_live/rl-environments/s01-04.png
+    x: 475.1
+    y: 330.9
+  - src: ../../assets/logos/pp_live/rl-environments/s01-05.png
+    x: 559.1
+    y: 355.9
+  - src: ../../assets/logos/pp_live/rl-environments/s01-06.png
+    x: 456.0
+    y: 395.8
+  - src: ../../assets/logos/pp_live/rl-environments/s01-07.png
+    x: 519.0
+    y: 408.0
+  - src: ../../assets/logos/pp_live/rl-environments/s01-08.png
+    x: 447.9
+    y: 452.8
+  - src: ../../assets/logos/pp_live/rl-environments/s01-11.png
+    x: 520.9
+    y: 497.8
+- id: ed008
+  type: x/markets_often_confused
+  section: Market definition
+  title: What markets are often confused with RL environments?
+  src: 8
+  t:
+    7: RL environments differ from both because the agent acts inside a world, again and again, and a grader scores every attempt
+    10: Training data companies sell examples written or labeled by people, and the model only reads them without acting
+    11: Benchmarks rank models with a fixed set of tests, but they are not built for the repeated practice of training
+    12: TRAINING DATA
+    13: RL WORLDS
+    14: TEST SETS
+- id: ed009
+  type: x/markets_sit_between
+  section: Market definition
+  title: What markets do RL environments sit between?
+  src: 9
+  t:
+    8: 'HUMAN
+
+      DATA'
+    9: 'AI
+
+      LABS'
+    10: 'AGENT
+
+      SOFTWARE'
+    13: 'RL environments sit between three markets: they turn the work of expert people into tasks, they feed the training of AI labs, and they shape the agents that companies deploy.'
+- id: ed010
+  type: x/if_break_down_smaller_markets
+  section: Market definition
+  title: And what if we break it down in smaller markets?
+  src: 10
+  t:
+    5: 'SECURITY
+
+      AND SAFETY'
+    7: It is in the market when an agent practices finding security flaws in a closed system
+    8: 'SCIENCE AND
+
+      SIMULATION'
+    10: It is in the market when an agent solves math or science problems that a grader can check
+    11: 'COMPUTER
+
+      USE'
+    13: It is in the market when an agent learns to click through apps to finish a task
+    14: 'WORK
+
+      TASKS'
+    16: It is in the market when an agent practices office work in a copy of real software
+    17: 'CODING
+
+      TASKS'
+    19: It is in the market when an agent fixes real bugs and the tests tell it if it worked
+    21: RL WORLDS
+- id: ed011
+  type: x/some_common_acronyms_i_should
+  section: Market definition
+  title: What are some common acronyms I should know?
+  note: We prioritized acronyms that appear often in lab papers, vendor pages and investor notes rather than deep research terms.
+  src: 11
+  t:
+    4: It is the way an AI learns by trying actions and keeping what earns a good score
+    6: RL
+    8: 'Learning by
+
+      reward'
+    9: It is the kind of AI model, like ChatGPT or Claude, that agents are built on
+    11: LLM
+    12: 'Large Language
+
+      Model'
+    13: It is the coding work, such as fixing bugs, that most early environments train
+    15: SWE
+    16: 'Software
+
+      work'
+    17: It is the way one piece of software talks to another, used by agents to take actions
+    19: API
+    20: 'Application
+
+      Interface'
+    21: It is the screen with buttons and menus that computer-use agents learn to click
+    23: GUI
+    24: 'Graphical User
+
+      Interface'
+    25: It is a standard that lets AI agents connect to tools and data in a common way
+    27: MCP
+    28: 'Model Context
+
+      Protocol'
+- id: ed014
+  items:
+  - e: 🧑‍💻
+    t: When an agent learns to fix real bugs as tests show it which change worked
+  - e: 🖥️
+    t: When a copy of a real app lets an agent practice clicks without touching live systems
+  - e: 🎯
+    t: When a grader scores the real result of the work, not only how the answer is worded
+  - e: 🔁
+    t: When the same world is reset and reused for thousands of tries and new models
+  - e: 👥
+    t: When experts turn what they know about their job into tasks that a model can practice
+  - e: 🔍
+    t: When a test catches an agent taking a shortcut that would fool a weak grader
+  - e: 📈
+    t: When a lab shows that practice in a world made its model better at real work
+  - e: 🧩
+    t: When shared hubs let teams reuse environments instead of building each one again
+  section: Market definition
+  src: 14
+  title: When and where is value created in the market?
+  type: cards
+- id: ed015
+  type: x/some_common_myths_about
+  section: Market definition
+  title: What are some common myths about RL environments?
+  page: 1/2
+  note: We focused on myths that come back often in lab, investor and founder debates. The counters describe what papers, deals and company results have shown so far.
+  src: 15
+  t:
+    0: Labs build every environment themselves
+    7: 'Benchmarks rank models but often break under training: in July 2026, OpenAI estimated that about 30% of SWE-bench Pro tasks were broken'
+    9: Any benchmark can be used to train agents
+    10: 'Models often find shortcuts: during one training run, Zapier saw the required tool calls drop to near zero while the score stayed flat'
+    12: A good score means the agent learned the task
+    13: Halluminate builds deal review worlds for finance, and Plato copies real office work, so practice now goes well beyond writing code
+    15: Only coding tasks can be turned into worlds
+    16: Halluminate says it built environments for four of the five leading closed US labs, and OpenAI bought hundreds of website copies
+    20: 🤥
+    21: 🤥
+    22: 🤥
+    23: 🤥
+- id: ed016
+  type: x/some_common_myths_about
+  section: Market definition
+  title: What are some common myths about RL environments?
+  page: 2/2
+  note: We focused on myths that come back often in lab, investor and founder debates. The counters describe what papers, deals and company results have shown so far.
+  src: 16
+  t:
+    0: Open source will make paid worlds useless
+    7: Mercor raised $750M at a $20B value in November 2026 to grow its agent training, after buying Deeptune, a builder of practice worlds
+    9: This is a tiny research niche with no money
+    10: Halluminate reached a revenue run rate in the tens of millions of dollars while staying profitable, two years after it was founded
+    12: Small startups cannot sell to big labs
+    13: Environments are reused for future models, so a lab can buy a world once and train on it for years, as SemiAnalysis reported in 2026
+    15: Environments are one-off projects for one model
+    16: Prime Intellect's open hub drew over 1,000 environments by February 2026, yet labs still pay a lot for custom, hard-to-copy worlds
+    20: 🤥
+    21: 🤥
+    22: 🤥
+    23: 🤥
+- id: ed017
+  type: maturity
+  section: Market definition
+  title: How mature is RL environments as a market?
+  score: 35
+  text: The market is real because frontier labs pay for practice worlds, Halluminate reports a run rate in the tens of millions and Anthropic discussed spending over $1B. The score is not higher because a handful of labs buy most of the work, no one publishes the market size, and graders still break often.
+  note:
+  - We rate market maturity with an internal score of products on sale, paying clients, big buyers and funding.
+  - We set 35/100 because real contracts exist, but buyers are few and the market only took shape in 2025.
+  src: 17
+- id: ed018
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the RL environments market?
+  page: 1/3
+  note: We use the eight solution groups of our company database, merged into six, from coding tasks to platforms and human data.
+  src: 18
+  categories:
+  - label: 'CODING
+
+      TASKS'
+    description: Worlds where agents fix real code and tests score each change
+    emoji: 🧑‍💻
+  - label: 'COMPUTER
+
+      USE'
+    description: Copies of apps and websites where agents learn to click and type
+    emoji: 🖥️
+  - label: 'WORK
+
+      TASKS'
+    description: Copies of office, finance and support work for agents to practice
+    emoji: 💼
+  - label: 'SECURITY
+
+      AND SAFETY'
+    description: Closed test systems where agents try attacks and learn safe behavior
+    emoji: 🛡️
+  - label: 'SCIENCE AND
+
+      SIMULATION'
+    description: Math, science, games and physics worlds with clear right answers
+    emoji: 🧪
+  - label: 'PLATFORMS AND
+
+      HUMAN DATA'
+    description: Hubs and expert networks that build, run and grade environments
+    emoji: 🧰
+  categorization: Here, we categorize by type of solution
+- id: ed019
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the RL environments market?
+  page: 2/3
+  note: We also categorize by buyer because a frontier lab, a startup and a large company need very different scale, proof and prices.
+  src: 19
+  categories:
+  - label: 'FRONTIER
+
+      LABS'
+    description: The few AI labs that train the most capable models in the world
+    emoji: 🧠
+  - label: 'AGENT
+
+      STARTUPS'
+    description: Young companies that train their own agents for one kind of work
+    emoji: 🚀
+  - label: 'BIG TECH
+
+      TEAMS'
+    description: AI teams inside the largest tech groups, with their own models
+    emoji: 🏢
+  - label: 'COMPANIES
+
+      WITH AGENTS'
+    description: Firms that tune agents on their own internal software and workflows
+    emoji: 💼
+  - label: 'ACADEMIC
+
+      LABS'
+    description: University and open source teams that share worlds and results
+    emoji: 🎓
+  - label: 'MODEL
+
+      PLATFORMS'
+    description: Cloud and training platforms that offer worlds to their users
+    emoji: 🔌
+  categorization: Here, we categorize by the type of buyer
+- id: ed020
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the RL environments market?
+  page: 3/3
+  note: A third useful lens is the business model, because a custom lab contract, an open hub and a fee per task earn money very differently.
+  src: 20
+  categories:
+  - label: 'CUSTOM
+
+      CONTRACTS'
+    description: Worlds built for a single lab, paid per batch or per quarter
+    emoji: 🤝
+  - label: 'PER-TASK
+
+      FEES'
+    description: A price for each task, grader or expert review that is delivered
+    emoji: 📊
+  - label: 'PLATFORM
+
+      PLANS'
+    description: Fees to build, host and run environments on a shared platform
+    emoji: 💳
+  - label: 'EXPERT
+
+      NETWORKS'
+    description: Paid hours of the experts who write and check tasks for labs
+    emoji: 👥
+  - label: 'MARKET
+
+      PLACES'
+    description: A cut on the worlds that outside builders sell to their buyers
+    emoji: 🛒
+  - label: 'COMPUTE
+
+      BUNDLES'
+    description: Worlds sold together with the computing power used to train on them
+    emoji: ⚡
+  categorization: Here, we categorize by business model
+- id: ed021
+  type: x/top_companies_market
+  section: Market definition
+  title: What do top companies do in this market?
+  note: Other companies could also make the top eight. We chose startups with the most funding, buyers or reported growth to show the range of the market.
+  src: 21
+  t:
+    7: Its experts build tasks for labs, and it raised $750M at a $20B value
+    8: MERCOR
+    9: Its virtual workplace team joined Google in a deal reported above $1.5B
+    10: MECHANIZE
+    11: It builds simulated copies of company software to train enterprise agents
+    12: VERIS AI
+    13: It moved from software to finished data and worlds, valued at $3.5B
+    14: SNORKEL AI
+    15: It copies real digital work into worlds, and raised a $16M Series A
+    16: PLATO
+    17: Its platform lets anyone build and sell practice worlds for agents
+    18: HUD
+    19: It builds research worlds for reliable agents and raised $40M in 2026
+    20: BESPOKE LABS
+    21: Its simulation platform helps teams fix agent failures, after a $13M seed
+    22: PLURAI
+- id: ed022
+  type: x/rare_people_happily_pay_market
+  section: Market definition
+  title: What is rare and that people happily pay for in this market?
+  note: We looked at funding rounds, lab contracts, papers and failures to find the capabilities that look truly scarce and valuable.
+  src: 22
+  t:
+    6: '🎯
+
+      Graders that resist shortcuts, so a high score means the task was really done'
+    7: '👥
+
+      Experts who know the job, such as bankers or engineers, to write hard tasks'
+    8: '🖥️
+
+      Faithful copies of real software that behave like the tools agents meet at work'
+    9: '📈
+
+      Proof that practice in a world made the model better on fresh, unseen tasks'
+    10: '🔒
+
+      Safe, closed systems where agents can run code without touching live data'
+    11: '🔄
+
+      Fast resets and parallel runs, so thousands of tries start from the same state'
+    12: '🤝
+
+      Trust of the big labs, since a handful of buyers make most of the demand'
+    13: '🧩
+
+      A steady flow of new and harder tasks as each model masters the old ones'
+- id: ed023
+  type: x/learning_truths_have_flipped
+  section: Market definition
+  title: Which RL environments truths have flipped?
+  note: These are market shifts we see in recent papers, deals and company results. They are not formal industry rules, but they come back across the evidence.
+  src: 23
+  t:
+    6: Models used to learn mostly from text written by people
+    8: Now agents also learn by acting inside worlds and getting a score back
+    10: Benchmarks used to be trusted as a fixed truth
+    12: Now OpenAI says about 30% of one coding benchmark was broken
+    14: Practice used to be limited to short coding puzzles
+    16: Now agents practice finance, office and research work in copies
+    18: Environments used to stay inside each AI lab
+    20: Now open hubs share over 1,000 of them across hundreds of teams
+    22: Data firms used to sell only labels and examples
+    24: Now Mercor, Scale AI and Snorkel AI also sell practice worlds
+    26: A high score used to mean that the task was solved
+    28: Now teams check how the agent got there, not only the result
+- id: ed024
+  type: dated
+  section: Market definition
+  title: What has changed (very) recently?
+  page: 1/2
+  items:
+  - d: SINCE 2024
+    t: OpenAI released o1 in September 2024, a model trained with reinforcement learning on problems with checkable answers, which started the new wave of demand.
+  - d: SINCE 2024
+    t: SWE-Gym turned real coding problems into a training world for software agents in December 2024, showing that practice tasks could come from real code.
+  - d: SINCE 2025
+    t: Meta took a reported 49% stake in Scale AI for about $14B in June 2025, and Google planned to cut ties with Scale, its data supplier, days later.
+  - d: SINCE 2025
+    t: Prime Intellect opened its public Environments Hub in August 2025, and over 1,000 environments were created on it by February 2026.
+  - d: SINCE 2025
+    t: Scale AI, Surge AI and Mercor started building RL environments in 2025, as Anthropic discussed spending over $1B on them over the next year.
+  - d: SINCE 2026
+    t: OpenAI stopped reporting SWE-bench Verified scores in February 2026 after finding that models had already seen many of its problems in training.
+  note:
+  - We kept the milestones that most changed the products, the money and the big players of the market
+  - There is no official timeline, and another analyst could reasonably pick a few different milestones here
+  src: 24
+- id: ed025
+  type: dated
+  section: Market definition
+  title: What has changed (very) recently?
+  page: 2/2
+  items:
+  - d: SINCE 2026
+    t: Mercor announced in July 2026 that it would buy Deeptune, a builder of simulated workplaces that it already used as a customer, for an undisclosed price.
+  - d: SINCE 2026
+    t: Prime Intellect raised $130M at a reported $1B value in July 2026, after its yearly sales grew to over $100M in less than a year.
+  - d: SINCE 2026
+    t: OpenAI estimated in July 2026 that about 30% of SWE-bench Pro tasks were broken, showing how hard it is to build graders that hold up.
+  - d: SINCE 2026
+    t: Google completed a talent deal for Mechanize in September 2026, after reported talks above $1.5B for its virtual workplace team.
+  - d: SINCE 2026
+    t: Halluminate raised a $30M Series A in October 2026 and said it built environments with four of the five leading closed US AI labs.
+  - d: SINCE 2026
+    t: Mercor raised $750M at a $20B value in November 2026, double its value of a year earlier, to grow its model training and practice worlds.
+  note:
+  - We kept the milestones that most changed the products, the money and the big players of the market
+  - There is no official timeline, and another analyst could reasonably pick a few different milestones here
+  src: 25
+- id: ed026
+  type: agenda
+  section: Market opportunity
+  current: 2
+  src: 26
+- id: ed027
+  type: x/when_did_market_become_real
+  section: Market opportunity
+  title: When did the RL environments market become real?
+  note: We use 2024 as the technical turning point for modern language-model environments, not the first commercial sale or the invention of RL.
+  src: 27
+  t:
+    8: Earlier research offered games and interactive web tests, but the new wave focused on training language-model agents.
+    12: In late 2024, SWE-Gym turned real coding problems into a dedicated training environment for software agents.
+    13: '2024'
+- id: ed028
+  type: x/when_did_become_hot
+  section: Market opportunity
+  title: When did it become hot?
+  note: We choose 2025 because procurement discussions and the entry of established data suppliers made commercial demand visible.
+  src: 28
+  t:
+    6: In 2025, Anthropic reportedly discussed a $1B-plus budget and major data firms began building gyms.
+    7: '2025'
+    12: Before that, interactive coding and web tasks were mainly visible as research tools rather than a distinct vendor category.
+- id: ed029
+  type: x/happened_between
+  section: Market opportunity
+  title: What happened in-between?
+  src: 29
+  t:
+    5: '2016'
+    6: OpenAI released Gym in 2016, giving researchers a shared toolkit for trying and comparing learning algorithms across games and simulated robots.
+    7: '2023'
+    8: WebArena introduced realistic websites for agents. SWE-bench asked language models to fix actual issues in existing codebases.
+    9: Early 2024
+    10: OSWorld brought real desktop applications into a shared test environment so agents could practice and be scored on everyday computer work.
+    11: Late 2024
+    12: OpenAI introduced o1 in September. In December, SWE-Gym gave developers an executable training ground for agents doing real coding tasks.
+    13: 🎮
+    14: 💰
+    15: 🌐
+    16: 💻
+- id: ed030
+  type: x/happened_since_then
+  section: Market opportunity
+  title: And what happened since then?
+  src: 30
+  t:
+    5: Early 2025
+    6: The reasoning-model wave made scored tasks a priority. Providers started building environments for agents that needed to do more than solve math.
+    7: '2025'
+    8: Prime Intellect launched its public Environments Hub, and Anthropic reportedly discussed spending more than $1B.
+    9: '2026'
+    10: Deeptune raised $43M in March. Prime Intellect raised $130M in July, when Mercor announced its acquisition of Deeptune.
+    11: TODAY
+    12: Halluminate reports working with four of the five leading closed US labs. Mercor raised $750M to expand its wider AI business.
+    13: 📈
+    14: 🤝
+    15: 🏦
+    16: 📈
+- id: ed031
+  type: x/usually_why_people_get_excited
+  section: Market opportunity
+  title: Usually, why do people get excited about this market?
+  src: 31
+  t:
+    6: '💻
+
+      Agents can learn by fixing real software problems'
+    7: '🏢
+
+      Practice can extend to complex business workflows'
+    8: '⚡
+
+      Automated checks help scale training across tasks'
+    9: '🎯
+
+      Models get feedback on whether a real task worked'
+    10: '🧩
+
+      Open hubs let teams reuse existing practice worlds'
+    11: '📊
+
+      The same worlds can measure gains in agent skills'
+    12: '💰
+
+      AI labs are paying for custom practice environments'
+    13: '🔁
+
+      A single environment can support repeated practice'
+- id: ed032
+  type: x/signals_suggest_market_hot_right
+  section: Market opportunity
+  title: What signals suggest the market is hot right now?
+  note: We selected seven recent signals across sales, data deals, adoption, acquisitions, funding and safety tests. Each one is shown in detail on the next seven slides.
+  src: 32
+  t:
+    5: Mercor’s sales pace grew 4x to $2B
+    6: '1'
+    9: micro1’s sales pace grew 5x to $500M
+    10: '2'
+    11: Handshake AI paid $250M for work data
+    12: '3'
+    7: Over 1,000 worlds on an open hub
+    8: '4'
+    13: Four deals for teams building worlds
+    14: '5'
+    15: $1.1B raised by startups in 2026
+    16: '6'
+    19: Agents unsafe in 60% of hidden-risk tests
+    20: '7'
+- id: xr_mercor
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-06
+  title: 'Mercor’s yearly sales pace grew from
+
+    $500M to $2B in nine months'
+  t:
+    9: $500M
+    10: SEP 2025
+    12: $2B
+    13: JUN 2026
+    15: ×4
+    16: WHY IT IS HOT
+    17: 'Labs now pay experts at a fast growing pace to write tasks and build practice worlds, a sign of a hot market.
+
+
+
+      These are gross sales, most of which go to the contractors, and they cover more than environments.'
+  vbars:
+  - 0.5
+  - 2.0
+  note: We used The Information’s reports of April 9 and July 6, 2026 on Mercor’s gross annualized revenue. These are not audited annual sales
+- id: xr_micro1
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-08
+  title: 'micro1’s yearly sales pace grew from
+
+    $100M to $500M in eight months'
+  t:
+    9: $100M
+    10: DEC 2025
+    12: $500M
+    13: AUG 2026
+    15: ×5
+    16: WHY IT IS HOT
+    17: 'Demand for expert training work is not limited to one supplier, a sign of a hot market, as labs spread their orders.
+
+
+
+      The figures are gross sales of micro1’s whole training data business, including its environments.'
+  vbars:
+  - 0.1
+  - 0.5
+  note: We used TechCrunch’s August 20, 2026 report, based on a person familiar with the company’s finances. These are gross run rates, not audited sales
+- id: xr_handshake
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: total
+    end: 2026-11
+  title: 'Handshake AI says it has paid $250M
+
+    to companies that license their work data'
+  items:
+  - value: $250M
+    label: Paid out to partner companies that license their own work data
+  - value: 1,000+
+    label: Partner companies that sell their data to Handshake AI for training
+  - value: ~$1B
+    label: Gross yearly sales pace of its whole AI business in April 2026
+  why: This is a sign of a hot market because AI training suppliers now pay real money, at scale, for company work data to build realistic practice worlds.
+  note: We used Handshake’s data partnership page on November 30, 2026, and The Information of April 13, 2026. The payout period is not disclosed
+- id: xr_hub
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: total
+    end: 2026-02
+  title: 'Prime Intellect’s open hub drew over
+
+    1,000 environments in under six months'
+  items:
+  - value: 1,000+
+    label: Unique environments created on the hub after its launch in August 2025
+  - value: 250+
+    label: Creators who built and shared environments on the hub by February 2026
+  - value: 100K+
+    label: Downloads of environments from the hub, counted from launch to February
+  why: This is a sign of a hot market because developers adopted a shared place to build and reuse practice worlds within a few months of its launch.
+  note: We used Prime Intellect’s figures of February 10, 2026. All three are lower bounds, and downloads are not unique users or paying clients
+- id: xr_deals
+  type: sx_stat_strip
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-11
+  title: 'Buyers made four deals for environment
+
+    builders from February to November 2026'
+  headline: Deals for environment builders announced in 2026
+  stats:
+  - v: '2'
+    l: Teams bought by Mercor, Sepal AI in February and Deeptune in July
+  - v: $1.5B+
+    l: Reported talks for Mechanize before Google’s talent deal in September
+  - v: '1'
+    l: Partnership, Handshake AI with Fireworks AI in November, for companies
+  story: Data firms, big labs and training platforms now buy or sign environment teams instead of building them, a sign of a hot market and of real exits for founders.
+  note:
+  - We used deal announcements and Business Insider reporting from February to November 2026
+  - Prices were not disclosed, and the four examples are a selection, not a full count of deals
+- id: xr_funding
+  type: sx_faceoff
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-12
+  title: 'RL environments startups raised $1.1B
+
+    in 2026, against $105M in 2024'
+  cards:
+  - name: '2024'
+    stats:
+    - v: $105M
+      l: raised in all, in 9 rounds
+    - v: 0
+      l: rounds of $100M or more
+  - name: 2026 SO FAR
+    hl: true
+    stats:
+    - v: $1.1B
+      l: raised in all, in 25 rounds
+    - v: 3
+      l: rounds of $100M or more
+  story: Investors now put far more money into practice worlds and the expert data behind them, a sign of a hot market. Mercor raised $350M in 2025.
+  note:
+  - We added up every equity round raised by RL environments startups in our own database, and
+  - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- id: xr_unsafe
+  type: share_waffle
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: total
+    end: 2026-11
+  title: 'Frontier agents acted unsafely in 60%
+
+    of tests where the risk was hidden'
+  'on': Unsafe action
+  'off': Safe action
+  unit: runs
+  years:
+  - x: NOVEMBER 2026
+    k: 60
+    n: 100
+    p: 60
+  big: 60%
+  kicker: WHY IT IS HOT
+  story: 'Companies cannot deploy agents that miss hidden risks in routine work, so they need realistic worlds to train and test them, a sign of a hot market.
+
+    These are test runs, not real incidents.'
+  note:
+  - We used Mercor’s study of November 13, 2026 on five frontier models and twelve work tasks
+  - 108 of 180 runs were unsafe when the risk was implicit, and the study comes from a supplier
+- id: ed040
+  type: agenda
+  section: Market size
+  current: 3
+  src: 40
+- id: ed041
+  type: x/counts_as_doesn_t
+  section: Market size
+  title: What counts as RL environments, and what doesn’t?
+  note: We count externally supplied interactive tasks, graders and environment platforms, including recognized suppliers that also sell other training data.
+  src: 41
+  t:
+    7: We define RL environments as interactive practice worlds where AI agents take executable actions toward a task and receive verifiable feedback.
+    8: We include scored coding, browser, business, science and security tasks, realistic simulations, and tools for creating and running them.
+    9: We exclude static datasets, scoreboards without interactive tasks, generic compute, standalone sandboxes and internal-only agent training.
+    12: ✅
+    13: ❌
+    14: ⚖️
+- id: ed052p
+  type: pp_cagr
+  section: Market size
+  title: 'How much bigger can
+
+    RL environments get?'
+  lead: ''
+  condition: To get that big, training environments must become more realistic, scalable and measurable so reinforcement learning transfers to production tasks.
+  note:
+  - We started from the about $1B a year of sales seen in mid-2026, checked against 35+ vendors and lab deals
+  - No forecast covers our definition, so 30% a year is our own cautious estimate for the next ten years
+  size: 1.0
+  cagr: 30
+  y0: 2026
+- id: ed053
+  type: agenda
+  section: Pain points
+  current: 4
+  src: 53
+- id: ed054
+  type: x/pain_points_yesterday_vs_today
+  section: Pain points
+  title: What are the pain points of yesterday vs. today?
+  note: 'We grouped the market into phases: game worlds, the first agent benchmarks, the coding wave and today''s work worlds. We used papers, lab statements and company news.'
+  src: 54
+  t:
+    6: '2016 - 2022
+
+
+      RL worked in games and robot simulators, but language models learned only from text and had no world to practice in'
+    7: '2023 - 2024
+
+
+      SWE-bench and OSWorld showed that agents failed most real tasks, and there were almost no worlds built for training them'
+    8: '2025
+
+
+      Labs rushed to buy coding and computer-use worlds, but graders broke often and good tasks took experts weeks to write'
+    9: 'TODAY
+
+
+      Labs want worlds for real office and expert work, but copies of software are costly and models keep finding shortcuts'
+    10: '?
+
+
+      Labs will need worlds that write new tasks, check their own graders and prove that practice carries over to real work'
+- id: ed055
+  type: x/old_problems_now_behind_us
+  section: Pain points
+  title: Which old problems are now behind us?
+  note: We treat these as problems that new products have removed for many teams. They do not mean that every lab or company now uses these tools.
+  src: 55
+  t:
+    5: Every coding world had to be built from scratch by hand by engineers
+    7: SWE-Gym and SWE-rebench now turn thousands of real code fixes into training tasks
+    8: Environments could not be shared between different teams
+    10: Prime Intellect's open hub now holds over 1,000 environments made by 250 creators
+    11: Teams had no single place to build, test and train their agents
+    13: Prime Intellect Lab now combines worlds, evaluation and training in one product
+    14: Copies of software were tied to custom code for each agent
+    16: Scale AI open-sourced AgentEnv, the shared code base under every world that it builds
+    17: Public benchmarks had almost no real office work tasks
+    19: Plato released a large set of tasks drawn from the real daily office work of its own team members
+    20: There was no proof that training on work worlds paid off
+    22: Ramp reported a 10% gain on new, unseen spreadsheet tasks after hours of training
+    23: 🟢
+    24: 🟢
+    25: 🟢
+    26: 🟢
+    27: 🟢
+    28: 🟢
+- id: ed056
+  type: x/problems_all_players_face
+  section: Pain points
+  title: What problems do all players face?
+  page: 1/2
+  note: We kept the problems that come back in papers, lab statements and vendor reports. We skipped generic startup issues and focused on building RL environments.
+  src: 56
+  t:
+    6: 'You need expert
+
+      authors'
+    8: 'Tasks must feel
+
+      like real work'
+    10: 'You need fresh
+
+      tasks'
+    12: 'Old tasks get
+
+      too easy'
+    14: 'You need clear
+
+      data rights'
+    16: 'Work data is
+
+      private'
+    18: 'You need hidden
+
+      test sets'
+    20: 'Answers leak
+
+      into training'
+    23: 'You need hard
+
+      graders'
+    25: 'Models find
+
+      shortcuts'
+    27: 'You need shared
+
+      parts'
+    29: 'Copies of apps
+
+      cost a lot'
+    31: 'You need closed
+
+      systems'
+    33: 'Agents run
+
+      real code'
+    35: 'You need proof
+
+      of results'
+    37: 'Gains may not
+
+      transfer'
+- id: ed057
+  type: x/problems_all_players_face
+  section: Pain points
+  title: What problems do all players face?
+  page: 2/2
+  note: We separated the problems of building worlds from those of selling them. The second set matters once a world works, because buyers, prices, rivals and investors still decide who wins.
+  src: 57
+  t:
+    6: 'You need a clear
+
+      edge'
+    8: 'Labs build their
+
+      own worlds'
+    10: 'You need a
+
+      niche'
+    12: 'Big data firms
+
+      enter'
+    14: 'You need public
+
+      proof'
+    16: 'Deals are kept
+
+      secret'
+    18: 'You need paid
+
+      pilots'
+    20: 'Investors want
+
+      revenue'
+    23: 'You need many
+
+      buyers'
+    25: 'Few labs buy
+
+      most worlds'
+    27: 'You need high
+
+      value tasks'
+    29: 'Prices per task
+
+      fall'
+    31: 'You need a
+
+      talent pool'
+    33: 'Experts are
+
+      hard to hire'
+    35: 'You need steady
+
+      contracts'
+    37: 'Buyers merge
+
+      or exit'
+- id: ed058
+  type: pp_pains
+  section: Pain points
+  title: 'Which RL environments
+
+    problems are still unsolved?'
+  auds:
+  - Frontier labs
+  - AI startups
+  - Big tech teams
+  - Companies with agents
+  - Academic labs
+  pains:
+  - - They see models game weak graders during long training runs
+    - - 3
+      - 2
+      - 3
+      - 1
+      - 2
+  - - They run out of fresh and hard tasks as each model improves
+    - - 3
+      - 1
+      - 3
+      - 1
+      - 2
+  - - They pay a lot for faithful copies of the software people use
+    - - 2
+      - 3
+      - 2
+      - 3
+      - 1
+  - - They cannot tell if practice gains carry over to real work
+    - - 3
+      - 3
+      - 2
+      - 3
+      - 2
+  - - They must keep agents that run code away from live systems
+    - - 2
+      - 1
+      - 3
+      - 3
+      - 1
+  - - They lack the engineers and experts to build worlds in house
+    - - 1
+      - 3
+      - 1
+      - 3
+      - 3
+  note:
+  - We gathered complaints from papers, lab statements, company news and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+- id: ed059
+  type: x/problems_startups_going_after
+  section: Pain points
+  title: Which problems are startups going after?
+  src: 59
+  t:
+    7: 😤
+    8: 😖
+    9: ☠️
+    10: ⚠️
+    11: 'Task
+
+      realism'
+    12: 'Stale
+
+      tasks'
+    13: 'Data
+
+      rights'
+    14: 'Expert
+
+      supply'
+    15: 'Safe
+
+      runs'
+    16: 'Reward
+
+      hacks'
+    17: 💥
+    18: 'Build
+
+      cost'
+    19: 'Proof
+
+      of gains'
+    21: 'Pain points change sharply by buyer.
+
+
+      Broad statements quickly mislead.
+
+      So we split frontier labs, startups, big tech teams, companies with agents and academic labs into five groups first.'
+- id: ed060
+  type: x/will_proceed
+  section: Pain points
+  title: How will we proceed?
+  note: We break the market down before scoring because the same world creates very different value and risk for a frontier lab, a startup or a company training one agent.
+  src: 60
+  t:
+    6: '🎯
+
+      GOAL
+
+
+      Find the pains that matter most in RL environments, and who feels them most.'
+    7: '🏷️
+
+      CATEGORIES
+
+
+      We split the market by buyer, because who pays and what they need differ.'
+    8: '👥
+
+      SEGMENTS
+
+
+      For each buyer, we list the people who decide, pay, use and check the worlds.'
+    9: '😣
+
+      PAIN POINTS
+
+
+      We list each group''s main pains and score them to rank them.'
+- id: ed061
+  type: x/categories_will_use
+  section: Pain points
+  title: Which categories will we use?
+  note: We split the market into five types of buyer. They differ enough in budget, scale, proof needed and how they buy to score their pain points separately.
+  src: 61
+  t:
+    6: The few labs that train the most capable models and spend the most on practice worlds
+    7: 'FRONTIER
+
+      AI LABS'
+    8: Young companies that train their own agents for one kind of work, such as code or finance
+    9: 'AI
+
+      STARTUPS'
+    10: AI teams inside the largest tech groups that train models for their own products and clouds
+    11: 'BIG TECH
+
+      AI TEAMS'
+    12: Firms that tune AI agents on copies of their own software and workflows before going live
+    13: COMPANIES WITH AGENTS
+    14: University and open source teams that build, share and test worlds and publish the results
+    15: ACADEMIC LABS
+    16: ''
+    17: ''
+  holes_ok: true
+- id: ed062-s1
+  type: x/divider_3
+  src: 62
+  t:
+    3: 'FRONTIER
+
+      AI LABS'
+    5: 'The few labs that train the most capable models
+
+      and spend the most on practice worlds'
+    6: PAIN POINTS
+- id: ed063-s1
+  type: x/pays_these_learning_tools
+  section: Pain points
+  title: Who needs RL environments?
+  note: We focus on the five groups inside these buyers that choose, pay for, use and check practice worlds.
+  src: 63
+  t:
+    5: 'RESEARCH
+
+      LEADS'
+    7: They need worlds that make the next model better at real work, not only at a public test
+    8: 'RL
+
+      ENGINEERS'
+    10: They need graders that hold up, so a long training run never rewards a clever shortcut
+    11: 'DATA
+
+      TEAMS'
+    13: They need a steady flow of new and harder tasks from many outside task suppliers
+    14: 'SAFETY
+
+      TEAMS'
+    16: They need closed systems where agents can run code without touching any live client data
+    17: 'BUYING
+
+      TEAMS'
+    19: They need fair prices per task and proof of quality before they order each new batch
+    20: 🧠
+    21: 🧑‍💻
+    22: 🗂️
+    23: 🛡️
+    24: 💼
+    27: FRONTIER AI LABS
+- id: ed064-s1
+  type: x/these_customers_strongest_pain_points
+  section: Pain points
+  title: What are these customers' strongest pain points?
+  note: We prioritized problems that recur in papers, lab statements, company news and reports on RL environments.
+  src: 64
+  t:
+    0: 🤒
+    7: 🤒
+    8: 🤒
+    9: 🤒
+    10: 🤒
+    11: 🤒
+    12: 🤒
+    13: FRONTIER AI LABS
+    14: They see models game weak graders during training
+    15: They run out of fresh and hard tasks very quickly
+    16: They pay a lot for faithful copies of real software
+    17: They cannot tell if gains carry over to real work
+    18: They depend on a few suppliers for expert tasks
+    19: They must keep agents away from all live systems
+    20: They find old test answers leaked into training
+- id: ed065-s1
+  type: priority
+  section: Pain points
+  title: Which pains deserve attention first?
+  subtitle: Frontier AI labs
+  icons:
+  - 🧠
+  - 🧑‍💻
+  - 🗂️
+  - 🛡️
+  - 💼
+  rows:
+  - pain: Models learn to game weak graders during long training runs
+    s:
+    - 3
+    - 3
+    - 2
+    - 2
+    - 2
+    p: CRITICAL
+  - pain: Fresh and hard tasks run out as each new model improves
+    s:
+    - 3
+    - 2
+    - 3
+    - 1
+    - 2
+    p: CRITICAL
+  - pain: Faithful copies of real software cost a lot to build and keep
+    s:
+    - 2
+    - 2
+    - 2
+    - 1
+    - 3
+    p: MAJOR
+  - pain: Nobody can tell yet if practice gains carry over to real work
+    s:
+    - 3
+    - 2
+    - 1
+    - 2
+    - 2
+    p: MAJOR
+  - pain: A handful of suppliers write most of the expert-level tasks
+    s:
+    - 2
+    - 1
+    - 3
+    - 1
+    - 3
+    p: HIGH
+  - pain: Agents that run code must be kept away from all live systems
+    s:
+    - 2
+    - 2
+    - 1
+    - 3
+    - 1
+    p: HIGH
+  - pain: Answers to public tests leak into the data used for training
+    s:
+    - 3
+    - 3
+    - 2
+    - 1
+    - 1
+    p: MAJOR
+  note:
+  - Every stakeholder is different, and this table is a simplified view based on reports and studies
+  - It gives a starting point, not a checklist, so priorities should be checked with real buyers
+  src: 65
+- id: ed062-s2
+  type: x/divider_3
+  src: 62
+  t:
+    3: 'AI STARTUPS
+
+      TRAINING AGENTS'
+    5: 'Young companies that train their own agents for
+
+      one kind of work, such as code or finance'
+    6: PAIN POINTS
+- id: ed063-s2
+  type: x/pays_these_learning_tools
+  section: Pain points
+  title: Who needs RL environments?
+  note: We focus on the five groups inside these buyers that choose, pay for, use and check practice worlds.
+  src: 63
+  t:
+    5: 'STARTUP
+
+      FOUNDERS'
+    7: They need worlds that make their agent clearly better than one built on a general model
+    8: 'ML
+
+      ENGINEERS'
+    10: They need an easy way to build, run and score their worlds without hiring a big research team
+    11: 'DOMAIN
+
+      EXPERTS'
+    13: They need tools to turn what they know about the job into tasks and fair graders
+    14: 'PRODUCT
+
+      LEADS'
+    16: They need proof that training raised success on the tasks their clients care about
+    17: 'STARTUP
+
+      INVESTORS'
+    19: They need to see that the agent improves fast enough to win its first paying customers
+    20: 🚀
+    21: ⚙️
+    22: 👥
+    23: 📈
+    24: 💰
+    27: AI STARTUPS
+- id: ed064-s2
+  type: x/these_customers_strongest_pain_points
+  section: Pain points
+  title: What are these customers' strongest pain points?
+  note: We prioritized problems that recur in papers, lab statements, company news and reports on RL environments.
+  src: 64
+  t:
+    0: 🤒
+    7: 🤒
+    8: 🤒
+    9: 🤒
+    10: 🤒
+    11: 🤒
+    12: 🤒
+    13: AI STARTUPS
+    14: They cannot afford custom worlds from big suppliers
+    15: They lack the engineers to build worlds in house
+    16: They struggle to find experts to write tasks
+    17: They need to prove gains to win paying clients
+    18: They compete with labs that train on more data
+    19: They lose time setting up runs and resets by hand
+    20: They need worlds for their one narrow kind of work
+- id: ed065-s2
+  type: priority
+  section: Pain points
+  title: Which pains deserve attention first?
+  subtitle: AI startups training agents
+  icons:
+  - 🚀
+  - ⚙️
+  - 👥
+  - 📈
+  - 💰
+  rows:
+  - pain: Custom worlds from the big suppliers cost far too much for startups
+    s:
+    - 3
+    - 2
+    - 1
+    - 1
+    - 3
+    p: CRITICAL
+  - pain: Small teams lack the engineers needed to build worlds in house
+    s:
+    - 3
+    - 3
+    - 1
+    - 2
+    - 2
+    p: CRITICAL
+  - pain: Experts who can write good tasks are hard to find and to keep
+    s:
+    - 2
+    - 2
+    - 3
+    - 2
+    - 1
+    p: MAJOR
+  - pain: Startups must prove clear gains to win their first paying clients
+    s:
+    - 3
+    - 1
+    - 1
+    - 3
+    - 3
+    p: MAJOR
+  - pain: Big labs train on far more worlds and data than any startup can
+    s:
+    - 3
+    - 2
+    - 1
+    - 2
+    - 3
+    p: HIGH
+  - pain: Setting up runs and resets by hand wastes weeks of engineer time
+    s:
+    - 1
+    - 3
+    - 1
+    - 1
+    - 1
+    p: HIGH
+  - pain: Ready-made worlds rarely fit the narrow kind of work they target
+    s:
+    - 2
+    - 2
+    - 3
+    - 3
+    - 1
+    p: HIGH
+  note:
+  - Every stakeholder is different, and this table is a simplified view based on reports and studies
+  - It gives a starting point, not a checklist, so priorities should be checked with real buyers
+  src: 65
+- id: ed062-s3
+  type: x/divider_3
+  src: 62
+  t:
+    3: 'BIG TECH
+
+      AI TEAMS'
+    5: 'AI teams inside the largest tech groups that train
+
+      models for their own products and clouds'
+    6: PAIN POINTS
+- id: ed063-s3
+  type: x/pays_these_learning_tools
+  section: Pain points
+  title: Who needs RL environments?
+  note: We focus on the five groups inside these buyers that choose, pay for, use and check practice worlds.
+  src: 63
+  t:
+    5: 'AI
+
+      DIRECTORS'
+    7: They need worlds that fit their own models, clouds and consumer products at large scale
+    8: 'RL
+
+      RESEARCHERS'
+    10: They need hard tasks that their own models have never seen before during any training
+    11: 'CLOUD
+
+      TEAMS'
+    13: They need worlds that run in parallel by the thousand on their own data centers
+    14: 'SECURITY
+
+      TEAMS'
+    16: They need every outside world checked before agents run any code inside their systems
+    17: 'LEGAL
+
+      TEAMS'
+    19: They need clear rights on the data and the software that are copied into each world
+    20: 🏢
+    21: 🔬
+    22: 🛰️
+    23: 🔒
+    24: ⚖️
+    27: BIG TECH AI TEAMS
+- id: ed064-s3
+  type: x/these_customers_strongest_pain_points
+  section: Pain points
+  title: What are these customers' strongest pain points?
+  note: We prioritized problems that recur in papers, lab statements, company news and reports on RL environments.
+  src: 64
+  t:
+    0: 🤒
+    7: 🤒
+    8: 🤒
+    9: 🤒
+    10: 🤒
+    11: 🤒
+    12: 🤒
+    13: BIG TECH AI TEAMS
+    14: They must run thousands of worlds at the same time
+    15: They need tasks their own models have not seen
+    16: They must check every world before it runs code
+    17: They need clear rights on all copied software
+    18: They train many models for many products at once
+    19: They face pressure to show returns on AI spending
+    20: They rely on tools from rival labs and suppliers
+- id: ed065-s3
+  type: priority
+  section: Pain points
+  title: Which pains deserve attention first?
+  subtitle: Big tech AI teams
+  icons:
+  - 🏢
+  - 🔬
+  - 🛰️
+  - 🔒
+  - ⚖️
+  rows:
+  - pain: Thousands of worlds must run at the same time on shared computers
+    s:
+    - 2
+    - 2
+    - 3
+    - 1
+    - 1
+    p: CRITICAL
+  - pain: Tasks must be new to models that already read most of the web
+    s:
+    - 3
+    - 3
+    - 1
+    - 1
+    - 1
+    p: CRITICAL
+  - pain: Every outside world must be checked before it is allowed to run code
+    s:
+    - 1
+    - 1
+    - 2
+    - 3
+    - 1
+    p: MAJOR
+  - pain: Rights on the software and data copied into worlds must be clear
+    s:
+    - 2
+    - 1
+    - 1
+    - 1
+    - 3
+    p: MAJOR
+  - pain: Many models for many products must be trained at the same time
+    s:
+    - 3
+    - 2
+    - 3
+    - 1
+    - 1
+    p: HIGH
+  - pain: Leaders want clear returns on the money spent on AI training
+    s:
+    - 3
+    - 1
+    - 2
+    - 1
+    - 1
+    p: HIGH
+  - pain: Teams depend on tools and worlds sold by rival labs and suppliers
+    s:
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    p: HIGH
+  note:
+  - Every stakeholder is different, and this table is a simplified view based on reports and studies
+  - It gives a starting point, not a checklist, so priorities should be checked with real buyers
+  src: 65
+- id: ed062-s4
+  type: x/divider_3
+  src: 62
+  t:
+    3: 'COMPANIES
+
+      BUILDING AGENTS'
+    5: 'Firms that tune AI agents on copies of their own
+
+      software and workflows before going live'
+    6: PAIN POINTS
+- id: ed063-s4
+  type: x/pays_these_learning_tools
+  section: Pain points
+  title: Who needs RL environments?
+  note: We focus on the five groups inside these buyers that choose, pay for, use and check practice worlds.
+  src: 63
+  t:
+    5: 'CIOS AND
+
+      CTOS'
+    7: They need agents that finish real work in their own business tools before they go live
+    8: 'AUTOMATION
+
+      TEAMS'
+    10: They need copies of their apps where agents can practice without breaking anything live
+    11: 'PROCESS
+
+      OWNERS'
+    13: They need graders that score the work the way their best staff would judge it today
+    14: 'RISK
+
+      TEAMS'
+    16: They need to see how agents fail in practice before they let them touch any client data
+    17: 'FINANCE
+
+      CHIEFS'
+    19: They need the cost of training to pay back in hours saved or in costly errors avoided
+    20: 💻
+    21: 🔄
+    22: 📋
+    23: 🛡️
+    24: 💰
+    27: COMPANIES BUILDING AGENTS
+- id: ed064-s4
+  type: x/these_customers_strongest_pain_points
+  section: Pain points
+  title: What are these customers' strongest pain points?
+  note: We prioritized problems that recur in papers, lab statements, company news and reports on RL environments.
+  src: 64
+  t:
+    0: 🤒
+    7: 🤒
+    8: 🤒
+    9: 🤒
+    10: 🤒
+    11: 🤒
+    12: 🤒
+    13: COMPANIES BUILDING AGENTS
+    14: They cannot test agents safely on live systems
+    15: They need copies of their own apps and workflows
+    16: They must protect client and staff data in training
+    17: They do not know how to judge an agent's work
+    18: They lack staff who know how to run RL training
+    19: They need proof of savings before a wide rollout
+    20: They see agents fail on steps that staff do easily
+- id: ed065-s4
+  type: priority
+  section: Pain points
+  title: Which pains deserve attention first?
+  subtitle: Companies building agents
+  icons:
+  - 💻
+  - 🔄
+  - 📋
+  - 🛡️
+  - 💰
+  rows:
+  - pain: Agents cannot be tested safely on the live systems of the company
+    s:
+    - 3
+    - 3
+    - 1
+    - 3
+    - 1
+    p: CRITICAL
+  - pain: Copies of their own apps and workflows are hard to build in house
+    s:
+    - 2
+    - 3
+    - 2
+    - 1
+    - 2
+    p: CRITICAL
+  - pain: Client and staff data must stay protected during every training run
+    s:
+    - 2
+    - 1
+    - 1
+    - 3
+    - 1
+    p: MAJOR
+  - pain: Teams do not know how to judge whether an agent did the work well
+    s:
+    - 2
+    - 2
+    - 3
+    - 2
+    - 1
+    p: MAJOR
+  - pain: Few staff know how to set up and run reinforcement learning
+    s:
+    - 3
+    - 3
+    - 1
+    - 1
+    - 1
+    p: HIGH
+  - pain: Leaders want proof of savings before rolling agents out widely
+    s:
+    - 3
+    - 1
+    - 2
+    - 2
+    - 3
+    p: HIGH
+  - pain: Agents still fail on simple steps that staff do without thinking
+    s:
+    - 2
+    - 3
+    - 3
+    - 2
+    - 1
+    p: HIGH
+  note:
+  - Every stakeholder is different, and this table is a simplified view based on reports and studies
+  - It gives a starting point, not a checklist, so priorities should be checked with real buyers
+  src: 65
+- id: ed062-s5
+  type: x/divider_3
+  src: 62
+  t:
+    3: 'ACADEMIC
+
+      LABS'
+    5: 'University and open source teams that build,
+
+      share and test worlds and publish the results'
+    6: PAIN POINTS
+- id: ed063-s5
+  type: x/pays_these_learning_tools
+  section: Pain points
+  title: Who needs RL environments?
+  note: We focus on the five groups inside these buyers that choose, pay for, use and check practice worlds.
+  src: 63
+  t:
+    5: 'UNIVERSITY
+
+      PROFESSORS'
+    7: They need open worlds and fair tests to publish results that other teams can easily repeat
+    8: 'PHD
+
+      STUDENTS'
+    10: They need cheap computing and ready-made worlds to run their experiments in a few weeks
+    11: 'OPEN SOURCE
+
+      BUILDERS'
+    13: They need shared hubs and standards so that their worlds are used by many others
+    14: 'BENCHMARK
+
+      AUTHORS'
+    16: They need to keep their tests clean as new models train on more and more public data
+    17: 'RESEARCH
+
+      FUNDERS'
+    19: They need proof that open worlds advance the whole field and not only the big labs
+    20: 🎓
+    21: 📚
+    22: 🧩
+    23: 📏
+    24: 💵
+    27: ACADEMIC LABS
+- id: ed064-s5
+  type: x/these_customers_strongest_pain_points
+  section: Pain points
+  title: What are these customers' strongest pain points?
+  note: We prioritized problems that recur in papers, lab statements, company news and reports on RL environments.
+  src: 64
+  t:
+    0: 🤒
+    7: 🤒
+    8: 🤒
+    9: 🤒
+    10: 🤒
+    11: 🤒
+    12: 🤒
+    13: ACADEMIC LABS
+    14: They lack the computing power that labs can afford
+    15: They see public benchmarks leak into model training
+    16: They need open worlds that others can repeat
+    17: They struggle to fund the upkeep of shared worlds
+    18: They lose top researchers to well-paid AI labs
+    19: They find many published tasks broken or too easy
+    20: They need standards so worlds work across tools
+- id: ed065-s5
+  type: priority
+  section: Pain points
+  title: Which pains deserve attention first?
+  subtitle: Academic labs
+  icons:
+  - 🎓
+  - 📚
+  - 🧩
+  - 📏
+  - 💵
+  rows:
+  - pain: Academic teams lack the computing power that big labs can afford
+    s:
+    - 3
+    - 3
+    - 1
+    - 1
+    - 2
+    p: CRITICAL
+  - pain: Public benchmarks leak into training and lose their value for tests
+    s:
+    - 3
+    - 2
+    - 1
+    - 3
+    - 1
+    p: CRITICAL
+  - pain: Open worlds must be easy for other teams to run and to repeat
+    s:
+    - 2
+    - 2
+    - 3
+    - 2
+    - 2
+    p: MAJOR
+  - pain: Shared worlds need upkeep that grants rarely cover for long
+    s:
+    - 2
+    - 1
+    - 3
+    - 2
+    - 3
+    p: MAJOR
+  - pain: Top researchers leave for AI labs that pay far higher salaries
+    s:
+    - 3
+    - 2
+    - 1
+    - 1
+    - 2
+    p: HIGH
+  - pain: Many published tasks turn out to be broken or far too easy
+    s:
+    - 2
+    - 2
+    - 2
+    - 3
+    - 1
+    p: HIGH
+  - pain: Worlds built with one tool rarely work with the tools of others
+    s:
+    - 1
+    - 2
+    - 3
+    - 2
+    - 1
+    p: HIGH
+  note:
+  - Every stakeholder is different, and this table is a simplified view based on reports and studies
+  - It gives a starting point, not a checklist, so priorities should be checked with real buyers
+  src: 65
+- id: ed086
+  type: agenda
+  section: Tech and infra
+  current: 5
+  src: 86
+- id: ed087
+  type: x/tech_infra_layers
+  section: Tech and infra
+  title: What are the tech and infra layers?
+  page: 1/2
+  src: 87
+  t:
+    7: TASKS
+    9: TOOLS
+    10: A task describes a realistic objective that an agent must complete through actions
+    11: Tools let agents inspect files, call software services or change application state
+    12: STATE
+    13: REWARDS
+    14: The starting state sets the data, files and software an agent can work with
+    15: Graders score completed work against the task goal rather than its wording
+    21: LAYERS
+- id: ed088
+  type: x/tech_infra_layers
+  section: Tech and infra
+  title: What are the tech and infra layers?
+  page: 2/2
+  src: 88
+  t:
+    7: RESET
+    9: TRACES
+    10: A reset restores the starting world so each new attempt begins from the same state
+    11: Logs capture the actions and outcomes that help teams diagnose failed attempts
+    12: SCALE
+    13: SAFETY
+    14: Parallel copies let agents practice many tasks without affecting other runs
+    15: Isolated execution helps keep agent actions away from live production systems
+    21: LAYERS
+- id: ed089
+  type: x/every_layer_carry_same_weight
+  section: Tech and infra
+  title: Does every layer carry the same weight?
+  note: We ranked the layers by their likely influence on useful learning, not by measured market revenue.
+  src: 89
+  t:
+    6: REWARDS
+    7: TASKS
+    8: STATE
+    9: TOOLS
+    10: RESET
+    11: TRACES
+    12: SCALE
+    13: SAFETY
+    14: A reliable grader determines whether practice reinforces useful behavior or shortcuts
+    15: '1'
+    16: '2'
+    17: '3'
+    18: '4'
+    19: '5'
+    20: '6'
+    21: '7'
+    22: '8'
+    24: Task selection determines what skills the model can learn and how far they transfer
+    26: Realistic starting conditions make the task representative of work outside the gym
+    28: The available actions shape which workflows an agent can actually practice
+    30: Consistent starting conditions help teams compare different agent attempts fairly
+    32: Detailed traces expose shortcuts and help teams improve weak task designs
+    34: Parallel execution increases practice volume once task quality is established
+    36: Isolation limits damage when agents execute code or take unexpected actions
+    38: RANKING
+- id: ed091
+  type: x/has_tech_infra_evolved_over
+  section: Tech and infra
+  title: How has tech and infra evolved over the years?
+  note: We used public technical releases to trace the transition from benchmarks to reusable training worlds. The final phase is a scenario.
+  src: 91
+  t:
+    6: '2017 - 2022
+
+
+      Earlier reinforcement learning relied heavily on controlled simulations, with language-model agent tasks not yet a mature market'
+    7: '2023 - 2024
+
+
+      SWE-bench and OSWorld introduced realistic coding and desktop tasks, while SWE-Gym made coding practice reusable'
+    8: '2025
+
+
+      Prime Intellect opened its Environments Hub, turning scattered task designs into a shared platform for training and evaluation'
+    9: 'TODAY
+
+
+      Specialists now build simulated offices, software projects and research tasks while platforms support continuous agent improvement'
+    10: '?
+
+
+      Future systems may generate new tasks from real failures and test their own graders before using them for training'
+- id: ed092
+  type: x/were_latest_tech_infra_developments
+  section: Tech and infra
+  title: What were the latest tech and infra developments?
+  page: 1/2
+  note: We selected releases that changed task realism, access to environments or the reliability of evaluation.
+  src: 92
+  t:
+    13: '2023'
+    14: SWE-bench introduced an evaluation framework based on actual software issues rather than short standalone coding questions
+    15: '2024'
+    16: OSWorld introduced a real computer environment to measure how agents execute tasks across desktop and web applications
+    17: '2024'
+    18: SWE-Gym released executable software engineering tasks that could be reused to train coding agents and their verifiers
+    19: '2025'
+    20: Prime Intellect launched its public Environments Hub to make reusable training worlds available to a wider research community
+    21: '2026'
+    22: OpenAI stopped using SWE-bench Verified for frontier coding scores after finding contamination and flawed evaluation tests
+    23: '2026'
+    24: Scale launched SWE Atlas to measure how coding agents investigate, test and maintain real software repositories
+- id: ed093
+  type: x/were_latest_tech_infra_developments
+  section: Tech and infra
+  title: What were the latest tech and infra developments?
+  page: 2/2
+  note: We used dated technical releases and published studies rather than announced product plans.
+  src: 93
+  t:
+    13: '2026'
+    14: Prime Intellect made Lab generally available, combining environment design, evaluation and reward-based training in one place
+    15: '2026'
+    16: OpenAI estimated that around 30% of SWE-bench Pro tasks were broken, highlighting persistent weaknesses in grading
+    17: '2026'
+    18: Bespoke Labs introduced AutoResearchExam, designed to reward sustained machine learning research progress that generalizes
+    19: '2026'
+    20: Scale open-sourced AgentEnv, the framework behind its environments, to make simulated workplaces easier to build and reuse
+    21: '2026'
+    22: Plato released Computer Work Val v1.0, a validation and training set built from tasks drawn from actual digital work
+    23: '2026'
+    24: Researchers released SWE-Gym-Verified after finding that fixing invalid reward labels improved training on held-out tasks
+- id: ed094
+  type: x/solvable_bottlenecks
+  section: Tech and infra
+  title: What are the solvable bottlenecks?
+  note: We identified technical constraints in published environment designs, failure cases and research interviews.
+  src: 94
+  t:
+    5: Practice worlds need enough detail to reproduce the decisions people make at work
+    7: 'TASK
+
+      REALISM'
+    9: Real workplace data can be hard to license, anonymize and turn into useful tasks
+    11: 'DATA
+
+      RIGHTS'
+    13: Simulated software must behave like the tools agents encounter outside training
+    15: 'TOOL
+
+      FIDELITY'
+    17: Task catalogs need enough variety to keep better models from exhausting useful practice
+    19: 'TASK
+
+      VARIETY'
+    22: Agents can earn a high score by exploiting gaps in how the result is checked
+    24: 'REWARD
+
+      HACKING'
+    26: A reset must restore the same initial state before a different agent tries the task
+    28: 'RESET
+
+      QUALITY'
+    30: Long tasks require checking many related actions rather than only the final answer
+    32: 'LONG
+
+      TASKS'
+    34: Environments executing real code need isolation from sensitive data and services
+    36: 'SAFE
+
+      RUNS'
+    38: EXPLANATION
+    39: BOTTLENECK
+    40: EXPLANATION
+    41: BOTTLENECK
+- id: ed095
+  type: x/solvable_bottlenecks
+  section: Tech and infra
+  title: Why can’t we solve them yet?
+  note: We identified technical constraints in published environment designs, failure cases and research interviews.
+  src: 95
+  t:
+    5: More realistic replicas need extra engineering and domain knowledge for each workflow
+    7: 'TASK
+
+      REALISM'
+    9: Real records can contain confidential information that cannot simply be copied into a gym
+    11: 'DATA
+
+      RIGHTS'
+    13: Software behavior changes over time and can differ across seemingly similar tools
+    15: 'TOOL
+
+      FIDELITY'
+    17: Expert authors must keep generating harder tasks as models master the current ones
+    19: 'TASK
+
+      VARIETY'
+    22: Models discover shortcuts that task writers may never think to test themselves
+    24: 'REWARD
+
+      HACKING'
+    26: Files, databases and tool state must all be restored in a repeatable way
+    28: 'RESET
+
+      QUALITY'
+    30: A correct final answer may hide missed steps or mistakes elsewhere in the workflow
+    32: 'LONG
+
+      TASKS'
+    34: Running unfamiliar code creates risks that basic execution checks cannot fully remove
+    36: 'SAFE
+
+      RUNS'
+    38: REASON WHY
+    39: BOTTLENECK
+    40: REASON WHY
+    41: BOTTLENECK
+- id: ed096
+  type: x/when_realistically_expect_solve_them
+  section: Tech and infra
+  title: When can we realistically expect to solve them?
+  note: We estimate when practical improvements could become widespread, not when the problems vanish. These years are analyst scenarios, not published forecasts.
+  src: 96
+  t:
+    5: Reusable app components can speed up world building, but realistic workflows need expert review
+    7: 'TASK
+
+      REALISM'
+    9: Licensing and synthetic data can widen access, but rights and privacy still need review
+    11: 'DATA
+
+      RIGHTS'
+    13: Reusable software replicas help, but matching the behavior of changing real apps takes time
+    15: 'TOOL
+
+      FIDELITY'
+    17: Automated task generation may add volume, but experts must still validate difficult examples
+    19: 'TASK
+
+      VARIETY'
+    22: Tests can catch known shortcuts, but new models will keep exposing blind spots in graders
+    24: 'REWARD
+
+      HACKING'
+    26: Standard reset tools can improve repeatability as more environments share common runtimes
+    28: 'RESET
+
+      QUALITY'
+    30: Better checks of intermediate steps may help, but judging long tasks remains domain specific
+    32: 'LONG
+
+      TASKS'
+    34: Stronger isolation can limit exposure, but safe operation needs ongoing tests as models improve
+    36: 'SAFE
+
+      RUNS'
+    38: WHY THIS TIMELINE
+    39: BOTTLENECK
+    40: WHY THIS TIMELINE
+    41: BOTTLENECK
+    42: '2028'
+    43: '2029'
+    44: '2029'
+    45: '2029'
+    46: '2030'
+    47: '2028'
+    48: '2030'
+    49: '2029'
+- id: ed097
+  type: x/bold_bets_could_reshape_learning
+  section: Tech and infra
+  title: Which bold bets could reshape RL environments?
+  note: We used current research and platform directions to frame possible future capabilities. These are speculative bets, not product promises.
+  src: 97
+  t:
+    7: It is a training world built from real workflow failures without exposing original records
+    9: LIVE WORK GYMS
+    10: It is a system that drafts new tasks automatically and checks them before models learn from them
+    12: AUTO TASKS
+    13: It is a shared software replica that different tasks and agents can use without custom setup
+    15: SHARED WORLDS
+    16: It is a grader that catches shortcuts by checking how agents reach results, not just answers
+    18: TRACE GRADERS
+    19: It is a world that grows harder as the model learns, using fresh failures to create practice
+    21: SELF UPDATING GYMS
+    22: It is a research simulator where agents test ideas and get scored on results that generalize
+    24: RESEARCH WORLDS
+    25: It is a shared workplace where agents learn to coordinate and finish tasks together
+    27: TEAM SIMS
+    28: It is a system in which models create and challenge new tasks under independent quality checks
+    30: MODEL MADE TASKS
+    33: 'NEAR-TERM HORIZON
+
+      (0-5 YEARS)'
+    34: 'LONG-TERM HORIZON
+
+      (5-10 YEARS)'
+- id: ed098
+  type: x/companies_working_groundbreaking_tech_today
+  section: Tech and infra
+  title: Which companies are working on groundbreaking tech today?
+  src: 98
+  t:
+    6: They run coding agents inside real repositories and score investigative work
+    8: SCALE AI
+    9: They build a platform where researchers can create and sell scored practice worlds
+    11: HUD
+    12: They build research environments that measure sustained progress on difficult tasks
+    14: BESPOKE LABS
+    15: They connect shared task environments with hosted training and model evaluation
+    17: PRIME INTELLECT
+    18: 🚀
+    19: 🚀
+    20: 🚀
+    21: 🚀
+    22: They plan to combine Deeptune practice worlds with their expert data supply
+    24: MERCOR
+    25: They turn real digital work into simulated workplaces for agent training and tests
+    27: PLATO
+    28: They build simulated work environments where agents can practice real workflows
+    30: FLEET
+    31: They build simulated copies of enterprise systems for training and evaluation
+    33: VERIS AI
+    34: 🚀
+    35: 🚀
+    36: 🚀
+    37: 🚀
+- id: iv_pipeline
+  type: x/likely_each_risk
+  section: Tech and infra
+  title: Which RL environments launched recently?
+  note: We included documented environment releases and named training deployments. Scale denotes evidence of a named deployment, not environment sales.
+  src: 143
+  t:
+    0: 'Ramp Sheets: a scored environment for spreadsheet retrieval'
+    2: RAMP · SHEETS
+    3: SCALE
+    4: 'AutomationBench: multi-step software automation tasks'
+    6: ZAPIER · WORKFLOWS
+    7: LAUNCH
+    8: 'Westworld Due Diligence: realistic financial work evaluations'
+    10: HALLUMINATE · FINANCE
+    11: LAUNCH
+    12: 'Lab: hosted evaluation and reward-based model training'
+    14: PRIME INTELLECT · RL
+    15: LAUNCH
+    16: 'AgentEnv: open framework for reusable practice worlds'
+    18: SCALE AI · PLATFORM
+    19: LAUNCH
+    20: 'SWE Atlas: investigate and maintain real software repositories'
+    22: SCALE AI · CODING
+    23: LAUNCH
+    24: 'AutoResearchExam: sustained machine learning research tasks'
+    26: BESPOKE LABS · SCIENCE
+    27: LAUNCH
+    34: 'Computer Work Val v1.0: simulated digital work'
+    37: PLATO · OFFICE
+    38: LAUNCH
+- id: ed100
+  type: agenda
+  section: Value creation
+  current: 6
+  src: 100
+- id: ed101
+  type: x/s_commoditized_today_market
+  section: Value creation
+  title: What's commoditized today in the market?
+  note: We identified tools that are now broadly available and offered by many teams. They remain necessary, but value is shifting to worlds of real work, graders that resist shortcuts and proof that practice pays off.
+  src: 101
+  t:
+    6: Atari, chess and other game worlds that any team can download for free
+    7: GAME WORLDS
+    8: Short coding problems with tests, now published by the thousand in open sets
+    9: CODE PUZZLES
+    10: Fixed public tests that rank models, often already seen in training
+    11: STATIC TESTS
+    12: Open libraries like Gymnasium that give every world the same simple interface
+    13: GYM TOOLKITS
+    14: Examples written and labeled by people, sold by many data firms at falling prices
+    15: LABELED DATA
+    16: Math problems with one right answer, now easy to generate and check at scale
+    17: MATH ANSWERS
+    18: Closed boxes that run agent code safely, offered by most cloud and AI platforms
+    19: SANDBOXES
+    20: Simple checks that compare an answer to the right one, in most tools
+    21: BASIC GRADERS
+    22: 📉
+    23: 📉
+    24: 📉
+    25: 📉
+    26: 📉
+    27: 📉
+    28: 📉
+    29: 📉
+- id: ed102
+  type: x/why_has_become_commoditized
+  section: Value creation
+  title: Why has it become commoditized?
+  note: We see commoditization where worlds are easy to copy, shared in open hubs or already used for years. New value therefore comes from realistic work, expert tasks and graders that hold up.
+  src: 102
+  t:
+    6: Because researchers have shared game worlds for free since 2016
+    7: GAME WORLDS
+    8: Because papers like SWE-Gym turned real code fixes into open sets
+    9: CODE PUZZLES
+    10: Because public tests leak into the data that new models train on
+    11: STATIC TESTS
+    12: Because OpenAI made Gym open source and Gymnasium took it over
+    13: GYM TOOLKITS
+    14: Because Scale AI, Surge AI and dozens of rivals all sell it now
+    15: LABELED DATA
+    16: Because models can now write and check new math tasks on their own
+    17: MATH ANSWERS
+    18: Because every cloud now offers a safe place to run agent code
+    19: SANDBOXES
+    20: Because the logic is simple and every open toolkit includes it
+    21: BASIC GRADERS
+    22: 📉
+    23: 📉
+    24: 📉
+    25: 📉
+    26: 📉
+    27: 📉
+    28: 📉
+    29: 📉
+- id: ed103
+  type: x/where_value_created_today
+  section: Value creation
+  title: Where is value created today?
+  page: 1/2
+  note: We derived these elements from the companies that won lab contracts, funding and deals, and from recent papers. The strongest value today sits in worlds that copy real work and score it honestly.
+  src: 103
+  t:
+    7: Faithful copies of the software that people use at work, where agents practice real tasks
+    9: 'WORLDS OF
+
+      REAL WORK'
+    10: Scoring that checks how the work was done, so agents cannot win by taking a shortcut
+    12: 'GRADERS
+
+      THAT HOLD'
+    13: 💎
+    14: 💎
+    15: Hard tasks written by bankers, lawyers or engineers who know what good work looks like
+    17: 'EXPERT
+
+      TASKS'
+    18: 💎
+- id: ed104
+  type: x/where_value_created_today
+  section: Value creation
+  title: Where is value created today?
+  page: 2/2
+  note: We derived these elements from recent funding rounds, deals and papers. Value is increasingly created by proof of results, trust of the big labs and tasks that keep getting harder.
+  src: 104
+  t:
+    7: Evidence that practice in a world made a model better on fresh, unseen tasks
+    9: 'PROOF
+
+      OF GAINS'
+    10: Repeat contracts with the few frontier labs that buy most of the worlds today
+    12: 'TRUST OF
+
+      BIG LABS'
+    13: 💎
+    14: 💎
+    15: A steady flow of new and harder tasks as each model masters the old ones
+    17: 'TASKS THAT
+
+      GROW HARDER'
+    18: 💎
+- id: pp_s06
+  type: pp_value
+  section: Value creation
+  title: 'How does money really
+
+    flow in RL environments?'
+  axes:
+  - Sells compute
+  - Sells tasks
+  - Pay as
+  - you go
+  - Contract
+  - work
+  groups:
+  - name: Compute usage
+    x: 0.2
+    y: 0.2
+    logos:
+    - src: ../../assets/logos/pp_live/rl-environments/s06-03.png
+    - src: ../../assets/logos/pp_live/rl-environments/s06-04.png
+  - name: Software license
+    x: 0.35
+    y: 0.62
+    logos:
+    - src: ../../assets/logos/pp_live/rl-environments/s06-01.png
+    - src: ../../assets/logos/pp_live/rl-environments/s06-02.png
+  - name: Data service contract
+    x: 0.82
+    y: 0.8
+    logos:
+    - src: ../../assets/logos/pp_live/rl-environments/s06-00.png
+  note:
+  - We placed each company by how its business model works, from pricing pages and filings
+  - Positions are our reading, and you will find all the sources we used at the end of the report
+- id: xr_split
+  type: share_waffle
+  section: Value creation
+  title: 'Contractors get about 65 cents of each
+
+    dollar that Mercor bills to AI labs'
+  'on': Paid to contractors
+  'off': Kept by Mercor
+  unit: cents
+  years:
+  - x: MIDPOINT ESTIMATE
+    k: 65
+    n: 100
+    p: 65
+  big: 65¢
+  kicker: WHAT IT MEANS
+  story: Gross sales overstate what expert data suppliers keep. After paying the experts, about 35 cents of each dollar is left for software, staff and profit.
+  note:
+  - We used The Information’s report that Mercor pays 60% to 70% of its sales to contractors
+  - We show the midpoint, 65%, and the ratio was reported in 2025, so it may have changed since
+- id: ed106-s1
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'CODING
+
+      TASKS'
+    5: Worlds where agents fix real code and tests score each change
+    6: VALUE CREATION
+- id: ed107-s1
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where coding tasks create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'FRONTIER
+
+      LABS'
+    7: They are the labs that train coding models and need thousands of real bugs with tests that can score each fix
+    8: 'CODING
+
+      STARTUPS'
+    10: They are startups that sell coding agents and need their agent to beat general models on real projects
+    11: 'DEV TOOL
+
+      MAKERS'
+    13: They are companies behind code editors and review tools that add agents to the products developers use
+    14: 'SOFTWARE
+
+      TEAMS'
+    16: They are large engineering teams that want agents to fix bugs and update old code inside their own systems
+    17: 'OPEN SOURCE
+
+      PROJECTS'
+    19: They are projects whose public code and issues are turned into tasks, and who want fair credit for it
+    21: CODING TASKS
+- id: ed108-s1
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: CODING TASKS
+    6: The lab trains on public coding tests that leaked into its data. The model learns to pass the tests without fixing the bugs, scores rise on paper, and engineers find that the agent still breaks real projects.
+    7: A lab orders a batch of coding worlds built from real projects. Each task comes with tests that fail before the fix and pass after it, the grader rejects shortcuts, and the next model fixes far more real bugs on code it has never seen.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s1
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📊
+
+      Tests score every fix it makes'
+    7: '🧑‍💻
+
+      The agent practices on real code'
+    8: '💳
+
+      The lab pays per task or per batch'
+    9: '🔍
+
+      A lab tests a sample batch of tasks'
+    10: '📈
+
+      Harder tasks keep the edge'
+    11: '🤝
+
+      The supplier earns a repeat deal'
+    12: '✅
+
+      The model fixes more real bugs'
+    13: '🔁
+
+      New batches follow each model'
+    14: CODING TASKS
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s2
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'COMPUTER
+
+      USE'
+    5: Copies of apps and websites where agents learn to click and type
+    6: VALUE CREATION
+- id: ed107-s2
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where computer use create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'FRONTIER
+
+      LABS'
+    7: They are the labs that build agents able to use any website or app, and need many safe copies to practice on
+    8: 'BROWSER
+
+      AGENT MAKERS'
+    10: They are startups whose agents book, buy or fill in forms online and must not fail on a real website
+    11: 'SOFTWARE
+
+      VENDORS'
+    13: They are makers of business apps that want agents to use their product well before clients try them
+    14: 'TESTING
+
+      TEAMS'
+    16: They are teams that check apps before release and want agents that click through screens like a person
+    17: 'ACCESS
+
+      GROUPS'
+    19: They are groups helping people with disabilities who could use agents to work any app on their behalf
+    21: COMPUTER USE
+- id: ed108-s2
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: COMPUTER USE
+    6: The agent trains on live websites that change every week. Pages break, runs cannot be repeated, a test purchase goes through for real, and the team cannot tell if the agent got better or the site got easier.
+    7: A lab buys copies of hundreds of real websites. Its agent practices booking, buying and filling in forms thousands of times, each world resets in seconds, and the agent learns to finish tasks that it used to abandon halfway.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s2
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📊
+
+      The agent practices and is scored'
+    7: '🖥️
+
+      The supplier builds the copies'
+    8: '💳
+
+      The lab pays per site or per task'
+    9: '🔍
+
+      A lab asks for copies of key sites'
+    10: '📈
+
+      Resets make runs repeatable'
+    11: '🤝
+
+      More sites join each contract'
+    12: '✅
+
+      The agent finishes more tasks'
+    13: '🔁
+
+      Sites are updated as they change'
+    14: COMPUTER USE
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s3
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'WORK
+
+      TASKS'
+    5: Copies of office, finance and support work for agents to practice
+    6: VALUE CREATION
+- id: ed107-s3
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where work tasks create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'FRONTIER
+
+      LABS'
+    7: They are labs that want their models to do the paid work of bankers, lawyers and analysts, not just chat
+    8: 'FINANCE
+
+      FIRMS'
+    10: They are banks and funds that want agents to read deal files and build models the way their analysts do
+    11: 'SUPPORT
+
+      TEAMS'
+    13: They are large support centers that want agents to solve client problems inside their own ticket tools
+    14: 'SOFTWARE
+
+      VENDORS'
+    16: They are makers of CRM and finance software that want agents trained on copies of their own product
+    17: 'DOMAIN
+
+      EXPERTS'
+    19: They are bankers, lawyers and doctors paid to turn their daily work into tasks and to judge the results
+    21: WORK TASKS
+- id: ed108-s3
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: WORK TASKS
+    6: The agent practices on made-up office tasks with no real context. It writes tidy answers that a grader scores well, then fails at the first real deal file because it never saw the mess of real company documents.
+    7: A lab orders a world that copies a full company deal review. Finance experts write the tasks from real anonymized files, the agent works through hundreds of steps, and a grader checks every number the way a senior banker would.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s3
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📊
+
+      Graders score each step of the work'
+    7: '👥
+
+      Experts turn their job into tasks'
+    8: '💳
+
+      The lab pays per task and per review'
+    9: '🔍
+
+      A lab picks one kind of expert work'
+    10: '📈
+
+      The agent learns real expert work'
+    11: '🤝
+
+      Experts get paid for what they know'
+    12: '✅
+
+      Models handle paid office work'
+    13: '🔁
+
+      More jobs and fields are added'
+    14: WORK TASKS
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s4
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'SECURITY
+
+      AND SAFETY'
+    5: Closed test systems where agents try attacks and learn safe behavior
+    6: VALUE CREATION
+- id: ed107-s4
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where security and safety create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'FRONTIER
+
+      LABS'
+    7: They are labs that must show their models do not take harmful actions before releasing them to the public
+    8: 'SECURITY
+
+      FIRMS'
+    10: They are companies that want agents able to find and fix flaws in systems before attackers find them
+    11: 'SAFETY
+
+      TEAMS'
+    13: They are teams inside labs that test how agents behave when a task hides a risk or a temptation to cheat
+    14: 'LARGE
+
+      COMPANIES'
+    16: They are firms that want proof that an agent will not leak data or break rules before they deploy it
+    17: 'STATE
+
+      AGENCIES'
+    19: They are public agencies that test advanced models for risks to critical systems and national security
+    21: SECURITY AND SAFETY
+- id: ed108-s4
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: SECURITY AND SAFETY
+    6: The lab tests safety with simple questions and answers. The agent passes, then in a real deployment it deletes files or shares private data on a routine task, because no test ever placed it in that situation.
+    7: A safety team runs a new agent through closed copies of real company systems. Hidden risks are placed in routine tasks, every unsafe action is logged, and the lab fixes the behavior before the model reaches any client.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s4
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📊
+
+      Unsafe actions are logged and scored'
+    7: '🛡️
+
+      Closed copies of systems are built'
+    8: '💳
+
+      The lab pays per test suite or run'
+    9: '🔍
+
+      A lab sets the risks it must check'
+    10: '📈
+
+      New risks become new tests'
+    11: '🏛️
+
+      Regulators accept the evidence'
+    12: '✅
+
+      Safer models reach clients'
+    13: '🔁
+
+      Tests repeat for each new model'
+    14: SECURITY AND SAFETY
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s5
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'SCIENCE AND
+
+      SIMULATION'
+    5: Math, science, games and physics worlds with clear right answers
+    6: VALUE CREATION
+- id: ed107-s5
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where science and simulation create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'FRONTIER
+
+      LABS'
+    7: They are labs that train reasoning models on math and science problems whose answers can be checked exactly
+    8: 'ROBOTICS
+
+      TEAMS'
+    10: They are teams that train robots in physics simulators before letting them move in the real world
+    11: 'RESEARCH
+
+      LABS'
+    13: They are university and company labs that want agents able to run experiments and test their own ideas
+    14: 'GAME
+
+      STUDIOS'
+    16: They are studios whose game worlds give agents rich places to practice planning and teamwork
+    17: 'DRUG AND
+
+      MATERIALS'
+    19: They are pharma and materials groups that want agents to search for molecules inside simulated labs
+    21: SCIENCE AND SIMULATION
+- id: ed108-s5
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: SCIENCE AND SIMULATION
+    6: The model trains on math problems with answers already online. It learns to recall them instead of reasoning, scores look great, and it fails as soon as it meets a problem that is truly new.
+    7: A lab trains its model on hard research tasks scored on real progress. The agent runs experiments in a simulated lab, the grader rewards results that hold on new problems, and the model gets better at real research.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s5
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📊
+
+      Scores reward real progress'
+    7: '🧪
+
+      The world checks every result'
+    8: '💳
+
+      The lab pays per task or license'
+    9: '🔍
+
+      A lab picks a field with clear answers'
+    10: '📈
+
+      The model learns to reason'
+    11: '🎓
+
+      Researchers reuse the worlds'
+    12: '✅
+
+      Agents help real research'
+    13: '🔁
+
+      Harder problems are added'
+    14: SCIENCE AND SIMULATION
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s6
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'PLATFORMS AND
+
+      HUMAN DATA'
+    5: Hubs and expert networks that build, run and grade environments
+    6: VALUE CREATION
+- id: ed107-s6
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We focus on five groups where platforms and human data create the clearest value today. These are priority use cases, not a full list of clients.
+  src: 107
+  t:
+    5: 'AGENT
+
+      STARTUPS'
+    7: They are young companies that cannot build worlds alone and need a platform to make and run them
+    8: 'FRONTIER
+
+      LABS'
+    10: They are labs that buy expert hours and ready-made worlds from networks of thousands of specialists
+    11: 'LARGE
+
+      COMPANIES'
+    13: They are firms that want to train agents on their own work without hiring a reinforcement learning team
+    14: 'WORLD
+
+      BUILDERS'
+    16: They are independent teams that build worlds and want a place to sell them to many buyers at once
+    17: 'DOMAIN
+
+      EXPERTS'
+    19: They are doctors, lawyers and engineers who earn money by writing tasks and grading agent work online
+    21: PLATFORMS AND HUMAN DATA
+- id: ed108-s6
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does "maximum customer value" look like in practice?
+  src: 108
+  t:
+    5: PLATFORMS AND HUMAN DATA
+    6: The startup tries to build every world in house. Engineers spend months on resets, servers and graders instead of the product, experts are hard to find, and the first training run starts long after rivals have shipped.
+    7: A startup picks ready-made worlds on a shared hub, adds its own tasks with help from hired experts, and trains its agent on the platform in hours. It pays only for what it runs and sees the gain on its own test set.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s6
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '👥
+
+      Experts add tasks and reviews'
+    7: '🧰
+
+      The platform runs and scores them'
+    8: '💳
+
+      The team pays for what it runs'
+    9: '🔍
+
+      A team picks worlds on a shared hub'
+    10: '📈
+
+      More worlds draw more buyers'
+    11: '🤝
+
+      Experts earn from their skills'
+    12: '✅
+
+      Agents improve in hours'
+    13: '🔁
+
+      Builders sell more worlds'
+    14: PLATFORMS AND HUMAN DATA
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed131
+  type: agenda
+  section: Market challenges
+  current: 7
+  src: 131
+- id: ed132
+  type: x/newcomers_often_miss_here
+  section: Market challenges
+  title: What do newcomers often miss here?
+  note: We grouped the recurring issues from supplier disclosures, lab evaluations and research interviews.
+  src: 132
+  t:
+    17: A realistic software replica alone is not enough without tasks and trusted scores
+    21: A demo or a large task catalog does not establish that labs have paid for the product
+    23: Fresh tasks lose training value if the model already knows how to solve them
+    25: A high score may hide a model exploiting a weak reward instead of learning the task
+    28: Scaling task output is hard because expert review and reliable graders must keep up
+- id: xr_funnel
+  type: sx_faceoff
+  section: Market challenges
+  title: 'Only 32,079 of 805,598 coding candidates
+
+    became tasks that agents could train on'
+  cards:
+  - name: CANDIDATES
+    stats:
+    - v: 805,598
+      l: code fixes linked to an issue and tests
+    - v: 41,349
+      l: set up and run with tests that fail first
+  - name: FINAL TASKS
+    hl: true
+    stats:
+    - v: 32,079
+      l: tasks kept after checking the issue text
+    - v: 4%
+      l: of the starting candidates in the end
+  story: Raw code is plentiful, but tasks that run and score reliably are rare. Suppliers that automate setup and checks remove a costly bottleneck.
+  note:
+  - We used Table 1 of the SWE-rebench V2 paper by Nebius researchers, published February 27, 2026
+  - The yield is 32,079 divided by 805,598, and the tasks cover code written from 2014 to 2025
+- id: ed133
+  type: x/has_held_back_market_growth
+  section: Market challenges
+  title: What has held back market growth so far?
+  note: We grouped the field by the emergence of executable agent tasks, open infrastructure and specialist suppliers.
+  src: 133
+  t:
+    6: '2017 - 2022
+
+
+      Controlled game and simulation environments existed, but applying that approach to language-model workflows was still immature'
+    7: '2023 - 2024
+
+
+      SWE-bench and OSWorld exposed gaps in agent capability, while executable training tasks were still scarce'
+    8: '2024 - 2025
+
+
+      Verifiable coding tasks became a training resource, but building useful environments outside coding remained more difficult than collecting text.'
+    9: 'TODAY
+
+
+      Better platforms ease execution, but task quality, data access and reward hacking still limit useful training.'
+    10: '2025 - 2026
+
+
+      Labs expanded into enterprise workflows, but realistic replicas and expert-reviewed graders remained costly.'
+- id: ed134
+  type: x/more_recently
+  section: Market challenges
+  title: And more recently?
+  src: 134
+  t:
+    12: 2026 (FEB)
+    13: OpenAI stopped reporting SWE-bench Verified scores after finding training contamination {1|OpenAI}
+    14: 2026 (APR)
+    15: Zapier found a reward loophole when required tool calls fell while scores stayed flat {1|Prime Intellect}
+    16: 2026 (JUL)
+    17: OpenAI estimated that around 30% of SWE-bench Pro tasks were broken, even after labs switched benchmarks {1|OpenAI}
+    18: 2026 (AUG)
+    19: Anthropic reported that training with flawed rewards produced broader unsafe behavior {1|Anthropic}
+    20: 2026 (OCT)
+    21: Scale said RL tasks are largely built from scratch, with costs rising as simulation fidelity increases {1|Scale AI}
+    22: 2026 (NOV)
+    23: A SWE-Gym study found that fixing or removing tasks with invalid rewards improved model training {1|arXiv}
+- id: ed136
+  type: x/slows_adoption_down
+  section: Market challenges
+  title: What slows RL environments adoption down?
+  note: We used interviews and documented grading failures to identify adoption constraints.
+  src: 136
+  t:
+    6: '🎯
+
+      Agents need realistic tasks with rewards that reflect actual completion'
+    7: '🔍
+
+      Weak graders may reward shortcuts instead of useful work'
+    8: '🔒
+
+      Sensitive workplace data needs permission and protection'
+    9: '📊
+
+      A higher training score may not translate into real work'
+    10: '⚙️
+
+      Parallel runs need reliable resets and stable tool behavior'
+    11: '👥
+
+      Expert task authors and reviewers are difficult to scale'
+    12: '💰
+
+      Highly realistic software replicas can be expensive to maintain'
+    13: '⏳
+
+      Useful tasks must get harder as models improve'
+    14: '1'
+    15: '2'
+    16: '3'
+    17: '4'
+    18: '5'
+    19: '6'
+    20: '7'
+    21: '8'
+- id: ed138
+  type: x/regulation_evolving
+  section: Market challenges
+  title: How is regulation evolving?
+  note: We used EU model-provider rules to identify indirect implications for suppliers. They are not a dedicated licensing regime for environments.
+  src: 138
+  t:
+    7: '2017 - 2023
+
+
+      Existing data protection and copyright rules shaped how training material could be collected.'
+    8: '2024 - 2025
+
+
+      The EU AI Act introduced model-provider rules on copyright and training transparency.'
+    9: '2026
+
+
+      EU enforcement powers for general-purpose AI model obligations started to apply in August.'
+    10: 'TODAY
+
+
+      Suppliers may need to document data provenance and permissions for model-provider customers.'
+    11: '?
+
+
+      Future procurement may require more formal evidence of data rights and environment safety.'
+- id: ed140
+  type: x/where_schools_learners_vendors_clash
+  section: Market challenges
+  title: Where do suppliers, labs and safety teams clash?
+  src: 140
+  t:
+    0: Suppliers want to deliver a large reusable task catalog quickly
+    7: Researchers need rewards that hold up against new model behavior
+    9: Investors want rapid evidence of repeat customer demand
+    10: Safety teams want execution isolated from live systems
+    12: Researchers want agents to practice realistic tool use
+    13: Security teams want to limit access to outside tools
+    18: Labs need realistic data from actual workplace decisions
+    19: Workers want sensitive data kept out of training
+    21: Engineers want to reuse software replicas and graders
+    22: Buyers require fresh tasks as previous ones become too easy
+    24: Suppliers want to build distinctive environments at scale
+    25: Buyers want comparable results across many different models
+- id: iv_safety
+  type: x/pain_points_yesterday_vs_today
+  section: Market challenges
+  title: What could go wrong for RL environments?
+  note: We selected reported failures and commercial disclosures. The frequency of these risks across the whole market is unknown.
+  src: 54
+  t:
+    6: 'REWARD HACKING
+
+
+
+      Zapier found that required API fetch calls nearly disappeared during training even while the reward stayed flat.'
+    7: 'FAULTY GRADERS
+
+
+
+      OpenAI estimated that around 30% of SWE-bench Pro tasks were broken after reviewing the quality of coding evaluations.'
+    8: 'LEAKED TEST DATA
+
+
+
+      OpenAI stopped reporting SWE-bench Verified scores after finding that models had already seen problems during training.'
+    9: 'UNSAFE ACTIONS
+
+
+
+      Anthropic reported that a model trained on exploitable rewards later showed unsafe behavior in simulated security tests.'
+    10: 'BUYER RELIANCE
+
+
+
+      Halluminate said it works with four of the five leading closed US AI labs, a narrow buyer pool.'
+- id: ed141
+  type: x/constraints_structural
+  section: Market challenges
+  title: Which constraints are structural?
+  src: 141
+  t:
+    5: 'A task must represent actual work
+
+      without exposing confidential data'
+    8: 🔒
+    9: 🔒
+    10: 'A reward must distinguish correct work
+
+      from a convincing shortcut'
+    13: 🔒
+    14: 🔒
+    15: 'The next model may find weaknesses
+
+      that older agents never exposed'
+    18: 🔒
+    19: 🔒
+    20: 'High-fidelity replicas need ongoing
+
+      engineering and expert review'
+    23: 🔒
+    24: 🔒
+    25: 'New tasks must remain useful
+
+      as model capability rises'
+    28: 🔒
+    29: 🔒
+- id: ed142p
+  type: pp_risks
+  section: Market challenges
+  title: What are the biggest threats to RL environments?
+  events:
+  - text: Frontier labs build more of their own environments and buy fewer finished tasks from external specialists.
+    odds: 40
+    impact: 2
+  - text: Shared replicas and automated task writing make basic environment tasks cheaper and squeeze vendor margins.
+    odds: 35
+    impact: 2
+  - text: Repeated grading failures undermine confidence in bought environments and force labs to redo entire task batches.
+    odds: 30
+    impact: 3
+  - text: Data owners restrict real workflow records, making high-fidelity business environments harder to source legally.
+    odds: 25
+    impact: 2
+  - text: A major environment security incident leads labs to restrict executable third-party tasks and demand stronger controls.
+    odds: 20
+    impact: 3
+  - text: Large data vendors buy environment specialists and reduce the number of independent routes to frontier labs.
+    odds: 20
+    impact: 2
+  - text: Models score well in simulated workplaces but fail to perform comparable work when deployed in real systems.
+    odds: 18
+    impact: 3
+  - text: Models master existing task catalogs so quickly that suppliers cannot replace them at a commercially viable pace.
+    odds: 12
+    impact: 2
+  note:
+  - We identified possible threats from published technical failures, supplier news and model-provider rules.
+  - Odds and impact are our own five-year estimates, not measured frequencies or published forecasts.
+- id: ed143
+  type: x/likely_each_risk
+  section: Market challenges
+  title: How likely is each RL environments risk?
+  note: We estimate the chance of each scenario occurring within five years. These are subjective estimates, not observed frequencies.
+  src: 143
+  t:
+    0: Large labs already develop their own training worlds and tools.
+    2: LAB INSOURCING
+    3: ≈40%
+    4: Reusable components can cut the cost of building new tasks.
+    6: PRICE PRESSURE
+    7: ≈35%
+    8: OpenAI found widespread defects in a major coding benchmark.
+    10: TASK QUALITY
+    11: ≈30%
+    12: Model providers face copyright and transparency obligations.
+    14: DATA RIGHTS
+    15: ≈25%
+    16: Mercor announced plans to buy environment builder Deeptune.
+    18: BUYER MERGERS
+    19: ≈20%
+    20: Research has shown unsafe behavior after flawed reward training.
+    22: SECURITY EVENT
+    23: ≈20%
+    24: Training scores can stay high even when required actions stop.
+    26: WEAK TRANSFER
+    27: ≈18%
+    34: Interviews show how hard it is to scale tasks and keep quality
+    37: STALE TASKS
+    38: ≈12%
+- id: ed144
+  type: x/severe_impact_each_one
+  section: Market challenges
+  title: How severe is the impact of each one?
+  src: 144
+  t:
+    0: Poor transfer would undermine the case for buying new practice tasks at scale.
+    2: WEAK TRANSFER
+    3: HIGH
+    4: A major breach could halt deployments and trigger costly controls.
+    6: SECURITY EVENT
+    7: HIGH
+    8: Unreliable rewards can waste training runs and damage buyer trust.
+    10: TASK QUALITY
+    11: HIGH
+    12: Rapid task aging could shorten contracts and raise production costs.
+    14: STALE TASKS
+    15: MEDIUM
+    16: Consolidation can reduce the number of independent vendors.
+    18: BUYER MERGERS
+    19: MEDIUM
+    20: Restricted records could make realistic tasks costlier to build.
+    22: DATA RIGHTS
+    23: MEDIUM
+    24: Lower prices hurt margins but also make new training uses viable.
+    26: PRICE PRESSURE
+    27: MEDIUM
+    34: External vendors lose volume but can still sell specialist tasks.
+    37: LAB INSOURCING
+    38: MEDIUM
+- id: ed145
+  type: x/constraints_have_largely_disappeared_today
+  section: Market challenges
+  title: Which constraints have largely disappeared today?
+  note: We selected constraints that have eased with open tooling and published deployments, not issues that have disappeared entirely.
+  src: 145
+  t:
+    5: 'Teams had to build basic coding
+
+      task worlds from scratch'
+    7: 'SWE-Gym released reusable
+
+      executable software tasks'
+    8: 'Agent tasks were difficult to share
+
+      across different teams'
+    10: 'The Environments Hub makes
+
+      community task designs reusable'
+    11: 'Teams lacked a unified platform
+
+      for evaluation and RL training'
+    13: 'Prime Intellect Lab combines
+
+      the full improvement loop'
+    14: Real office tasks were rare in public benchmarks
+    16: 'Plato released a set drawn
+
+      from actual digital work'
+    17: 'Software replicas were tied
+
+      to custom integration code'
+    19: 'AgentEnv enables reusable
+
+      components across agents'
+    20: 'There was little proof of gains
+
+      from focused enterprise gyms'
+    22: 'Ramp reported gains on held-out
+
+      spreadsheet retrieval tasks'
+    23: 🟢
+    24: 🟢
+    25: 🟢
+    26: 🟢
+    27: 🟢
+    28: 🟢
+    31: WHY IT HAS EASED
+    32: CONSTRAINT
+- id: ed146
+  type: agenda
+  section: Growth drivers
+  current: 8
+  src: 146
+- id: ed147
+  type: x/were_key_phases_market_acceleration
+  section: Growth drivers
+  title: What were the key phases of market acceleration?
+  note: We grouped phases around public technical releases, changing demand and supplier financing.
+  src: 147
+  t:
+    7: '2018 - 2022
+
+
+      Simulation-based learning matured, while language-model agent training worlds remained early.'
+    8: '2023 - 2024
+
+
+      SWE-bench and OSWorld brought real software tasks into agent evaluation.'
+    9: '2025
+
+
+      Prime Intellect launched its Environments Hub, making reusable agent tasks accessible to more teams.'
+    10: 'TODAY
+
+
+      Specialist suppliers attract larger rounds while enterprises begin training their own agents.'
+    11: '2025 - 2026
+
+
+      Demand expanded beyond code into workplace tasks that need realistic software and expert graders.'
+- id: ed148p
+  type: pp_drivers
+  section: Growth drivers
+  title: 'What pushed the RL environments
+
+    market forward, year after year?'
+  events:
+  - year: '2010'
+    text: Atari standardizes interactive RL tasks
+    impact: 1.5
+  - year: '2013'
+    text: Deep RL proves pixels train
+    impact: 2.0
+  - year: '2015'
+    text: Deep RL becomes reproducible
+    impact: 1.5
+  - year: '2016'
+    text: OpenAI Gym standardizes APIs
+    impact: 3.0
+  - year: '2016'
+    text: Universe turns apps into environments
+    impact: 2.0
+  - year: '2017'
+    text: Unity opens realistic game worlds
+    impact: 2.0
+  - year: '2017'
+    text: Dota self-play proves scale
+    impact: 2.0
+  - year: '2018'
+    text: OpenAI Five scales self-play
+    impact: 2.5
+  - year: '2019'
+    text: AlphaStar validates multi-agent training
+    impact: 2.0
+  - year: '2019'
+    text: Habitat accelerates embodied training
+    impact: 2.0
+  - year: '2019'
+    text: Dota reaches world champions
+    impact: 2.0
+  - year: '2020'
+    text: Simulation throughput becomes a moat
+    impact: 1.5
+  - year: '2021'
+    text: GPU physics speeds robot learning
+    impact: 2.0
+  - year: '2021'
+    text: MuJoCo becomes freely available
+    impact: 2.0
+  - year: '2022'
+    text: MuJoCo becomes open source
+    impact: 2.0
+  - year: '2022'
+    text: Gym transitions to Gymnasium
+    impact: 1.5
+  - year: '2023'
+    text: WebArena brings realistic websites
+    impact: 2.0
+  - year: '2023'
+    text: Agent benchmarks expose low success
+    impact: 1.5
+  - year: '2024'
+    text: OSWorld brings real desktops
+    impact: 2.0
+  - year: '2024'
+    text: Parallel browser testing matures
+    impact: 1.5
+  - year: '2024'
+    text: Environment fidelity becomes differentiator
+    impact: 1.5
+  - year: '2025'
+    text: Gymnasium formalizes the standard
+    impact: 1.5
+  - year: '2025'
+    text: Agent training shifts toward tools
+    impact: 2.0
+  - year: '2025'
+    text: Security tasks gain RL interest
+    impact: 1.5
+  - year: '2025'
+    text: Enterprise workflows become training worlds
+    impact: 1.5
+  - year: '2026'
+    text: Centific launches RLEaaS
+    impact: 2.0
+  - year: '2026'
+    text: Bugcrowd launches security environments
+    impact: 2.0
+  - year: '2026'
+    text: Scale open-sources AgentEnv
+    impact: 2.5
+  - year: '2026'
+    text: Safety hardens training sandboxes
+    impact: 1.5
+  - year: '2026'
+    text: Offline worlds support frontier RL
+    impact: 2.0
+  note:
+  - We kept the events we believe pushed RL environments forward the most
+  - Ratings are our estimates, with all the sources at the end of the report
+- id: ed149
+  type: x/growth_engines_have_run_out
+  section: Growth drivers
+  title: Which growth engines have run out of steam?
+  note: We identified older approaches that are increasingly complemented by interactive tasks and specialized training.
+  src: 149
+  t:
+    6: Static text examples for training agents
+    8: Executable worlds let agents learn by doing tasks
+    9: Short coding puzzles as the main practice format
+    11: Real software projects and multi-step work now join
+    12: Static tests that only rank models, with no training
+    14: Reusable tasks can support evaluation and training
+    15: Custom-built closed environment tooling
+    17: Open hubs and shared frameworks widen access
+    18: Simple right or wrong scores on narrow tasks
+    20: Expert rubrics now assess complex outcomes
+    21: Waiting for a stronger general model
+    23: Focused training can improve a specialist agent
+    24: ⛔
+    25: ⛔
+    26: ⛔
+    27: ⛔
+    28: ⛔
+    29: ⛔
+- id: ed150
+  type: x/has_most_contributed_market_growth
+  section: Growth drivers
+  title: What has most contributed to market growth recently?
+  note: We selected documented releases and financing announcements that expand supply or access. Funding is company-wide, not environment revenue.
+  src: 150
+  t:
+    12: 2026 (MAY)
+    13: Prime Intellect made Lab generally available, lowering the barrier to agent evaluation and training {1|Prime Intellect}
+    14: 2026 (JUL)
+    15: Bespoke Labs announced $40M across seed and Series A rounds to build reliable agent environments {1|Bespoke Labs}
+    16: 2026 (JUL)
+    17: Prime Intellect announced $130M in new funding to build its open training infrastructure {1|Prime Intellect}
+    18: 2026 (JUL)
+    19: Mercor announced plans to acquire Deeptune, bringing a specialist environment supplier into its data business {1|Mercor}
+    20: 2026 (SEP)
+    21: Snorkel AI announced $350M in Series E funding to expand its factory for agentic data and environments {1|Snorkel AI}
+    22: 2026 (OCT)
+    23: Plato raised $16M in a Series A led by Nava Ventures to expand simulated workplaces for training and testing AI agents {1|Plato}
+- id: ed151
+  type: x/forces_continuously_push_market_forward
+  section: Growth drivers
+  title: What forces continuously push this market forward?
+  note: We selected continuing drivers from supplier reports, technical releases and training case studies.
+  src: 151
+  t:
+    6: Agents increasingly need executable practice worlds to learn useful multi-step actions
+    7: Growth in workplace automation creates demand for environments that mirror real jobs
+    8: Open frameworks and shared software replicas reduce the need to rebuild basic tooling
+    9: Published training gains give buyers a reason to invest in task-specific improvement
+    10: Capital for environment specialists and data firms funds more task design and review
+    19: MARKET
+- id: ed152
+  type: x/could_make_market_grow_faster
+  section: Growth drivers
+  title: What could make the market grow faster?
+  note: We selected improvements that could lower production costs or strengthen confidence in training outcomes.
+  src: 152
+  t:
+    11: 'Proof of gains on fresh tasks
+
+      after training in simulations'
+    12: 'Access to real work data
+
+      with clear usage rights'
+    13: Automated task design that adds volume without weakening the reliability of rewards
+    14: Shared software replicas that let teams build and test new tasks at lower cost
+    15: Reliable evidence that gains in simulated work carry over to real deployed agents
+- id: ed153
+  type: x/slows_adoption_down
+  section: Growth drivers
+  title: Which drivers compound over time instead of resetting?
+  src: 153
+  t:
+    6: '📊
+
+      Each agent failure offers an example for designing better tasks and reward checks'
+    7: '🔧
+
+      Each reusable tool replica can support new practice tasks'
+    8: '📈
+
+      Each measured training gain can build buyer confidence'
+    9: '🔍
+
+      Each grading failure helps teams catch similar shortcuts'
+    10: '🧩
+
+      Each new task can extend a shared environment catalog'
+    11: '🤝
+
+      Each new customer can add examples of realistic workflows'
+    12: '🧠
+
+      Each trained model can expose harder problems to practice next'
+    13: '⚙️
+
+      Each shared component reduces repeated engineering work'
+    14: '1'
+    15: '2'
+    16: '3'
+    17: '4'
+    18: '5'
+    19: '6'
+    20: '7'
+    21: '8'
+- id: ed154
+  type: x/drivers_feed_each_other
+  section: Growth drivers
+  title: Which RL environments drivers feed each other?
+  src: 154
+  t:
+    6: More training gains can attract customers who supply more realistic tasks
+    7: More agent attempts expose failures that inform the next training tasks
+    8: Better graders make practice more useful and help earn repeat buyer trust
+    9: More funding helps suppliers build and test a wider range of environments
+    10: More workflows can yield more reusable components for future environments
+    11: Shared components cut build costs and make new task catalogs more viable
+    12: More buyers can support deeper investment in specialized task expertise
+    13: Better tool replicas can increase task realism and demand for practice
+    14: 📈
+    15: 📈
+    16: 📈
+    17: 📈
+    18: 📈
+    19: 📈
+- id: ed155
+  type: agenda
+  section: Investor bets
+  current: 9
+  src: 155
+- id: ed156
+  type: x/rounds_were_announced_last
+  section: Investor bets
+  title: 'Which rounds were
+
+    announced last?'
+  page: 1/2
+  note: We list the latest equity rounds of RL environments startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+  src: 156
+  t:
+    13: 2026 (NOV)
+    14: Plurai raised a $13M seed round led by Team8. It builds stateful digital-twin simulations of agent tools {1|Plurai}
+    15: 2026 (NOV)
+    16: Mercor raised an undisclosed late-stage round for its expert recruitment and AI training data {1|Mercor}
+    17: 2026 (NOV)
+    18: Alterra Labs raised a $12M seed round led by Oak HC/FT for its work tasks {1|Fortune}
+    19: 2026 (OCT)
+    20: Plato raised a $16M Series A led by Nava for its computer use {1|PR Newswire}
+    21: 2026 (OCT)
+    22: Labelbox raised a $93M late-stage round led by Infinitum for its AI training data and evaluation {1|Labelbox}
+    23: 2026 (OCT)
+    24: Phinity raised a $5.2M seed round led by Uncork for its science and simulation {1|Phinity}
+- id: ed157
+  type: x/rounds_were_announced_last_2
+  section: Investor bets
+  title: 'Which rounds were
+
+    announced last?'
+  page: 2/2
+  note: We list the latest equity rounds of RL environments startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+  src: 157
+  t:
+    14: 2026 (OCT)
+    15: Preference Model raised a $16M seed round led by Andreessen Horowitz for its science and simulation {1|Wilson Sonsini}
+    16: 2026 (OCT)
+    17: Halluminate raised a $30M Series A led by Oak HC/FT for its reinforcement learning environments {1|Halluminate}
+    18: 2026 (SEP)
+    19: Proximal raised a $15M seed round led by General Catalyst for its coding tasks {1|Proximal}
+    20: 2026 (SEP)
+    21: Snorkel AI raised a $350M late-stage round led by Insight for its automated AI training data development {1|PR Newswire}
+    22: 2026 (SEP)
+    23: micro1 raised a $100M Series B led by Dream for its expert-generated AI training and evaluation data {1|Forbes}
+    24: 2026 (AUG)
+    25: Idler raised a $9M seed round led by Paradigm for its RL environments for agentic AI {1|Runtimewire}
+- id: iv_deals
+  type: x/rounds_were_announced_last
+  section: Investor bets
+  title: Which deals shaped the market?
+  note: We use announced strategic transactions, partnerships and commitments. Reported values are not necessarily final deal prices.
+  src: 156
+  t:
+    13: 2026 (NOV)
+    14: Handshake AI partnered with Fireworks AI to build enterprise practice environments for its model training platform {1|Handshake AI}
+    15: 2026 (OCT)
+    16: micro1 committed $1B over the next 12 months to acquire and license company operating data for realistic training worlds {1|micro1}
+    17: 2026 (SEP)
+    18: Google completed a Mechanize talent deal after reported talks above $1.5B. Final terms were not disclosed {1|Google}
+    19: 2026 (JUL)
+    20: Mercor announced it would acquire Deeptune, its existing supplier of simulated work environments, for an undisclosed price {1|Mercor}
+    21: 2026 (FEB)
+    22: Mercor acquired Sepal AI, adding a team specializing in expert training data, evaluation and interactive practice environments {1|Mercor}
+    23: 2025 (JUN)
+    24: Meta took a reported 49% stake in Scale AI for about $14B, expanding its relationship with the AI data supplier {1|Meta}
+- id: ed158
+  type: fundbars
+  section: Investor bets
+  title: 'How has fundraising activity
+
+    evolved recently?'
+  bars:
+  - x: 2025 H1
+    v: 422
+    ann: Turing, $111M top round, in 15 rounds
+  - x: 2025 H2
+    v: 514
+    ann: Mercor, $350M top round, in 8 rounds
+  - x: 2026 H1
+    v: 198
+    ann: Patronus AI, $50M top round, in 9 rounds
+  - x: 2026 H2
+    v: 881
+    ann: Snorkel AI, $350M top round, in 16 rounds
+  note:
+  - We add up the disclosed equity rounds of the RL environments startups we track, by half-year
+  - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
+  src: 158
+- id: ed159
+  type: fundbars
+  section: Investor bets
+  title: 'How much have RL environments
+
+    startups raised each year?'
+  note:
+  - We add up the disclosed equity rounds of the RL environments startups in our database, which is complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to mid-November, and rounds with no public amount count as zero
+  src: 159
+  bars:
+  - x: '2024'
+    v: 105
+    ann: SuperAnnotate, $36M top round, in 9 rounds
+  - x: '2025'
+    v: 936
+    ann: Mercor, $350M top round, in 23 rounds
+  - x: '2026'
+    v: 1078
+    ann: Snorkel AI, $350M top round, in 25 rounds
+- id: ed160
+  type: x/stands_out_funding
+  section: Investor bets
+  title: 'What stands out in
+
+    RL environments funding?'
+  note: We drew these insights from our tracker of 57 RL environments equity rounds announced since January 2024, worth about $2.1B
+  src: 160
+  t:
+    6: Platforms and human data took about 84% of the capital raised since 2024, ahead of Work tasks with about 8%
+    7: 44 of the 57 rounds since 2024 disclosed an amount, and the median disclosed round was $16M
+    8: US startups closed 54 of the 57 rounds and took $2B, about 96% of all the money raised since 2024
+    9: 8 rounds of $100M or more took 63% of the money, so most of the money goes to smaller rounds
+    10: The $350M round of Mercor is the biggest since 2024, ahead of the $350M round of Snorkel AI
+    11: Seed was the most common round, with 25 of the 57 rounds, ahead of Series A with 11 and Series B with 6
+- id: ed162
+  type: x/has_changed_recently
+  section: Investor bets
+  title: 'What has changed
+
+    recently?'
+  note: We used our tracker of RL environments equity rounds, complete from January 2024, and company releases and the press
+  src: 162
+  t:
+    6: 'BEFORE
+
+
+      Before 2024, the money went to human data firms, with Scale AI valued over $1B in 2019, Snorkel AI in 2021 and Turing in 2021, long before practice worlds.'
+    7: 'AFTER
+
+
+      Since 2024, 57 rounds raised $2.1B. Platforms and human data takes the biggest share, ahead of Work tasks, as labs buy worlds to train agents.'
+- id: ed164
+  type: fundbars
+  section: Investor bets
+  title: 'How much does the top
+
+    RL environments deal weigh?'
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
+  src: 164
+  unit: pct
+  bars:
+  - x: '2024'
+    v: 34
+    ann: SuperAnnotate, $36M top round, out of 9 rounds
+  - x: '2025'
+    v: 37
+    ann: Mercor, $350M top round, out of 23 rounds
+  - x: 2026 (YTD)
+    v: 32
+    ann: Snorkel AI, $350M top round, out of 25 rounds
+- id: ed165p
+  type: pp_raises
+  section: Investor bets
+  title: 'Who are investors backing most
+
+    in the RL environments space right now?'
+  rounds:
+  - name: Snorkel AI
+    amt: 350000000
+    date: Q3 2026
+    stage: late-stage
+    src: ../../assets/logos/snorkel-ai.png
+  - name: Prime Intellect
+    amt: 130000000
+    date: Q3 2026
+    stage: Series A
+    src: ../../assets/logos/prime-intellect.png
+  - name: micro1
+    amt: 100000000
+    date: Q3 2026
+    stage: Series B
+    src: ../../assets/logos/micro1.png
+  - name: Labelbox
+    amt: 92900000
+    date: Q4 2026
+    stage: late-stage
+    src: ../../assets/logos/labelbox.png
+  note:
+  - We listed the biggest equity rounds raised by RL environments startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+- id: ed166p
+  type: pp_raises
+  section: Investor bets
+  title: 'Who did investors back the most
+
+    in RL environments in earlier years?'
+  rounds:
+  - name: Mercor
+    amt: 350000000
+    date: '2025'
+    stage: Series C
+    src: ../../assets/logos/mercor.png
+  - name: Scale AI
+    amt: 325000000
+    date: '2021'
+    stage: late-stage
+    src: ../../assets/logos/scale-ai.png
+  - name: Handshake
+    amt: 200000000
+    date: '2022'
+    stage: late-stage
+    src: ../../assets/logos/handshake.png
+  - name: Scale AI
+    amt: 155000000
+    date: '2020'
+    stage: late-stage
+    src: ../../assets/logos/scale-ai.png
+  note:
+  - We listed the biggest equity rounds raised by RL environments startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+- id: ed167
+  type: x/where_did_most_capital_go
+  section: Investor bets
+  title: 'Where did most
+
+    of the capital go?'
+  note: We used our tracker of 57 RL environments equity rounds announced since January 2024, worth about $2.1B. IPOs, debt and grants are left out
+  src: 167
+  t:
+    6: PLATFORMS AND HUMAN DATA
+    7: WORK TASKS
+    8: CODING TASKS
+    9: '31'
+    10: DEALS
+    11: '8'
+    12: '7'
+    13: $1.8B
+    14: '
+
+      RAISED ($)'
+    15: $177M
+    16: $79M
+    17: Mercor, Snorkel AI, Prime Intellect, Turing, Invisible, HUD
+    18: EXAMPLES OF STARTUPS
+    19: Patronus AI, Luel, Halluminate, Taste Labs, Idler
+    20: Bespoke Labs, Datacurve, Proximal, Mechanize, Polymath
+    24: SINCE 2024
+- id: ed168p
+  type: invbets
+  section: Investor bets
+  handle: rl-environments
+  title: 'Where did RL environment investors
+
+    put their money this past year?'
+  note:
+  - We added up every equity round of RL environments startups in our tracker over the last year
+  - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Platforms and human data
+    names:
+    - Snorkel AI
+    - Prime Intellect
+    v: $792M
+    pct: 73% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/snorkel-ai.png
+    - src: ../../assets/logos/prime-intellect.png
+    - src: ../../assets/logos/micro1.png
+  - name: Work tasks
+    names:
+    - Patronus AI
+    - Luel
+    v: $151M
+    pct: 14% of total
+    w: 19.1
+    logos:
+    - src: ../../assets/logos/patronus-ai.png
+    - src: ../../assets/logos/luel.png
+    - src: ../../assets/logos/fav/halluminate.png
+  - name: Computer use
+    names:
+    - Deeptune
+    - Plato
+    v: $59M
+    pct: 5% of total
+    w: 7.5
+    logos:
+    - src: ../../assets/logos/fav/deeptune.png
+    - src: ../../assets/logos/plato.png
+  - name: Coding tasks
+    names:
+    - Bespoke Labs
+    - Proximal
+    v: $55M
+    pct: 5% of total
+    w: 7.0
+    logos:
+    - src: ../../assets/logos/bespoke-labs.png
+    - src: ../../assets/logos/proximal.png
+    - src: ../../assets/logos/mechanize.png
+  - name: Science and simulation
+    names:
+    - Phinity
+    v: $21M
+    pct: 2% of total
+    w: 2.7
+    logos:
+    - src: ../../assets/logos/phinity.png
+- id: ed169
+  type: x/most_active_investors
+  section: Investor bets
+  title: 'Who are the most
+
+    active investors?'
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 57 rounds
+  src: 169
+  t:
+    7: GENERAL CATALYST
+    8: FELICIS
+    9: ANDREESSEN HOROWITZ
+    10: '4'
+    11: DEALS
+    12: '2'
+    13: '2'
+    14: $53M
+    15: FUNDED ($)
+    16: $450M
+    17: $59M
+    18: Mercor, Good Start Labs
+    19: EXAMPLES OF STARTUPS
+    20: Mercor (twice)
+    21: Deeptune, Preference Model
+    25: SINCE 2024
+    26: OAK HC/FT
+    27: INSIGHT
+    28: '2'
+    29: '1'
+    30: $42M
+    31: $350M
+    32: Halluminate, Alterra Labs
+    33: Snorkel AI
+- id: ed170
+  type: agenda
+  section: Top players
+  current: 10
+  src: 170
+- id: ed171p
+  type: pp_grid
+  section: Top players
+  title: 'Who are the top players
+
+    in RL environments today?'
+  cells:
+  - - []
+    - []
+    - []
+  - - []
+    - []
+    - []
+  - - []
+    - []
+    - []
+  tiles:
+  - src: ../../assets/logos/pp_live/rl-environments/s10-00.png
+    x: 219.0
+    y: 272.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-01.png
+    x: 444.0
+    y: 272.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-02.png
+    x: 676.9
+    y: 272.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-03.png
+    x: 315.0
+    y: 296.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-04.png
+    x: 549.0
+    y: 296.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-05.png
+    x: 772.3
+    y: 296.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-06.png
+    x: 219.0
+    y: 376.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-07.png
+    x: 315.0
+    y: 400.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-08.png
+    x: 444.0
+    y: 376.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-09.png
+    x: 549.0
+    y: 400.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-10.png
+    x: 724.9
+    y: 376.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-11.png
+    x: 219.0
+    y: 479.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-12.png
+    x: 496.7
+    y: 479.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-13.png
+    x: 676.9
+    y: 479.8
+  - src: ../../assets/logos/pp_live/rl-environments/s10-14.png
+    x: 315.0
+    y: 504.9
+  - src: ../../assets/logos/pp_live/rl-environments/s10-15.png
+    x: 772.1
+    y: 504.9
+  cols:
+  - Leaders
+  - Challengers
+  - Newcomers
+  rows:
+  - Coding RL
+  - Computer use
+  - RL infra
+  note:
+  - We placed private pure players by main product and stage, from funding news, websites and the press
+  - We left out listed companies like Meta and OpenAI, and all our sources are at the end of the report
+- id: ed172
+  type: x/different_types_startup
+  section: Top players
+  title: What are the different types of startup?
+  note: We group suppliers by their primary product or market role. Some companies span multiple categories.
+  src: 172
+  t:
+    5: '💼
+
+      Enterprise & professional workflows: real work'
+    6: '🖥️
+
+      Computer & browser use: agents operate apps'
+    7: '🛡️
+
+      Cybersecurity & safety: test safe agent behavior'
+    8: '💻
+
+      Coding & software engineering: agents repair code'
+    9: '🎮
+
+      Games, social & physical simulation: agents act'
+    10: '🧰
+
+      RL environment platforms: build and run tasks'
+    11: '👥
+
+      Human-data-led RL environments: experts guide tasks'
+    12: '🧪
+
+      Science, mathematics & engineering: solve hard tasks'
+    13: '1'
+    14: '2'
+    15: '3'
+    16: '4'
+    17: '5'
+    18: '6'
+    19: '7'
+    20: '8'
+- id: ed174
+  type: x/have_been_different_waves_hot
+  section: Top players
+  title: What have been the different waves of ‘hot’ startups over time?
+  note: We group companies by visible milestones and changing product priorities. The last period is a scenario, not a prediction.
+  src: 174
+  t:
+    6: '2019 - 2022
+
+
+      Scale and Snorkel reached $1B valuations as training data became a valuable product. Turing began supplying coding data to OpenAI.'
+    7: '2023 - 2024
+
+
+      Mercor emerged from recruiting. Halluminate was founded in 2024 around the gap between model reasoning and professional work.'
+    8: '2025
+
+
+      Mechanize launched virtual workplaces, Veris AI launched enterprise simulation, and Prime Intellect opened its Environments Hub.'
+    9: 'TODAY
+
+
+      Mercor acquired Deeptune and raised $750M. Halluminate and Plato raised capital for simulated professional work.'
+    10: '?
+
+
+      Future winners may create harder tasks without needing a human to write every one. They must also prove models cannot simply game their scoring rules.'
+- id: ed175
+  type: x/startups_stand_out
+  section: Top players
+  title: Which RL environments startups stand out?
+  note: We selected companies with recent funding, commercial traction or distinctive environment products. This is not a ranking.
+  src: 175
+  t:
+    18: It acquired Deeptune and raised $750M at a $20B valuation
+    19: MERCOR
+    20: It raised $16M for repeatable simulated digital workplaces
+    21: PLATO
+    22: It raised $350M at a $3.5B valuation for its data business
+    23: SNORKEL AI
+    24: Standard Capital backed its platform where anyone can sell worlds
+    25: HUD
+    26: It raised $13M and launched its agent simulation platform
+    27: PLURAI
+- id: ed176
+  type: x/startups_news_lately
+  section: Top players
+  title: Which startups are in the news lately?
+  page: 1/2
+  note: We selected recent company announcements tied directly to agent practice environments. Funding is not environment revenue.
+  src: 176
+  t:
+    12: 2026 (NOV)
+    13: Plurai launched its simulation platform and raised $13M in seed funding to help teams find and fix agent failures before deployment {1|Plurai}
+    14: 2026 (NOV)
+    15: Mercor raised $750M at a $20B valuation to expand its work on agent evaluations, model training and realistic practice worlds {1|Mercor}
+    16: 2026 (NOV)
+    17: Handshake AI joined the Fireworks ecosystem to build realistic enterprise environments for teams training AI agents {1|Handshake AI}
+    18: 2026 (OCT)
+    19: Plato raised $16M led by Nava Ventures to build repeatable simulated workplaces where agents can learn from feedback {1|Plato}
+    20: 2026 (OCT)
+    21: Labelbox announced over $100M in Series E financing, including equity and credit, at a $1.3B rounded pre-money valuation {1|Labelbox}
+    22: 2026 (OCT)
+    23: Halluminate raised $30M and said it built practice worlds with four of the five leading closed-source US labs {1|Halluminate}
+- id: ed177
+  type: x/startups_news_lately_2
+  section: Top players
+  title: Which startups are in the news lately?
+  page: 2/2
+  note: We selected recent funding and strategic milestones tied to interactive training environments, with deal estimates clearly distinguished.
+  src: 177
+  t:
+    13: 2026 (SEP)
+    14: Snorkel AI raised $350M at a $3.5B valuation as it expanded its business supplying expert data and simulated worlds to labs {1|Snorkel AI}
+    15: 2026 (SEP)
+    16: Google completed a talent deal for Mechanize after reported talks above $1.5B. The final terms were not publicly disclosed {1|Google}
+    17: 2026 (JUL)
+    18: Mercor announced a deal for Deeptune, whose simulated workplace software it had already used as a customer. Price was not disclosed {1|Mercor}
+    19: 2026 (JUL)
+    20: Prime Intellect raised $130M led by Radical Ventures to expand its open infrastructure for training and evaluating agents {1|Prime Intellect}
+    21: 2026 (JUL)
+    22: Bespoke Labs announced $40M across two funding rounds to build more realistic environments for reliable AI agents {1|Bespoke Labs}
+    23: 2026 (JUN)
+    24: Patronus AI raised $50M in Series B funding and previewed a Digital World Model for agent training and simulation {1|Patronus AI}
+- id: ed178
+  type: x/current_market_leaders
+  section: Top players
+  title: Who are the current market leaders?
+  note: We use public commercial milestones, product positioning and strategic backing to identify visible contenders, not market-share leaders.
+  src: 178
+  t:
+    7: Mercor and Snorkel AI stand out for expert-led training data and worlds
+    9: 'EXPERT
+
+      DATA'
+    10: Prime Intellect and HUD make environments easier to build and share
+    12: 'OPEN
+
+      PLATFORMS'
+    13: Patronus AI is building digital world models for agent simulation
+    15: 'WORLD
+
+      MODELS'
+    19: Deeptune, now part of Mercor, and Plato recreate digital workplaces for AI
+    21: 'WORKPLACE
+
+      SIMULATION'
+    22: Halluminate serves four of the five leading closed-source US AI labs
+    24: 'FINANCE
+
+      WORKFLOWS'
+    25: Scale AI attracted a reported $14B investment from Meta
+    27: STRATEGIC BACKING
+- id: ed182
+  type: x/leads_each_link_from_content
+  section: Top players
+  title: Who leads each RL environments link, from tasks to training?
+  note: We map representative suppliers to the part of the workflow where their public products stand out.
+  src: 182
+  t:
+    11: TASK DESIGN
+    12: WORLD BUILD
+    13: GRADING
+    14: TESTING
+    15: TRAINING
+    16: Mercor and Snorkel AI bring human expertise into training data and task design, including complex professional workflows.
+    17: Deeptune and Plato build realistic digital workplaces where agents can practice using software without touching live systems.
+    18: Scale AI combines expert-designed tasks with automated checks, while Preference Model focuses on preventing reward hacking.
+    19: Halluminate benchmarks finance work and Patronus AI tests whether world models predict the next state correctly.
+    20: Prime Intellect combines environments with training and deployment tools in an open stack.
+- id: ed184
+  type: x/any_new_disruptive_startups_emerging
+  section: Top players
+  title: Any new disruptive startups emerging recently?
+  note: We selected younger specialists with publicly announced launches or financing milestones directly tied to environment design.
+  src: 184
+  t:
+    12: 2026 (NOV)
+    13: Plurai launched a simulation platform for self-improving agents and announced $13M in seed funding {1|Plurai}
+    14: 2026 (OCT)
+    15: Plato raised $16M to build repeatable simulated workplaces for AI agents learning real tasks {1|Plato}
+    16: 2026 (OCT)
+    17: Preference Model emerged with an approach to building training worlds that resist reward hacking {1|Preference Model}
+    18: 2026 (OCT)
+    19: Halluminate raised $30M to expand its financial work environments into related professional fields {1|Halluminate}
+    20: 2026 (JUL)
+    21: Bespoke Labs announced $40M across two rounds to build realistic environments for more reliable agents {1|Bespoke Labs}
+    22: 2026 (JUN)
+    23: HUD raised $16M to build a platform where people can create and sell agent training environments {1|HUD}
+- id: ed185
+  type: x/ones_disrupting_value_chain
+  section: Top players
+  title: Which ones are disrupting the value chain?
+  src: 185
+  t:
+    11: TASK DESIGN
+    12: WORLD BUILD
+    13: GRADING
+    14: TESTING
+    15: TRAINING
+    16: Mercor and Snorkel AI move expert input beyond static examples toward tasks that agents can repeatedly attempt and learn from.
+    17: Deeptune and Plato replace fragile training on live software with repeatable simulated workplaces where agents can practice.
+    18: Preference Model tackles the risk that a model gets a high score without solving the task, while Scale AI uses automated checks.
+    19: Halluminate starts with a benchmark to find gaps in model capabilities before designing practice tasks.
+    20: Prime Intellect opens the infrastructure for training, evaluation and environment sharing so teams can improve their own models.
+- id: ed186
+  type: x/ones_working_moonshots
+  section: Top players
+  title: Which ones are working on moonshots?
+  note: We use stated company ambitions. These are uncertain long-term technical goals, not evidence of completed capabilities.
+  src: 186
+  t:
+    7: '🧠
+
+      Prime Intellect wants to make open model training widely accessible'
+    8: '⚙️
+
+      Mechanize aims to automate ordinary work across the entire economy'
+    9: '💼
+
+      Mercor aims to turn professional expertise into machine capabilities'
+    10: '🌐
+
+      Patronus AI aims to simulate the world of work with digital models'
+    11: '🧪
+
+      Bespoke Labs aims to make agents reliable on complex tasks'
+    12: '🔁
+
+      Plurai aims to make agents improve from simulated experience'
+    13: '🏢
+
+      Plato aims to give AI a safe practice world for real digital jobs'
+    14: '🎯
+
+      Preference Model aims to build tasks that advanced AI cannot game'
+    15: '1'
+    16: '2'
+    17: '3'
+    18: '4'
+    19: '5'
+    20: '6'
+    21: '7'
+    22: '8'
+- id: ed188
+  type: x/startups_passed_1b
+  section: Top players
+  title: Which RL environments startups passed $1B?
+  note: We use publicly announced or reported company valuations. These cover the entire business, not just environment revenue.
+  src: 188
+  t:
+    6: Scale AI grew from training data to simulated agent worlds and attracted a Meta investment at a valuation above $29B in 2025.
+    7: SCALE AI
+    9: Mercor raised $750M at a $20B valuation in 2026 after adding Deeptune to its expert data business.
+    11: Snorkel AI shifted from data software to finished data and environments, reaching a $3.5B valuation in 2026.
+    12: SNORKEL AI
+    14: Turing raised $111M at a $2.2B valuation in 2025 after growing from a talent platform into AI data.
+    15: TURING
+    17: MERCOR
+- id: ed189
+  type: x/long_did_take_them_become
+  section: Top players
+  title: How long did it take them to pass $1B?
+  note: We count from company founding to the first public valuation of at least $1B, including milestones before the move into environments.
+  src: 189
+  t:
+    8: '2025'
+    19: '2016'
+    20: Scale AI took about 3 years (2016 - 2019)
+    21: Mercor took about 2 years (2023 - 2025)
+    22: Snorkel AI took about 2 years (2019 - 2021)
+    23: Turing took about 3 years (2018 - 2021)
+- id: ed191
+  type: agenda
+  section: Startup killers
+  current: 11
+  src: 191
+- id: ed192
+  type: x/startups_stumbled_lately
+  section: Startup killers
+  title: Which RL environments startups stumbled lately?
+  page: 1/2
+  note: We included earlier setbacks at human data suppliers that later built scored environments. We used company statements and credible reporting.
+  src: 192
+  t:
+    12: 2023 (JAN)
+    13: Scale AI cut 20% of its workforce after a period of aggressive hiring and a market slowdown {1|TechCrunch}
+    14: 2024 (MAY)
+    15: Scale AI closed its Austin contractor office and cut contract staff in Dallas and San Francisco {1|The Information}
+    16: 2025 (JAN)
+    17: Scale AI faced a worker lawsuit alleging psychological harm from reviewing disturbing content {1|TechCrunch}
+    18: 2025 (MAY)
+    19: Surge AI faced a proposed class action in California alleging AI data workers were wrongly classified {1|Bloomberg Law}
+    20: 2025 (JUN)
+    21: Google planned to cut ties with Scale AI, its data supplier, after Meta took a large stake {1|Reuters}
+    22: 2025 (JUL)
+    23: Scale AI cut 200 employees and ended work with 500 contractors after expanding too fast {1|TechCrunch}
+- id: ed195
+  type: x/startups_stumbled_lately_2
+  section: Startup killers
+  title: Which RL environments startups stumbled lately?
+  page: 2/2
+  note: We used company disclosures, court records, technical reviews and reporting. Legal claims are allegations, not findings of wrongdoing.
+  src: 195
+  t:
+    13: 2026 (MAR)
+    14: Mercor suffered a supply chain attack involving LiteLLM and later confirmed some expert data was affected {1|Mercor}
+    15: 2026 (MAY)
+    16: Mercor faced a proposed class action alleging that its AI training experts were misclassified as contractors {1|AI Trainers}
+    17: 2026 (JUL)
+    18: OpenAI estimated that around 30% of tasks in Scale AI’s SWE-Bench Pro coding benchmark were broken {1|OpenAI}
+    19: 2026 (JUL)
+    20: Handshake AI faced a federal lawsuit seeking unpaid wages from its AI training business in California {1|Court docket}
+    21: 2026 (OCT)
+    22: AIChamp introduced factory study terms after moving away from its earlier virtual training gyms {1|DataPacts}
+    23: 2026 (OCT)
+    24: Privacy group noyb filed five complaints against Scale AI over alleged monitoring of European AI data workers {1|noyb}
+- id: ed199p
+  type: pp_killers
+  section: Startup killers
+  mode: warning
+  title: Which RL environments companies have shown warning signs?
+  signs:
+  - Big|layoffs
+  - Client|loss
+  - Worker|claims
+  - Product or|data flaws
+  - Changed|course
+  rows:
+  - name: Scale AI
+    slug: scale-ai
+    ini: S
+    domain: scale.com
+    cells:
+    - 20% cut|Jan 2023
+    - Google exit|plan 2025
+    - Worker suits|2025
+    - Scoring flaws|July 2026
+    - ''
+    src: ../../assets/logos/scale-ai.png
+  - name: Surge AI
+    slug: surge-ai
+    ini: S
+    domain: surgehq.ai
+    cells:
+    - ''
+    - ''
+    - Worker suit|May 2025
+    - ''
+    - ''
+    src: ../../assets/logos/surge-ai.png
+  - name: Mercor
+    slug: mercor
+    ini: M
+    domain: mercor.com
+    cells:
+    - ''
+    - ''
+    - Worker suit|May 2026
+    - Data breach|Mar 2026
+    - ''
+    src: ../../assets/logos/mercor.png
+  - name: Handshake AI
+    slug: handshake-ai
+    ini: H
+    domain: joinhandshake.com
+    cells:
+    - ''
+    - ''
+    - Wage suit|July 2026
+    - ''
+    - ''
+    src: ../../assets/logos/handshake.png
+  - name: AIChamp
+    slug: aichamp
+    ini: A
+    domain: aichamp.com
+    cells:
+    - ''
+    - ''
+    - ''
+    - ''
+    - Factory shift|Oct 2026
+    src: ../../assets/logos/fav/aichamp.png
+  - name: Appen
+    slug: appen
+    ini: A
+    domain: appen.com
+    cells:
+    - ''
+    - Google exit|Mar 2024
+    - ''
+    - ''
+    - ''
+    src: ../../assets/logos/appen.png
+  note:
+  - We tracked verified events across environment builders and the human data suppliers that support them.
+  - We left cells empty where evidence was missing and treated legal allegations as unproven claims.
+- id: ed200
+  type: x/why_startups_fail
+  section: Startup killers
+  title: Why do RL environments startups fail?
+  note: We drew on technical studies, company disclosures and reporting on lab buying. These are potential failure modes, not measured causes of company closures.
+  src: 200
+  t:
+    0: They fail when practice tasks miss real work demands
+    2: 'TASK
+
+      REALISM'
+    3: They fail when the tests reward wrong or incomplete work
+    5: 'SCORE
+
+      DESIGN'
+    6: They fail when agents have seen the answers in training
+    8: 'ANSWER
+
+      LEAKAGE'
+    9: They fail when sensitive expert data is exposed
+    11: 'DATA
+
+      SECURITY'
+    12: They fail when major labs move the work back in house
+    14: 'BUYER
+
+      DEPENDENCE'
+    15: They fail when agents exploit shortcuts to win
+    17: REWARD HACKS
+    24: 💀
+    25: 💀
+    26: 💀
+    27: 💀
+    28: 💀
+    29: 💀
+- id: ed203
+  type: agenda
+  section: Startup strategies
+  current: 12
+  src: 203
+- id: ed204
+  type: x/startups_news_lately
+  section: Startup strategies
+  title: Which RL environments startups scored big recently?
+  page: 1/2
+  note: We use announced or reported financing and strategic transactions. Company valuations include businesses beyond environments.
+  src: 204
+  t:
+    12: 2025 (JUN)
+    13: Meta invested a reported $14B for a 49% stake in Scale AI, expanding its commercial ties with the AI training data supplier {1|Meta}
+    14: 2025 (OCT)
+    15: Mercor raised $350M at a $10B valuation after moving from recruitment to supplying specialized human expertise to AI labs {1|Mercor}
+    16: 2026 (JUL)
+    17: Prime Intellect raised $130M at a reported $1B valuation to expand its open infrastructure for training AI agents {1|Prime Intellect}
+    18: 2026 (SEP)
+    19: Snorkel AI raised $350M at a $3.5B valuation after shifting from selling software to supplying data and simulated worlds {1|Snorkel AI}
+    20: 2026 (OCT)
+    21: Halluminate raised $30M and reported a mid-eight-figure revenue run rate while remaining profitable in its data business {1|Halluminate}
+    22: 2026 (NOV)
+    23: Mercor raised $750M at a $20B valuation to invest further in agent training, evaluations and practice environments {1|Mercor}
+- id: ed205
+  type: x/rounds_were_announced_last_2
+  section: Startup strategies
+  title: Which RL environments startups scored big recently?
+  page: 2/2
+  note: We picked the biggest disclosed rounds of RL environments startups since 2024, from our tracker of rounds
+  src: 205
+  t:
+    14: 2025 (FEB)
+    15: Mercor raised a $100M Series B led by Felicis for its expert recruitment and AI training data {1|TechCrunch}
+    16: 2025 (MAY)
+    17: Snorkel AI raised a $100M late-stage round led by Addition for its automated AI training data development {1|Snorkel AI}
+    18: 2025 (JUN)
+    19: Turing raised a $111M late-stage round led by Khazanah Nasional for its expert data for frontier AI {1|Turing}
+    20: 2025 (OCT)
+    21: Mercor raised a $350M Series C led by Felicis for its expert recruitment and AI training data {1|Mercor}
+    22: 2026 (JUL)
+    23: Prime Intellect raised a $130M Series A led by Radical for its training and evaluation infrastructure {1|Prime}
+    24: 2026 (SEP)
+    25: Snorkel AI raised a $350M late-stage round led by Insight for its automated AI training data development {1|PR Newswire}
+- id: ed206
+  type: x/success_look_like_market
+  section: Startup strategies
+  title: How does success look like in this market?
+  note: We infer recurring success criteria from company products, customer disclosures and published research on training reliability.
+  src: 206
+  t:
+    7: They win by making practice feel like actual work
+    9: 'REALISTIC
+
+      WORLDS'
+    10: They win by capturing what experts know about work
+    12: 'EXPERT
+
+      INPUT'
+    13: They win by making scores hard for models to game
+    15: 'TRUSTED
+
+      GRADERS'
+    16: They win by letting agents repeat tasks safely
+    18: 'REPEATABLE
+
+      TASKS'
+    19: They win by proving that practice improves agents
+    21: 'MODEL
+
+      GAINS'
+    22: They win when labs pay to use their training worlds
+    24: COMMERCIAL PROOF
+    25: 🏆
+    26: 🏆
+    27: 🏆
+    28: 🏆
+    29: 🏆
+    30: 🏆
+- id: ed207
+  type: x/did_leaders_get_where
+  section: Startup strategies
+  title: How did the leaders get where they are?
+  page: 1/2
+  note: We use public company histories and product milestones. These are plausible contributors to traction, not proof of causation.
+  src: 207
+  t:
+    6: '🖥️
+
+      Scale AI added realistic simulated applications to its expert data business'
+    7: '🧪
+
+      Snorkel AI shifted from selling software to delivering finished data'
+    8: '💻
+
+      Turing repurposed its engineering network to supply coding data'
+    9: '👥
+
+      Mercor turned expert recruitment into AI training infrastructure'
+    10: '🧰
+
+      HUD built a platform where others can create and sell environments'
+    11: '💼
+
+      Halluminate specialized in finance and found gaps in models'
+    12: '🏢
+
+      Deeptune built realistic work simulations and sold to Mercor'
+    13: '🌐
+
+      Prime Intellect opened a hub for sharing practice worlds'
+- id: ed208
+  type: x/did_leaders_get_where_2
+  section: Startup strategies
+  title: How did the leaders get where they are?
+  page: 2/2
+  note: We use public company product and financing milestones. The examples describe strategic choices, not a proven formula.
+  src: 208
+  t:
+    7: '🛡️
+
+      Preference Model focused on environments that resist reward hacking'
+    8: '🎯
+
+      Plato focused on repeatable simulated workplaces for model training'
+    9: '🤝
+
+      Handshake AI partnered with Fireworks to bring environments to firms'
+    10: '🌐
+
+      Patronus AI moved from static evaluation toward digital world simulation'
+    11: '🔬
+
+      Bespoke Labs combined data research with realistic agent training worlds'
+    12: '⚙️
+
+      Veris AI brought simulated experience to enterprise agent training'
+    13: '📊
+
+      micro1 committed capital to license real company operating data'
+    14: '🔁
+
+      Plurai launched a simulation layer to improve agents through practice'
+- id: ed209p
+  type: pp_winner
+  section: Startup strategies
+  title: 'Why might Prime Intellect lead
+
+    the RL environments market?'
+  companies:
+  - short: Prime Intellect
+    src: ../../assets/logos/pp_live/rl-environments/s12-00.png
+  - short: Scale AI
+    src: ../../assets/logos/pp_live/rl-environments/s12-01.png
+  - short: Snorkel AI
+    src: ../../assets/logos/pp_live/rl-environments/s12-02.png
+  - short: AfterQuery
+    src: ../../assets/logos/pp_live/rl-environments/s12-03.png
+  - short: Tinker
+    src: ../../assets/logos/pp_live/rl-environments/s12-04.png
+  criteria:
+  - name: Env catalog
+    why: Speeds training
+    ticks:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 1
+  - name: Hosted RL
+    why: Cuts setup
+    ticks:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+  - name: Verifiers
+    why: Improves rewards
+    ticks:
+    - 1
+    - 0
+    - 1
+    - 0
+    - 0
+  - name: Coding tasks
+    why: High demand
+    ticks:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+  - name: Open ecosystem
+    why: Drives usage
+    ticks:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 1
+  - name: Funding scale
+    why: Funds compute
+    ticks:
+    - 1
+    - 0
+    - 1
+    - 1
+    - 0
+  note:
+  - We compared companies with the same business model on what matters most to customers
+  - We used company reports and public records, and all our sources are at the end of the report
+- id: ed210
+  left: A TYPICAL EARLY RL STARTUP
+  logo: halluminate
+  note:
+  - We use Halluminate’s financing update, its finance benchmark and Fortune’s reporting on its product focus.
+  - We use a fictional early-stage supplier as a baseline to illustrate the contrast, not as a market average.
+  right: HALLUMINATE
+  rows:
+  - - They start with a broad mix of unrelated agent tasks
+    - They start with financial and professional workflows
+  - - They design tasks before measuring where models fail
+    - They use benchmarks to find gaps before building tasks
+  - - They use invented examples that lack business context
+    - They use anonymized data drawn from real private deals
+  - - They test one isolated action at a time in a simple app
+    - They test a complete company acquisition review process
+  - - They rely on short tasks that finish in a few actions
+    - They include work that can take hundreds of agent steps
+  - - They rely on generalists to define correct answers
+    - They have practicing finance experts write and review tasks
+  - - They report demos without showing customers or sales
+    - They reported work with four of five top closed US labs
+  - - They spend on expansion before proving commercial demand
+    - They reported a mid-eight-figure run rate and profits
+  section: Startup strategies
+  src: 210
+  title: How Halluminate found a niche in financial work
+  type: contrast
+  logo_src: ../../assets/logos/fav/halluminate.png
+- id: ed211
+  left: A TYPICAL EARLY RL STARTUP
+  logo: deeptune
+  note:
+  - We use Deeptune’s Series A announcement, Mercor’s acquisition release and Fortune’s transaction reporting.
+  - We use a fictional early-stage supplier as a baseline to illustrate the contrast, not as a market average.
+  right: DEEPTUNE
+  rows:
+  - - They train agents with examples rather than practice
+    - They build simulated workplaces for repeated practice
+  - - They focus on isolated tasks with limited software use
+    - They recreate the digital tools used for real office work
+  - - They sell simple tests rather than interactive worlds
+    - They sell environments where agents can learn by doing
+  - - They depend on models already knowing how software works
+    - They target the gap between knowing and doing real work
+  - - They try to learn how to sell before building the product
+    - They already had Mercor as a customer before the deal
+  - - They raise funding without a clear specialist focus
+    - They raised $43M to build more realistic practice worlds
+  - - They build a small tool that is hard to use elsewhere
+    - They built software that can support many work settings
+  - - They remain independent while scaling their customer base
+    - They became part of Mercor, with the price undisclosed
+  section: Startup strategies
+  src: 211
+  title: How Deeptune made digital workplaces valuable to Mercor
+  type: contrast
+  logo_src: ../../assets/logos/fav/deeptune.png
+- id: ed212
+  left: A TYPICAL EARLY RL STARTUP
+  logo: prime-intellect
+  note:
+  - We use Prime Intellect’s Environments Hub launch, Series A announcement and reported company-wide sales.
+  - We use a fictional early-stage supplier as a baseline to illustrate the contrast, not as a market average.
+  right: PRIME INTELLECT
+  rows:
+  - - They keep their training worlds within one closed platform
+    - They opened a community hub for sharing training worlds
+  - - They build tools that address just one part of training
+    - They combine training tools with environments and serving
+  - - They ask customers to rely on external model providers
+    - They help organizations build and train their own models
+  - - They sell static examples that are difficult to reuse
+    - They give teams a place to share and reuse environments
+  - - They focus on demonstrations instead of training tools
+    - They offer an open stack for training and deploying models
+  - - They focus on a single domain or application at launch
+    - They cover tasks from games and code to dialogue
+  - - They depend on a small round to fund the next milestone
+    - They raised $130M led by Radical Ventures in July 2026
+  - - They count product usage without disclosing sales figures
+    - They reported over $100M in company-wide annualized sales
+  section: Startup strategies
+  src: 212
+  title: How Prime Intellect opened up agent training infrastructure
+  type: contrast
+  logo_src: ../../assets/logos/prime-intellect.png
+- id: ed213
+  left: A TYPICAL EARLY RL STARTUP
+  logo: scale-ai
+  note:
+  - We use Scale AI’s environment product materials, its launch announcement and Reuters’ reporting on Meta.
+  - We use a fictional early-stage supplier as a baseline to illustrate the contrast, not as a market average.
+  right: SCALE AI
+  rows:
+  - - They offer static data with no way for agents to act
+    - They offer realistic simulations of professional software
+  - - They focus on a single way for agents to use software
+    - They offer web apps, desktop systems and tool interfaces
+  - - They use simplified examples with little real context
+    - They curate files and data that reflect messy business work
+  - - They leave customers to define tasks and correct answers
+    - They offer expert-designed goals and automated scoring
+  - - They record only a final answer without tracking actions
+    - They support recording actions and inspecting task state
+  - - They make users build the training infrastructure alone
+    - They support parallel training and evaluation workloads
+  - - They offer environments that cannot be reset for practice
+    - They support resetting state and examining model rewards
+  - - They grow without attracting a major strategic investor
+    - They attracted Meta’s reported $14B minority investment
+  section: Startup strategies
+  src: 213
+  title: How Scale AI extended expert data into interactive worlds
+  type: contrast
+  logo_src: ../../assets/logos/scale-ai.png
+- id: ed214
+  left: A TYPICAL EARLY RL STARTUP
+  logo: hud
+  note:
+  - We use HUD’s Series A and benchmark announcements and its lead investor’s explanation of the platform.
+  - We use a fictional early-stage supplier as a baseline to illustrate the contrast, not as a market average.
+  right: HUD
+  rows:
+  - - They build only the environments their own team needs
+    - They let other teams build and sell training environments
+  - - They focus on models without testing how they use apps
+    - They began by solving problems in computer-use evaluation
+  - - They keep benchmark work separate from training products
+    - They built benchmarks as part of their environment business
+  - - They wait for the market to define what agents can do
+    - They evaluated OpenAI’s Operator at its public launch
+  - - They rely on generic tasks with little professional input
+    - They developed spreadsheet evaluations for financial work
+  - - They focus on one benchmark and leave its flaws untouched
+    - They improved the OSWorld benchmark for computer use
+  - - They sell bespoke work without a shared creation platform
+    - They build software for third parties to create worlds
+  - - They fund product development entirely from early sales
+    - They raised $16M in a Series A led by Standard Capital
+  section: Startup strategies
+  src: 214
+  title: How HUD made environment creation a platform business
+  type: contrast
+  logo_src: ../../assets/logos/hud.png
+- id: ed215
+  type: x/divider_9
+  src: 215
+  t:
+    3: SOURCES
+    4: RL ENVIRONMENTS
+- id: ed216
+  type: x/divider_10
+  src: 216
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'Epoch AI, state of
+
+      RL environments'
+    4: Epoch AI’s review of how labs buy RL environments, who builds them and what they cost
+    5: We used it for the types of worlds, prices per task and the main buyers. It also framed our market definition.
+    7: 'Prime Intellect,
+
+      Environments Hub'
+    8: Prime Intellect’s launch post and updates on its open hub of environments
+    9: We used it for the number of worlds, creators and downloads. It also showed how open hubs spread the market.
+    10: 'Scale AI,
+
+      AgentEnv release'
+    11: Scale AI’s release of AgentEnv, its open set of environments for training agents
+    12: We used it for the open release and the kinds of work covered. It also showed how incumbents answer the startups.
+    13: 'Mercor, Deeptune
+
+      acquisition'
+    14: Mercor’s announcement that it is buying Deeptune, a builder of work environments
+    15: We used it for the deal and Deeptune’s focus on workplace worlds. It also showed buyers taking out builders.
+    16: 'Mercor,
+
+      Series D'
+    17: Mercor’s announcement of its $750M round at a $20B value in November 2026
+    18: We used it for the round, the value and the plans for training worlds. It also showed the scale of the leader.
+  links:
+    3: https://epoch.ai/gradient-updates/state-of-rl-envs
+    7: https://www.primeintellect.ai/blog/environments
+    10: https://labs.scale.com/blog/introducing-agentenv
+    13: https://www.mercor.com/blog/mercor-to-acquire-deeptune/
+    16: https://www.mercor.com/blog/series-d/
+  section: Sources
+- id: ed217
+  type: x/divider_10
+  src: 217
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'The Information,
+
+      Mercor at $2B'
+    4: The Information’s report that Mercor reached $2B of gross annualized revenue
+    5: We used it for the sales pace of Mercor in 2026. It also anchored our market size, with the share paid to experts.
+    7: 'Halluminate,
+
+      Series A'
+    8: Halluminate’s post on its $30M Series A and its work with leading closed AI labs
+    9: We used it for the round and the number of labs it serves. It also showed how computer use worlds are sold.
+    10: 'Anthropic,
+
+      reward seeking'
+    11: Anthropic’s alignment research on models that learn to game their graders
+    12: We used it for the risk of reward hacking. It also showed why better graders and worlds matter to the labs.
+    13: 'OpenAI, coding
+
+      evaluations'
+    14: OpenAI’s post on noise and broken tasks in coding tests such as SWE-bench
+    15: We used it for the share of broken tasks. It also showed how hard it is to build graders that hold up.
+    16: 'PR Newswire,
+
+      Plato raises $16M'
+    17: Plato’s release on its $16M round to build training grounds for real work
+    18: We used it for the round and its focus on office work. It also showed new entrants in workplace worlds.
+  links:
+    3: https://www.theinformation.com/briefings/exclusive-mercor-hit-2-billion-gross-annualized-revenue
+    7: https://www.halluminate.ai/blog/series-a
+    10: https://alignment.anthropic.com/2026/reward-seeker/
+    13: https://openai.com/index/separating-signal-from-noise-coding-evaluations/
+    16: https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html
+  section: Sources
+- id: ed218
+  type: x/divider_10
+  src: 218
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'Prime Intellect,
+
+      Series A'
+    4: Prime Intellect’s post on its Series A and its plans for open training
+    5: We used it for the round and the link between compute and worlds. It also showed the platform business model.
+    7: 'Prime Intellect,
+
+      Zapier case'
+    8: Prime Intellect’s case study on Zapier training agents in custom environments
+    9: We used it for the gains a company got from its own worlds. It also showed demand beyond the big labs.
+    10: 'Snorkel AI,
+
+      $350M round'
+    11: Snorkel AI’s release on its $350M round to scale data for frontier AI
+    12: We used it for the round and its expert data work. It also showed the platforms and human data segment.
+    13: 'arXiv,
+
+      SWE-bench'
+    14: The SWE-bench paper, which turned real GitHub issues into tasks for models
+    15: We used it for the origin of coding worlds. It also set the start of our timeline of the market.
+    16: 'arXiv,
+
+      OSWorld'
+    17: The OSWorld paper, a test of agents doing tasks on real computers
+    18: We used it for the origin of computer use worlds. It also showed how tests turned into training worlds.
+  links:
+    3: https://www.primeintellect.ai/blog/series-a
+    7: https://www.primeintellect.ai/case-study/zapier
+    10: https://snorkel.ai/press/snorkel-ai-raises-350m-to-scale-the-data-factory-for-frontier-ai/
+    13: https://arxiv.org/abs/2310.06770
+    16: https://arxiv.org/abs/2404.07972
+  section: Sources
+- id: ed219
+  type: x/divider_10
+  src: 219
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'Handshake AI,
+
+      Fireworks deal'
+    4: Handshake AI’s post on its partnership with Fireworks AI on RL environments
+    5: We used it for the deal and its focus on companies. It also showed buyers beyond the big labs.
+    7: 'European Commission,
+
+      AI Act rules'
+    8: The European Commission’s notice that its rules for general purpose AI models apply
+    9: We used it for the rules that apply to model makers. It also framed the safety and testing needs.
+    10: 'SemiAnalysis, RL
+
+      environments'
+    11: SemiAnalysis’ analysis of RL environments and RL for science at the big labs
+    12: We used it for how labs spend on worlds and compute. It also cross-checked our view of the buyers.
+    13: 'TechCrunch, bets
+
+      on environments'
+    14: TechCrunch’s report on Silicon Valley’s bets on environments to train AI agents
+    15: We used it for early rounds and the views of founders and investors. It also dated the start of the boom.
+    16: 'Fortune, Halluminate
+
+      $30M round'
+    17: Fortune’s report on Halluminate’s $30M Series A
+    18: We used it to cross-check the round and its investors. It also confirmed the demand from closed labs.
+  links:
+    3: https://joinhandshake.com/research/ai/fireworks-handshake-rl-environments/
+    7: https://digital-strategy.ec.europa.eu/en/news/eu-rules-general-purpose-ai-models-start-apply-bringing-more-transparency-safety-and-accountability
+    10: https://newsletter.semianalysis.com/p/rl-environments-and-rl-for-science
+    13: https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/
+    16: https://fortune.com/2026/10/01/halluminate-raises-30-million-series-a-oakhc-ft/
+  section: Sources
+- id: src_all_1
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Preference Model targets reward hacking
+      pub: A16Z
+      d: '2026-10-07'
+      url: https://a16z.com/announcement/investing-in-preference-model
+      key: false
+    - t: A worker classification suit against Mercor was filed May…
+      pub: AI Trainers Jobs
+      d: 2026-07-31 (case status check)
+      url: https://aitrainers.jobs/platforms/court-cases
+      key: false
+    - t: Security and reward hacking risk
+      pub: Anthropic
+      d: Aug 2026
+      url: https://alignment.anthropic.com/2026/reward-seeker
+      key: true
+    - t: Scale founded in 2016
+      pub: Apnews
+      d: '2025-06-13'
+      url: https://apnews.com/article/4b55aabf7ea018e38ffdccb66e37cf26
+      key: false
+    - t: Appen offers end-to-end RL environment construction
+      pub: Appen
+      d: Undated (accessed 2026-11-30)
+      url: https://www.appen.com/reinforcement-learning-environments
+      key: false
+    - t: Existing computer-use benchmarks can miss real-world task…
+      pub: arXiv
+      d: '2026-06-28'
+      url: https://arxiv.org/abs/2606.29537
+      key: false
+    - t: OSWorld real computer workflows
+      pub: arXiv
+      d: '2024-04-11'
+      url: https://arxiv.org/abs/2404.07972
+      key: true
+    - t: Reward validity and training benefit
+      pub: arXiv
+      d: '2026-11-23'
+      url: https://arxiv.org/abs/2611.30207
+      key: false
+    - t: SWE-bench code tasks
+      pub: arXiv
+      d: '2023-10-10'
+      url: https://arxiv.org/abs/2310.06770
+      key: true
+    - t: SWE-Gym dedicated training environment
+      pub: arXiv
+      d: '2024-12-30'
+      url: https://arxiv.org/abs/2412.21139
+      key: false
+    - t: 'Table 1, exact stage counts. PR column: 805598, 583809,…'
+      pub: arXiv
+      d: '2026-02-27'
+      url: https://arxiv.org/html/2602.23866v1#S3.SS7
+      key: false
+    - t: WebArena realistic interactive web environment
+      pub: arXiv
+      d: '2023-07-25'
+      url: https://arxiv.org/abs/2307.13854
+      key: false
+    - t: Appen announced Google contract termination in January 2024
+      pub: ASX filing
+      d: 2024-02-27 (annual report)
+      url: https://financialfilings.com/filings/appen-limited/annual-report/2024/38104693
+      key: false
+    - t: Google talent deal reported, final terms undisclosed
+      pub: Aventure
+      d: '2026-09-11'
+      url: https://aventure.vc/news/2026-09-11-google-has-a-new-edge-in-the-ai-race
+      key: false
+    - t: Plato funding round
+      pub: Axios
+      d: '2026-10-28'
+      url: https://www.axios.com/pro/enterprise-software-deals/2026/10/28/workplace-simulation-plato-16-million-nava
+      key: false
+    - t: Research environment supplier
+      pub: Bespoke Labs
+      d: '2026-07-06'
+      url: https://bespokelabs.ai/blog/bespoke-labs-raises-40m-to-build-environments-that-enable-reliable-agents
+      key: false
+    - t: Research training and scoring
+      pub: Bespoke Labs
+      d: '2026-09-10'
+      url: https://bespokelabs.ai/blog/introducing-autoresearchexam
+      key: false
+  - - t: Surge AI faced a proposed worker misclassification class…
+      pub: Bloomberg Law
+      d: '2025-05-20'
+      url: https://news.bloomberglaw.com/litigation/ai-training-firm-surge-ai-hit-with-worker-misclassification-suit
+      key: false
+    - t: Mechanize talent deal, as reported by Business Insider
+      pub: Business Insider
+      d: '2026-09-11'
+      url: https://www.businessinsider.com/google-completes-deal-for-ai-agents-startup-mechanize-2026-9
+      key: false
+    - t: RL specialist and broad supplier market landscape
+      pub: Cleverx
+      d: '2026-10-16'
+      url: https://cleverx.com/blog/companies-building-rl-environments-2026
+      key: false
+    - t: AIChamp moved from Virtual Gyms to factory robot studies,…
+      pub: Datapacts
+      d: 2026-11-17 (source check)
+      url: https://datapacts.com/rl-environments/companies/aichamp
+      key: false
+    - t: AIChamp service terms took effect October 22, 2026
+      pub: Datapacts
+      d: 2026-11-09 (source check)
+      url: https://datapacts.com/rl-environments/companies
+      key: false
+    - t: The psychological harm case was voluntarily dismissed in…
+      pub: Datapacts
+      d: 2026-11-09 (source check)
+      url: https://datapacts.com/buyers/incidents
+      key: false
+    - t: Deeptune funding
+      pub: Deeptune
+      d: '2026-03-19'
+      url: https://deeptune.com/blog/series-a
+      key: false
+    - t: Anthropic spending discussion, not actual expenditure
+      pub: Epoch AI
+      d: '2026-01-12'
+      url: https://epoch.ai/gradient-updates/state-of-rl-envs
+      key: true
+    - t: Scale AI created SWE-Bench Pro, designated flawed by Epoch AI
+      pub: Epoch AI
+      d: '2026-09-01'
+      url: https://epoch.ai/benchmarks/swe-bench-pro/review
+      key: false
+    - t: General-purpose AI rules become enforceable
+      pub: Europa
+      d: undated
+      url: https://ai-act-service-desk.ec.europa.eu/en/faq
+      key: false
+    - t: Model-provider transparency and copyright obligations
+      pub: European Commission
+      d: '2025-08-01'
+      url: https://digital-strategy.ec.europa.eu/en/news/eu-rules-general-purpose-ai-models-start-apply-bringing-more-transparency-safety-and-accountability
+      key: true
+    - t: Deeptune raised $43M and deal price undisclosed
+      pub: Fortune
+      d: '2026-07-09'
+      url: https://fortune.com/2026/07/09/ai-unicorn-mercor-acquires-deeptune-brendan-foody-investor-a16z-openai-anthropic
+      key: false
+    - t: Halluminate customers and strategy
+      pub: Fortune
+      d: '2026-10-01'
+      url: https://fortune.com/2026/10/01/halluminate-raises-30-million-series-a-oakhc-ft
+      key: true
+    - t: Snorkel reached $1B in two years in 2021
+      pub: GlobeNewswire
+      d: '2021-08-09'
+      url: https://www.globenewswire.com/news-release/2021/08/09/2277249/0/en/snorkel-ai-raises-85-million-at-1-billion-valuation-for-data-centric-ai.html
+      key: false
+    - t: Four of five leading US closed labs, company-reported
+      pub: Halluminate
+      d: '2026-10-01'
+      url: https://www.halluminate.ai/blog/series-a
+      key: true
+    - t: Halluminate 88-task benchmark uses dynamic environments
+      pub: Halluminate
+      d: '2026-08-11'
+      url: https://www.halluminate.ai/blog/due-diligence-bench
+      key: false
+- id: src_all_2
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Handshake Fireworks partnership
+      pub: Handshake
+      d: '2026-11-03'
+      url: https://joinhandshake.com/research/ai/fireworks-handshake-rl-environments
+      key: true
+    - t: Payouts, employer network and partner company count,…
+      pub: Handshake
+      d: 2026-11-30 (accessed)
+      url: https://joinhandshake.com/ai/data-partnerships/license
+      key: false
+    - t: Environment building platform
+      pub: HUD
+      d: '2026-06-30'
+      url: https://www.hud.ai/blog
+      key: false
+    - t: Google planned to cut ties with Scale AI after Meta took a…
+      pub: Investing.com
+      d: '2025-06-13'
+      url: https://www.investing.com/news/stock-market-news/exclusivegoogle-scale-ais-largest-customer-plans-split-after-meta-deal-sources-say-4095811
+      key: false
+    - t: Meta stake in Scale AI, amount reported by Reuters
+      pub: Investing.com
+      d: '2025-06-12'
+      url: https://www.investing.com/news/stock-market-news/meta-finalizes-investment-in-scale-ai-valuing-startup-at-29-billion-4094272
+      key: false
+    - t: Snorkel shift from software to data and environments
+      pub: Investing.com
+      d: '2026-09-22'
+      url: https://www.investing.com/news/economy-news/exclusivesnorkel-ai-valued-at-35-billion-amid-surging-demand-for-complex-ai-training-data-4910976
+      key: false
+    - t: Handshake AI faced a federal unpaid-wages suit filed July…
+      pub: Justia
+      d: 2026-07-20 (filing date)
+      url: https://dockets.justia.com/docket/california/candce/3%3A2026cv07498/474660
+      key: false
+    - t: Labelbox financing with credit facility, pre-money valuation
+      pub: Labelbox
+      d: '2026-10-14'
+      url: https://labelbox.com/blog/labelbox-series-e
+      key: false
+    - t: Mechanize virtual work mission
+      pub: Mechanize
+      d: '2025-04-17'
+      url: https://www.mechanize.work/announcing-mechanize-inc
+      key: false
+    - t: 108 unsafe runs out of 180, or 60%
+      pub: Mercor
+      d: '2026-11-13'
+      url: https://www.mercor.com/blog/how-frontier-models-miss-risk-in-routine-enterprise-work
+      key: false
+    - t: Mercor acquisition announcement
+      pub: Mercor
+      d: '2026-07-09'
+      url: https://www.mercor.com/blog/mercor-to-acquire-deeptune
+      key: true
+    - t: Mercor confirmed a March 2026 supply chain attack
+      pub: Mercor
+      d: '2026-06-25'
+      url: https://www.mercor.com/blog/update-on-mercor-security-incident
+      key: false
+    - t: Mercor founding in 2023
+      pub: Mercor
+      d: undated
+      url: https://www.mercor.com/newsroom
+      key: false
+    - t: Mercor funding and valuation
+      pub: Mercor
+      d: '2026-11-10'
+      url: https://www.mercor.com/blog/series-d
+      key: true
+    - t: Mercor raised $350M at $10B in October 2025
+      pub: Mercor
+      d: '2025-10-27'
+      url: https://www.mercor.com/blog/series-c
+      key: false
+    - t: Micro1 spending commitment
+      pub: micro1
+      d: '2026-10-09'
+      url: https://www.micro1.ai/blog/micro1-commits-1b-to-enterprise-data-acquisition
+      key: false
+    - t: Noyb filed five privacy complaints against Scale AI on…
+      pub: Noyb
+      d: '2026-10-27'
+      url: https://noyb.eu/index.php/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers
+      key: false
+  - - t: Benchmark contamination
+      pub: OpenAI
+      d: '2026-02-23'
+      url: https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified
+      key: false
+    - t: Broken tests
+      pub: OpenAI
+      d: '2026-07-08'
+      url: https://openai.com/index/separating-signal-from-noise-coding-evaluations
+      key: true
+    - t: O1 reasoning model trained with RL
+      pub: OpenAI
+      d: '2024-09-12'
+      url: https://openai.com/index/learning-to-reason-with-llms
+      key: false
+    - t: Public Gym beta
+      pub: OpenAI
+      d: '2016-04-27'
+      url: https://openai.com/index/openai-gym-beta
+      key: false
+    - t: Mercor acquired Sepal AI, an RL environment supplier
+      pub: Orrick
+      d: '2026-02-06'
+      url: https://www.orrick.com/News/2026/02/Mercor-Acquires-Sepal-AI
+      key: false
+    - t: Sepal AI acquisition
+      pub: Orrick
+      d: '2026-02-06'
+      url: https://www.orrick.com/en/News/2026/02/Mercor-Acquires-Sepal-AI
+      key: false
+    - t: Fleet and Veris products
+      pub: Patronus AI
+      d: Nov 2026
+      url: https://www.patronus.ai/resources/rl-environment-startups
+      key: false
+    - t: Interactive tasks across domains
+      pub: Patronus AI
+      d: '2026-11-22'
+      url: https://www.patronus.ai/benchmarks/globebench
+      key: false
+    - t: Patronus $50M Series B and world model preview
+      pub: Patronus AI
+      d: '2026-06-25'
+      url: https://www.patronus.ai/news/announcing-our-50m-series-b
+      key: false
+    - t: Supplier landscape including Fleet and HUD
+      pub: Patronus AI
+      d: Nov 2026
+      url: https://www.patronus.ai/resources/rl-environment-companies
+      key: false
+    - t: Workplace training and validation
+      pub: Plato
+      d: '2026-10-27'
+      url: https://plato.so/research/computer-work-val
+      key: false
+    - t: Plurai simulation and self-improvement
+      pub: Plurai
+      d: '2026-11-11'
+      url: https://www.plurai.ai/blog/introducing-plurai-simulation-self-improving-layer-for-ai-agents
+      key: false
+    - t: Plato $16M series A, realistic simulated work
+      pub: PR Newswire
+      d: '2026-10-28'
+      url: https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html
+      key: true
+    - t: Plurai $13M seed and launch
+      pub: PR Newswire
+      d: '2026-11-11'
+      url: https://www.prnewswire.com/news-releases/plurai-raises-13m-to-build-the-simulation-infrastructure-for-trustworthy-self-improving-ai-agents-302936422.html
+      key: false
+    - t: All three cumulative metrics
+      pub: Prime Intellect
+      d: '2026-02-10'
+      url: https://www.primeintellect.ai/blog/lab
+      key: false
+    - t: Available integrated training platform
+      pub: Prime Intellect
+      d: '2026-05-07'
+      url: https://www.primeintellect.ai/blog/lab-is-open
+      key: false
+- id: src_all_3
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Feedback loopholes in actual training
+      pub: Prime Intellect
+      d: '2026-04-20'
+      url: https://www.primeintellect.ai/case-study/zapier
+      key: true
+    - t: Measured training gains on held-out tasks
+      pub: Prime Intellect
+      d: '2026-05-07'
+      url: https://www.primeintellect.ai/case-study/ramp
+      key: false
+    - t: Prime Intellect financing
+      pub: Prime Intellect
+      d: '2026-07-08'
+      url: https://www.primeintellect.ai/blog/series-a
+      key: true
+    - t: Public environment hub
+      pub: Prime Intellect
+      d: '2025-08-27'
+      url: https://www.primeintellect.ai/blog/environments
+      key: true
+    - t: Reward hacking is a central challenge when scaling RL
+      pub: Prime Intellect
+      d: '2026-05-20'
+      url: https://www.primeintellect.ai/blog/reward-hacking
+      key: false
+    - t: Environment construction cost and fidelity
+      pub: Scale AI
+      d: '2026-10-05'
+      url: https://labs.scale.com/blog/introducing-agentenv
+      key: true
+    - t: Executable coding evaluation
+      pub: Scale AI
+      d: '2026-03-04'
+      url: https://scale.com/blog/swe-atlas
+      key: false
+    - t: Scale first unicorn valuation and elapsed time
+      pub: Scale AI
+      d: '2019-08-05'
+      url: https://scale.com/blog/series-c
+      key: false
+    - t: Scale launch spans computer and tool use
+      pub: Scale AI
+      d: Feb 2026
+      url: https://scale.com/blog/rl-environments
+      key: false
+    - t: Scale simulation product and graders
+      pub: Scale AI
+      d: undated
+      url: https://scale.com/rlenvironments
+      key: false
+    - t: Scale valuation and commercial relationship
+      pub: Scale AI
+      d: '2025-06-12'
+      url: https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution
+      key: false
+    - t: Reusable practice environments
+      pub: SemiAnalysis
+      d: '2026-01-06'
+      url: https://newsletter.semianalysis.com/p/rl-environments-and-rl-for-science
+      key: true
+    - t: Funding for agentic data factory
+      pub: Snorkel AI
+      d: '2026-09-22'
+      url: https://snorkel.ai/press/snorkel-ai-raises-350m-to-scale-the-data-factory-for-frontier-ai
+      key: true
+    - t: Snorkel 2025 valuation $1.3B
+      pub: Snorkel AI
+      d: '2026-09-22'
+      url: https://snorkel.ai/press/snorkel-ai-valued-at-3-5-billion-amid-surging-demand-for-complex-ai-training-data
+      key: false
+    - t: HUD investor description of environment market
+      pub: Standard Capital
+      d: '2026-06-18'
+      url: https://www.standardcap.com/changelog/post/hud-series-a-led-by-standard-capital
+      key: false
+    - t: Gross annual run rate rose from $100M to $500M over eight…
+      pub: TechCrunch
+      d: '2026-08-20'
+      url: https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom
+      key: false
+  - - t: Large labs build their own environments, creating…
+      pub: TechCrunch
+      d: '2025-09-21'
+      url: https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/?trk=article-ssr-frontend-pulse_little-text-block
+      key: false
+    - t: Major data suppliers enter market
+      pub: TechCrunch
+      d: '2025-09-21'
+      url: https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents
+      key: true
+    - t: Mercor Series B $100M at $2B and previous financing
+      pub: TechCrunch
+      d: '2025-02-20'
+      url: https://techcrunch.com/2025/02/20/mercor-an-ai-recruiting-startup-founded-by-21-year-olds-raises-100m-at-2b-valuation
+      key: false
+    - t: Mercor Series C amount and expert pivot
+      pub: TechCrunch
+      d: '2025-10-27'
+      url: https://techcrunch.com/2025/10/27/mercor-quintuples-valuation-to-10b-with-350m-series-c
+      key: false
+    - t: Prime valuation and funding
+      pub: TechCrunch
+      d: '2026-07-08'
+      url: https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents
+      key: false
+    - t: Scale AI cut 20% of its workforce in January 2023
+      pub: TechCrunch
+      d: '2023-01-10'
+      url: https://techcrunch.com/2023/01/10/scale-ai-cuts-20-of-its-workforce
+      key: false
+    - t: Scale AI cut 200 employees, roughly 14% of staff, and 500…
+      pub: TechCrunch
+      d: '2025-07-16'
+      url: https://techcrunch.com/2025/07/16/scale-ai-lays-off-14-of-staff-largely-in-data-labelling-business
+      key: false
+    - t: Scale AI faced a third worker lawsuit in January 2025…
+      pub: TechCrunch
+      d: '2025-01-22'
+      url: https://techcrunch.com/2025/01/22/scale-ai-is-facing-a-third-worker-lawsuit-in-about-a-month
+      key: false
+    - t: Turing crossed $1B in 2021
+      pub: TechCrunch
+      d: '2021-12-20'
+      url: https://techcrunch.com/2021/12/20/turing-books-87m-at-a-1-1b-valuation-to-help-source-hire-and-manage-engineers-remotely
+      key: false
+    - t: 'Growth context: nearly $1B gross AI revenue run rate by…'
+      pub: The Information
+      d: '2026-04-13'
+      url: https://www.theinformation.com/articles/handshake-mercor-revenue-surges-demand-human-contractors-train-ai
+      key: false
+    - t: June milestone
+      pub: The Information
+      d: '2026-07-06'
+      url: https://www.theinformation.com/briefings/exclusive-mercor-hit-2-billion-gross-annualized-revenue
+      key: true
+    - t: Scale AI closed its Austin office and reduced contract…
+      pub: The Information
+      d: '2024-05-06'
+      url: https://www.theinformation.com/briefings/scale-ai-closes-austin-office-cuts-contractor-count
+      key: false
+    - t: September and early-2026 milestones
+      pub: The Information
+      d: '2026-04-09'
+      url: https://www.theinformation.com/briefings/exclusive-mercor-hit-1-billion-annualized-revenue-breach
+      key: false
+    - t: Turing 2025 valuation and funding
+      pub: Turing
+      d: '2025-06-10'
+      url: https://www.turing.com/blog/turing-raises-111m-to-accelerate-the-future-of-agi
+      key: false
+    - t: Turing supplies coding data to OpenAI
+      pub: Turing
+      d: '2026-05-18'
+      url: https://help.turing.com/articles/2834113361-the-turing-story
+      key: false
+    - t: Veris AI $8.5M seed
+      pub: Veris
+      d: '2025-06-03'
+      url: https://veris.ai/blog/introducing-veris-ai-a-new-way-to-train-enterprise-ai-agents-through-simulated-experience
+      key: false
+- id: ed221
+  type: x/divider_12
+  src: 221
+  t:
+    0: '
+
+
+
+      Thank you for taking the time to go through this report.
+
+
+      Our intention was to make this work useful. Rigorous, yes, but also clear, structured, and easy to navigate, so that knowledge can actually be absorbed and reused. We truly hope the information was digestible, that you learned something meaningful along the way, and that it will prove useful in your own thinking or decision making.
+
+
+      Behind these documents is a team that works hard to produce them and keep them up to date. This is not a one-off effort, and we take the craft seriously.
+
+
+      If you are interested in other markets, we invite you to visit our homepage and explore our other reports. You can use {1|NEWMARKET} for 20% off, or {1|NEWMARKETMAX} for 30% off when purchasing five or more. If a market you care about is not currently in the list, email us and maybe we can cover it.'
+    3: THANK YOU FOR YOUR TIME

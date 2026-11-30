@@ -1,0 +1,190 @@
+ed156:
+  13: 2026 (NOV)
+  14: Plurai raised a $13M seed round led by Team8. It builds stateful digital-twin simulations of agent tools {1|Plurai}
+  15: 2026 (NOV)
+  16: Mercor raised an undisclosed late-stage round for its expert recruitment and AI training data {1|Mercor}
+  17: 2026 (NOV)
+  18: Alterra Labs raised a $12M seed round led by Oak HC/FT for its work tasks {1|Fortune}
+  19: 2026 (OCT)
+  20: Plato raised a $16M Series A led by Nava for its computer use {1|PR Newswire}
+  21: 2026 (OCT)
+  22: Labelbox raised a $93M late-stage round led by Infinitum for its AI training data and evaluation {1|Labelbox}
+  23: 2026 (OCT)
+  24: Phinity raised a $5.2M seed round led by Uncork for its science and simulation {1|Phinity}
+  note: We list the latest equity rounds of RL environments startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed157:
+  14: 2026 (OCT)
+  15: Preference Model raised a $16M seed round led by Andreessen Horowitz for its science and simulation {1|Wilson Sonsini}
+  16: 2026 (OCT)
+  17: Halluminate raised a $30M Series A led by Oak HC/FT for its reinforcement learning environments {1|Halluminate}
+  18: 2026 (SEP)
+  19: Proximal raised a $15M seed round led by General Catalyst for its coding tasks {1|Proximal}
+  20: 2026 (SEP)
+  21: Snorkel AI raised a $350M late-stage round led by Insight for its automated AI training data development {1|PR Newswire}
+  22: 2026 (SEP)
+  23: micro1 raised a $100M Series B led by Dream for its expert-generated AI training and evaluation data {1|Forbes}
+  24: 2026 (AUG)
+  25: Idler raised a $9M seed round led by Paradigm for its RL environments for agentic AI {1|Runtimewire}
+  note: We list the latest equity rounds of RL environments startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed158:
+  bars:
+  - x: 2025 H1
+    v: 422
+    ann: Turing, $111M top round, in 15 rounds
+  - x: 2025 H2
+    v: 514
+    ann: Mercor, $350M top round, in 8 rounds
+  - x: 2026 H1
+    v: 198
+    ann: Patronus AI, $50M top round, in 9 rounds
+  - x: 2026 H2
+    v: 881
+    ann: Snorkel AI, $350M top round, in 16 rounds
+  note:
+  - We add up the disclosed equity rounds of the RL environments startups we track, by half-year
+  - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
+ed159:
+  type: fundbars
+  t: null
+  bars:
+  - x: '2024'
+    v: 105
+    ann: SuperAnnotate, $36M top round, in 9 rounds
+  - x: '2025'
+    v: 936
+    ann: Mercor, $350M top round, in 23 rounds
+  - x: '2026'
+    v: 1078
+    ann: Snorkel AI, $350M top round, in 25 rounds
+  note:
+  - We add up the disclosed equity rounds of the RL environments startups in our database, which is complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to mid-November, and rounds with no public amount count as zero
+ed164:
+  type: fundbars
+  unit: pct
+  t: null
+  bars:
+  - x: '2024'
+    v: 34
+    ann: SuperAnnotate, $36M top round, out of 9 rounds
+  - x: '2025'
+    v: 37
+    ann: Mercor, $350M top round, out of 23 rounds
+  - x: 2026 (YTD)
+    v: 32
+    ann: Snorkel AI, $350M top round, out of 25 rounds
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
+ed165p:
+  rounds:
+  - name: Snorkel AI
+    amt: 350000000
+    date: Q3 2026
+    stage: late-stage
+  - name: Prime Intellect
+    amt: 130000000
+    date: Q3 2026
+    stage: Series A
+  - name: micro1
+    amt: 100000000
+    date: Q3 2026
+    stage: Series B
+  - name: Labelbox
+    amt: 92900000
+    date: Q4 2026
+    stage: late-stage
+  note:
+  - We listed the biggest equity rounds raised by RL environments startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+ed166p:
+  rounds:
+  - name: Mercor
+    amt: 350000000
+    date: '2025'
+    stage: Series C
+  - name: Scale AI
+    amt: 325000000
+    date: '2021'
+    stage: late-stage
+  - name: Handshake
+    amt: 200000000
+    date: '2022'
+    stage: late-stage
+  - name: Scale AI
+    amt: 155000000
+    date: '2020'
+    stage: late-stage
+  note:
+  - We listed the biggest equity rounds raised by RL environments startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+ed167:
+  6: PLATFORMS AND HUMAN DATA
+  9: '31'
+  13: $1.8B
+  17: Mercor, Snorkel AI, Prime Intellect, Turing, Invisible, HUD
+  7: WORK TASKS
+  11: '8'
+  15: $177M
+  19: Patronus AI, Luel, Halluminate, Taste Labs, Idler
+  8: CODING TASKS
+  12: '7'
+  16: $79M
+  20: Bespoke Labs, Datacurve, Proximal, Mechanize, Polymath
+  note: We used our tracker of 57 RL environments equity rounds announced since January 2024, worth about $2.1B. IPOs, debt and grants are left out
+ed169:
+  7: GENERAL CATALYST
+  10: '4'
+  14: $53M
+  18: Mercor, Good Start Labs
+  8: FELICIS
+  12: '2'
+  16: $450M
+  20: Mercor (twice)
+  9: ANDREESSEN HOROWITZ
+  13: '2'
+  17: $59M
+  21: Deeptune, Preference Model
+  26: OAK HC/FT
+  28: '2'
+  30: $42M
+  32: Halluminate, Alterra Labs
+  27: INSIGHT
+  29: '1'
+  31: $350M
+  33: Snorkel AI
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 57 rounds
+ed205:
+  14: 2025 (FEB)
+  15: Mercor raised a $100M Series B led by Felicis for its expert recruitment and AI training data {1|TechCrunch}
+  16: 2025 (MAY)
+  17: Snorkel AI raised a $100M late-stage round led by Addition for its automated AI training data development {1|Snorkel AI}
+  18: 2025 (JUN)
+  19: Turing raised a $111M late-stage round led by Khazanah Nasional for its expert data for frontier AI {1|Turing}
+  20: 2025 (OCT)
+  21: Mercor raised a $350M Series C led by Felicis for its expert recruitment and AI training data {1|Mercor}
+  22: 2026 (JUL)
+  23: Prime Intellect raised a $130M Series A led by Radical for its training and evaluation infrastructure {1|Prime}
+  24: 2026 (SEP)
+  25: Snorkel AI raised a $350M late-stage round led by Insight for its automated AI training data development {1|PR Newswire}
+  note: We picked the biggest disclosed rounds of RL environments startups since 2024, from our tracker of rounds
+ed160:
+  6: Platforms and human data took about 84% of the capital raised since 2024, ahead of Work tasks with about 8%
+  7: 44 of the 57 rounds since 2024 disclosed an amount, and the median disclosed round was $16M
+  8: US startups closed 54 of the 57 rounds and took $2B, about 96% of all the money raised since 2024
+  9: 8 rounds of $100M or more took 63% of the money, so most of the money goes to smaller rounds
+  10: The $350M round of Mercor is the biggest since 2024, ahead of the $350M round of Snorkel AI
+  11: Seed was the most common round, with 25 of the 57 rounds, ahead of Series A with 11 and Series B with 6
+  note: We drew these insights from our tracker of 57 RL environments equity rounds announced since January 2024, worth about $2.1B
+ed162:
+  6: 'BEFORE
+
+
+
+    Before 2024, the money went to human data firms, with Scale AI valued over $1B in 2019, Snorkel AI in 2021 and Turing in 2021, long before practice worlds.'
+  7: 'AFTER
+
+
+
+    Since 2024, 57 rounds raised $2.1B. Platforms and human data takes the biggest share, ahead of Work tasks, as labs buy worlds to train agents.'
+  note: We used our tracker of RL environments equity rounds, complete from January 2024, and company releases and the press

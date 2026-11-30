@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104 TRUST OF BIG LABS, and how each business model gets paid by those labs
   slide:
     id: pp_s06
     type: pp_value
@@ -35,3 +35,309 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: September and early-2026 milestones
+    url: https://www.theinformation.com/briefings/exclusive-mercor-hit-1-billion-annualized-revenue-breach/
+    date: '2026-04-09'
+    quote: Mercor hit over $1 billion in annualized gross revenue earlier this year, up from a $500 million pace in September 2025
+  - claim: June milestone
+    url: https://www.theinformation.com/briefings/exclusive-mercor-hit-2-billion-gross-annualized-revenue
+    date: '2026-07-06'
+    quote: Mercor hit over $2 billion in gross revenue run rate in June, double its pace earlier this year
+  slide:
+    id: xr_mercor
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-06
+    title: 'Mercor’s yearly sales pace grew from
+
+      $500M to $2B in nine months'
+    t:
+      9: $500M
+      10: SEP 2025
+      12: $2B
+      13: JUN 2026
+      15: ×4
+      16: WHY IT IS HOT
+      17: 'Labs now pay experts at a fast growing pace to write tasks and build practice worlds, a sign of a hot market.
+
+
+
+        These are gross sales, most of which go to the contractors, and they cover more than environments.'
+    vbars:
+    - 0.5
+    - 2.0
+    note: We used The Information’s reports of April 9 and July 6, 2026 on Mercor’s gross annualized revenue. These are not audited annual sales
+- after: xr_mercor
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: Gross annual run rate rose from $100M to $500M over eight months
+    url: https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/
+    date: '2026-08-20'
+    quote: expanded its gross annual run rate from $100 million to $500 million over the past eight months
+  slide:
+    id: xr_micro1
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-08
+    title: 'micro1’s yearly sales pace grew from
+
+      $100M to $500M in eight months'
+    t:
+      9: $100M
+      10: DEC 2025
+      12: $500M
+      13: AUG 2026
+      15: ×5
+      16: WHY IT IS HOT
+      17: 'Demand for expert training work is not limited to one supplier, a sign of a hot market, as labs spread their orders.
+
+
+
+        The figures are gross sales of micro1’s whole training data business, including its environments.'
+    vbars:
+    - 0.1
+    - 0.5
+    note: We used TechCrunch’s August 20, 2026 report, based on a person familiar with the company’s finances. These are gross run rates, not audited sales
+- after: xr_micro1
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: Payouts, employer network and partner company count, adjacent KPI labels
+    url: https://joinhandshake.com/ai/data-partnerships/license/
+    date: 2026-11-30 (accessed)
+    quote: $250M Paid out to partners 1M+ Handshake employers 1K+ Partner companies
+  - claim: 'Growth context: nearly $1B gross AI revenue run rate by April, versus $550M in January'
+    url: https://www.theinformation.com/articles/handshake-mercor-revenue-surges-demand-human-contractors-train-ai/
+    date: '2026-04-13'
+    quote: nearly $1 billion, up from $550 million in January
+  slide:
+    id: xr_handshake
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Handshake AI says it has paid $250M
+
+      to companies that license their work data'
+    items:
+    - value: $250M
+      label: Paid out to partner companies that license their own work data
+    - value: 1,000+
+      label: Partner companies that sell their data to Handshake AI for training
+    - value: ~$1B
+      label: Gross yearly sales pace of its whole AI business in April 2026
+    why: This is a sign of a hot market because AI training suppliers now pay real money, at scale, for company work data to build realistic practice worlds.
+    note: We used Handshake’s data partnership page on November 30, 2026, and The Information of April 13, 2026. The payout period is not disclosed
+- after: xr_handshake
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: All three cumulative metrics
+    url: https://www.primeintellect.ai/blog/lab
+    date: '2026-02-10'
+    quote: over 1k+ unique environments have been created by 250+ creators, with more than 100k total environment downloads.
+  - claim: Hub launch date
+    url: https://www.primeintellect.ai/blog/environments
+    date: '2025-08-27'
+    quote: We are launching the Environments Hub to change that
+  slide:
+    id: xr_hub
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-02
+    title: 'Prime Intellect’s open hub drew over
+
+      1,000 environments in under six months'
+    items:
+    - value: 1,000+
+      label: Unique environments created on the hub after its launch in August 2025
+    - value: 250+
+      label: Creators who built and shared environments on the hub by February 2026
+    - value: 100K+
+      label: Downloads of environments from the hub, counted from launch to February
+    why: This is a sign of a hot market because developers adopted a shared place to build and reuse practice worlds within a few months of its launch.
+    note: We used Prime Intellect’s figures of February 10, 2026. All three are lower bounds, and downloads are not unique users or paying clients
+- after: xr_hub
+  link: ed032, signal 5 of the list
+  sources:
+  - claim: Sepal AI acquisition
+    url: https://www.orrick.com/en/News/2026/02/Mercor-Acquires-Sepal-AI
+    date: '2026-02-06'
+    quote: Mercor.io Corporation, an AI-driven recruiting and talent platform, has acquired Sepal AI, Inc.
+  - claim: Deeptune announcement
+    url: https://www.mercor.com/blog/mercor-to-acquire-deeptune/
+    date: '2026-07-09'
+    quote: Today we’re announcing that Mercor will acquire Deeptune, a leading company building environments for reinforcement learning.
+  - claim: Deeptune completion
+    url: https://www.mercor.com/blog/series-d/
+    date: '2026-11-10'
+    quote: That is why we acquired Deeptune earlier this year.
+  - claim: Mechanize talent deal, as reported by Business Insider
+    url: https://www.businessinsider.com/google-completes-deal-for-ai-agents-startup-mechanize-2026-9
+    date: '2026-09-11'
+    quote: The tech giant has completed its talent deal with San Francisco startup Mechanize Inc, public postings show.
+  - claim: Fireworks partnership
+    url: https://joinhandshake.com/research/ai/fireworks-handshake-rl-environments/
+    date: '2026-11-03'
+    quote: Handshake AI partners with Fireworks AI to build enterprise reinforcement learning environments for the Fireworks training platform.
+  slide:
+    id: xr_deals
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'Buyers made four deals for environment
+
+      builders from February to November 2026'
+    headline: Deals for environment builders announced in 2026
+    stats:
+    - v: '2'
+      l: Teams bought by Mercor, Sepal AI in February and Deeptune in July
+    - v: $1.5B+
+      l: Reported talks for Mechanize before Google’s talent deal in September
+    - v: '1'
+      l: Partnership, Handshake AI with Fireworks AI in November, for companies
+    story: Data firms, big labs and training platforms now buy or sign environment teams instead of building them, a sign of a hot market and of real exits for founders.
+    note:
+    - We used deal announcements and Business Insider reporting from February to November 2026
+    - Prices were not disclosed, and the four examples are a selection, not a full count of deals
+- after: xr_deals
+  link: ed032, signal 6 of the list
+  sources: []
+  slide:
+    id: xr_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'RL environments startups raised {db.total_2026}
+
+      in 2026, against {db.total_2024} in 2024'
+    cards:
+    - name: '2024'
+      stats:
+      - v: '{db.total_2024}'
+        l: raised in all, in {db.n_2024} rounds
+      - v: '{db.big_2024}'
+        l: rounds of $100M or more
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+    story: Investors now put far more money into practice worlds and the expert data behind them, a sign of a hot market. {db.big1_name} raised {db.big1_amt} in {db.big1_year}.
+    note:
+    - We added up every equity round raised by RL environments startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- after: xr_funding
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: 108 unsafe runs out of 180, or 60%
+    url: https://www.mercor.com/blog/how-frontier-models-miss-risk-in-routine-enterprise-work/
+    date: '2026-11-13'
+    quote: When it was implicit, they were unsafe in 108 of 180 (60%).
+  slide:
+    id: xr_unsafe
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Frontier agents acted unsafely in 60%
+
+      of tests where the risk was hidden'
+    'on': Unsafe action
+    'off': Safe action
+    unit: runs
+    years:
+    - x: NOVEMBER 2026
+      k: 60
+      n: 100
+      p: 60
+    big: 60%
+    kicker: WHY IT IS HOT
+    story: 'Companies cannot deploy agents that miss hidden risks in routine work, so they need realistic worlds to train and test them, a sign of a hot market.
+
+      These are test runs, not real incidents.'
+    note:
+    - We used Mercor’s study of November 13, 2026 on five frontier models and twelve work tasks
+    - 108 of 180 runs were unsafe when the risk was implicit, and the study comes from a supplier
+- after: ed132
+  link: ed132, scaling task output is hard because expert review and reliable graders must keep up
+  sources:
+  - claim: 'Table 1, exact stage counts; PR column: 805598, 583809, 41349, 32079'
+    url: https://arxiv.org/html/2602.23866v1#S3.SS7
+    date: '2026-02-27'
+    quote: The final dataset contains 32,079 tasks spanning 2014–2025.
+  slide:
+    id: xr_funnel
+    type: sx_faceoff
+    section: Market challenges
+    title: 'Only 32,079 of 805,598 coding candidates
+
+      became tasks that agents could train on'
+    cards:
+    - name: CANDIDATES
+      stats:
+      - v: 805,598
+        l: code fixes linked to an issue and tests
+      - v: 41,349
+        l: set up and run with tests that fail first
+    - name: FINAL TASKS
+      hl: true
+      stats:
+      - v: 32,079
+        l: tasks kept after checking the issue text
+      - v: 4%
+        l: of the starting candidates in the end
+    story: Raw code is plentiful, but tasks that run and score reliably are rare. Suppliers that automate setup and checks remove a costly bottleneck.
+    note:
+    - We used Table 1 of the SWE-rebench V2 paper by Nebius researchers, published February 27, 2026
+    - The yield is 32,079 divided by 805,598, and the tasks cover code written from 2014 to 2025
+- after: pp_s06
+  link: pp_s06, data service contracts, one of the business models on the money map
+  sources:
+  - claim: Contractor payout range of 60%-70%, reported previously
+    url: https://www.theinformation.com/briefings/exclusive-mercor-hit-2-billion-gross-annualized-revenue
+    date: '2026-07-06'
+    quote: The company pays out 60% to 70% of its topline revenue to contractors
+  slide:
+    id: xr_split
+    type: share_waffle
+    section: Value creation
+    title: 'Contractors get about 65 cents of each
+
+      dollar that Mercor bills to AI labs'
+    'on': Paid to contractors
+    'off': Kept by Mercor
+    unit: cents
+    years:
+    - x: MIDPOINT ESTIMATE
+      k: 65
+      n: 100
+      p: 65
+    big: 65¢
+    kicker: WHAT IT MEANS
+    story: Gross sales overstate what expert data suppliers keep. After paying the experts, about 35 cents of each dollar is left for software, staff and profit.
+    note:
+    - We used The Information’s report that Mercor pays 60% to 70% of its sales to contractors
+    - We show the midpoint, 65%, and the ratio was reported in 2025, so it may have changed since

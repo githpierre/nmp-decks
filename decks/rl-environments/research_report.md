@@ -1,0 +1,118 @@
+# Research import re, jsonport
+
+155 answers parsed, 0 YAML errors, 114 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 14 vs 20; no sources
+- **ed010**: length 14: 10 vs 20; length 17: 12 vs 22; no sources
+- **ed011**: length 8: 18 vs 25; no sources
+- **ed012**: status no_data: products and their names change too often to group them reliably without fresh research
+- **ed012**: dropped: no data
+- **ed013**: status no_data: prices are set in private lab contracts and are rarely published
+- **ed013**: dropped: no data
+- **ed014**: no sources
+- **ed015**: no sources
+- **ed016**: length 15: 47 vs 35; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: length 10: 46 vs 62; no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed032**: length 15: 55 vs 43
+- **ed042**: status no_data: Only one indirect sector-wide revenue estimate was located (roughly $1B). The reported Anthropic spending discussion is a budget signal, not a m
+- **ed042**: dropped: no data
+- **ed043**: status no_data: Published vendor counts and quarterly contract sizes are available, but the number of paid contracts per vendor, average contract value and envi
+- **ed043**: dropped: no data
+- **ed044**: status no_data: No defensible bottom-up total is possible without vendor-level environment revenue or purchasing volumes. The indirect $1B estimate cannot valid
+- **ed044**: dropped: no data
+- **ed045**: status no_data: The only located sector-wide estimate is roughly $1B in annual revenue in mid-2026, attributed secondhand to SemiAnalysis by Zylos. Its calculat
+- **ed045**: dropped: no data
+- **ed047p**: status no_data: No credible environment-only revenue shares were found. The eight defined categories also cannot be represented faithfully by the three slots wi
+- **ed047p**: dropped: no data
+- **ed048**: status no_data: The market taxonomy has eight categories, while this layout has three populated category slots. No aggregation is specified, and the associated 
+- **ed048**: dropped: no data
+- **ed049**: status no_data: Procurement reporting identifies large US buyers and some Chinese demand, but no reliable regional environment-only spending shares were found. 
+- **ed049**: dropped: no data
+- **ed050**: status no_data: No four independent forecasts covering the defined environment market were found. Forecasts for reinforcement learning overall include excluded 
+- **ed050**: dropped: no data
+- **ed051**: status no_data: The market lacks a reliable historical environment-only revenue series and directly comparable forecasts. Assigning a precise base, best and wor
+- **ed051**: dropped: no data
+- **ed054**: no sources
+- **ed055**: length 10: 81 vs 58; length 16: 85 vs 67; length 19: 97 vs 59; length 22: 81 vs 60; no sources
+- **ed056**: length 25: 21 vs 32; length 23: 21 vs 30; length 27: 21 vs 34; length 12: 22 vs 31; length 10: 20 vs 30; length 33: 20 vs 30; length 31: 23 vs 31; length 16: 20 vs 34; length 37: 22 vs 33; no sources
+- **ed057**: length 23: 20 vs 36; length 6: 21 vs 32; length 29: 20 vs 28; length 12: 20 vs 30; length 10: 16 vs 27; length 33: 24 vs 33; length 37: 20 vs 34; length 20: 22 vs 33; length 18: 20 vs 30; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 14: 12 vs 20; length 17: 12 vs 21; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 13 vs 20; no sources
+- **ed064-s2**: length 15: 48 vs 65; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 14 vs 20; length 17: 11 vs 21; no sources
+- **ed064-s3**: length 15: 46 vs 65; no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 10 vs 20; length 17: 14 vs 21; no sources
+- **ed064-s4**: length 15: 48 vs 65; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: no sources; EdTech words: students
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed090**: status no_data: No credible industry-wide allocation supports a claim that 80% of value sits in particular layers.
+- **ed090**: dropped: no data
+- **ed095**: length 30: 82 vs 60
+- **ed096**: length 13: 91 vs 72
+- **ed099p**: status no_data: A comparable seven-feature matrix across five suppliers cannot be verified without treating undisclosed capabilities as absent.
+- **ed099p**: dropped: no data
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 15: 86 vs 63; no sources
+- **ed104**: length 9: 14 vs 22; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 8: 36 vs 26; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 8: 35 vs 26; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 13 vs 20; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 8: 38 vs 26; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 8: 14 vs 20; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 8: 36 vs 26; length 12: 28 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 14 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 6: 29 vs 40; length 8: 34 vs 26; length 12: 27 vs 41; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: length 7: 96 vs 131; length 8: 13 vs 20; no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 12: 25 vs 41; no sources
+- **iv_fda**: status no_data: Reported quarterly contract ranges exist, but reliable stage-specific durations or pilot prices and buyer decision gates are not public.
+- **iv_fda**: dropped: no data
+- **ed143**: length 22: 14 vs 22; length 18: 13 vs 20; length 10: 12 vs 21
+- **ed144**: length 22: 11 vs 22; length 14: 11 vs 21; length 10: 12 vs 20
+- **ed145**: length 31: 16 vs 22
+- **ed149**: length 9: 48 vs 38
+- **ed152**: length 11: 59 vs 43
+- **ed153**: length 10: 55 vs 76; length 11: 59 vs 79
+- **ed173**: status no_data: Public descriptions establish product strengths but do not establish all negative capability claims required for a five-company binary matrix.
+- **ed173**: dropped: no data
+- **ed183**: status no_data: Insufficient verified startup activity across all four fixed geographic regions, particularly Australia. Established listed suppliers do not qua
+- **ed183**: dropped: no data
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3

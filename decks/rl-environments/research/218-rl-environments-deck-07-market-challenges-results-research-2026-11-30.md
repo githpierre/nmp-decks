@@ -284,11 +284,11 @@ t:
 
 
     Zapier found that required API fetch calls nearly disappeared during training even while the reward stayed flat.'
-  7: 'BAD GRADERS
+  7: 'FAULTY GRADERS
 
 
     OpenAI estimated that around 30% of SWE-bench Pro tasks were broken after reviewing the quality of coding evaluations.'
-  8: 'CONTAMINATION
+  8: 'LEAKED TEST DATA
 
 
     OpenAI stopped reporting SWE-bench Verified scores after finding that models had already seen problems during training.'
@@ -296,10 +296,10 @@ t:
 
 
     Anthropic reported that a model trained on exploitable rewards later showed unsafe behavior in simulated security tests.'
-  10: 'BUYER DEPENDENCE
+  10: 'BUYER RELIANCE
 
 
-    Halluminate reported building environments with four of the five leading closed-source US AI labs, a narrow buyer pool.'
+    Halluminate said it works with four of the five leading closed US AI labs, a narrow buyer pool.'
 note: We selected reported failures and commercial disclosures. The frequency of these risks across the whole market is unknown.
 sources:
 - claim: Feedback loopholes in actual training

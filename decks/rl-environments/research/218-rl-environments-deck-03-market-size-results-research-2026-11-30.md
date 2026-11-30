@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Market size
-title: What counts as RL Environments, and what doesn’t?
+title: What counts as RL environments, and what doesn’t?
 t:
   7: We define RL environments as interactive practice worlds where AI agents take executable actions toward a task and receive verifiable feedback.
   8: We include scored coding, browser, business, science and security tasks, realistic simulations, and tools for creating and running them.
@@ -78,7 +78,7 @@ sources:
 ### ed045
 ```yaml
 status: no_data
-title: How much is RL Environments worth today?
+title: How much is RL environments worth today?
 comment: The only located sector-wide estimate is roughly $1B in annual revenue in mid-2026, attributed secondhand to SemiAnalysis by Zylos. Its calculation and scope could not be verified, so no independent 2026 market value is presented.
 sources:
 - claim: Secondary report of analyst estimate, not independently confirmed
@@ -94,7 +94,7 @@ sources:
 ### ed047p
 ```yaml
 status: no_data
-title: How is the RL Environments market split between its categories?
+title: How is the RL environments market split between its categories?
 comment: No credible environment-only revenue shares were found. The eight defined categories also cannot be represented faithfully by the three slots without an approved aggregation.
 ```
 
@@ -108,7 +108,7 @@ comment: The market taxonomy has eight categories, while this layout has three p
 ### ed049
 ```yaml
 status: no_data
-title: Where in the world is RL Environments money spent?
+title: Where in the world is RL environments money spent?
 comment: Procurement reporting identifies large US buyers and some Chinese demand, but no reliable regional environment-only spending shares were found. Supplier locations are not buyer spending locations.
 sources:
 - claim: Western lab concentration for expert-data providers
@@ -127,6 +127,6 @@ comment: No four independent forecasts covering the defined environment market w
 ### ed051
 ```yaml
 status: no_data
-title: What is a realistic CAGR for the RL Environments market?
+title: What is a realistic CAGR for the RL environments market?
 comment: The market lacks a reliable historical environment-only revenue series and directly comparable forecasts. Assigning a precise base, best and worst CAGR would be speculative.
 ```
