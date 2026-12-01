@@ -1,0 +1,125 @@
+name: Space Economy
+handle: space-economy
+uuid: 18
+date: '2026-12-01'
+today: 1 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, market research, EdTech,
+  students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, tax, audit, ledger
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and filings (SpaceX, Rocket Lab, Firefly Aerospace, Relativity Space, Stoke Space, Isar Aerospace, Planet, ICEYE, Capella Space, BlackSky, Spire, AST SpaceMobile,
+  Lynk Global, Iridium, Eutelsat OneWeb, Astroscale, Impulse Space, Varda Space, Axiom Space, Vast, Intuitive Machines, ispace, Apex, K2 Space, Muon Space, True Anomaly, Slingshot Aerospace,
+  LeoLabs, Northwood, Voyager Technologies), SEC filings (S-1, 10-K, 10-Q) of listed new space companies, government sources (NASA, Space Development Agency, Space Force, ESA, FCC, FAA),
+  industry data (BryceTech, Space Capital, Seraphim Space, Euroconsult / Novaspace, Quilty Space, Payload, SpaceNews, Satellite Industry Association, McKinsey and World Economic Forum
+  space economy reports), and reputable press (Reuters, Bloomberg, Financial Times, Wall Street Journal, CNBC, TechCrunch, Ars Technica, SpaceNews).
+pain_segments:
+- Satellite operators
+- Defense agencies
+- Space startups
+- Telecom firms
+- Data buyers
+value_segments:
+- Launch
+- Spacecraft and parts
+- Earth data
+- Connectivity and PNT
+- Ground and orbit services
+- Stations and in-space industry
+reask: []
+pierre_dropped: []
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+- pp_s06
+retarget:
+  iv_pipeline:
+    title: Which space missions and products launched recently?
+    brief: 8 rows = 8 real space missions, vehicles or products of startups or new space companies launched, flown or opened to customers in the last 12 months, across different segments
+      (a new rocket flight, a constellation deployment, a direct-to-device service, a refuelling or servicing demo, a lunar lander, a private station module, an in-space manufacturing
+      return capsule, an orbital data center test). Rows read "mission or product" + "COMPANY · SEGMENT" + stage (DEMO / LAUNCH / SCALE, 6 characters at most, DEMO = first flight or
+      test, LAUNCH = sold or open to customers in the last 12 months, SCALE = a named contract, a named number of satellites or a named revenue). Only missions in a company release,
+      a government source or reputable press.
+  iv_deals:
+    title: Which deals shaped the space economy?
+    brief: '6 dated deals of new space companies, newest first, with the amount when public: IPOs (such as SpaceX on Nasdaq in June 2026), large acquisitions, mergers, big government
+      contracts (Space Development Agency tranches, NASA lunar contracts, Golden Dome awards) and large strategic investments.'
+  iv_fda:
+    title: What does it take to fly a commercial mission?
+    brief: 5 steps from a satellite design to revenue in orbit (for example funding and design, spectrum and licences from the FCC and the ITU, booking a launch slot, building and testing
+      the spacecraft, launch and operations). Each step in plain words with who decides and a typical duration or price.
+  iv_safety:
+    title: What could go wrong for the space economy?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (for example launch failures, debris and collisions in crowded orbits, spectrum and licensing
+      delays, reliance on SpaceX for launch, cuts or delays in government budgets). Real reports or reported cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals
+    on 2 lines, one-line description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals,
+    users, contracts, revenue, launches or satellites in orbit instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds and valuations of space startups, IPOs and listings (SpaceX on Nasdaq in June 2026, other new space listings), revenue and backlog reported by listed new
+  space companies (Rocket Lab, Planet, AST SpaceMobile, Intuitive Machines, Firefly, Voyager), launch cadence and satellites in orbit, Starlink and direct-to-device subscribers, large
+  government contracts (Space Development Agency, NASA, Golden Dome, ESA), acquisitions. Never Google searches (Google changed how it counts search terms in mid-2025, so recent search
+  curves are not real interest).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, sales of
+  the company for little, products pulled, lawsuits, regulators'' actions. Scope: new space companies founded in 2000 or later, startups first (for example launch startups that went
+  bankrupt or were sold cheaply, satellite operators that collapsed after a SPAC listing, lunar landers that failed, constellations that ran out of money).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2019 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}.
+  Dates as YYYY (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, shut down, clients stranded, sold cheaply). Each cell is two short
+  lines separated by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why space startups fail.
+
+
+
+  - survivors (for the slide « What separates space survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company
+  of ed199p or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: Space Economy
+label: Space Economy
+keep_together:
+- space economy
+- SpaceX
+- Starlink
+- low Earth orbit
+- Earth observation
+- direct-to-device
+examples:
+  jargon_bad: A vertically integrated LEO constellation operator with proliferated SmallSat buses, ISL optical crosslinks and D2D NTN payloads.
+  jargon_good: A company that builds and flies its own small satellites to bring phone signal to places with no mobile network.
+  jargon_why: the reader is not a space engineer
+  proof_rule: 'Satellites announced, demos or memoranda of understanding are not proof that a product sells: say who pays, the contract value or revenue when public, and who reported
+    it.'
+  proof_bad: Company X plans a constellation of 1,000 satellites.
+  proof_good: Company X had 120 satellites in orbit and $300M of revenue in 2025, per its annual report.
+  proof_why: plans are not sales
+  fresh_bad: Company X raised $15M in 2023
+  fresh_good: Company X raised $250M in October 2026, its biggest round
+  fresh_est: Company X should reach about $500M of revenue in 2026, against $300M in 2025
+  fresh_method: latest company releases, SEC filings, government contract awards and SpaceNews, industry data as a cross-check
+  not_proof: plans are not sales
+trends_csv: assets/trends/space-economy/space-economy.csv
