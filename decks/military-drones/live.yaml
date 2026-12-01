@@ -360,6 +360,9 @@ ed171p:
   - src: ../../assets/logos/pp_live/military-drones/s10-26.png
     x: 714.4
     y: 510.4
+  - src: ../../assets/logos/anduril-industries.png
+    x: 826.0
+    y: 398.0
   cols:
   - Early-stage
   - Growth
@@ -369,7 +372,7 @@ ed171p:
   - Strike drones
   - Autonomy
   note:
-  - We left out defense primes like General Atomics, AeroVironment and Baykar, and Anduril
+  - We left out defense primes like General Atomics, AeroVironment and Baykar
   - We placed each one by its focus, and all the sources are included at the end of the report
 ed209p:
   title: 'Why is Baykar winning
@@ -457,24 +460,28 @@ ed209p:
   - We used company reports and public records, and all our sources are at the end of the report
 ed007p:
   type: pp_radar
-  title: ''
+  title: 'What counts as military drones,
+
+    and what only looks like it?'
   TL:
-    name: ''
+    name: Saronic
     src: ../../assets/logos/pp_live/military-drones/s01-00.png
-    text: ''
+    text: builds autonomous vessels for the US Navy and is as military as any drone maker, but its craft sail rather than fly
   TR:
-    name: ''
+    name: Wing
     src: ../../assets/logos/pp_live/military-drones/s01-02.png
-    text: ''
+    text: flies delivery drones for Walmart shoppers across US cities, but it is a civilian logistics service with no military mission
   BL:
-    name: ''
-    src: ../../assets/logos/pp_live/military-drones/s01-10.png
-    text: ''
+    name: DJI
+    src: ../../assets/logos/dji.png
+    text: makes most of the camera drones sold in the world, and soldiers fly them in Ukraine, but it sells to hobbyists, filmmakers and farmers
   BR:
-    name: ''
+    name: Parrot
     src: ../../assets/logos/pp_live/military-drones/s01-11.png
-    text: ''
-  caption: []
+    text: sells ANAFI micro-drones to the US military and NATO forces, but 40% of its 2025 sales came from Pix4D mapping software
+  caption:
+  - Distance to the center reflects how much a company builds uncrewed aircraft for military missions, rather than for civilian use
+  - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
   inside:
   - ../../assets/logos/pp_live/military-drones/s01-01.png
   - ../../assets/logos/pp_live/military-drones/s01-03.png
@@ -513,25 +520,27 @@ ed039p:
   pill: SIGNAL
   signal: google-trends
   window: 5y
-  title: 'More and more people ask how cheap
+  title: 'Searches for military drones peaked
 
-    drones kill and how to stop them'
-  date: Recently.
-  expl: Drones changed how wars are fought. Cheap drones now cause most losses in Ukraine, Israel and Iran used them at scale, and armies everywhere started
-    buying them by the thousands. People watching the news wanted to understand how these drones kill and how to stop them.
+    in late 2024 at 9 times their usual level'
+  date: From late 2021 to mid-2025.
+  expl: Searches jumped when Russia invaded Ukraine, rose again as both sides used drones by the million, and peaked in December 2024 when mystery drone sightings over New Jersey made
+    headlines.
   term: military drones
   note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   csv: assets/trends/military-drones/military-drones.csv
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
 ed052p:
   type: pp_cagr
   title: 'How much bigger can
 
     military drones get?'
   lead: ''
-  condition: To get that big, armies must keep buying drones in bulk after the war in Ukraine, as standard kit for every unit, not as an emergency. The
-    market must also fix its supply chains, with motors, magnets, and batteries made outside China at prices armies can afford.
+  condition: To get that big, armies must keep buying drones in bulk after the war in Ukraine, as standard kit for every unit, not as an emergency. The market must also fix its supply
+    chains, with motors, magnets, and batteries made outside China at prices armies can afford.
   note:
   - We compared forecasts from Fortune Business Insights, MarketsandMarkets, Global Market Insights and Precedence
   - We adjusted each one to our market definition and built a realistic range, with all the sources at the end of the report

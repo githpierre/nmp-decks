@@ -461,3 +461,9 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - Research by agents (Pierre said yes, 30 Nov): one agent per chapter, a shared facts file with URLs to save searches,
   about 15 searches each; then check_results.py on every file and a read of each agent's doubts before importing.
 - Smart glasses finish (30 Nov 2026): a twin dropped on purpose in edits.yaml (`drop: true`) no longer counts as « slide not in deck ». The redrawn « meta ray-ban » curve (no real CSV) was flat up to the July 2025 cut, so ed039p is dropped from the deck until Pierre sends the CSV. A survivors or extra slide anchored on another extra comes after it in extras.yaml.
+
+## Military drones (1 Dec 2026)
+- A company the startups base keeps in the market is treated as a player on every slide: a live twin whose note leaves it out
+  (S10 « We left out … and Anduril ») is corrected in the twin, and the live image is replaced at delivery (Pierre, 1 Dec 2026).
+- Google Trends peaks can come from news far from the market (military drones peaked in December 2024 with the New Jersey
+  mystery drone sightings): the text names the real cause of the peak.
