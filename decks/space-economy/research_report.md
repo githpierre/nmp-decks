@@ -1,0 +1,87 @@
+# Research import re, jsonport
+
+149 answers parsed, 0 YAML errors, 83 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 14 vs 20; no sources
+- **ed010**: no sources
+- **ed011**: length 8: 15 vs 25; length 24: 16 vs 25; length 28: 17 vs 24; no sources
+- **ed014**: no sources
+- **ed015**: no sources
+- **ed016**: length 12: 44 vs 35; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed032**: length 7: 32 vs 44
+- **ed044**: length 6: 50 vs 74
+- **ed049**: status no_data: No consistent current five-region revenue breakdown for the defined direct-product scope was verified. Investment location and broad market fore
+- **ed049**: dropped: no data
+- **ed054**: no sources
+- **ed055**: length 5: 59 vs 79; length 7: 88 vs 65; length 10: 89 vs 58; length 13: 85 vs 67; length 19: 87 vs 59; length 22: 78 vs 60; no sources
+- **ed056**: length 25: 23 vs 32; length 8: 18 vs 32; length 27: 22 vs 34; length 16: 23 vs 34; length 37: 21 vs 33; no sources
+- **ed057**: length 23: 21 vs 36; length 6: 22 vs 32; length 29: 19 vs 28; length 16: 19 vs 27; length 37: 16 vs 34; length 20: 22 vs 33; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 14: 14 vs 20; no sources
+- **ed064-s1**: length 15: 48 vs 65; no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 11 vs 20; no sources
+- **ed064-s2**: length 15: 48 vs 65; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 11 vs 20; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: no sources
+- **ed064-s4**: length 15: 48 vs 65; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 17: 13 vs 21; no sources
+- **ed064-s5**: length 15: 48 vs 65; no sources
+- **ed065-s5**: no sources
+- **ed095**: length 5: 98 vs 71; length 30: 79 vs 60
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 15: 82 vs 63; no sources
+- **ed104**: no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 12: 25 vs 41; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 9: 30 vs 41; length 6: 29 vs 40; length 12: 27 vs 41; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 7: 98 vs 131; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 9: 25 vs 41; length 8: 33 vs 26; length 12: 30 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 7: 94 vs 131; length 8: 13 vs 20; length 16: 88 vs 118; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 6: 27 vs 40; length 12: 28 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 7: 96 vs 131; length 8: 14 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 10: 26 vs 35; length 12: 30 vs 41; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: length 8: 11 vs 20; length 16: 85 vs 118; no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 9: 30 vs 41; length 10: 26 vs 35; length 12: 26 vs 41; no sources
+- **ed143**: status no_data: Comparable five-year probabilities for eight defined sector-wide risks are not documented. Numerical estimates without an explicit calibrated mo
+- **ed143**: dropped: no data
+- **ed144**: status no_data: The companion risk probability slide could not be grounded in comparable event estimates. An impact-only ranking would no longer match its risk 
+- **ed144**: dropped: no data
+- **ed172**: length 11: 63 vs 50
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3

@@ -264,6 +264,73 @@ ed168p:
   note:
   - We added up every equity round of space economy startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Spacecraft and parts
+    names:
+    - CesiumAstro
+    - K2 Space
+    v: $4.4B
+    pct: 25% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/cesiumastro--symbol.png
+    - src: ../../assets/logos/k2-space--symbol.png
+    - src: ../../assets/logos/true-anomaly.png
+  - name: Launch
+    names:
+    - Stoke Space
+    - i-Space
+    v: $4.2B
+    pct: 24% of total
+    w: 95.7
+    logos:
+    - src: ../../assets/logos/stoke-space.png
+    - src: ../../assets/logos/i-space.png
+    - src: ../../assets/logos/pld-space.png
+  - name: In-space industry
+    names:
+    - Impulse Space
+    - Sierra Space
+    v: $3.7B
+    pct: 21% of total
+    w: 84.8
+    logos:
+    - src: ../../assets/logos/impulse-space.png
+    - src: ../../assets/logos/sierra-space.png
+    - src: ../../assets/logos/the-exploration-company.png
+  - name: Earth data
+    names:
+    - Chang Guang Satellite Technology
+    - ICEYE
+    v: $2.3B
+    pct: 13% of total
+    w: 53.7
+    logos:
+    - src: ../../assets/logos/chang-guang-satellite-technology.png
+    - src: ../../assets/logos/iceye--symbol.png
+    - src: ../../assets/logos/tomorrow-io.png
+  - name: Ground and orbit services
+    names:
+    - Northwood Space
+    - Observable Space
+    v: $1.9B
+    pct: 11% of total
+    w: 44.2
+    logos:
+    - src: ../../assets/logos/northwood-space.png
+    - src: ../../assets/logos/fav/observable-space.png
+    - src: ../../assets/logos/fav/reflect-orbital.png
+  - name: Connectivity and PNT
+    names:
+    - Xona Space Systems
+    - Hubble Network
+    v: $869M
+    pct: 5% of total
+    w: 20.0
+    logos:
+    - src: ../../assets/logos/xona-space-systems.png
+    - src: ../../assets/logos/hubble-network.png
+    - src: ../../assets/logos/aalyria.png
 ed171p:
   title: 'Who are the top companies
 
@@ -367,7 +434,7 @@ ed171p:
     x: 744.4
     y: 498.6
   cols:
-  - $13n 9148
+  - Connectivity & PNT
   - Sensing & Intelligence
   - In-space infrastructure
   rows:
@@ -375,88 +442,8 @@ ed171p:
   - Midstream operators
   - Newcomers
   note:
-  - We compared forecasts from The Business Research Company, Grand View Research and Market Research Future
-  - We adjusted each one to our own definition and built a realistic range, with all the sources at the end of the report
-ed201:
-  type: pp_killers
-  mode: dead
-  title: 'What broke these space economy
-
-    startups, and how did they end?'
-  causes:
-  - Launch|failures
-  - Ran out|of cash
-  - Funding|fell through
-  - Costs|overran
-  rows:
-  - name: Virgin Orbit
-    ending: Went bankrupt
-    start: '2017'
-    end: '2023'
-    causes:
-    - 1
-    - 1
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/space-economy/s11-00.png
-    ini: V
-    slug: virgin-orbit
-    domain: virginorbit.com
-  - name: OneWeb
-    ending: Went bankrupt
-    start: '2012'
-    end: '2020'
-    causes:
-    - 0
-    - 1
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/space-economy/s11-01.png
-    ini: O
-    slug: oneweb
-    domain: oneweb.net
-  - name: Vector Launch
-    ending: Went bankrupt
-    start: '2016'
-    end: '2019'
-    causes:
-    - 0
-    - 1
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/space-economy/s11-02.png
-    ini: V
-    slug: vector-launch
-    domain: vectorlaunch.com
-  - name: Masten Space
-    ending: Sold for $4.5M
-    start: '2004'
-    end: '2022'
-    causes:
-    - 0
-    - 1
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/space-economy/s11-03.png
-    ini: M
-    slug: masten
-    domain: masten.aero
-  - name: Astra
-    ending: Sold for $11M
-    start: '2016'
-    end: '2024'
-    causes:
-    - 1
-    - 1
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/space-economy/s11-04.png
-    ini: A
-    slug: astra
-    domain: astra.com
-  note:
-  - We tracked the space economy startups that shut down, went bankrupt or were sold for little
-  - We used court filings and the press, and all the sources are included at the end of the report
+  - We placed space companies with funding or clear traction by their main source of revenue
+  - We left out apps that only use space data, and all our sources are at the end of the report
 ed209p:
   title: 'Why might Planet be winning
 
@@ -607,8 +594,7 @@ ed039p:
 
     what the space economy is worth'
   date: Lately.
-  expl: Space stopped being only about astronauts. SpaceX launched almost every other day, Starlink reached millions of homes, and countries poured money
-    into space defense. People started to see space as a real economy, and searched what it is worth.
+  expl: Space stopped being only about astronauts. SpaceX launched almost every other day, Starlink reached millions of homes, and countries poured money into space defense. People started to see space as a real economy, and searched what it is worth.
   term: space economy
   note:
   - We tracked how often people around the world googled this term over the last five years
@@ -620,11 +606,10 @@ ed052p:
 
     still growing fast?'
   lead: ''
-  condition: Yes, but the market must scale satellite broadband, direct-to-device phones, and commercial stations while launch costs keep falling. It also
-    needs steady government budgets and wider use of Earth-imagery analytics, without major failures, strict regulation, or debris events that stall deployments.
+  condition: Yes, but the market must scale satellite broadband, direct-to-device phones, and commercial stations while launch costs keep falling. It also needs steady government budgets and wider use of Earth-imagery analytics, without major failures, strict regulation, or debris events that stall deployments.
   note:
-  - We applied the realistic 8% CAGR of the previous slide to our estimate of $575B for the market today
-  - Rates of 10% and 5% would give about $1.49T and $0.94T in 2036, with all the sources at the end of the report
-  size: 575
-  cagr: 8
+  - We applied the realistic 6% growth of the previous slide to our estimate of $320B for the market in 2026
+  - Rates of 9% and 3% would give about $758B and $430B in 2036, with all the sources at the end of the report
+  size: 320
+  cagr: 6
   y0: 2026

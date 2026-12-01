@@ -1,0 +1,79 @@
+type: pp_killers
+mode: dead
+title: 'What broke these space economy
+
+  startups, and how did they end?'
+causes:
+- Launch|failures
+- Ran out|of cash
+- Funding|fell through
+- Costs|overran
+rows:
+- name: Virgin Orbit
+  ending: Went bankrupt
+  start: '2017'
+  end: '2023'
+  causes:
+  - 1
+  - 1
+  - 1
+  - 0
+  src: ../../assets/logos/pp_live/space-economy/s11-00.png
+  ini: V
+  slug: virgin-orbit
+  domain: virginorbit.com
+- name: OneWeb
+  ending: Went bankrupt
+  start: '2012'
+  end: '2020'
+  causes:
+  - 0
+  - 1
+  - 1
+  - 0
+  src: ../../assets/logos/pp_live/space-economy/s11-01.png
+  ini: O
+  slug: oneweb
+  domain: oneweb.net
+- name: Vector Launch
+  ending: Went bankrupt
+  start: '2016'
+  end: '2019'
+  causes:
+  - 0
+  - 1
+  - 1
+  - 0
+  src: ../../assets/logos/pp_live/space-economy/s11-02.png
+  ini: V
+  slug: vector-launch
+  domain: vectorlaunch.com
+- name: Masten Space
+  ending: Sold for $4.5M
+  start: '2004'
+  end: '2022'
+  causes:
+  - 0
+  - 1
+  - 0
+  - 1
+  src: ../../assets/logos/pp_live/space-economy/s11-03.png
+  ini: M
+  slug: masten
+  domain: masten.aero
+- name: Astra
+  ending: Sold for $11M
+  start: '2016'
+  end: '2024'
+  causes:
+  - 1
+  - 1
+  - 0
+  - 0
+  src: ../../assets/logos/pp_live/space-economy/s11-04.png
+  ini: A
+  slug: astra
+  domain: astra.com
+note:
+- We tracked the space economy startups that shut down, went bankrupt or were sold for little
+- We used court filings and the press, and all the sources are included at the end of the report

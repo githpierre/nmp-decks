@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104, shared networks and defense contracts, two of the ways space companies get paid
   slide:
     id: pp_s06
     type: pp_value
@@ -46,3 +46,481 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed200
+  link: ed200, the failures that the live product page shows company by company
+  slide:
+    type: pp_killers
+    mode: dead
+    title: 'What broke these space economy
+
+      startups, and how did they end?'
+    causes:
+    - Launch|failures
+    - Ran out|of cash
+    - Funding|fell through
+    - Costs|overran
+    rows:
+    - name: Virgin Orbit
+      ending: Went bankrupt
+      start: '2017'
+      end: '2023'
+      causes:
+      - 1
+      - 1
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/space-economy/s11-00.png
+      ini: V
+      slug: virgin-orbit
+      domain: virginorbit.com
+    - name: OneWeb
+      ending: Went bankrupt
+      start: '2012'
+      end: '2020'
+      causes:
+      - 0
+      - 1
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/space-economy/s11-01.png
+      ini: O
+      slug: oneweb
+      domain: oneweb.net
+    - name: Vector Launch
+      ending: Went bankrupt
+      start: '2016'
+      end: '2019'
+      causes:
+      - 0
+      - 1
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/space-economy/s11-02.png
+      ini: V
+      slug: vector-launch
+      domain: vectorlaunch.com
+    - name: Masten Space
+      ending: Sold for $4.5M
+      start: '2004'
+      end: '2022'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/space-economy/s11-03.png
+      ini: M
+      slug: masten
+      domain: masten.aero
+    - name: Astra
+      ending: Sold for $11M
+      start: '2016'
+      end: '2024'
+      causes:
+      - 1
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/space-economy/s11-04.png
+      ini: A
+      slug: astra
+      domain: astra.com
+    note:
+    - We tracked the space economy startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+    id: pp_s11
+    section: Startup killers
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: 'Consumer subscribers: September 30, 2026 and 2025 (table row, millions)'
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm
+    date: 2026-10
+    quote: Starlink consumer subscribers 13.6 7.2
+  - claim: 'Connectivity revenue: Q3 2026, Q2 2026, Q3 2025; USD millions (table row)'
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm
+    date: 2026-10
+    quote: Connectivity revenues $5,248 $4,291 $3,097
+  - claim: Connectivity operating income, same column order; USD millions (table row)
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm
+    date: 2026-10
+    quote: Income from operations $2,367 $1,656 $1,190
+  slide:
+    id: xs_starlink
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Starlink reached 13.6M subscribers and
+
+      $2.4B of operating income in a quarter'
+    items:
+    - value: 13.6M
+      label: Starlink subscribers at the end of September 2026, against 7.2M a year earlier
+    - value: $5.2B
+      label: Sales of the SpaceX connectivity unit in the quarter, up 69% in a year
+    - value: $2.4B
+      label: Operating income of that unit in the same quarter, almost double a year before
+    why: This is a sign of a hot market because homes and firms now pay billions each quarter for a service delivered from orbit, at a large profit.
+    note: We used the SpaceX quarterly report for the three months to September 30, 2026. Subscribers count service lines, not unique people
+- after: xs_starlink
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: December and September backlog, USD millions
+    url: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm
+    date: '2026-11-09'
+    quote: Backlog increased from $1,847.3 million as of December 31, 2025 to $3,573.0 million as of September 30, 2026
+  - claim: June backlog; filing reports USD thousands
+    url: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm
+    date: 2026-08
+    quote: Remaining backlog totaled $2,355,949 as of June 30, 2026
+  slide:
+    id: xs_backlog
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Rocket Lab’s order book nearly doubled
+
+      to $3.6B in nine months'
+    t:
+      9: $1.8B
+      10: DEC 2025
+      12: $3.6B
+      13: SEP 2026
+      15: ×1.9
+      16: WHY IT IS HOT
+      17: 'Clients now commit billions to launches and satellites years ahead, a sign of a hot market.
+
+
+
+        The order book is signed work still to deliver, not sales, and part of the rise comes from acquisitions.'
+    vbars:
+    - 1.8
+    - 3.6
+    note: We used Rocket Lab’s filings for December 31, 2025 and September 30, 2026. Backlog is contracted work, and some contracts can be cancelled
+- after: xs_backlog
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: 'Voyager base offering: 12,348,387 shares at $31'
+    url: https://investors.voyagertechnologies.com/news/news-details/2025/Voyager-Announces-Pricing-of-Initial-Public-Offering/default.aspx
+    date: '2025-06-10'
+    quote: 12,348,387 shares of its Class A common stock at the initial public offering price of $31.00 per share.
+  - claim: 'Firefly: 19,296,000 shares at $45'
+    url: https://investors.fireflyspace.com/news-releases/news-release-details/firefly-aerospace-announces-pricing-upsized-initial-public
+    date: '2025-08-06'
+    quote: 19,296,000 shares of its common stock at a public offering price of $45.00 per share.
+  - claim: 'York: first trading date and base proceeds'
+    url: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/yss-20260930.htm
+    date: 2026-11
+    quote: for an aggregate offering price of $629.0 million.
+  - claim: 'HawkEye: 16M shares at $26'
+    url: https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm
+    date: 2026-05
+    quote: 16,000,000 Shares
+  - claim: HawkEye IPO price
+    url: https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm
+    date: 2026-05
+    quote: The initial public offering price per share is $26.00.
+  - claim: SpaceX base offering size and trade date (prospectus table)
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm
+    date: '2026-06-11'
+    quote: 'Size: $74,999,999,925'
+  - claim: SpaceX IPO closing confirmation and trading date
+    url: https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/
+    date: '2026-06-15'
+    quote: The shares of Class A common stock began trading on the Nasdaq Global Select Market and Nasdaq Texas on June 12, 2026
+  - claim: First trading dates for the five listings (cross-check table)
+    url: https://www.orbitalpha.cloud/space-stocks/ipos
+    date: '2026-11-27'
+    quote: SpaceX (SPCX) 12 Jun 2026
+  slide:
+    id: xs_ipos
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-06
+    title: 'Five space companies went public
+
+      in a year, led by SpaceX at $75B'
+    headline: Space listings on US exchanges in 2025 and 2026
+    stats:
+    - v: $75B
+      l: Raised by SpaceX in June 2026, the biggest offering ever made
+    - v: $868M
+      l: Raised by Firefly Aerospace when it listed in August 2025
+    - v: '5'
+      l: Listings in a year, with Voyager, York and HawkEye 360 too
+    story: Public investors now fund new space companies directly, a sign of a hot market. Listings also give founders and early investors a real exit, after years of private rounds.
+    note:
+    - We used each company’s pricing release and prospectus, with base shares times the offer price
+    - SpaceX also sells AI services since it bought xAI, so not all of its $75B funds space work
+- after: xs_ipos
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: Quarterly space-based intelligence and AI services revenue, 2026 then 2025, USD thousands (table row)
+    url: https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/bksy-20260930.htm
+    date: 2026-11
+    quote: Space-based intelligence & AI services $ 32,740 $ 15,782
+  slide:
+    id: xs_blacksky
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'BlackSky more than doubled its satellite
+
+      intelligence sales in a year'
+    t:
+      9: $15.8M
+      10: Q3 2025
+      12: $32.7M
+      13: Q3 2026
+      15: ×2.1
+      16: WHY IT IS HOT
+      17: 'Buyers now pay more for answers drawn from satellite images, not only for the satellites, a sign of a hot market.
+
+
+
+        These are the sales of its intelligence and AI services unit, without its other programs.'
+    vbars:
+    - 15.8
+    - 32.7
+    note: We used BlackSky’s quarterly filing for the three months to September 30, 2026, for its space intelligence and AI services line
+- after: xs_blacksky
+  link: ed032, signal 5 of the list
+  sources: []
+  slide:
+    id: xs_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'Space startups raised {db.total_2026}
+
+      in 2026, against {db.total_2024} in 2024'
+    cards:
+    - name: '2024'
+      stats:
+      - v: '{db.total_2024}'
+        l: raised in all, in {db.n_2024} rounds
+      - v: '{db.big_2024}'
+        l: rounds of $100M or more
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+    story: Investors now put far more money into rockets, satellite factories and orbital services, a sign of a hot market. {db.big1_name} raised {db.big1_amt} in {db.big1_year}.
+    note:
+    - We added up every equity round raised by space economy startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- after: xs_funding
+  link: ed032, signal 6 of the list
+  sources:
+  - claim: Quarterly revenue and prior-year comparison
+    url: https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm
+    date: '2026-11-10'
+    quote: to $110.7 million during the three months ended September 30, 2026 from $30.8 million
+  - claim: Record backlog and quarter-on-quarter comparison
+    url: https://www.sec.gov/Archives/edgar/data/1860160/000186016026000030/fly-ex99_1.htm
+    date: '2026-11-10'
+    quote: Record backlog of $1.7 billion at quarter end
+  - claim: Expanded cleanroom capacity
+    url: https://www.sec.gov/Archives/edgar/data/1860160/000186016026000030/fly-ex99_1.htm
+    date: '2026-11-10'
+    quote: simultaneous assembly and integration of up to 12 lunar landers and orbital vehicles
+  - claim: Acquisition contribution to revenue
+    url: https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm
+    date: '2026-11-10'
+    quote: driven by the inclusion of SciTec in our consolidated results
+  slide:
+    id: xs_firefly
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Firefly’s order book reached $1.7B
+
+      as its Moon work grew'
+    items:
+    - value: $1.7B
+      label: Record order book of Firefly at the end of the third quarter
+    - value: $111M
+      label: Sales in the quarter to September, against $31M a year earlier
+    - value: '12'
+      label: Landers or orbital vehicles its new cleanroom can build at once
+    why: This is a sign of a hot market because Moon landings and orbital vehicles now draw large paid orders, not only public grants and test missions.
+    note: We used Firefly’s results for the quarter to September 30, 2026. Part of the sales growth comes from buying SciTec in late 2025
+- after: xs_firefly
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: Lanteris completion and pre-adjustment price
+    url: https://www.sec.gov/Archives/edgar/data/1844452/000119312526011200/d89967dex991.htm
+    date: '2026-01-13'
+    quote: was completed for $800 million before closing adjustments
+  - claim: Mynaric completion and stated consideration
+    url: https://rocketlabcorp.com/updates/rocket-lab-completes-mynaric-acquisition-adding-laser-optical-communications-to-growing-space-systems-portfolio/index.php
+    date: '2026-04-14'
+    quote: Rocket Lab paid an aggregate consideration value of $155.3 million
+  - claim: Motiv purchase consideration in thousands, table under May 26, 2026
+    url: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm
+    date: 2026-08
+    quote: Purchase consideration $ 44,539
+  - claim: Motiv closing date
+    url: https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-adds-mars-proven-robotics-capabilities-completion
+    date: '2026-05-26'
+    quote: it has completed the acquisition of Motiv Space Systems
+  - claim: Space-ng purchase consideration and closing date
+    url: https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm
+    date: '2026-11-10'
+    quote: purchase consideration of $16.0 million
+  - claim: Blue Canyon announced enterprise value
+    url: https://www.sec.gov/Archives/edgar/data/1857047/000110465926078520/tm2618697d2_ex99-1.htm
+    date: '2026-06-29'
+    quote: purchase price and enterprise value of US$620 million
+  - claim: Blue Canyon completion on November 27
+    url: https://mda.space/article/mda-space-completes-acquisition-of-blue-canyon-technologies
+    date: '2026-11-27'
+    quote: it has completed its previously announced acquisition of Blue Canyon Technologies
+  slide:
+    id: xs_deals
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'Space companies paid hundreds of millions
+
+      to buy suppliers in 2026'
+    headline: Acquisitions of space suppliers closed in 2026 so far
+    stats:
+    - v: $800M
+      l: Paid by Intuitive Machines for Lanteris in January 2026
+    - v: $620M
+      l: Value of Blue Canyon, bought by MDA, closed in November
+    - v: '5'
+      l: Deals closed from January to November, two by Rocket Lab
+    story: Larger space firms now buy specialist teams instead of building them, a sign of a hot market. Founders of laser, robotics and satellite firms get real exits.
+    note:
+    - We used the buyers’ releases and filings for five deals closed in January to November 2026
+    - Values follow each stated price, and these five deals are a selection, not a full count
+- after: ed136
+  link: ed136, factories must produce reliable satellites at a repeatable pace
+  sources:
+  - claim: Original goal of 45 to 60 in orbit by year-end
+    url: https://www.sec.gov/Archives/edgar/data/1780312/000178031226000005/asts-ex99_1.htm
+    date: '2026-03-02'
+    quote: goal of 45 to 60 satellites in orbit by end of 2026
+  - claim: Updated target and status
+    url: https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-ex99_1.htm
+    date: '2026-11-09'
+    quote: Targeting approximately 45 BlueBird satellites in orbit by middle 2027
+  - claim: Orbit catalog lists 12 commercial BlueBird spacecraft plus one test satellite; BB7 absent
+    url: https://chartsview.co.uk/company/ast-spacemobile
+    date: 2026-11-30 (snapshot)
+    quote: BlueWalker 3 (test satellite)
+  - claim: September filing describes BB11, BB12, BB13 deployment; see Note 1 for full mission history
+    url: https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm
+    date: '2026-11-09'
+    quote: which were successfully deployed by September 30, 2026
+  slide:
+    id: xs_ast
+    type: share_waffle
+    section: Market challenges
+    title: 'AST SpaceMobile had 12 satellites in orbit
+
+      against a goal of 45 by the end of 2026'
+    'on': In orbit
+    'off': Still to deploy
+    unit: satellites
+    years:
+    - x: SEPTEMBER 2026
+      k: 12
+      n: 45
+      p: 27
+    big: '12'
+    kicker: WHAT IT MEANS
+    story: 'Demand and money are not enough: launches, failed deployments and factory delays push back the start of service. AST has moved its goal of 45 satellites to mid-2027.'
+    note:
+    - We compare the March 2026 goal of 45 to 60 satellites with the 12 deployed by September 30, 2026
+    - We used AST SpaceMobile’s releases and quarterly filing, and the test satellite is left out
+- after: ed151
+  link: ed151, large communications fleets create repeat demand for spacecraft and launch
+  sources:
+  - claim: Communications satellite share of spacecraft launched
+    url: https://www.brycetech.com/reports/report-documents/bryce-briefing-2026-Q2/
+    date: 2026-12-01 (accessed)
+    quote: Communications satellites made up 86% of spacecraft launched
+  slide:
+    id: xs_comms
+    type: share_waffle
+    section: Growth drivers
+    title: 'Communications satellites made up 86%
+
+      of the spacecraft launched in a quarter'
+    'on': Communications
+    'off': Other spacecraft
+    unit: spacecraft
+    years:
+    - x: Q2 2026
+      k: 86
+      n: 100
+      p: 86
+    big: 86%
+    kicker: WHAT IT MEANS
+    story: Internet and phone fleets drive most of the demand for satellites and launches. Factories and launchers that serve these fleets get the most volume.
+    note:
+    - We used BryceTech’s briefing on orbital launches for April to June 2026, and the rest is the remainder
+    - The share counts spacecraft, not launches or value, and spacecraft launched fell from a year earlier
+- after: ed195
+  link: ed195, setbacks of space startups, including after a listing
+  sources:
+  - claim: Split-adjusted closing peak and date
+    url: https://www.macrotrends.net/stocks/charts/YSS/york-space-systems/stock-price-history
+    date: 2026-11-27 (snapshot)
+    quote: The all-time high stock closing price was 43.45 on April 22, 2026.
+  - claim: November 27 closing price and peak cross-check
+    url: https://www.quiverquant.com/stock/YSS/historical-prices/
+    date: 2026-11-27 (snapshot)
+    quote: York Space Systems Inc. (YSS) closed at $4.30 on November 27, 2026.
+  slide:
+    id: xs_york
+    type: sx_faceoff
+    section: Startup killers
+    title: 'York Space Systems lost 90% of its share
+
+      value in seven months after listing'
+    cards:
+    - name: APRIL 22, 2026
+      stats:
+      - v: $43.45
+        l: closing high of its share
+      - v: JAN 2026
+        l: month it listed in New York
+    - name: NOVEMBER 27
+      hl: true
+      stats:
+      - v: $4.30
+        l: closing price of its share
+      - v: -90%
+        l: fall from the April high
+    story: A listing is not proof that the business or its price will hold. Investors can turn fast on a space company whose growth looks slower than promised.
+    note:
+    - We used daily closing prices adjusted for splits, cross-checked between Macrotrends and Quiver
+    - The fall is 1 minus 4.30 divided by 43.45, and we did not use the highest price within a day

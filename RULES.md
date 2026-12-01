@@ -467,3 +467,7 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
   (S10 « We left out … and Anduril ») is corrected in the twin, and the live image is replaced at delivery (Pierre, 1 Dec 2026).
 - Google Trends peaks can come from news far from the market (military drones peaked in December 2024 with the New Jersey
   mystery drone sightings): the text names the real cause of the peak.
+## Space economy, first build (1 Dec 2026)
+- A live twin label read by OCR can be garbage ("$13n 9148" as the first column of the S10 grid): OCR GARBLE now flags a "$13n"-like token (a dollar figure followed by a lower-case letter). Check: import_research OCR GARBLE.
+- What the startups base holds is never reopened (rule in Content): SpaceX, listed since June 2026, stays a player.
+
