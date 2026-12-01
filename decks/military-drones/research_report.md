@@ -1,0 +1,90 @@
+# Research import re, jsonport
+
+152 answers parsed, 0 YAML errors, 86 slides with remarks.
+
+- **ed012**: length 35: 45 vs 35; length 37: 41 vs 31; length 38: 51 vs 37; length 39: 53 vs 35
+- **ed015**: length 7: 146 vs 109; length 13: 150 vs 118; length 16: 150 vs 110
+- **ed016**: length 10: 142 vs 108; length 13: 149 vs 109; length 16: 145 vs 112
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed023**: length 28: 84 vs 58
+- **ed025**: EdTech words: quantum
+- **ed030**: EdTech words: quantum
+- **ed032**: length 5: 59 vs 44; EdTech words: quantum
+- **ed044**: length 6: 51 vs 74
+- **ed054**: no sources
+- **ed055**: length 7: 87 vs 65; length 10: 80 vs 58; length 13: 84 vs 67; length 16: 85 vs 67; length 22: 83 vs 60; no sources
+- **ed056**: length 25: 17 vs 32; length 23: 17 vs 30; length 8: 22 vs 32; length 27: 24 vs 34; length 12: 20 vs 31; length 10: 21 vs 30; length 33: 22 vs 30; length 31: 22 vs 31; length 16: 17 vs 34; length 37: 20 vs 33; length 35: 20 vs 30; no sources
+- **ed057**: length 25: 19 vs 31; length 23: 23 vs 36; length 8: 23 vs 34; length 29: 19 vs 28; length 27: 18 vs 26; length 12: 20 vs 30; length 33: 23 vs 33; length 31: 17 vs 26; length 14: 20 vs 28; length 37: 17 vs 34; length 20: 22 vs 33; length 18: 20 vs 30; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 17: 15 vs 21; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 9 vs 20; length 17: 15 vs 21; no sources
+- **ed064-s2**: length 15: 47 vs 65; length 17: 43 vs 58; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 17: 10 vs 21; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 10 vs 20; length 17: 15 vs 21; no sources
+- **ed064-s4**: length 15: 48 vs 65; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 14: 12 vs 20; length 17: 11 vs 21; no sources
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed089**: status no_data: No comparable industry dataset supports a ranking of technical layers across very different aircraft and uses.
+- **ed089**: dropped: no data
+- **ed090**: status no_data: No source measures an 80% value allocation across military drone technology layers. A percentage would be invented.
+- **ed090**: dropped: no data
+- **ed092**: EdTech words: quantum
+- **ed095**: length 30: 77 vs 60
+- **ed096**: status no_data: No credible resolution dates exist for these legal, institutional and commercial uncertainties. Forecast years would be arbitrary.
+- **ed096**: dropped: no data
+- **ed097**: status no_data: A roadmap of next-generation combat drone capability is outside this market-level research scope. Specific non-combat technology forecasts were 
+- **ed097**: dropped: no data
+- **ed098**: status no_data: Eight independently supported non-operational technology breakthroughs were not verified. Product descriptions alone do not establish a breakthr
+- **ed098**: dropped: no data
+- **iv_pipeline**: length 34: 61 vs 44; length 20: 72 vs 52; EdTech words: quantum
+- **ed103**: length 15: 91 vs 63
+- **ed104**: length 9: 13 vs 22; length 7: 93 vs 63; length 10: 90 vs 68; length 15: 91 vs 67
+- **ed107-s1**: length 8: 14 vs 20
+- **ed109-s1**: length 8: 38 vs 26
+- **ed109-s2**: length 7: 29 vs 39; length 13: 24 vs 34; length 10: 25 vs 35
+- **ed109-s3**: length 7: 29 vs 39; length 13: 24 vs 34; length 10: 25 vs 35
+- **ed109-s4**: length 7: 29 vs 39; length 13: 24 vs 34; length 10: 25 vs 35
+- **ed109-s5**: length 7: 28 vs 39; length 12: 29 vs 41
+- **ed107-s6**: length 8: 13 vs 20
+- **ed136**: length 12: 71 vs 55
+- **ed143**: status no_data: No defensible five-year event probabilities are available. Assigning numerical probabilities would be speculative without a defined dataset and 
+- **ed143**: dropped: no data
+- **ed144**: status no_data: The matching probability slide has no validated risk taxonomy or event estimates. A severity ranking would imply unsupported precision.
+- **ed144**: dropped: no data
+- **ed145**: length 31: 16 vs 22
+- **ed152**: length 11: 56 vs 43
+- **iv_deals**: EdTech words: quantum
+- **ed173**: EdTech words: quantum
+- **ed174**: EdTech words: quantum
+- **ed177**: EdTech words: quantum
+- **ed178**: EdTech words: quantum
+- **ed182**: status no_data: A comparative ranking of technical military drone value-chain capabilities is not supported by comparable public data and is outside the non-ope
+- **ed182**: dropped: no data
+- **ed183**: EdTech words: quantum
+- **ed185**: status no_data: No comparable evidence establishes which firms are disrupting each technical value-chain link, and weapon capability optimization is outside sco
+- **ed185**: dropped: no data
+- **ed186**: status no_data: A forward-looking inventory of military weapon capability moonshots is outside the non-operational scope of this research.
+- **ed186**: dropped: no data
+- **ed188**: EdTech words: quantum
+- **ed189**: length 21: 32 vs 47; length 22: 29 vs 39; EdTech words: quantum
+- **ed190**: EdTech words: quantum
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3
+- **ed204**: EdTech words: quantum
+- **ed207**: EdTech words: quantum
+- **ed212**: EdTech words: quantum

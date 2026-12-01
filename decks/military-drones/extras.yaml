@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104, a distinction between awards and options, and how each business model gets paid
   slide:
     id: pp_s06
     type: pp_value
@@ -43,3 +43,308 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: Ukraine signed UAH 333.6B of drone contracts in the first half of 2026
+    url: https://mod.gov.ua/en/news/drone-contracts-totaling-more-than-uah-333-billion-signed-for-the-military-in-the-first-half-of-the-year
+    date: '2026-07-17'
+    quote: signed contracts worth UAH 333.6 billion for drones in the first half of 2026
+  - claim: This is twice the first half of 2025
+    url: https://mod.gov.ua/en/news/drone-contracts-totaling-more-than-uah-333-billion-signed-for-the-military-in-the-first-half-of-the-year
+    date: '2026-07-17'
+    quote: This is twice the amount contracted during the same period last year.
+  - claim: The contracts are worth about $8B
+    url: https://euromaidanpress.com/2026/07/17/ukraine-contracted-8-billion-in-drones-this-year-in-stock-ones-reach-units-in-nine-days/
+    date: '2026-07-17'
+    quote: Ukraine contracted $8 billion in drones this year
+  - claim: FPV deliveries rose almost 3.7 times in 2026
+    url: https://euromaidanpress.com/2026/10/11/ukraine-ordered-54-more-fpv-attack-drones-this-year-than-in-all-of-2025-and-deliveries-jumped-almost-fourfold/
+    date: '2026-10-11'
+    quote: Contracting for them in 2026 already exceeds the total for all of 2025 by 54%, and deliveries have risen almost 3.7 times
+  slide:
+    id: xr_ukraine
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: half
+      end: 2026-06
+    title: 'Ukraine signed twice as much drone money
+
+      in early 2026 as a year before'
+    t:
+      9: UAH 167B
+      10: H1 2025
+      12: UAH 334B
+      13: H1 2026
+      15: ×2
+      16: WHY IT IS HOT
+      17: 'The biggest drone buyer in the world doubled its contracts in one year, a sign of a hot market, and its FPV deliveries rose almost 3.7 times in 2026.
+
+
+
+        UAH 334B is about $8B. The 2025 figure is half of it, since the ministry says 2026 doubled.'
+    vbars:
+    - 166.8
+    - 333.6
+    note: We used Ukraine’s defence ministry release of July 17, 2026 on contracts signed from January to June. The 2025 figure is our estimate from its “twice” statement
+- after: xr_ukraine
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: DAWG FY2027 request up to $54.6B from $225.9M in FY2026
+    url: https://defensescoop.com/2026/04/21/dod-plans-largest-ever-investment-drones-anti-drone-weapons/
+    date: '2026-04-21'
+    quote: DAWG up to $54.6B (from $225.9M in FY2026), more than $70B total for drones and counter-drone
+  - claim: House FY2027 bill gives DAWG $1B
+    url: https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy27-defense-bill-full-committee-summary.pdf
+    date: '2026'
+    quote: with $1 billion for the Defense Autonomous Warfare Group (DAWG)
+  - claim: Senate FY2027 bill gives DAWG $3B
+    url: https://thedefensepost.com/2026/11/17/senate-appropriators-pentagon-budget/amp/
+    date: '2026-11-17'
+    quote: $3 billion goes to DAWG to move drone efforts into the base budget
+  - claim: Senate bill has $6.2B for drones and counter-drone
+    url: https://thedefensepost.com/2026/11/17/senate-appropriators-pentagon-budget/amp/
+    date: '2026-11-17'
+    quote: For drones and counter-drone systems, the bill includes $6.2 billion
+  - claim: The $54.6B DAWG line is among items at risk of the biggest cuts
+    url: https://www.govexec.com/defense/2026/08/how-congress-reshaping-administrations-fy27-budget/415336/
+    date: '2026-08-11'
+    quote: $54.6 billion for the Defense Autonomous Warfare Group
+  slide:
+    id: xr_dawg
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-11
+    title: 'The Senate bill lifts the Pentagon’s drone
+
+      group from $226M to $3B in one year'
+    t:
+      9: $226M
+      10: FY2026
+      12: $3B
+      13: FY2027
+      15: ×13
+      16: WHY IT IS HOT
+      17: 'Even after Congress trims the Pentagon’s request of nearly $55B, money for its autonomous warfare group jumps more than tenfold, a sign of a hot market.
+
+
+
+        The final FY2027 budget is not voted yet, and the House bill gives $1B.'
+    vbars:
+    - 0.226
+    - 3.0
+    note: We used DefenseScoop of April 21, 2026 for the FY2026 level and the request, and The Defense Post of November 17, 2026 for the Senate bill
+- after: xr_dawg
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: Bundestag budget committee approved an initial €540M package on 25 February 2026
+    url: https://armyrecognition.com/news/aerospace-news/2026/germany-approves-540m-medium-range-loitering-munition-procurement-from-helsing-and-stark-defence-firms
+    date: '2026-02-25'
+    quote: On 25 February 2026, the budget committee of the German Bundestag authorised an initial 540 million euro package
+  - claim: AV received a $186M Switchblade delivery order
+    url: https://investor.avinc.com/node/20436
+    date: '2026-02-26'
+    quote: AV Receives $186 Million U.S. Army Delivery Order for Next-Generation Switchblade Systems
+  - claim: Drone Dominance Phase 1 ordered 30
+    000 small one-way attack drones: None
+    url: https://defensescoop.com/2026/03/05/dod-drone-dominance-program-orders-deliveries-military-units/
+    date: '2026-03-05'
+    quote: orders for a total of 30,000 small one-way attack drones
+  - claim: Rheinmetall first FV-014 call-off of about €300M
+    url: https://www.rheinmetall.com/en/media/news-watch/news/2026/04/2026-04-22-rheinmetall-receives-major-contract-in-the-drone-sector
+    date: '2026-04-22'
+    quote: The framework contract is worth billions, with the first call-off amounting to approximately €300m gross.
+  - claim: TEKEVER signed a contract worth up to £400M with the UK MoD
+    url: https://www.tekever.com/news/tekever-signs-up-to-400-million-corvus-contract-to-deliver-next-generation-battlefield-intelligence-capability-to-the-british-army/
+    date: '2026-09-16'
+    quote: TEKEVER has today signed a contract worth up to £400 million with the UK Ministry of Defence under Project CORVUS
+  slide:
+    id: xr_orders
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-09
+    title: 'Armies placed large production orders
+
+      for drones in 2026, not only trials'
+    headline: Government drone orders announced from February to April 2026
+    stats:
+    - v: €540M
+      l: First German package for Helsing and STARK, approved in February
+    - v: 30,000
+      l: Small drones in the first Drone Dominance orders of the Pentagon
+    - v: €300M
+      l: First Bundeswehr call-off to Rheinmetall under a larger framework
+    story: Armies in Germany and the US now sign production orders worth hundreds of millions, a sign of a hot market. Startups such as Helsing and STARK win them next to big groups.
+    note:
+    - We used government and company releases on these orders, from February to April 2026
+    - The German figures are first tranches inside larger frameworks, not full contract values
+- after: xr_orders
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: Taiwan planned 48
+    750 domestic drones by 2027: None
+    url: https://thedefensepost.com/2025/07/24/taiwan-domestic-drones-2027/amp/
+    date: '2025-07-24'
+    quote: Taiwan has announced plans to procure 48,750 domestically produced drones by 2027
+  - claim: June 2026 proposal covers 208
+    200 attack and 1: None
+    446 reconnaissance drones: None
+    url: https://news.usni.org/2026/06/24/taiwan-budget-calls-for-6-6b-for-attack-drones-unmanned-surface-vessels
+    date: '2026-06-24'
+    quote: The proposal will cover up to 208,200 one-way attack drones, 1,446 reconnaissance drones and 1,320 unmanned surface vessels
+  - claim: The legislature passed a special budget prioritizing local unmanned vehicles
+    url: https://focustaiwan.tw/politics/202608270021
+    date: '2026-08-27'
+    quote: The Legislative Yuan on Thursday passed a key budget bill that prioritizes the procurement of indigenous unmanned vehicles
+  - claim: The cap is NT$240B
+    url: https://focustaiwan.tw/politics/202608270021
+    date: '2026-08-27'
+    quote: setting a spending cap of NT$240 billion (US$7.56 billion) in principle
+  slide:
+    id: xr_taiwan
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-08
+    title: 'Taiwan’s drone plan grew from 48,750
+
+      to about 210,000 aircraft in a year'
+    items:
+    - value: 48,750
+      label: Locally made drones Taiwan planned to buy by 2027, in its July 2025 plan
+    - value: 209,646
+      label: Attack and scout drones in the special budget proposed in June 2026
+    - value: NT$240B
+      label: Cap of the special budget passed in August 2026, with local drones put first
+    why: This is a sign of a hot market because a new large buyer quadrupled its planned drone fleet in under a year and passed the money to pay for it.
+    note: We used The Defense Post of July 2025, USNI News of June 2026 and Focus Taiwan of August 2026. The passed bill sets a cap but no drone count
+- after: xr_taiwan
+  link: ed032, signal 5 of the list
+  sources: []
+  slide:
+    id: xr_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'Military drone startups raised {db.total_2026}
+
+      in 2026, against {db.total_2024} in 2024'
+    cards:
+    - name: '2024'
+      stats:
+      - v: '{db.total_2024}'
+        l: raised in all, in {db.n_2024} rounds
+      - v: '{db.big_2024}'
+        l: rounds of $100M or more
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+    story: Investors now put far more money into drone makers and their software, a sign of a hot market. {db.big1_name} raised {db.big1_amt} in {db.big1_year}, the biggest round we track.
+    note:
+    - We added up every equity round raised by military drone startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- after: xr_funding
+  link: ed032, signal 6 of the list
+  sources:
+  - claim: Shield AI was valued at $5.3B in March 2025
+    url: https://shield.ai/shield-ai-raises-240m-at-5-3b-valuation-to-scale-hivemind-enterprise-an-ai-powered-autonomy-developer-platform/
+    date: '2025-03-06'
+    quote: Shield AI raises $240M at $5.3B valuation to scale Hivemind Enterprise, an AI-powered autonomy developer platform
+  - claim: Shield AI was valued at $12.7B in March 2026
+    url: https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/
+    date: '2026-03-26'
+    quote: raising $1.5 billion in Series G funding at a $12.7 billion post-money valuation
+  - claim: Shield was valued at $28.8B in November 2026
+    url: https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/
+    date: '2026-11-05'
+    quote: including $1 billion in Series H funding at a $28.8 billion post-money valuation
+  - claim: AeroVironment market cap history
+    url: https://stockanalysis.com/stocks/avav/market-cap/
+    date: '2026-10-13'
+    quote: AeroVironment has a market cap or net worth of $6.44 billion as of October 13, 2026.
+  - claim: AeroVironment shares fell up to 27.4% in March 2026 after weak results and a lost contract
+    url: https://www.fool.com/investing/2026/04/03/why-aerovironment-stock-crashed-27-in-march/
+    date: '2026-04-03'
+    quote: a tough month in March, falling as much as 27.4%
+  slide:
+    id: xr_shield
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Private Shield AI, at $29B, is now worth
+
+      over four times listed AeroVironment'
+    cards:
+    - name: AV, LISTED
+      stats:
+      - v: $12B
+        l: market value at the end of 2025
+      - v: $6.4B
+        l: market value on October 13, 2026
+    - name: SHIELD AI
+      hl: true
+      stats:
+      - v: $5.3B
+        l: valuation after its March 2025 round
+      - v: $29B
+        l: valuation after its November 2026 round
+    story: Investors now value a private drone and autonomy maker above the best-known listed US drone maker, a sign of a hot market for the new players.
+    note:
+    - We used Shield AI’s round releases of March 2025 and November 2026, and StockAnalysis
+    - for AeroVironment. A private round value and a stock market value are not measured the same way
+- after: xr_shield
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: Record funded backlog of $1.5B
+    up 37%: None
+    url: https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/avav-20260909xex99d1.htm
+    date: '2026-09-09'
+    quote: Record funded backlog of $1.5 billion, up 37% year-over-year
+  - claim: Bookings of $0.7B and book-to-bill of 1.4
+    url: https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/avav-20260909xex99d1.htm
+    date: '2026-09-09'
+    quote: Bookings of $0.7 billion and book-to-bill ratio of 1.4 for the quarter
+  - claim: Q1 FY2027 revenue of $480.5M
+    url: https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/avav-20260909xex99d1.htm
+    date: '2026-09-09'
+    quote: Revenue for the first quarter of fiscal 2027 was $480.5 million
+  slide:
+    id: xr_avav
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-08
+    title: 'AeroVironment’s funded backlog hit a
+
+      record $1.5B, up 37% in a year'
+    items:
+    - value: $1.5B
+      label: Record funded backlog at the end of its quarter to August 1, 2026
+    - value: '1.4'
+      label: Orders booked for each dollar of sales in that same quarter
+    - value: $2.2B
+      label: Top of its sales guidance for the fiscal year to April 2027
+    why: This is a sign of a hot market because orders at the main listed US maker of small drones and loitering munitions now arrive faster than it can ship them.
+    note: We used AeroVironment’s filing for its first quarter of fiscal 2027, published September 9, 2026. Backlog counts funded orders only

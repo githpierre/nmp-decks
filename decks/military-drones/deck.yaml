@@ -1,0 +1,5295 @@
+market: Military Drones
+label: Military Drones
+quarter: Q4 2026
+year: 2026
+slug: military-drones
+chapters:
+- 'What is this
+
+  market about?'
+- 'Why this
+
+  market now?'
+- 'How big could this
+
+  market get?'
+- 'What are the pain
+
+  points, and for whom?'
+- 'What is the latest tech
+
+  and infrastructure?'
+- 'How is value created
+
+  and monetized?'
+- 'What could slow this
+
+  market down?'
+- 'What are the growth
+
+  drivers in this market?'
+- 'What are investors
+
+  betting on now?'
+- 'Who are the top startups
+
+  and companies?'
+- 'What could kill
+
+  a startup in this market?'
+- 'How do you win
+
+  in this market?'
+scripts:
+- decisions.js
+keep_together:
+- military drones
+- loitering munitions
+- one-way attack
+- Drone Dominance
+- Shield AI
+- Quantum Systems
+slides:
+- id: ed001
+  type: cover
+  image: media/cover.jpg
+  big: 'MILITARY
+
+    DRONES'
+  disclaimer: This report is for informational purposes only and is not financial, investment, or legal advice. Do your own due diligence, verify key facts, and consult qualified financial and legal professionals before investing. The author, publisher, and affiliates are not liable for any losses or claims from its use. This report does not consider individual objectives, financial situations, or risk tolerance.
+  src: 1
+  geo:
+    sub:
+      left: 51.9
+      top: 318.6
+      width: 856.2
+      height: 0
+      pt: 23
+    title:
+      left: 51.9
+      top: 76.5
+      width: 856.2
+      height: 0
+      pt: 67
+      lh: 1.197
+    disc:
+      left: 19.7
+      top: 582.7
+      width: 594.1
+      height: 56.7
+      pt: 7
+    copyright:
+      left: 51.9
+      top: 19.4
+      width: 856.2
+      height: 23.3
+      pt: 10
+- id: ed002
+  type: x/divider
+  src: 2
+  t:
+    0: 'In this deck, you’ll find numbers, charts, estimates and forecasts. Wherever possible, we’ve included source indications and short notes at the bottom of each slide as well as at the end of this document.
+
+
+      We want to be upfront about our approach. Markets are rarely perfectly measurable, and any attempt to describe them involves assumptions, judgment calls, and points that can be debated. We’re fully aware of that, and we don’t believe in pulling figures out of thin air.
+
+
+      Our goal is to do serious, thoughtful work as close to reality as possible, while being transparent about how we get there. That’s why you’ll frequently see footnotes explaining our reasoning, pointing to sources, or clarifying how a number or conclusion was constructed. We aim to give enough detail to make our thinking clear, without drowning you in unnecessary complexity.
+
+
+      Practically, our process starts with selecting sources we consider credible and authoritative. We rarely rely on a single reference. Instead, we compare multiple independent sources, often linking directly to them, and look for patterns and points of convergence. When several credible sources consistently point in the same direction, that’s where we start to form stronger convictions.'
+    1: INTRO
+- id: ed003
+  type: x/divider_2
+  src: 3
+  t:
+    0: 'Based on those convergences, we sometimes make the effort to quantify what would otherwise remain vague, through percentages, scores, or relative rankings. We’re fully aware that this introduces an element of subjectivity, and we openly acknowledge it. Absolute objectivity doesn’t exist in market analysis, and pretending otherwise would be misleading.
+
+
+      What matters to us is being honest about the nature of the data we present. When something is directional or indicative rather than precise, we clearly state it. We rely on recent sources, update this deck on a quarterly basis, and continuously revisit our assumptions as new information becomes available.
+
+      If anything feels unclear, debatable, or simply doesn’t make sense to you, we genuinely encourage you to reach out. We’re always happy to explain our reasoning in more detail. Ultimately, our goal is that you come away from this presentation feeling informed, confident in the data you’ve seen, and having learned something useful.
+
+      If you have constructive feedback for us, we’d love to hear it. We also make similar decks about other markets, which you can find {1|on our homepage}. And if you want another one, you can always use the code {2|NEWMARKET} to get 20% off (or {2|NEWMARKETMAX} for 30% off if you get 5+ of them).'
+    1: INTRO
+- id: ed004
+  type: agenda
+  section: Military drones market
+  current: 0
+  src: 4
+- id: ed005
+  type: agenda
+  section: Market definition
+  current: 1
+  src: 5
+- id: ed006
+  type: definition
+  section: Market definition
+  title: What is the Military Drones market, in simple terms?
+  text: Military drones are aircraft designed for armed forces that fly without a crew on board, together with the dedicated software that controls their flight.
+  note: We focus on military aircraft and dedicated flight software, not the broader commercial drone or defense technology markets.
+  src: 6
+  icon_tl: 🛰️
+- id: ed007p
+  type: pp_radar
+  section: Market definition
+  title: 'What counts as military drones,
+
+    and what only looks like it?'
+  TL:
+    name: Saronic
+    src: ../../assets/logos/pp_live/military-drones/s01-00.png
+    text: builds autonomous vessels for the US Navy and is as military as any drone maker, but its craft sail rather than fly
+  TR:
+    name: Wing
+    src: ../../assets/logos/pp_live/military-drones/s01-02.png
+    text: flies delivery drones for Walmart shoppers across US cities, but it is a civilian logistics service with no military mission
+  BL:
+    name: DJI
+    src: ../../assets/logos/dji.png
+    text: makes most of the camera drones sold in the world, and soldiers fly them in Ukraine, but it sells to hobbyists, filmmakers and farmers
+  BR:
+    name: Parrot
+    src: ../../assets/logos/pp_live/military-drones/s01-11.png
+    text: sells ANAFI micro-drones to the US military and NATO forces, but 40% of its 2025 sales came from Pix4D mapping software
+  caption:
+  - Distance to the center reflects how much a company builds uncrewed aircraft for military missions, rather than for civilian use
+  - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
+  inside:
+  - ../../assets/logos/pp_live/military-drones/s01-01.png
+  - ../../assets/logos/pp_live/military-drones/s01-03.png
+  - ../../assets/logos/pp_live/military-drones/s01-04.png
+  - ../../assets/logos/pp_live/military-drones/s01-05.png
+  - ../../assets/logos/pp_live/military-drones/s01-06.png
+  - ../../assets/logos/pp_live/military-drones/s01-07.png
+  - ../../assets/logos/pp_live/military-drones/s01-08.png
+  - ../../assets/logos/pp_live/military-drones/s01-09.png
+  inside_xy:
+  - src: ../../assets/logos/pp_live/military-drones/s01-01.png
+    x: 459.2
+    y: 279.6
+  - src: ../../assets/logos/pp_live/military-drones/s01-03.png
+    x: 535.1
+    y: 331.9
+  - src: ../../assets/logos/pp_live/military-drones/s01-04.png
+    x: 405.6
+    y: 364.1
+  - src: ../../assets/logos/pp_live/military-drones/s01-05.png
+    x: 471.0
+    y: 353.4
+  - src: ../../assets/logos/pp_live/military-drones/s01-06.png
+    x: 513.6
+    y: 399.2
+  - src: ../../assets/logos/pp_live/military-drones/s01-07.png
+    x: 376.5
+    y: 418.5
+  - src: ../../assets/logos/pp_live/military-drones/s01-08.png
+    x: 454.1
+    y: 411.2
+  - src: ../../assets/logos/pp_live/military-drones/s01-09.png
+    x: 502.7
+    y: 461.4
+- id: ed008
+  type: x/markets_often_confused
+  section: Market definition
+  title: What markets are often confused with Military Drones?
+  src: 8
+  t:
+    7: Military drones are built or adapted for armed forces, including the dedicated software that operates those aircraft.
+    10: Civil drones serve commercial or public uses such as inspection and mapping, rather than military missions.
+    11: Counter-drone systems protect against drones. Only airborne interceptors also belong inside our market.
+    12: CIVIL DRONES
+    13: MILITARY DRONES
+    14: COUNTER UAS
+- id: ed009
+  type: x/markets_sit_between
+  section: Market definition
+  title: What markets does the Military Drones market sit between?
+  src: 9
+  t:
+    8: 'DEFENSE
+
+      TECH'
+    9: 'UNCREWED
+
+      AVIATION'
+    10: 'AUTONOMOUS
+
+      ROBOTICS'
+    13: Military drones sit between defense technology, aviation and robotics. Defense brings the military customer, aviation brings the aircraft, and robotics brings automated flight and control software.
+- id: ed010
+  type: x/if_break_down_smaller_markets
+  section: Market definition
+  title: And what if we break it down in smaller markets?
+  src: 10
+  t:
+    5: 'ISR
+
+      DRONES'
+    7: It includes aircraft sold to military forces to gather information from the air.
+    8: 'STRIKE
+
+      DRONES'
+    10: It includes military aircraft designed for strike missions, whether reusable or not.
+    11: 'LOITERING
+
+      MUNITIONS'
+    13: It includes uncrewed weapons that are aircraft themselves, not separate missiles.
+    14: 'CARGO
+
+      DRONES'
+    16: It includes aircraft made to carry supplies for military logistics missions.
+    17: 'AUTONOMY
+
+      SOFTWARE'
+    19: It includes dedicated software that controls military drone flight or missions.
+    21: MILITARY DRONES
+- id: ed011
+  type: x/some_common_acronyms_i_should
+  section: Market definition
+  title: What are some common acronyms I should know?
+  note: We selected terms used across official drone procurement and industry materials.
+  src: 11
+  t:
+    4: It means an aircraft that does not carry a human pilot on board.
+    6: UAV
+    8: 'Uncrewed Aerial
+
+      Vehicle'
+    9: It covers the aircraft and the equipment used to operate and support it.
+    11: UAS
+    12: 'Uncrewed Aircraft
+
+      System'
+    13: It refers to an aircraft flown by a pilot who is not physically on board.
+    15: RPA
+    16: 'Remotely Piloted
+
+      Aircraft'
+    17: It describes a view from an onboard camera as seen by the remote pilot.
+    19: FPV
+    20: 'First Person
+
+      View'
+    21: It describes aircraft that can take off and land without using a runway.
+    23: VTOL
+    24: 'Vertical Takeoff
+
+      and Landing'
+    25: It refers to military use of the electromagnetic spectrum and efforts to disrupt it.
+    27: EW
+    28: 'Electronic
+
+      Warfare'
+- id: ed012
+  type: x/products_services_sold_market
+  section: Market definition
+  title: What products and services are sold in this market?
+  note: We did not list everything here. We grouped the main drones, software and services that armed forces buy, so you get a clear view of the market
+  src: 12
+  t:
+    6: Large drones, software
+    7: Bought by thousands
+    8: Scout and watch
+    9: Strike, defend
+    10: HX-2
+    11: Archer
+    12: FPV
+    13: Virtus
+    14: FV-014
+    15: GERAN-2
+    16: Black Hornet
+    17: Black Widow
+    18: BABKA
+    19: X10D
+    20: Twister
+    21: SOKIL
+    22: V-BAT
+    23: V-BAT ISR services
+    24: Vector
+    25: MQ-9B
+    26: AR3 EVO
+    27: CORVUS service
+    28: YFQ-44A Fury
+    29: X-BAT
+    30: Hivemind
+    31: Switchblade 600
+    32: Lattice
+    33: Archer training
+    35: Small scout drones units buy in large numbers
+    37: Cheap attack drones made by the thousands
+    38: Larger scout aircraft and ISR flown as a service
+    39: Combat drones, long-range drones and control software
+- id: ed014
+  items:
+  - e: 👁️
+    t: When a unit can get aerial information without sending a crew into danger
+  - e: 🛡️
+    t: When aircraft can support protection of military personnel and infrastructure
+  - e: 📦
+    t: When military supplies can reach personnel without a crewed aircraft
+  - e: 🔁
+    t: When a fleet can be maintained and returned to service without long delays
+  - e: 💻
+    t: When dedicated flight software reduces the workload of the human operator
+  - e: 🏭
+    t: When a supplier can deliver aircraft in quantity rather than one-off prototypes
+  - e: 🧩
+    t: When aircraft and flight software fit the customer’s existing systems
+  - e: 📋
+    t: When training and support help a military unit adopt a new aircraft safely
+  section: Market definition
+  src: 14
+  title: When and where is value created in the market?
+  type: cards
+- id: ed015
+  type: x/some_common_myths_about
+  section: Market definition
+  title: What are some common myths about Military Drones?
+  page: 1/2
+  note: We compare recurring misconceptions with government procurement and historical evidence.
+  src: 15
+  t:
+    0: Military drones are only a recent invention
+    7: Ukraine and its partners also procure drones for aerial reconnaissance and military logistics. The market extends beyond aircraft used as weapons.
+    9: Military drones are only used for combat
+    10: The Ukrainian government reported mass procurement of small FPV drones as well as larger reconnaissance and strike aircraft with different roles.
+    12: All military drones are large aircraft
+    13: Aircraft operated remotely also qualify as military drones. The market is defined by the military purpose of the aircraft, not whether it flies alone.
+    15: A military drone must be fully autonomous
+    16: The United States selected the Air Force to operate Predator in 1996. The recent change is the scale and breadth of drone adoption, not its invention.
+    20: 🤥
+    21: 🤥
+    22: 🤥
+    23: 🤥
+- id: ed016
+  type: x/some_common_myths_about
+  section: Market definition
+  title: What are some common myths about Military Drones?
+  page: 2/2
+  note: We use announced contracts, supplier disclosures and government policies to separate established facts from generalizations.
+  src: 16
+  t:
+    0: Demand comes exclusively from the United States
+    7: Auterion disclosed a $130M financing round for its autonomous systems software in 2025. Flight software is a business in its own right.
+    9: Only aircraft makers participate in the market
+    10: Skydio announced initial US Air Force contract awards in 2025, while Red Cat was selected for the Army reconnaissance program the year before.
+    12: Only established defense companies can sell
+    13: Shield AI describes surveillance services delivered with its V-BAT aircraft. A government can contract for a service rather than simply buy aircraft.
+    15: Drones are always a one-time hardware sale
+    16: Ukraine signed drone supply contracts with 76 manufacturers in 2024 and 2025. The UK also has a dedicated national strategy for uncrewed systems.
+    20: 🤥
+    21: 🤥
+    22: 🤥
+    23: 🤥
+- id: ed017
+  type: maturity
+  section: Market definition
+  title: How mature is the Military Drones market?
+  score: 72
+  text: Military drones are an established product category, with decades of military use and large recent government orders. Newer autonomy software and small aircraft markets remain less mature, with procurement standards, commercial models and production capacity still evolving.
+  note:
+  - We rate maturity using actual procurement, supplier breadth, product history and the stability of buying models.
+  - 'We set 72/100 as an editorial score: established demand coexists with newer technologies and evolving procurement.'
+  src: 17
+- id: ed018
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the Military Drones market?
+  page: 1/3
+  note: We group related solutions into six broad families. The full database separates electronic warfare and collaborative drones as well.
+  src: 18
+  categories:
+  - label: 'ISR
+
+      DRONES'
+    description: Makers of military drones that watch and scout the battlefield
+    emoji: 👁️
+  - label: 'STRIKE
+
+      DRONES'
+    description: Makers of uncrewed aircraft that armies buy for strike missions
+    emoji: 🎯
+  - label: 'LOITERING
+
+      MUNITIONS'
+    description: Makers of munitions that are themselves aircraft, sold by the unit
+    emoji: ⏳
+  - label: 'AIR DEFENSE
+
+      DRONES'
+    description: Makers of interceptor drones that protect sites from hostile drones
+    emoji: 🛡️
+  - label: 'AUTONOMY
+
+      SOFTWARE'
+    description: Makers of software that flies, tasks or coordinates military drones
+    emoji: 💻
+  - label: 'CARGO
+
+      DRONES'
+    description: Makers of uncrewed aircraft that carry supplies for armed forces
+    emoji: 🚚
+  categorization: Here, we categorize by type of solution
+- id: ed019
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the Military Drones market?
+  page: 2/3
+  note: We categorize by likely end user, not by the agency that signs the purchase contract. These buyer groups can overlap.
+  src: 19
+  categories:
+  - label: 'INFANTRY
+
+      SQUADS'
+    description: Suppliers of small drones carried by ground units to look ahead
+    emoji: 👥
+  - label: 'ARTILLERY
+
+      UNITS'
+    description: Suppliers of observation drones that report to artillery units
+    emoji: 📍
+  - label: 'SPECIAL
+
+      FORCES'
+    description: Suppliers of light, portable drones for small special forces teams
+    emoji: 🧭
+  - label: 'BORDER
+
+      GUARDS'
+    description: Suppliers of long-flight drones that watch borders and coastlines
+    emoji: 🌍
+  - label: 'NAVY
+
+      CREWS'
+    description: Suppliers of drones that take off from ships to patrol at sea
+    emoji: 📡
+  - label: 'AIR
+
+      FORCES'
+    description: Suppliers of larger drones and software for air force programs
+    emoji: 🛰️
+  categorization: Here, we categorize by the type of military buyer
+- id: ed020
+  type: sx_categories_n
+  section: Market definition
+  title: How can we categorize companies of the Military Drones market?
+  page: 3/3
+  note: We use product and revenue models as a third lens. Some companies fall into more than one group.
+  src: 20
+  categories:
+  - label: 'REUSABLE
+
+      AIRCRAFT'
+    description: Sale of drones flown many times, with spare parts and repairs
+    emoji: 🔁
+  - label: 'EXPENDABLE
+
+      AIRCRAFT'
+    description: Sale of low-cost drones used once, priced and ordered in volume
+    emoji: 📦
+  - label: 'SOFTWARE
+
+      LICENSES'
+    description: Licenses for autonomy software, paid per aircraft or per year
+    emoji: 💻
+  - label: 'DRONE
+
+      SERVICES'
+    description: Contracts where the maker flies its own drones and sells the data
+    emoji: 📡
+  - label: 'TRAINING AND
+
+      SUPPORT'
+    description: Fees for operator courses, maintenance and fleet upkeep over years
+    emoji: 🎓
+  - label: 'LOCAL
+
+      PRODUCTION'
+    description: Joint ventures or licenses so a partner builds the drones at home
+    emoji: 🏭
+  categorization: Here, we categorize by product and revenue model
+- id: ed021
+  type: x/top_companies_market
+  section: Market definition
+  title: What do top companies do in this market?
+  note: We select eight illustrative companies across aircraft and software, not a strict ranking or a list limited to startups.
+  src: 21
+  t:
+    7: They build Ghost, an autonomous uncrewed aircraft for military reconnaissance.
+    8: ANDURIL
+    9: They build V-BAT aircraft for surveillance and develop autonomy software.
+    10: SHIELD AI
+    11: They develop autonomy software for military drones and other robotic systems.
+    12: AUTERION
+    13: Their Black Widow is a small military reconnaissance drone for US forces.
+    14: RED CAT
+    15: They manufacture HX-2 aircraft and report deliveries to Ukrainian forces.
+    16: HELSING
+    17: They supply X10D drones and announced US Air Force contracts in 2025.
+    18: SKYDIO
+    19: They supply AR3 reconnaissance systems along with training and customer support.
+    20: TEKEVER
+    21: They build military uncrewed aircraft and reported $2.2B of 2025 exports.
+    22: BAYKAR
+- id: ed022
+  type: x/rare_people_happily_pay_market
+  section: Market definition
+  title: What is rare and that people happily pay for in this market?
+  note: We infer these sources of commercial value from official acquisition priorities and disclosed contracts. They are not price or profitability rankings.
+  src: 22
+  t:
+    6: '🏭
+
+      Reliable supply, because large military orders require repeatable production'
+    7: '📋
+
+      Government acceptance, because prototypes do not automatically lead to orders'
+    8: '🧩
+
+      Interoperability, because new aircraft must fit existing military systems'
+    9: '🔧
+
+      Lifecycle support, because reusable aircraft need training and ongoing maintenance'
+    10: '💻
+
+      Dedicated flight software, because operating aircraft needs more than data analysis'
+    11: '📈
+
+      Documented demand, because a signed contract carries more weight than a demo'
+    12: '🛡️
+
+      Product assurance, because military buyers have demanding safety requirements'
+    13: '🤝
+
+      Trusted delivery partners, because public procurement requires reliable suppliers'
+- id: ed023
+  type: x/learning_truths_have_flipped
+  section: Market definition
+  title: Which Military Drones truths have flipped?
+  note: We describe directional shifts in the Ukrainian and allied military drone market, not universal changes in every country.
+  src: 23
+  t:
+    6: Drones were once largely associated with specialist units
+    8: Now large-scale procurement is part of the military supply system in Ukraine
+    10: Military drone programs often centered on aircraft
+    12: Now dedicated autonomy software attracts major venture funding
+    14: Ukraine used to buy drones under a pilot system
+    16: Now its government uses a permanent procurement procedure for drones
+    18: Military drone demand was often measured in thousands
+    20: Now Ukraine reports receiving millions of FPV drones in a single year
+    22: Military customers once relied more on centralized orders
+    24: Now Ukraine has a government marketplace where units order equipment
+    26: Military drones were once mainly associated with surveillance
+    28: Now government strategies also explicitly cover military logistics and strike drones
+- id: ed024
+  type: dated
+  section: Market definition
+  title: What has changed (very) recently?
+  page: 1/2
+  items:
+  - d: SINCE 2024
+    t: In February the UK published a national defense drone strategy, drawing on lessons from Ukraine and prioritizing industrial capacity and integration.
+  - d: SINCE 2024
+    t: By late October Ukraine reported contracting 1.6 million UAVs in the first ten months of the year, showing how demand had shifted toward large procurement volumes.
+  - d: SINCE 2024
+    t: In December Ukraine moved drone procurement from a pilot framework to a permanent procedure, making the government purchasing process more predictable.
+  - d: SINCE 2025
+    t: In March Shield AI disclosed a completed $240M strategic financing round, evidence that investors were placing substantial capital into military autonomy businesses.
+  - d: SINCE 2025
+    t: In April Ukraine reported signing UAV supply contracts with 76 manufacturers across 2024 and 2025, highlighting the growing breadth of the local supplier base.
+  - d: SINCE 2025
+    t: The UK announced a target of supplying 100,000 drones to Ukraine in 2025, compared with a 2024 target of 10,000, a sign of expanded allied commitments.
+  note:
+  - We selected milestones that illustrate changes in government demand, procurement and private financing.
+  - We distinguish announced targets from actual purchases and reported deliveries wherever the sources do.
+  src: 24
+- id: ed025
+  type: dated
+  section: Market definition
+  title: What has changed (very) recently?
+  page: 2/2
+  items:
+  - d: SINCE 2025
+    t: In September Auterion announced a $130M Series B round for autonomous systems software, showing that capital is flowing into software as well as aircraft.
+  - d: SINCE 2025
+    t: In October the UK reported delivering more than 85,000 military drones to Ukraine in six months, providing actual delivery evidence rather than only a target.
+  - d: SINCE 2025
+    t: In December Ukraine reported that its military received a record 3 million FPV drones during the year, illustrating the scale of ongoing equipment demand.
+  - d: SINCE 2026
+    t: In July Quantum Systems announced a signed $1.2B Series D financing round to expand its autonomous systems business across air, land and sea.
+  - d: SINCE 2026
+    t: In July Ukraine reported UAH 333.6 billion in drone contracts signed during the first half of the year, demonstrating a substantial public purchasing commitment.
+  - d: SINCE 2026
+    t: In September TEKEVER announced the first close of a $580M Series D financing at a $6.4B valuation, an additional example of major private financing.
+  note:
+  - We selected milestones that illustrate changes in government demand, procurement and private financing.
+  - We distinguish announced targets from actual purchases and reported deliveries wherever the sources do.
+  src: 25
+- id: ed026
+  type: agenda
+  section: Market opportunity
+  current: 2
+  src: 26
+- id: ed027
+  type: x/when_did_market_become_real
+  section: Market opportunity
+  title: When did the military drones market become real?
+  note: We chose 2022 because Russia's full-scale invasion of Ukraine made drones a weapon armies buy in bulk, and Ukraine launched its Army of Drones program that July.
+  src: 27
+  t:
+    8: Before that, armies favored a few costly, high-end drones, and few of them bought small, cheap drones in large numbers
+    12: In 2022, the war in Ukraine made drones a daily need, and Ukraine's Army of Drones began buying them by the thousand
+    13: '2022'
+- id: ed028
+  type: x/when_did_become_hot
+  section: Market opportunity
+  title: When did it become hot?
+  note: We chose 2025 because record funding and record orders arrived together, including Anduril raising $2.5B at a value of over $30B and the Pentagon's order to arm every squad with cheap drones.
+  src: 28
+  t:
+    6: In 2025, Ukraine received 3 million FPV drones, and the Pentagon ordered cheap drones for every US squad
+    7: '2025'
+    12: Before that, Ukraine was the one army buying drones by the million, with over 1.5 million small FPV drones made at home in 2024
+- id: ed029
+  type: x/happened_between
+  section: Market opportunity
+  title: What happened in-between?
+  src: 29
+  t:
+    5: 2020 - 2021
+    6: Investors began to back drone startups for armed forces. Skydio passed a $1B value in March 2021, and Shield AI followed in August with a $210M round.
+    7: 2022 - 2023
+    8: Ukraine launched its Army of Drones in July 2022 and bought 3,200 drones in nine months. In 2023, the Pentagon unveiled Replicator.
+    9: EARLY 2024
+    10: Ukraine created the Unmanned Systems Forces, a branch of its army just for drones, in February. In August, Anduril raised $1.5B at $14B.
+    11: LATE 2024
+    12: Ukraine contracted 1.6 million drones in ten months. Red Cat won a US Army scout drone program, and Helsing unveiled its HX-2 strike drone.
+    13: 💰
+    14: 💰
+    15: 📦
+    16: 🛡️
+- id: ed030
+  type: x/happened_since_then
+  section: Market opportunity
+  title: And what happened since then?
+  src: 30
+  t:
+    5: Early 2025
+    6: AeroVironment won a $288M US Army order for Switchblade loitering drones in February. Shield AI raised $240M at a $5.3B value in March.
+    7: '2025'
+    8: Anduril raised $2.5B at over $30B and Helsing €600M in June. In July, the Pentagon ordered cheap drones for every squad.
+    9: '2026'
+    10: Anduril raised $5B at $61B, Helsing $1.8B and Quantum Systems $1.2B. The Pentagon asked over $70B for drones and defenses.
+    11: TODAY
+    12: The market is still early, but orders now come by the hundred thousand. Ukrainian troops ordered 590,000 drones on Brave1 in nine months.
+    13: 📈
+    14: 🤝
+    15: 🏦
+    16: 🚀
+- id: ed031
+  type: x/usually_why_people_get_excited
+  section: Market opportunity
+  title: Usually, why do people get excited about this market?
+  src: 31
+  t:
+    6: '🛡️
+
+      World military spending reached $2,887B in 2025'
+    7: '📦
+
+      Armies now buy small drones by the million, like ammo'
+    8: '💰
+
+      The US plans its biggest drone budget ever for 2027'
+    9: '🔄
+
+      Cheap drones get used up fast, so armies reorder often'
+    10: '🤖
+
+      Autonomy software can be licensed again and again'
+    11: '🚀
+
+      Young firms like Neros now ship drones to the Pentagon'
+    12: '📈
+
+      Investors now value the leaders at $13B to $61B'
+    13: '🌍
+
+      Europe wants its own drone makers, not imports'
+- id: ed032
+  type: x/signals_suggest_market_hot_right
+  section: Market opportunity
+  title: What signals suggest the market is hot right now?
+  note: We selected seven recent signals across budgets, orders, funding, valuations and backlog. Each one is shown in detail on the next seven slides.
+  src: 32
+  t:
+    5: Ukraine doubled its drone contracts in a year
+    6: '1'
+    7: Taiwan plans about 210,000 drones
+    8: '4'
+    9: US Senate bill lifts the drone group to $3B
+    10: '2'
+    11: Germany ordered €540M of loitering drones
+    12: '3'
+    13: $14B raised by startups in 2026
+    14: '5'
+    15: Private Shield AI outvalues its listed rival
+    16: '6'
+    19: Record $1.5B backlog at the top listed maker
+    20: '7'
+- id: xr_ukraine
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: half
+    end: 2026-06
+  title: 'Ukraine signed twice as much drone money
+
+    in early 2026 as a year before'
+  t:
+    9: UAH 167B
+    10: H1 2025
+    12: UAH 334B
+    13: H1 2026
+    15: ×2
+    16: WHY IT IS HOT
+    17: 'The biggest drone buyer in the world doubled its contracts in one year, a sign of a hot market, and its FPV deliveries rose almost 3.7 times in 2026.
+
+
+
+      UAH 334B is about $8B. The 2025 figure is half of it, since the ministry says 2026 doubled.'
+  vbars:
+  - 166.8
+  - 333.6
+  note: We used Ukraine’s defence ministry release of July 17, 2026 on contracts signed from January to June. The 2025 figure is our estimate from its “twice” statement
+- id: xr_dawg
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-11
+  title: 'The Senate bill lifts the Pentagon’s drone
+
+    group from $226M to $3B in one year'
+  t:
+    9: $226M
+    10: FY2026
+    12: $3B
+    13: FY2027
+    15: ×13
+    16: WHY IT IS HOT
+    17: 'Even after Congress trims the Pentagon’s request of nearly $55B, money for its autonomous warfare group jumps more than tenfold, a sign of a hot market.
+
+
+
+      The final FY2027 budget is not voted yet, and the House bill gives $1B.'
+  vbars:
+  - 0.226
+  - 3.0
+  note: We used DefenseScoop of April 21, 2026 for the FY2026 level and the request, and The Defense Post of November 17, 2026 for the Senate bill
+- id: xr_orders
+  type: sx_stat_strip
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-09
+  title: 'Armies placed large production orders
+
+    for drones in 2026, not only trials'
+  headline: Government drone orders announced from February to April 2026
+  stats:
+  - v: €540M
+    l: First German package for Helsing and STARK, approved in February
+  - v: 30,000
+    l: Small drones in the first Drone Dominance orders of the Pentagon
+  - v: €300M
+    l: First Bundeswehr call-off to Rheinmetall under a larger framework
+  story: Armies in Germany and the US now sign production orders worth hundreds of millions, a sign of a hot market. Startups such as Helsing and STARK win them next to big groups.
+  note:
+  - We used government and company releases on these orders, from February to April 2026
+  - The German figures are first tranches inside larger frameworks, not full contract values
+- id: xr_taiwan
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-08
+  title: 'Taiwan’s drone plan grew from 48,750
+
+    to about 210,000 aircraft in a year'
+  items:
+  - value: 48,750
+    label: Locally made drones Taiwan planned to buy by 2027, in its July 2025 plan
+  - value: 209,646
+    label: Attack and scout drones in the special budget proposed in June 2026
+  - value: NT$240B
+    label: Cap of the special budget passed in August 2026, with local drones put first
+  why: This is a sign of a hot market because a new large buyer quadrupled its planned drone fleet in under a year and passed the money to pay for it.
+  note: We used The Defense Post of July 2025, USNI News of June 2026 and Focus Taiwan of August 2026. The passed bill sets a cap but no drone count
+- id: xr_funding
+  type: sx_faceoff
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-12
+  title: 'Military drone startups raised $14B
+
+    in 2026, against $2.4B in 2024'
+  cards:
+  - name: '2024'
+    stats:
+    - v: $2.4B
+      l: raised in all, in 29 rounds
+    - v: 3
+      l: rounds of $100M or more
+  - name: 2026 SO FAR
+    hl: true
+    stats:
+    - v: $14B
+      l: raised in all, in 59 rounds
+    - v: 15
+      l: rounds of $100M or more
+  story: Investors now put far more money into drone makers and their software, a sign of a hot market. Anduril raised $5B in 2026, the biggest round we track.
+  note:
+  - We added up every equity round raised by military drone startups in our own database, and
+  - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- id: xr_shield
+  type: sx_faceoff
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: total
+    end: 2026-11
+  title: 'Private Shield AI, at $29B, is now worth
+
+    over four times listed AeroVironment'
+  cards:
+  - name: AV, LISTED
+    stats:
+    - v: $12B
+      l: market value at the end of 2025
+    - v: $6.4B
+      l: market value on October 13, 2026
+  - name: SHIELD AI
+    hl: true
+    stats:
+    - v: $5.3B
+      l: valuation after its March 2025 round
+    - v: $29B
+      l: valuation after its November 2026 round
+  story: Investors now value a private drone and autonomy maker above the best-known listed US drone maker, a sign of a hot market for the new players.
+  note:
+  - We used Shield AI’s round releases of March 2025 and November 2026, and StockAnalysis
+  - for AeroVironment. A private round value and a stock market value are not measured the same way
+- id: xr_avav
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: quarter
+    end: 2026-08
+  title: 'AeroVironment’s funded backlog hit a
+
+    record $1.5B, up 37% in a year'
+  items:
+  - value: $1.5B
+    label: Record funded backlog at the end of its quarter to August 1, 2026
+  - value: '1.4'
+    label: Orders booked for each dollar of sales in that same quarter
+  - value: $2.2B
+    label: Top of its sales guidance for the fiscal year to April 2027
+  why: This is a sign of a hot market because orders at the main listed US maker of small drones and loitering munitions now arrive faster than it can ship them.
+  note: We used AeroVironment’s filing for its first quarter of fiscal 2027, published September 9, 2026. Backlog counts funded orders only
+- id: ed039p
+  type: pp_trends
+  section: Market opportunity
+  pill: SIGNAL
+  signal: google-trends
+  window: 5y
+  title: 'Searches for military drones peaked
+
+    in late 2024 at 9 times their usual level'
+  date: From late 2021 to mid-2025.
+  expl: Searches jumped when Russia invaded Ukraine, rose again as both sides used drones by the million, and peaked in December 2024 when mystery drone sightings over New Jersey made headlines.
+  term: military drones
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
+  csv: assets/trends/military-drones/military-drones.csv
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+- id: ed040
+  type: agenda
+  section: Market size
+  current: 3
+  src: 40
+- id: ed041
+  type: x/counts_as_doesn_t
+  section: Market size
+  title: What counts as military drones, and what doesn’t?
+  note: We count uncrewed aircraft and their flight and mission software bought by armed forces, and exclude civilian drones, crewed aircraft and robots on land or sea.
+  src: 41
+  t:
+    7: We define military drones as uncrewed aircraft built or configured for armed forces, plus the autonomy and mission software that flies and tasks them
+    8: We include ISR, strike, loitering munitions, cargo, electronic warfare, swarm and interceptor drones, and the software that pilots them
+    9: We exclude civilian-first drones, crewed aircraft, ground and sea robots, generic chips or analytics, and jammers without a drone
+    12: ✅
+    13: ❌
+    14: ⚖️
+- id: ed042
+  type: estimates
+  section: Market size
+  title: What are the market size estimates from different sources online?
+  rows:
+  - firm: 'Fortune
+
+      Business Insights'
+    value: $ 22.5 B
+    comment: Their 2026 figure covers military drones from tiny scouts to large long-range planes. It is the closest scope to ours, so we use it as our anchor.
+  - firm: 'Global Market
+
+      Insights'
+    value: $ 20.9 B
+    comment: Their 2026 figure is split by mission, from watching to striking and supply. We use it for the category and regional mix.
+  - firm: 'Precedence
+
+      Research'
+    value: $ 18.2 B
+    comment: Their 2026 figure is the lowest of the four and leans on large fixed-wing drones. We use it as the low case.
+  - firm: 'Marketsand-
+
+      Markets'
+    value: $ 34.9 B
+    comment: Their 2026 figure counts heavier drones and target drones and runs well above the others. We use it only as an upper check.
+  note:
+  - We take each estimate from the firm's website and adjust it when its scope is broader or narrower than ours
+  - We compare 2026 figures only, and we leave out venture rounds and buyouts, which are financing, not sales
+  src: 42
+- id: ed043
+  type: x/our_own_first_principles_bottom
+  section: Market size
+  title: Our own first-principles, bottom-up calculation of the market size
+  page: 1/2
+  note: We triangulate current market reports, leave out venture money and buyouts, and use mission-level data only as a cross-check.
+  src: 43
+  t:
+    0: We check that ISR and strike make up 83% of GMI's 2025 market
+    2: We check GMI's $20.9 billion for 2026, built from mission-level data
+    3: We treat Grand View's $54.2 billion as a broad upper bound for 2026
+    6: We compare Fortune, which puts 2026 at $22.5 billion
+    7: We start with Precedence at $18.2 billion in 2026, the narrowest view
+    8: We keep 2026, the current year with fresh estimates from each source
+    9: We exclude venture rounds and buyouts, because they are financing, not drone sales
+    14: We exclude crewed aircraft, ground and sea robots, and civilian drones
+    15: We count ISR, strike, loitering, cargo, EW, swarm and interceptor drones
+    16: We count what armed forces pay for military drones and the software flying them
+    21: We explain our estimate using only data we can check and reconcile
+- id: ed044
+  type: x/our_own_first_principles_bottom
+  section: Market size
+  title: Our own first-principles, bottom-up calculation of the market size
+  page: 2/2
+  note: We start from the median of six current reports and add the cheap attack drones that they barely count, then keep Precedence and Grand View as the low and high cases.
+  src: 44
+  t:
+    0: We conclude that military drones are worth about $25 billion today
+    2: We round to one simple number that stays easy to check and defend
+    3: We note MarketsandMarkets, at $34.9 billion, counts a wider scope
+    6: We keep Grand View's $54.2 billion as the high case
+    7: We keep Precedence's $18.2 billion as the narrow case for 2026
+    8: We check that the US asked $9.4 billion for aerial drones in 2026
+    9: We add about $3 billion a year for these cheap drones, which the reports undercount
+    14: We add Russia, able to build 2,700 Geran drones a month at about $70,000
+    15: We add Ukraine, which received a record 3 million FPV drones in 2025
+    16: We note GMI counts only $233 million of loitering munitions in 2025, a tiny share
+    21: We take the median of six 2026 estimates, which lands at $21.7 billion
+- id: ed045
+  type: x/much_worth_today
+  section: Market size
+  title: How much are military drones worth today?
+  src: 45
+  t:
+    4: '2026'
+    6: $25B
+    8: We estimate $25 billion in 2026. Precedence says $18.2 billion, Fortune $22.5 billion and Grand View $54.2 billion for a wider scope. The median plus cheap attack drones gives ours.
+- id: ed047p
+  type: pp_donutv
+  variant: B
+  section: Market size
+  title: How is the military drones market split between its categories?
+  cats:
+  - name: ISR Drones
+    p: 55
+    logos: []
+  - name: Strike Drones
+    p: 28
+    logos: []
+  - name: EW, Cargo and Other
+    p: 17
+    logos: []
+  note:
+  - We take the split by mission from Global Market Insights, the only firm that publishes one
+  - Strike includes loitering munitions, and the rest groups jamming, supply and relay drones
+- id: ed048
+  type: x/behind_these_categories
+  section: Market size
+  title: What is behind these categories?
+  src: 48
+  t:
+    4: Drones that armies buy to watch and scout the battlefield, from hand-launched planes to large long-flight aircraft
+    5: ISR DRONES
+    7: Drones that armies buy for strike missions, from cheap one-way models sold by the thousand to loitering munitions
+    8: STRIKE DRONES
+    9: Drones that jam enemy signals, carry supplies or relay radio links, plus interceptor drones and swarm software
+    10: EW, CARGO AND OTHER
+    11: 👁️
+    12: 🎯
+    13: 🔀
+    14: ''
+    15: ''
+    16: ''
+    17: ''
+    18: ''
+    19: ''
+  holes_ok: true
+- id: ed049
+  type: worldmap
+  section: Market size
+  title: Where in the world is military drone money spent?
+  regions:
+    na:
+      pct: 38
+      text: 'North America leads: the US alone asked $9.4 billion for aerial drones in fiscal 2026. GMI puts the region at 38.2% of 2025 value.'
+    eu:
+      pct: 25
+      text: Europe comes second, rearming fast since 2022 with Ukraine as its test ground. GMI puts Europe at $4.5 billion, about 25% of 2025.
+    apac:
+      pct: 29
+      text: Asia-Pacific holds about 29.5% of 2025 value per GMI, the second largest region by that count.
+    latam:
+      pct: 2
+      text: We estimate Latin America at about 2%, the share GMI leaves once the other regions are counted. Drone budgets there are small.
+    mea:
+      pct: 6
+      text: The Middle East and Africa hold 5.9% of 2025 value per GMI. MarketsandMarkets instead ranks the Middle East first in 2025.
+  note:
+  - We use the regional shares of Global Market Insights for North America, Asia-Pacific and the Middle East
+  - We derive Europe from its $4.5 billion, and Latin America is what remains once the rest is counted
+  src: 49
+- id: ed050
+  type: x/growth_rate_estimates_from_different
+  section: Market size
+  title: What are the growth rate estimates from different sources online?
+  note: We use the forecasts closest to our scope first, then the widest one only as an upside check, because its definition is broader than ours.
+  src: 50
+  t:
+    5: '≈ 7.9%
+
+      through 2035'
+    6: 'Precedence
+
+      Research'
+    7: Their 2026 base is the lowest of the four, and fixed-wing, remotely flown drones lead it. We use it as the cautious end.
+    9: '≈ 11.1%
+
+      through 2034'
+    10: 'Fortune
+
+      Business Insights'
+    11: Their scope is closest to ours, from tiny scouts to large planes. We use it to anchor our base case for the next decade.
+    13: '≈ 25.7%
+
+      through 2031'
+    14: 'Marketsand-
+
+      Markets'
+    15: Their 2026 base of $34.9 billion is wider than ours and grows fastest. We treat it as an optimistic signal, not our core rate.
+    17: '≈ 12.9%
+
+      through 2035'
+    18: 'Global Market
+
+      Insights'
+    19: Their split shows small drones growing fastest, at 17.3% a year. We use it to test how fast cheap drones could pull the market up.
+    24: FIRM
+    25: CAGR
+    26: COMMENTS
+- id: ed051
+  type: x/realistic_cagr_market
+  section: Market size
+  title: What is a realistic CAGR for the military drones market?
+  note: Forecasts closest to our scope cluster between 11% and 13%, while the widest one runs at 26%. We use 12% as a base case, with 8% and 18% as downside and upside scenarios.
+  src: 51
+  t:
+    15: BEST CASE ≈ 18%
+    16: WORST CASE ≈ 8%
+    17: '≈12%
+
+      through 2035'
+    19: Armies now buy drones by the thousand, but post-war budgets and Chinese parts are real risks. We use 12%, between Fortune's 11.1% and GMI's 12.9%.
+- id: ed052p
+  type: pp_cagr
+  section: Market size
+  title: 'How much bigger can
+
+    military drones get?'
+  lead: ''
+  condition: To get that big, armies must keep buying drones in bulk after the war in Ukraine, as standard kit for every unit, not as an emergency. The market must also fix its supply chains, with motors, magnets, and batteries made outside China at prices armies can afford.
+  note:
+  - We compared forecasts from Fortune Business Insights, MarketsandMarkets, Global Market Insights and Precedence
+  - We adjusted each one to our market definition and built a realistic range, with all the sources at the end of the report
+  size: 25
+  cagr: 12
+  y0: 2026
+- id: ed053
+  type: agenda
+  section: Pain points
+  current: 4
+  src: 53
+- id: ed054
+  type: x/pain_points_yesterday_vs_today
+  section: Pain points
+  title: What are the pain points of yesterday vs. today?
+  note: 'We grouped the market into phases: big drones for a few armies, cheap hobby drones, the war in Ukraine and mass buying today. We used army, think tank and press reports.'
+  src: 54
+  t:
+    6: '2001 - 2013
+
+
+      Big drones like Predator and Reaper flew for a few rich armies, but each one cost millions and needed long runways'
+    7: '2014 - 2021
+
+
+      Small drones got cheap thanks to hobby parts, but armies bought only a few and most of the parts came from China'
+    8: '2022 - 2024
+
+
+      Ukraine sent millions of cheap drones to the front, but jamming brought most of them down before they hit anything'
+    9: 'TODAY
+
+
+      Armies want drones by the hundred thousand, but motors, batteries and factories outside China cannot keep up'
+    10: '?
+
+
+      Armies will need drones that keep flying when jammed, cost little and come from factories close to the front line'
+- id: ed055
+  type: x/old_problems_now_behind_us
+  section: Pain points
+  title: Which old problems are now behind us?
+  note: We treat these as problems that new products have removed for many units. They do not mean that every army or every drone now has these fixes.
+  src: 55
+  t:
+    5: Armies bought small drones in tiny batches, mostly for tests
+    7: Ukraine says its forces received a record 3 million FPV drones in 2025, twice the 1.5 million made in 2024
+    8: Western units could only buy small drones full of Chinese parts
+    10: The Pentagon's Blue UAS list, run by DCMA since December 2025, names cleared drones
+    11: Startups waited years for a first real order from a large army
+    13: Replicator picked Anduril's Ghost-X and PDW's C100 within a year of its 2023 launch
+    14: Big investors rarely backed military drone startups at scale
+    16: Anduril raised $5B at a $61B valuation in May 2026, per Reuters, doubling its value in under a year
+    17: Ukraine bought its drones through one-off pilot purchases
+    19: A permanent drone procurement procedure replaced the pilot scheme in December 2024
+    20: Units waited months for central orders to reach the front
+    22: Ukrainian troops ordered over 590,000 drones on the Brave1 Market in nine months of 2026
+    23: 🟢
+    24: 🟢
+    25: 🟢
+    26: 🟢
+    27: 🟢
+    28: 🟢
+- id: ed056
+  type: x/problems_all_players_face
+  section: Pain points
+  title: What problems do all players face?
+  page: 1/2
+  note: We kept the problems that come back in army reports, think tank studies and company news. We skipped generic startup issues and focused on building military drones.
+  src: 56
+  t:
+    6: 'You need longer
+
+      flights'
+    8: 'Batteries run
+
+      out fast'
+    10: 'You need fast
+
+      updates'
+    12: 'Designs age
+
+      in weeks'
+    14: 'You need strong
+
+      radios'
+    16: 'Video links
+
+      break'
+    18: 'You need easy
+
+      controls'
+    20: 'Crews need
+
+      training'
+    23: 'You need
+
+      autonomy'
+    25: 'Drones get
+
+      jammed'
+    27: 'You need local
+
+      suppliers'
+    29: 'Parts come
+
+      from China'
+    31: 'You need good
+
+      thermals'
+    33: 'Night flights
+
+      are hard'
+    35: 'You need cheap
+
+      units'
+    37: 'Drones are
+
+      shot down'
+- id: ed057
+  type: x/problems_all_players_face
+  section: Pain points
+  title: What problems do all players face?
+  page: 2/2
+  note: We separated the problems of building drones from those of selling them. The second set matters once a drone works, because buyers, prices, rivals and investors still decide who wins.
+  src: 57
+  t:
+    6: 'You need a
+
+      strong partner'
+    8: 'Primes win big
+
+      programs'
+    10: 'You need steady
+
+      demand'
+    12: 'Orders come
+
+      in waves'
+    14: 'You need many
+
+      buyers'
+    16: 'Ceasefires cut
+
+      urgency'
+    18: 'You need real
+
+      orders'
+    20: 'Investors want
+
+      revenue'
+    23: 'You need fast
+
+      contracts'
+    25: 'Army buying
+
+      is slow'
+    27: 'You need low
+
+      costs'
+    29: 'Prices keep
+
+      falling'
+    31: 'You need
+
+      licenses'
+    33: 'Export rules
+
+      are strict'
+    35: 'You need field
+
+      proof'
+    37: 'Tests take
+
+      months'
+- id: ed058
+  type: pp_pains
+  section: Pain points
+  title: 'Which battlefield problems
+
+    are still unsolved today?'
+  auds:
+  - Infantry squads
+  - Artillery units
+  - Special forces
+  - Border guards
+  - Navy crews
+  pains:
+  - - They get only about 30 minutes of flight from small batteries
+    - - 3
+      - 2
+      - 3
+      - 3
+      - 2
+  - - They lose drones to jamming before they see anything useful
+    - - 3
+      - 3
+      - 2
+      - 1
+      - 2
+  - - They lose the video link as soon as they fly a little too far
+    - - 2
+      - 3
+      - 3
+      - 1
+      - 2
+  - - They struggle to fly at night without good thermal cameras
+    - - 2
+      - 3
+      - 3
+      - 1
+      - 1
+  - - They cannot share live drone video with other units fast enough
+    - - 2
+      - 3
+      - 2
+      - 1
+      - 2
+  - - They wait months for spare parts and for drones to be repaired
+    - - 2
+      - 1
+      - 2
+      - 2
+      - 3
+  note:
+  - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+- id: ed059
+  type: x/problems_startups_going_after
+  section: Pain points
+  title: Which problems are startups going after?
+  src: 59
+  t:
+    7: 😤
+    8: 😖
+    9: ☠️
+    10: ⚠️
+    11: 'Flight
+
+      time'
+    12: 'Video
+
+      links'
+    13: 'Chinese
+
+      parts'
+    14: 'Night
+
+      vision'
+    15: 'Pilot
+
+      workload'
+    16: 'Lost
+
+      links'
+    17: 💥
+    18: 'Unit
+
+      cost'
+    19: 'Repair
+
+      delays'
+    21: 'Pain points change sharply by unit.
+
+
+      Broad statements quickly mislead.
+
+      So we look at the problems that cost armies the most drones, time and money, unit by unit.'
+- id: ed086
+  type: agenda
+  section: Tech and infra
+  current: 5
+  src: 86
+- id: ed087
+  type: x/tech_infra_layers
+  section: Tech and infra
+  title: What are the tech and infra layers?
+  page: 1/2
+  src: 87
+  t:
+    7: FRAME
+    9: CONTROL
+    10: The aircraft is the physical platform carrying equipment without a person aboard
+    11: Flight software manages the aircraft while a human remains accountable for use
+    12: PAYLOAD
+    13: LINKS
+    14: Onboard equipment varies by the declared purpose of the aircraft and its use
+    15: Communications connect an aircraft to the people responsible for operating it
+    21: LAYERS
+- id: ed088
+  type: x/tech_infra_layers
+  section: Tech and infra
+  title: What are the tech and infra layers?
+  page: 2/2
+  src: 88
+  t:
+    7: SAFETY
+    9: TESTING
+    10: Safety oversight covers aircraft, software and the people accountable for use
+    11: Government reviews consider security, performance and applicable public rules
+    12: SUPPORT
+    13: REVIEW
+    14: The aircraft remains a service and maintenance obligation after initial sale
+    15: Armed systems raise distinct legal and humanitarian questions about use
+    21: LAYERS
+- id: ed091
+  type: x/has_tech_infra_evolved_over
+  section: Tech and infra
+  title: How has tech and infra evolved over the years?
+  note: We used public policy milestones and company financing and product disclosures. The final phase is a qualitative outlook.
+  src: 91
+  t:
+    6: '2017 - 2020
+
+
+      Drone suppliers entered an established defense sector. In 2020 the US introduced a vetted catalog for government drone users.'
+    7: '2021 - 2023
+
+
+      The US expanded Blue UAS reviews. Shield AI crossed the billion-dollar private valuation threshold in 2021.'
+    8: '2024 - 2025
+
+
+      Public drone security frameworks expanded and large private rounds brought interest in aircraft and autonomy software.'
+    9: 'TODAY
+
+
+      Leading companies disclose wider portfolios of aircraft and software. Human oversight and legal responsibilities remain essential.'
+    10: '?
+
+
+      Future development will remain subject to evolving public procurement rules, international law and the debate over autonomy.'
+- id: ed092
+  type: x/were_latest_tech_infra_developments
+  section: Tech and infra
+  title: What were the latest tech and infra developments?
+  page: 1/2
+  note: We kept milestones that changed what armies buy or how drones are made, using company releases and government sources where available.
+  src: 92
+  t:
+    13: '2023'
+    14: German special forces picked Quantum Systems' Vector reconnaissance drone after a tender, a first big order for the startup
+    15: '2024'
+    16: Red Cat won the US Army's Short Range Reconnaissance program of record with its Black Widow small scout drone
+    17: '2024'
+    18: Helsing unveiled HX-2, its own strike drone built for mass production, moving the AI software firm into aircraft
+    19: '2025'
+    20: Anduril announced Arsenal-1, a $1B and 5 million square foot drone and weapons factory in Ohio, with first output set for 2026
+    21: '2025'
+    22: AeroVironment won a $288M US Army delivery order under a $990M contract for loitering munitions, a large volume order
+    23: '2025'
+    24: Ukraine's military received a record 3 million FPV drones in a single year, a scale no other drone market has matched
+- id: ed093
+  type: x/were_latest_tech_infra_developments
+  section: Tech and infra
+  title: What were the latest tech and infra developments?
+  page: 2/2
+  note: We used government releases, company announcements and specialist press to capture the main 2026 milestones in buying and building drones.
+  src: 93
+  t:
+    13: '2026'
+    14: India's army chose Shield AI's V-BAT drones and licensed its Hivemind autonomy kit, selling software next to the aircraft
+    15: '2026'
+    16: Germany signed purchase contracts with Helsing and Stark for HX-2 and Virtus loitering munitions in February
+    17: '2026'
+    18: The Pentagon named 25 vendors for Drone Dominance, a program of more than $1B to buy cheap one-way attack drones
+    19: '2026'
+    20: Anduril's first YFQ-44A combat drone came off the line at its new Arsenal-1 plant in Ohio, built for the US CCA program
+    21: '2026'
+    22: TEKEVER signed a contract worth up to £400M with the UK Ministry of Defence to supply battlefield intelligence drones
+    23: '2026'
+    24: Ukrainian troops ordered more than 590,000 drones on the state-run Brave1 Market in the first nine months of 2026
+- id: ed094
+  type: x/solvable_bottlenecks
+  section: Tech and infra
+  title: What are the unresolved institutional bottlenecks?
+  note: We focused on non-operational oversight, financial reporting and public acquisition issues rather than aircraft performance or combat methods.
+  src: 94
+  t:
+    5: The safety of an uncrewed aircraft and its permitted uses still requires public oversight
+    7: 'SAFETY
+
+      REVIEW'
+    9: Private announcements rarely reveal comparable contract revenue by aircraft category
+    11: 'DATA
+
+      QUALITY'
+    13: Defense buyers rely on government spending decisions and public accountability
+    15: 'BUDGET
+
+      RISK'
+    17: Government acquisition reviews continue to flag cost and schedule problems
+    19: 'COST
+
+      CONTROL'
+    22: Autonomous weapons raise questions about accountability under humanitarian law
+    24: 'LEGAL
+
+      REVIEW'
+    26: Public security assessments depend on documentation about component origins
+    28: 'SUPPLY
+
+      ORIGIN'
+    30: Selection, testing and a purchase agreement describe different commercial events
+    32: 'TEST
+
+      STATUS'
+    34: Civilian harm from drone attacks is documented and creates serious legal concerns
+    36: 'CIVILIAN
+
+      HARM'
+    38: EXPLANATION
+    39: BOTTLENECK
+    40: EXPLANATION
+    41: BOTTLENECK
+- id: ed095
+  type: x/solvable_bottlenecks
+  section: Tech and infra
+  title: Why are these institutional issues hard to resolve?
+  note: We focused on non-operational oversight, financial reporting and public acquisition issues rather than aircraft performance or combat methods.
+  src: 95
+  t:
+    5: Regulators and public buyers have distinct duties, and legal rules vary by jurisdiction
+    7: 'SAFETY
+
+      REVIEW'
+    9: Most private companies do not publish segment accounts comparable across the sector
+    11: 'DATA
+
+      QUALITY'
+    13: Budgets are public decisions made within institutions with competing priorities
+    15: 'BUDGET
+
+      RISK'
+    17: GAO reports ongoing delivery delays across the broader defense acquisition portfolio
+    19: 'COST
+
+      CONTROL'
+    22: International debate continues, and humanitarian rules apply to these weapons
+    24: 'LEGAL
+
+      REVIEW'
+    26: Suppliers and their ownership can change, making ongoing documentation necessary
+    28: 'SUPPLY
+
+      ORIGIN'
+    30: Company and government announcements do not disclose actual delivery outcomes
+    32: 'TEST
+
+      STATUS'
+    34: The humanitarian consequences of force are not eliminated by removing the pilot
+    36: 'CIVILIAN
+
+      HARM'
+    38: REASON WHY
+    39: BOTTLENECK
+    40: REASON WHY
+    41: BOTTLENECK
+- id: iv_pipeline
+  type: x/likely_each_risk
+  section: Tech and infra
+  title: Which military drones launched recently?
+  note: We list eight startup drones ordered, tested or in service in the last 12 months. ORDER means a named armed force bought it, FIELD means it is in use, TEST means first production or trials.
+  src: 143
+  t:
+    0: X10D scout drone, Tranche 2 contract from the US Army in Dec 2025
+    2: SKYDIO · SCOUT
+    3: ORDER
+    4: AR3 EVO scout drone, first system for France's armed forces in 2026
+    6: TEKEVER · SCOUT
+    7: ORDER
+    8: Archer FPV drone, ordered with training by the US Marine Corps, Dec 2025
+    10: NEROS · STRIKE
+    11: ORDER
+    12: Twister scout drone, up to 747 ordered by Germany in Dec 2025
+    14: QUANTUM SYSTEMS · SCOUT
+    15: ORDER
+    16: YFQ-44A combat drone, first built at Arsenal-1 in July 2026
+    18: ANDURIL · COMBAT
+    19: TEST
+    20: V-BAT scout drone with Hivemind software, chosen by India's army in 2026
+    22: SHIELD AI · SCOUT
+    23: ORDER
+    24: Virtus loitering munition, bought by Germany's army in February 2026
+    26: STARK · STRIKE
+    27: ORDER
+    34: HX-2 strike drone, thousands sent to Ukraine's forces in 2026
+    37: HELSING · STRIKE
+    38: FIELD
+- id: ed099p
+  type: pp_tech
+  section: Tech and infra
+  title: 'Which drone maker offers the
+
+    most complete tech today?'
+  companies:
+  - name: Anduril
+    src: ../../assets/logos/pp_live/military-drones/s05-00.png
+  - name: Baykar
+    src: ../../assets/logos/pp_live/military-drones/s05-01.png
+  - name: AV
+    src: ../../assets/logos/pp_live/military-drones/s05-02.png
+  - name: Shield AI
+    src: ../../assets/logos/pp_live/military-drones/s05-03.png
+  - name: GA-ASI
+    src: ../../assets/logos/pp_live/military-drones/s05-04.png
+  - name: Skydio
+    src: ../../assets/logos/pp_live/military-drones/s05-05.png
+  features:
+  - header: Carried by|one soldier
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+    - 1
+  - header: Loitering|munition
+    values:
+    - 1
+    - 0
+    - 1
+    - 0
+    - 0
+    - 0
+  - header: Jet combat|drone
+    values:
+    - 1
+    - 1
+    - 0
+    - 1
+    - 1
+    - 0
+  - header: Vertical|takeoff
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+    - 1
+  - header: Software|for others
+    values:
+    - 1
+    - 0
+    - 1
+    - 1
+    - 0
+    - 0
+  - header: Fires|missiles
+    values:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 1
+    - 0
+  - header: Flies|24h+
+    values:
+    - 0
+    - 1
+    - 0
+    - 0
+    - 1
+    - 0
+  note:
+  - We checked each company’s website, filings and press releases, feature by feature
+  - A pink mark means the feature is there, with all the sources at the end of the report
+- id: ed100
+  type: agenda
+  section: Value creation
+  current: 6
+  src: 100
+- id: ed101
+  type: x/s_commoditized_today_market
+  section: Value creation
+  title: What’s commoditized today in the market?
+  note: We interpret the broad availability of commercial systems and routine evaluation practices as signs of commoditization. Military approval and specialized functions remain separate.
+  src: 101
+  t:
+    6: Commercial aircraft shapes and small drone hardware are widely available
+    7: BASIC AIRFRAMES
+    8: Basic remote flight controls are available across multiple commercial platforms
+    9: COMMON CONTROLS
+    10: Catalog modules and standard interfaces appear in many drone offerings
+    11: STOCK MODULES
+    12: Routine demonstrations are common steps in public evaluation and review
+    13: TEST FLIGHTS
+    14: Basic camera-equipped aircraft are offered by numerous small drone makers
+    15: BASIC CAMERAS
+    16: Standard equipment packages are now common in public drone procurement
+    17: STANDARD KITS
+    18: Ground control hardware is frequently adapted from existing commercial systems
+    19: GROUND STATIONS
+    20: Basic operator instruction is an established part of small drone programs
+    21: USER TRAINING
+    22: 📉
+    23: 📉
+    24: 📉
+    25: 📉
+    26: 📉
+    27: 📉
+    28: 📉
+    29: 📉
+- id: ed102
+  type: x/why_has_become_commoditized
+  section: Value creation
+  title: Why has it become commoditized?
+  note: We infer these changes from the expansion of public drone catalogs, commercial equipment options and common evaluation practices. Availability does not imply identical performance.
+  src: 102
+  t:
+    6: Because commercial aircraft platforms already serve multiple government buyers
+    7: BASIC AIRFRAMES
+    8: Because control stations are routinely adapted from commercial equipment
+    9: COMMON CONTROLS
+    10: Because government catalogs now include modules from competing suppliers
+    11: STOCK MODULES
+    12: Because public evaluators use demonstrations to compare systems
+    13: TEST FLIGHTS
+    14: Because numerous existing small drones offer basic camera functions
+    15: BASIC CAMERAS
+    16: Because buyers can acquire standard commercial equipment through catalogs
+    17: STANDARD KITS
+    18: Because commercial ground stations have been adapted for defense
+    19: GROUND STATIONS
+    20: Because basic flight instruction is already part of established programs
+    21: USER TRAINING
+    22: 📉
+    23: 📉
+    24: 📉
+    25: 📉
+    26: 📉
+    27: 📉
+    28: 📉
+    29: 📉
+- id: ed103
+  type: x/where_value_created_today
+  section: Value creation
+  title: Where is value created today?
+  page: 1/2
+  note: We draw these value dimensions from public purchasing rules, life-cycle cost reviews and autonomous weapons policy. They are assessment criteria, not product performance claims.
+  src: 103
+  t:
+    7: Clear evidence of compliant suppliers and product origin for government security reviews
+    9: 'SECURE
+
+      SUPPLY'
+    10: Documented service terms, maintenance duties and transparent costs over an aircraft’s life
+    12: 'LIFE CYCLE
+
+      SUPPORT'
+    13: 💎
+    14: 💎
+    15: Evidence of appropriate human judgment and independent review where autonomy involves force
+    17: 'HUMAN
+
+      OVERSIGHT'
+    18: 💎
+- id: ed104
+  type: x/where_value_created_today
+  section: Value creation
+  title: Where is value created today?
+  page: 2/2
+  note: We use public training, acquisition and sustainment evidence to identify non-combat sources of customer value. The ranking is qualitative.
+  src: 104
+  t:
+    7: Clear instruction and documented responsibilities for people who operate or maintain aircraft
+    9: 'USER
+
+      TRAINING'
+    10: Compatible equipment and documented interfaces that reduce dependence on a single supplier
+    12: 'OPEN
+
+      SYSTEMS'
+    13: 💎
+    14: 💎
+    15: Clear delivery commitments, acceptance records and a distinction between awards and options
+    17: 'AUDITABLE
+
+      CONTRACTS'
+    18: 💎
+- id: pp_s06
+  type: pp_value
+  section: Value creation
+  title: 'How do drone makers
+
+    actually make money?'
+  axes:
+  - Cheap and expendable
+  - Big and reusable
+  - Sells
+  - airframes
+  - Sells
+  - software
+  groups:
+  - name: Loitering munitions per unit
+    x: 0.18
+    y: 0.18
+    logos:
+    - src: ../../assets/logos/pp_live/military-drones/s06-05.png
+    - src: ../../assets/logos/pp_live/military-drones/s06-06.png
+  - name: Recon drones per unit
+    x: 0.5
+    y: 0.42
+    logos:
+    - src: ../../assets/logos/pp_live/military-drones/s06-02.png
+    - src: ../../assets/logos/pp_live/military-drones/s06-03.png
+    - src: ../../assets/logos/pp_live/military-drones/s06-04.png
+  - name: Combat drone programs
+    x: 0.82
+    y: 0.16
+    logos:
+    - src: ../../assets/logos/pp_live/military-drones/s06-07.png
+    - src: ../../assets/logos/pp_live/military-drones/s06-08.png
+  - name: Autonomy software licenses
+    x: 0.5
+    y: 0.84
+    logos:
+    - src: ../../assets/logos/pp_live/military-drones/s06-00.png
+    - src: ../../assets/logos/pp_live/military-drones/s06-01.png
+  note:
+  - We placed each company by how its business model works, from pricing pages and filings
+  - Positions are our reading, and you will find all the sources we used at the end of the report
+- id: ed106-s1
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'ISR
+
+      DRONES'
+    5: Uncrewed aircraft used for intelligence, surveillance and reconnaissance
+    6: VALUE CREATION
+- id: ed107-s1
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'ARMY
+
+      UNITS'
+    7: They are military units with reconnaissance responsibilities that require approved equipment and accountable operator training.
+    8: 'NAVAL
+
+      SERVICES'
+    10: They are maritime services that may acquire surveillance aircraft or contract for an externally operated service.
+    11: 'COAST
+
+      GUARDS'
+    13: They are maritime authorities with surveillance and patrol duties, including public safety and law enforcement.
+    14: 'TRAINING
+
+      TEAMS'
+    16: They are instructors who need documented equipment, supervised practice and clear standards for operator qualification.
+    17: 'PUBLIC
+
+      BUYERS'
+    19: They are government acquisition teams that assess delivery schedules, service obligations and total program costs.
+    21: ISR DRONES
+- id: ed108-s1
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: ISR DRONES
+    6: The delivered equipment differs from the contract, training records are incomplete and support charges are unclear. Acceptance is delayed while the buyer checks whether the promised service, documentation and warranty have actually been delivered.
+    7: The buyer receives the approved aircraft and a complete set of manuals, training records, warranties and agreed service terms. The vendor documents acceptance and maintenance costs, and the buyer can audit the delivered service against the contract.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s1
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Contract terms are documented'
+    7: '📋
+
+      The buyer reviews available systems'
+    8: '💳
+
+      An aircraft or service award follows'
+    9: '🔍
+
+      A public aircraft need is recorded'
+    10: '🧾
+
+      Service invoices are reviewed'
+    11: '✅
+
+      Acceptance is documented'
+    12: '🏛️
+
+      Public audits review spending'
+    13: '📦
+
+      Deliveries or services are recorded'
+    14: ISR DRONES
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s2
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'STRIKE
+
+      DRONES'
+    5: Uncrewed aircraft classified for military strike missions
+    6: VALUE CREATION
+- id: ed107-s2
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'DEFENSE
+
+      BUYERS'
+    7: They are public acquisition offices responsible for recording authorized defense contracts and verifying the terms of delivery.
+    8: 'LEGAL
+
+      REVIEWERS'
+    10: They are specialists who review applicable law, approved use, contractual obligations and the limits of authorization.
+    11: 'SAFETY
+
+      OFFICERS'
+    13: They are officials responsible for independent safety reviews and for documenting risks before any authorized use.
+    14: 'TRAINING
+
+      OFFICERS'
+    16: They are personnel charged with documenting required instruction and the responsibilities of authorized operators.
+    17: 'PUBLIC
+
+      AUDITORS'
+    19: They are oversight teams that examine spending, contractual commitments, acceptance records and vendor accountability.
+    21: STRIKE DRONES
+- id: ed108-s2
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: STRIKE DRONES
+    6: The delivery records do not match the contract, safety review evidence is missing and responsibility for legal compliance is unclear. Public officials cannot verify acceptance or payment milestones, and the unresolved issues require formal review.
+    7: The contract records the scope of authorized use, applicable safety reviews, the agreed deliverables and payment terms. Independent reviewers can inspect the documentation, and responsibility for compliance and human judgment is clearly assigned.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s2
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Terms and oversight are recorded'
+    7: '📋
+
+      Public funds are authorized'
+    8: '💳
+
+      An award is made public'
+    9: '🔍
+
+      Published need and legal review'
+    10: '🧾
+
+      Invoices are reconciled'
+    11: '✅
+
+      Acceptance is documented'
+    12: '🏛️
+
+      Public audits review spending'
+    13: '📦
+
+      A delivery is recorded and checked'
+    14: STRIKE DRONES
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s3
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'LOITERING
+
+      MUNITIONS'
+    5: Uncrewed weapons classified separately in public acquisition programs
+    6: VALUE CREATION
+- id: ed107-s3
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'DEFENSE
+
+      BUYERS'
+    7: They are government procurement offices that administer authorized munition contracts and record their separate delivery orders.
+    8: 'LEGAL
+
+      REVIEWERS'
+    10: They are legal specialists responsible for reviewing authorized uses and compliance with applicable rules and treaties.
+    11: 'SAFETY
+
+      OFFICERS'
+    13: They are officials who review risks, maintain safety records and document the terms of formal authorization.
+    14: 'FINANCE
+
+      TEAMS'
+    16: They are budget officials who distinguish funded delivery orders from the larger maximum values of framework contracts.
+    17: 'PUBLIC
+
+      AUDITORS'
+    19: They are oversight bodies that review obligations, deliveries, invoices and evidence of compliance with contract terms.
+    21: LOITERING MUNITIONS
+- id: ed108-s3
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: LOITERING MUNITIONS
+    6: The framework maximum is reported as a sale, but actual funded orders and accepted deliveries are unclear. Safety documentation is incomplete, legal responsibility is disputed and finance officials cannot reconcile invoices against the contract.
+    7: The public record distinguishes the framework maximum from each funded order. The buyer has complete acceptance records, independent safety documentation and clear legal responsibilities. Invoices match actual contractual obligations and accepted deliveries.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s3
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Terms and oversight are recorded'
+    7: '📋
+
+      Public funds are authorized'
+    8: '💳
+
+      An award is made public'
+    9: '🔍
+
+      Published need and legal review'
+    10: '🧾
+
+      Invoices are reconciled'
+    11: '✅
+
+      Acceptance is documented'
+    12: '🏛️
+
+      Public audits review spending'
+    13: '📦
+
+      A delivery is recorded and checked'
+    14: LOITERING MUNITIONS
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s4
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'AIR DEFENSE
+
+      DRONES'
+    5: Interceptor aircraft designed for protection against unauthorized drones
+    6: VALUE CREATION
+- id: ed107-s4
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'BASE
+
+      OFFICIALS'
+    7: They are authorities responsible for military installation safety and for coordinating approved airspace protection programs.
+    8: 'AIRSPACE
+
+      OFFICIALS'
+    10: They are officials whose role includes airspace coordination, authorized use and documenting public safety responsibilities.
+    11: 'SECURITY
+
+      AGENCIES'
+    13: They are government agencies responsible for protecting critical facilities and enforcing applicable airspace rules.
+    14: 'LEGAL
+
+      REVIEWERS'
+    16: They are specialists who evaluate legal authority and safety obligations for interceptor use in regulated airspace.
+    17: 'PUBLIC
+
+      BUYERS'
+    19: They are acquisition offices that document the contract scope, service responsibilities and public procurement approvals.
+    21: AIR DEFENSE DRONES
+- id: ed108-s4
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: AIR DEFENSE DRONES
+    6: The service agreement omits key safety and liability terms, and the customer cannot establish who has authority over the equipment. Required records are absent and acceptance is held until the relevant airspace and procurement officials complete their review.
+    7: The system is covered by clear airspace authorizations, agreed safety procedures and independently reviewed documentation. The customer knows which organization is responsible for approvals, service support, incident reporting and contractual acceptance.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s4
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Terms and oversight are recorded'
+    7: '📋
+
+      Public funds are authorized'
+    8: '💳
+
+      An award is made public'
+    9: '🔍
+
+      Published need and legal review'
+    10: '🧾
+
+      Invoices are reconciled'
+    11: '✅
+
+      Acceptance is documented'
+    12: '🏛️
+
+      Public audits review spending'
+    13: '📦
+
+      A delivery is recorded and checked'
+    14: AIR DEFENSE DRONES
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s5
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'AUTONOMY
+
+      SOFTWARE'
+    5: Software that directly controls or coordinates uncrewed aircraft
+    6: VALUE CREATION
+- id: ed107-s5
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'AIRCRAFT
+
+      MAKERS'
+    7: They are aircraft developers that acquire dedicated flight software under agreements covering integration and support obligations.
+    8: 'MILITARY
+
+      BUYERS'
+    10: They are government agencies procuring drone control software with clearly defined license rights and acceptance terms.
+    11: 'SAFETY
+
+      REVIEWERS'
+    13: They are reviewers who need evidence of system behavior, accountability and the limits of authorized use.
+    14: 'SOFTWARE
+
+      TEAMS'
+    16: They are technical staff who maintain release records, review changes and document the applicable license restrictions.
+    17: 'PUBLIC
+
+      AUDITORS'
+    19: They are oversight teams that assess software spending, intellectual property rights and the evidence supporting acceptance.
+    21: AUTONOMY SOFTWARE
+- id: ed108-s5
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: AUTONOMY SOFTWARE
+    6: The software license leaves update rights unclear, the vendor cannot substantiate the accepted version and the buyer lacks required safety records. The resulting dispute delays acceptance and leaves the long-term cost of support uncertain.
+    7: The agreement clearly defines software rights, supported aircraft, responsibilities for updates and the terms of acceptance. The buyer can inspect release records and safety evidence, and the relevant officials retain responsibility for authorized use.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s5
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Acceptance terms are documented'
+    7: '📋
+
+      License terms are reviewed'
+    8: '💳
+
+      A software award is recorded'
+    9: '🔍
+
+      A public software need is recorded'
+    10: '🧾
+
+      Invoices match license terms'
+    11: '✅
+
+      Accepted versions are recorded'
+    12: '🏛️
+
+      Audit records are retained'
+    13: '📦
+
+      License records are delivered'
+    14: AUTONOMY SOFTWARE
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed106-s6
+  type: x/divider_3
+  src: 106
+  t:
+    3: 'CARGO
+
+      DRONES'
+    5: Uncrewed aircraft built for military aerial resupply and logistics
+    6: VALUE CREATION
+- id: ed107-s6
+  type: x/needs_most
+  section: Value creation
+  title: Who needs it the most?
+  note: We identify institutional stakeholders from public acquisition, safety and oversight records. This is a qualitative role map rather than a measured ranking of demand.
+  src: 107
+  t:
+    5: 'LOGISTICS
+
+      UNITS'
+    7: They are military supply organizations with responsibility for distributing goods and maintaining accountable inventory records.
+    8: 'MEDICAL
+
+      TEAMS'
+    10: They are medical support organizations that may assess aerial delivery for non-hazardous supplies and patient care goods.
+    11: 'AVIATION
+
+      UNITS'
+    13: They are aviation organizations responsible for airworthiness, approved flights and coordination with other aircraft.
+    14: 'SERVICE
+
+      TEAMS'
+    16: They are staff responsible for aircraft servicing, maintenance documentation and compliance with approved safety rules.
+    17: 'PUBLIC
+
+      BUYERS'
+    19: They are government acquisition teams that need clear acceptance criteria, delivery records and lifetime cost estimates.
+    21: CARGO DRONES
+- id: ed108-s6
+  type: x/maximum_customer_value_look_like
+  section: Value creation
+  title: What does “maximum customer value” look like in practice?
+  src: 108
+  t:
+    5: CARGO DRONES
+    6: The aircraft arrives without complete maintenance records, responsibility for support is disputed and delivery records cannot be reconciled. Acceptance is delayed because the buyer cannot verify the agreed documentation, service terms or safety approvals.
+    7: The customer receives the contracted cargo aircraft, verified maintenance records and clear service terms. Delivery records are complete, staff understand their responsibilities and the customer can reconcile accepted shipments and service invoices.
+    8: 🤩
+    9: BAD CUSTOMER EXPERIENCE
+    10: EXCEPTIONAL CUSTOMER EXPERIENCE
+    12: VS
+  img:
+  - ../../assets/deco/bad-experience.png
+  logos_on_slide: 1
+- id: ed109-s6
+  type: x/money_flow_case
+  section: Value creation
+  title: How does the money flow in this case?
+  src: 109
+  t:
+    6: '📄
+
+      Contract terms are published'
+    7: '📋
+
+      The buyer funds an assessment'
+    8: '💳
+
+      An aircraft order is recorded'
+    9: '🔍
+
+      A public cargo need is recorded'
+    10: '🧾
+
+      Support invoices are reviewed'
+    11: '✅
+
+      Acceptance is documented'
+    12: '🏛️
+
+      Public audits review spending'
+    13: '📦
+
+      Aircraft and records are delivered'
+    14: CARGO DRONES
+    22: '1'
+    23: '2'
+    24: '3'
+    25: '4'
+    26: '8'
+    27: '7'
+    28: '6'
+    29: '5'
+- id: ed131
+  type: agenda
+  section: Market challenges
+  current: 7
+  src: 131
+- id: ed132
+  type: x/newcomers_often_miss_here
+  section: Market challenges
+  title: What do newcomers often miss here?
+  note: We used GAO acquisition reviews, drone vetting announcements and the ICRC assessment of autonomous weapons.
+  src: 132
+  t:
+    17: An aircraft without a pilot still needs careful safety and legal oversight
+    21: Large financing rounds show investor confidence, not proof of drone sales
+    23: Civilian harm creates legal and ethical risks that outlast a contract
+    25: A government approval or a successful trial does not guarantee a paid order
+    28: The customer buys a system with ongoing obligations, not just an aircraft
+- id: ed133
+  type: x/has_held_back_market_growth
+  section: Market challenges
+  title: What has held back market growth so far?
+  note: We grouped developments using public financing milestones, US acquisition reports and UN records. The phases are directional.
+  src: 133
+  t:
+    6: '2017 - 2020
+
+
+      Armies bought drones through slow, long programs. The US launched Blue UAS in 2020 as a list of cleared drones.'
+    7: '2021 - 2023
+
+
+      Shield AI reached a $1B value in 2021, but slow defense buying held back orders for most young firms.'
+    8: '2024 - 2025
+
+
+      Drone makers drew larger private rounds. The US widened its drone security checks and the UN debated autonomy.'
+    9: 'TODAY
+
+
+      Money is plentiful for some firms, but it does not replace contract revenue, lawful use or oversight.'
+    10: '2026
+
+
+      New rounds lifted valuations, while the GAO found that wider US defense programs kept slipping.'
+- id: ed134
+  type: x/more_recently
+  section: Market challenges
+  title: And more recently?
+  src: 134
+  t:
+    12: 2025 (JUN)
+    13: GAO warned that the broader US defense industry still faced rising costs and delays {1|GAO}
+    14: 2025 (DEC)
+    15: The UN General Assembly adopted a resolution on lethal autonomous weapons systems {1|UN}
+    16: 2025 (DEC)
+    17: The Blue UAS Cleared List moved from the Defense Innovation Unit to the Defense Contract Management Agency {1|DIU}
+    18: 2026 (JUL)
+    19: GAO again reported difficulties delivering defense technologies on time and within budget {1|GAO}
+    20: 2026 (OCT)
+    21: The Red Cross reiterated that international humanitarian law applies to the use of autonomous weapons {1|ICRC}
+    22: 2026 (NOV)
+    23: Axon announced a $1.2B investment in Skydio focused on public safety, not a military order {1|Axon}
+- id: ed136
+  type: x/slows_adoption_down
+  section: Market challenges
+  title: What slows military drone adoption down?
+  note: We grouped recurring legal, acquisition and reporting concerns in public government and humanitarian records.
+  src: 136
+  t:
+    6: '⚖️
+
+      Weapons stay subject to humanitarian law and public scrutiny'
+    7: '📋
+
+      Government security reviews create administrative obligations'
+    8: '⏳
+
+      Defense budgets and purchasing decisions can be slow'
+    9: '📊
+
+      Public reports rarely separate trials from paid deliveries'
+    10: '🏭
+
+      Hardware businesses face supplier and delivery uncertainties'
+    11: '💰
+
+      An announced funding round does not prove sustainable revenue'
+    12: '🔎
+
+      Companies face questions about the origins of their drone components'
+    13: '🛡️
+
+      Civilian protection remains a legal duty'
+    14: '1'
+    15: '2'
+    16: '3'
+    17: '4'
+    18: '5'
+    19: '6'
+    20: '7'
+    21: '8'
+- id: ed138
+  type: x/regulation_evolving
+  section: Market challenges
+  title: How is regulation evolving?
+  note: We used the US drone vetting program, UN General Assembly records and Red Cross guidance. Rules differ by jurisdiction.
+  src: 138
+  t:
+    7: '2017 - 2023
+
+
+      The US Blue UAS initiative established a catalog of security-vetted government drones.'
+    8: '2024 - 2025
+
+
+      The UN continued debate on lethal autonomy and passed another resolution in December 2025.'
+    9: '2026
+
+
+      The Red Cross renewed its warning about the legal and humanitarian risks of autonomous arms.'
+    10: 'TODAY
+
+
+      Existing international humanitarian law applies to autonomous weapons as to other arms.'
+    11: '?
+
+
+      Future international restrictions remain uncertain. The obligation to protect civilians remains.'
+- id: iv_fda
+  type: x/were_key_phases_market_acceleration
+  section: Market challenges
+  title: What does it take to sell drones to an army?
+  note: We used US Department of Defense, Army and company sources. Steps and amounts vary by country and by service, and many sales skip a step or run two at once.
+  src: 147
+  t:
+    7: 'BLUE UAS CHECK
+
+
+      DIU, now DCMA, vets parts, origin and cyber risk. Listed drones can be bought with no waiver.'
+    8: 'PAID TRIAL
+
+
+      A service buys a few systems to test. The US Air Force paid Red Cat $2.5M in 2026 to assess Black Widow.'
+    9: 'PROGRAM OF RECORD
+
+
+      The Army picks one winner for a long program. Red Cat won its small scout drone program in 2024.'
+    10: 'FAST LANES
+
+
+      Drone Dominance picked 25 vendors in 2026, with $150M of first orders due within about five months.'
+    11: 'VOLUME ORDERS
+
+
+      A framework sets a ceiling, then orders follow. AeroVironment''s first was $288M on a $990M deal.'
+- id: ed140
+  type: x/where_schools_learners_vendors_clash
+  section: Market challenges
+  title: Where do developers, buyers and regulators clash?
+  src: 140
+  t:
+    0: Investors may value a fast-growing company before it earns sales
+    7: Governments need evidence that purchases meet security rules
+    9: Manufacturers face uncertainty about future public orders
+    10: Public authorities face long-term accountability
+    12: Companies announce products with differing uses and risks
+    13: Humanitarian groups stress risks to civilians
+    18: Investors prefer predictable timelines and cash flows
+    19: Legal oversight can require additional review
+    21: Buyers and sellers face uncertainty over how rules will change
+    22: Regulators must address applicable law and civilian harm
+    24: Shareholders expect disclosed revenue to support valuations
+    25: Government budget holders face competing spending needs
+- id: iv_safety
+  type: x/pain_points_yesterday_vs_today
+  section: Market challenges
+  title: Which warning signs have already shown up?
+  note: We used documented civilian harm, acquisition oversight, policy milestones and a financing example. The government-wide evidence is not drone-specific.
+  src: 54
+  t:
+    6: 'CIVILIAN HARM
+
+
+
+      UN human rights monitors documented 66 civilian deaths from short-range drones in Ukraine in March 2026.'
+    7: 'SCHEDULE RISK
+
+
+
+      The July 2026 GAO assessment found that the wider US defense acquisition system still faced serious schedule problems.'
+    8: 'SECURITY REVIEW
+
+
+
+      In December 2025 the US transferred its security-vetted drone list to the Defense Contract Management Agency.'
+    9: 'LEGAL SCRUTINY
+
+
+
+      In December 2025 the UN General Assembly adopted a resolution on lethal autonomous weapons, reflecting international debate.'
+    10: 'REVENUE DOUBTS
+
+
+
+      Axon announced a $1.2B Skydio investment in November 2026, but the deal was focused on public safety, not military sales.'
+- id: ed141
+  type: x/constraints_structural
+  section: Market challenges
+  title: Which constraints are structural?
+  src: 141
+  t:
+    5: 'Aircraft and software remain subject
+
+      to legal and safety obligations'
+    8: 🔒
+    9: 🔒
+    10: 'Public buyers depend on budgets
+
+      and formal government decisions'
+    13: 🔒
+    14: 🔒
+    15: 'Civilian harm cannot be treated
+
+      as just another commercial risk'
+    18: 🔒
+    19: 🔒
+    20: 'Private valuations do not disclose
+
+      actual drone program profitability'
+    23: 🔒
+    24: 🔒
+    25: 'Security rules differ across
+
+      public institutions'
+    28: 🔒
+    29: 🔒
+- id: ed142p
+  type: pp_risks
+  section: Market challenges
+  title: 'What could go wrong
+
+    for military drones?'
+  events:
+  - odds: 45
+    impact: 2
+    text: Drone Dominance pushes one-way attack drone prices from $5,000 to $2,300 each, crushing margins for makers
+  - odds: 40
+    impact: 2
+    text: AeroVironment, Rheinmetall and other primes copy or buy drone startups and win most large contracts
+  - odds: 30
+    impact: 2
+    text: A lasting Ukraine ceasefire cuts urgent drone orders and removes the main battlefield testing ground
+  - odds: 25
+    impact: 3
+    text: Congress cuts the $54.6 billion DAWG drone request by half or more, delaying large drone buys
+  - odds: 25
+    impact: 3
+    text: China cuts off motors, magnets and batteries to Western drone makers, halting production for months
+  - odds: 20
+    impact: 2
+    text: Investors pull back from defense tech after a few big failures, starving military drone startups of capital
+  - odds: 10
+    impact: 2
+    text: A binding UN treaty bans autonomous weapons, forcing military drone makers to redesign their systems
+  - odds: 10
+    impact: 2
+    text: New lasers and jamming systems knock down most attack drones, cutting demand for current military drone designs
+  note:
+  - We listed the events that could slow military drones down, from company news, regulators and analysts
+  - Odds and impact are our own estimates, and all the sources we used are listed at the end of the report
+- id: ed145
+  type: x/constraints_have_largely_disappeared_today
+  section: Market challenges
+  title: Which constraints have largely eased today?
+  note: We used financing announcements and US drone vetting records to identify constraints that have eased. They have not disappeared for every company.
+  src: 145
+  t:
+    5: 'Private capital for defense
+
+      companies was hard to attract'
+    7: 'Several drone-related firms
+
+      raised billion-dollar equity rounds'
+    8: 'Few public security frameworks
+
+      covered government drones'
+    10: 'The US now maintains a catalog
+
+      of security-vetted drones'
+    11: 'Unicorn status was unusual
+
+      for independent drone companies'
+    13: 'Shield AI and Skydio both
+
+      passed a $1B valuation in 2021'
+    14: 'European drone firms lacked
+
+      large growth-stage rounds'
+    16: 'Helsing raised $1.8B in 2026
+
+      in a Series E financing'
+    17: 'Defense drones looked like
+
+      a narrow hardware business'
+    19: 'Shield also offers software
+
+      for aircraft autonomy'
+    20: 'Limited institutional investor
+
+      interest in European drone firms'
+    22: 'Quantum Systems signed a
+
+      $1.2B Series D in July 2026'
+    23: 🟢
+    24: 🟢
+    25: 🟢
+    26: 🟢
+    27: 🟢
+    28: 🟢
+    31: WHY IT HAS EASED
+    32: CONSTRAINT
+- id: ed146
+  type: agenda
+  section: Growth drivers
+  current: 8
+  src: 146
+- id: ed147
+  type: x/were_key_phases_market_acceleration
+  section: Growth drivers
+  title: What were the key phases of market acceleration?
+  note: We group selected public procurement and financing milestones into judgment-based phases. This is not a quantified growth series.
+  src: 147
+  t:
+    7: '2020 - 2022
+
+
+      Blue UAS began in the US, opening a route for vetted commercial drones to enter public procurement.'
+    8: '2023 - 2024
+
+
+      Replicator made faster acquisition a priority. DIU also issued awards to software vendors.'
+    9: '2025
+
+
+      Drone suppliers attracted large rounds of funding, while public aircraft catalogs widened.'
+    10: 'TODAY
+
+
+      The US drone marketplace is live, and supplier funding announcements continue.'
+    11: '2026
+
+
+      Financing rounds and public acquisition awards brought more attention to the drone sector.'
+- id: ed148p
+  type: pp_drivers
+  section: Growth drivers
+  title: 'What pushed military drones
+
+    forward, year after year?'
+  events:
+  - year: '1995'
+    text: Predator over Bosnia proves drones are useful
+    impact: 1.5
+  - year: '2001'
+    text: Armed Predator strikes in Afghanistan
+    impact: 2.5
+  - year: '2003'
+    text: Iraq war drives mass buys of Ravens
+    impact: 1
+  - year: '2007'
+    text: Reaper enters service carrying far more bombs
+    impact: 1.5
+  - year: '2009'
+    text: US ramps up drone strikes in Pakistan
+    impact: 1
+  - year: '2013'
+    text: DJI Phantom makes cheap drones common
+    impact: 1.5
+  - year: '2014'
+    text: US export limits push Turkey to build
+    impact: 1
+  - year: '2016'
+    text: ISIS drops grenades from hobby drones
+    impact: 1
+  - year: '2017'
+    text: Chinese drone exports fill gaps US left
+    impact: 1
+  - year: '2018'
+    text: US eases drone export rules for allies
+    impact: 1
+  - year: '2019'
+    text: Houthi drones hit Saudi oil sites
+    impact: 1.5
+  - year: '2020'
+    text: Azerbaijan drones crush Armenian tanks
+    impact: 2
+  - year: '2021'
+    text: Drones turn the tide in Ethiopia's war
+    impact: 1
+  - year: '2022'
+    text: Russia invades Ukraine, drones turn decisive
+    impact: 3
+  - year: '2022'
+    text: Russia buys Iranian Shaheds for long strikes
+    impact: 1.5
+  - year: '2023'
+    text: FPV drones become Ukraine's main tank killer
+    impact: 2.5
+  - year: '2023'
+    text: Replicator plan targets thousands of drones
+    impact: 2
+  - year: '2023'
+    text: Ukraine's Brave1 hub speeds drone startups
+    impact: 1
+  - year: '2024'
+    text: Ukraine creates a dedicated drone force
+    impact: 1.5
+  - year: '2024'
+    text: Jamming pushes Russia to fiber optic drones
+    impact: 1
+  - year: '2024'
+    text: Switchblade 600 is first Replicator pick
+    impact: 1
+  - year: '2025'
+    text: NATO agrees 5% of GDP defense goal
+    impact: 1.5
+  - year: '2025'
+    text: Spiderweb drone raid wrecks Russian bombers
+    impact: 2
+  - year: '2025'
+    text: Hegseth memo treats small drones as ammo
+    impact: 2
+  - year: '2025'
+    text: Drones enter Poland, Europe plans drone wall
+    impact: 1.5
+  - year: '2025'
+    text: Drone Dominance plan seeks 300,000 drones
+    impact: 2
+  - year: '2026'
+    text: Pentagon orders 30,000 one-way attack drones
+    impact: 1.5
+  - year: '2026'
+    text: Ukraine targets 7 million drones in 2026
+    impact: 1.5
+  - year: '2026'
+    text: Gulf states seek Ukraine's interceptor drones
+    impact: 1.5
+  - year: '2026'
+    text: EU signs $1.1B drone deal with Ukraine
+    impact: 1
+  note:
+  - We kept the events we believe pushed military drones forward the most
+  - Ratings are our estimates, with all the sources at the end of the report
+- id: ed149
+  type: x/growth_engines_have_run_out
+  section: Growth drivers
+  title: Which growth engines have run out of steam?
+  note: We contrast older assumptions with newer public purchasing and funding evidence. These approaches still coexist, and no decline in their measured sales is asserted.
+  src: 149
+  t:
+    6: Relying only on traditional defense suppliers
+    8: Vetted commercial aircraft enter public catalogs
+    9: One vendor supplying every closed system
+    11: Open systems are a stated public policy goal
+    12: Separate reviews for each drone model
+    14: Shared catalogs now record cleared aircraft
+    15: Small private rounds as the main source of capital
+    17: Larger rounds include strategic investors
+    18: One contract maximum taken as the full sale
+    20: Funded orders show the actual purchase value
+    21: Demos and trials treated as proof of firm sales
+    23: Public awards and deliveries are stronger proof
+    24: ⛔
+    25: ⛔
+    26: ⛔
+    27: ⛔
+    28: ⛔
+    29: ⛔
+- id: ed150
+  type: x/has_most_contributed_market_growth
+  section: Growth drivers
+  title: What has most contributed to market growth recently?
+  note: We select notable capital formation and delivery announcements from primary sources. Financing announced and financing completed are distinguished, and this is not a causal ranking.
+  src: 150
+  t:
+    12: 2025 (MAR)
+    13: Shield AI completed a $240M strategic financing round for its autonomy software business {1|Shield AI}
+    14: 2025 (JUN)
+    15: Helsing announced a €600M Series D round, subject to approvals, led by Prima Materia {1|Helsing}
+    16: 2026 (MAR)
+    17: Shield AI announced $2B in financing and a planned acquisition of simulation company Aechelon {1|Shield AI}
+    18: 2026 (APR)
+    19: Skydio raised $110M in Series F funding, led by existing investors, in a round announced in April {1|Skydio}
+    20: 2026 (SEP)
+    21: Fortem Technologies closed a $50M Series B round led by defense company Lockheed Martin {1|Fortem Technologies}
+    22: 2026 (OCT)
+    23: Shield AI announced its first aircraft delivery to the Taiwan Coast Guard, with twelve aircraft to be delivered in total {1|Shield AI}
+- id: ed151
+  type: x/forces_continuously_push_market_forward
+  section: Growth drivers
+  title: What forces continuously push this market forward?
+  note: We use public procurement programs, life-cycle reviews and financing announcements to identify persistent market influences. Their relative weight is not measured.
+  src: 151
+  t:
+    6: Public procurement programs that increasingly recognize vetted commercial drone platforms
+    7: Persistent demand for approved surveillance aircraft and military aerial cargo services
+    8: Government requirements for secure supply chains and documented product approvals
+    9: Public attention to the cost of aircraft support throughout their useful life
+    10: Private funding and strategic investor participation in drone and autonomy companies
+    19: MARKET
+- id: ed152
+  type: x/could_make_market_grow_faster
+  section: Growth drivers
+  title: What could make the market grow faster?
+  note: We identify conditions that could improve market transparency and confidence. These are qualitative hypotheses rather than predictions or recommendations for combat use.
+  src: 152
+  t:
+    11: 'More transparent records of
+
+      funded orders and deliveries'
+    12: 'Consistent safety reviews
+
+      and approval requirements'
+    13: Clearer contract terms that distinguish committed funding from future options
+    14: More complete public reporting of aircraft life-cycle costs and service terms
+    15: Greater visibility into private funding, supplier revenues and actual contract obligations
+- id: ed153
+  type: x/slows_adoption_down
+  section: Growth drivers
+  title: Which drivers compound over time instead of resetting?
+  src: 153
+  t:
+    6: '📊
+
+      Each published award adds evidence for assessing real government demand'
+    7: '📄
+
+      Each acceptance record makes the contract easier to audit'
+    8: '💰
+
+      Each disclosed round adds evidence of investor interest'
+    9: '📋
+
+      Each published review adds to the record of safety oversight'
+    10: '🧾
+
+      Each year of cost records makes life-cycle spending easier to assess'
+    11: '🤝
+
+      Each disclosed service deal adds evidence of recurring revenue models'
+    12: '🧠
+
+      Each training record adds to the body of documented operator knowledge'
+    13: '🏛️
+
+      Each public audit expands the evidence available to buyers'
+    14: '1'
+    15: '2'
+    16: '3'
+    17: '4'
+    18: '5'
+    19: '6'
+    20: '7'
+    21: '8'
+- id: ed154
+  type: x/drivers_feed_each_other
+  section: Growth drivers
+  title: Which Military Drones drivers feed each other?
+  src: 154
+  t:
+    6: More award disclosures improve the public record of actual drone demand
+    7: More deliveries give public agencies additional evidence about contracted supply
+    8: More documented safety reviews increase the evidence available for oversight
+    9: More public service agreements clarify the range of business models
+    10: More cost records help buyers and auditors assess long-term obligations
+    11: More transparent acceptance records make contract spending easier to audit
+    12: More financing disclosures give investors a better view of capital formation
+    13: More published maintenance records inform comparisons of life-cycle costs
+    14: 📈
+    15: 📈
+    16: 📈
+    17: 📈
+    18: 📈
+    19: 📈
+- id: ed155
+  type: agenda
+  section: Investor bets
+  current: 9
+  src: 155
+- id: ed156
+  type: x/rounds_were_announced_last
+  section: Investor bets
+  title: 'Which rounds were
+
+    announced last?'
+  page: 1/2
+  note: We list the latest equity rounds of military drones startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+  src: 156
+  t:
+    13: 2026 (NOV)
+    14: Arcanus Aerial Systems raised a $27M Series A for its ISR drones {1|GlobeNewswire}
+    15: 2026 (NOV)
+    16: UFORCE raised a $700M Series A led by Valor Equity for its strike drones {1|PR Newswire}
+    17: 2026 (NOV)
+    18: SE3 raised a $30M Series A led by Accel for its autonomy software {1|Einnews}
+    19: 2026 (NOV)
+    20: Skydio raised a $255M late-stage round led by Axon Enterprise for its autonomous drones {1|SEC filing}
+    21: 2026 (OCT)
+    22: Arcanus Aerial Systems raised $0.5M. It integrates and manufactures allied military UAV systems {1|PR Newswire}
+    23: 2026 (OCT)
+    24: Beyond Vision raised a $32M Series A led by Índico for its ISR drones {1|Beyond Vision}
+- id: ed157
+  type: x/rounds_were_announced_last_2
+  section: Investor bets
+  title: 'Which rounds were
+
+    announced last?'
+  page: 2/2
+  note: We list the latest equity rounds of military drones startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+  src: 157
+  t:
+    14: 2026 (OCT)
+    15: Buntar Aerospace raised $16M led by Freedom Fund for its reconnaissance drones and battlefield software {1|Estvca}
+    16: 2026 (OCT)
+    17: Certo Aerospace raised $6.6M. It builds the CAPSTONE heavy-lift autonomous VTOL aircraft {1|Certo}
+    18: 2026 (OCT)
+    19: Monopulse raised $2.3M led by Coinvest for its electronic-warfare-resistant reconnaissance drones {1|Lrt}
+    20: 2026 (SEP)
+    21: Occam Industries raised a $4.3M growth equity round led by North for its autonomous control software {1|LB.ua}
+    22: 2026 (SEP)
+    23: Fortem Technologies raised a $50M Series B led by Lockheed Martin for its air defense drones {1|Fortem}
+    24: 2026 (SEP)
+    25: DOD Solution raised a $2.1M pre-seed round for its onboard autonomy for unmanned systems {1|Defence Builder}
+- id: iv_deals
+  type: x/rounds_were_announced_last
+  section: Investor bets
+  title: Which deals shaped the market?
+  note: We used public financing announcements and Reuters reporting. Equity rounds, proposed strategic investments and company valuations are distinct from drone sales.
+  src: 156
+  t:
+    13: 2026 (NOV)
+    14: Shield announced $1B in Series H equity at a $29B post-money valuation as part of a broader transaction {1|Shield}
+    15: 2026 (NOV)
+    16: Axon announced an additional $1.2B investment in Skydio to expand their public safety partnership in North America {1|Axon}
+    17: 2026 (SEP)
+    18: TEKEVER announced the first close of a $580M Series D financing, with the company valued at $6.4B {1|TEKEVER}
+    19: 2026 (JUL)
+    20: Helsing announced a $1.8B Series E financing at a valuation of $18B, reflecting large-scale investor interest {1|Helsing}
+    21: 2026 (JUL)
+    22: Quantum Systems announced a $1.2B Series D financing at an approximate $8B post-money valuation {1|Quantum Systems}
+    23: 2026 (MAY)
+    24: Anduril Industries raised $5B and doubled its company valuation to $61B, according to a report by Reuters {1|Reuters}
+- id: ed158
+  type: fundbars
+  section: Investor bets
+  title: 'How has fundraising activity
+
+    evolved recently?'
+  bars:
+  - x: 2025 H1
+    v: 3963
+    ann: Anduril, $2.5B top round, in 23 rounds
+  - x: 2025 H2
+    v: 1196
+    ann: Shield AI, $300M top round, in 28 rounds
+  - x: 2026 H1
+    v: 8432
+    ann: Anduril, $5B top round, in 32 rounds
+  - x: 2026 H2
+    v: 5481
+    ann: Helsing, $1.8B top round, in 27 rounds
+  note:
+  - We add up the disclosed equity rounds of the military drones startups we track, by half-year
+  - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
+  src: 158
+- id: ed159
+  type: fundbars
+  section: Investor bets
+  title: 'How much have military drones
+
+    startups raised each year?'
+  note:
+  - We add up the disclosed equity rounds of the military drones startups in our database, which is complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to mid-November, and rounds with no public amount count as zero
+  src: 159
+  bars:
+  - x: '2024'
+    v: 2365
+    ann: Anduril, $1.5B top round, in 29 rounds
+  - x: '2025'
+    v: 5159
+    ann: Anduril, $2.5B top round, in 51 rounds
+  - x: '2026'
+    v: 13913
+    ann: Anduril, $5B top round, in 59 rounds
+- id: ed160
+  type: x/stands_out_funding
+  section: Investor bets
+  title: 'What stands out in
+
+    military drones funding?'
+  note: We drew these insights from our tracker of 139 military drones equity rounds announced since January 2024, worth about $21.4B
+  src: 160
+  t:
+    6: Strike drones took about 53% of the capital raised since 2024, ahead of Loitering munitions with about 17%
+    7: 130 of the 139 rounds since 2024 disclosed an amount, and the median disclosed round was $13M
+    8: US startups closed 53 of the 139 rounds and took $14B, about 66% of all the money raised since 2024
+    9: 29 rounds of $100M or more took 93% of the money, so a few large rounds hold most of the capital
+    10: The $5B round of Anduril in 2026 is the biggest since 2024, ahead of its own $2.5B round in 2025
+    11: Seed was the most common round, with 42 of the 139 rounds, ahead of Series A with 26 and Series B with 17
+- id: ed162
+  type: x/has_changed_recently
+  section: Investor bets
+  title: 'What has changed
+
+    recently?'
+  note: We used our tracker of military drones equity rounds, complete from January 2024, and company releases and the press
+  src: 162
+  t:
+    6: 'BEFORE
+
+
+      Before 2024, the money went to a few US names, with Anduril valued over $1B in 2019, then Skydio and Shield AI in 2021, while European drone makers rarely raised big rounds.'
+    7: 'AFTER
+
+
+      Since 2024, 139 rounds raised $21B. Strike drones take the biggest share, ahead of Loitering munitions, with Germany and Ukraine now active.'
+- id: ed164
+  type: fundbars
+  section: Investor bets
+  title: 'How much does the top
+
+    military drones deal weigh?'
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
+  src: 164
+  unit: pct
+  bars:
+  - x: '2024'
+    v: 63
+    ann: Anduril, $1.5B top round, out of 29 rounds
+  - x: '2025'
+    v: 48
+    ann: Anduril, $2.5B top round, out of 51 rounds
+  - x: 2026 (YTD)
+    v: 36
+    ann: Anduril, $5B top round, out of 59 rounds
+- id: ed165p
+  type: pp_raises
+  section: Investor bets
+  title: 'Who are investors backing most
+
+    in the military drones space right now?'
+  rounds:
+  - name: Anduril
+    amt: 5000000000
+    date: Q2 2026
+    stage: late-stage
+    src: ../../assets/logos/anduril-industries.png
+  - name: Helsing
+    amt: 1800000000
+    date: Q3 2026
+    stage: late-stage
+    src: ../../assets/logos/helsing--symbol.png
+  - name: Shield AI
+    amt: 1500000000
+    date: Q1 2026
+    stage: late-stage
+    src: ../../assets/logos/shield-ai--symbol.png
+  - name: Quantum Systems
+    amt: 1200000000
+    date: Q3 2026
+    stage: late-stage
+    src: ../../assets/logos/quantum-systems.png
+  note:
+  - We listed the biggest equity rounds raised by military drones startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+- id: ed166p
+  type: pp_raises
+  section: Investor bets
+  title: 'Who did investors back the most
+
+    in the military drones space in earlier years?'
+  rounds:
+  - name: Anduril
+    amt: 2500000000
+    date: '2025'
+    stage: late-stage
+    src: ../../assets/logos/anduril-industries.png
+  - name: Anduril
+    amt: 1500000000
+    date: '2024'
+    stage: late-stage
+    src: ../../assets/logos/anduril-industries.png
+  - name: Anduril
+    amt: 1480000000
+    date: '2022'
+    stage: late-stage
+    src: ../../assets/logos/anduril-industries.png
+  - name: Helsing
+    amt: 703200000
+    date: '2025'
+    stage: late-stage
+    src: ../../assets/logos/helsing--symbol.png
+  note:
+  - We listed the biggest equity rounds raised by military drones startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+- id: ed167
+  type: x/where_did_most_capital_go
+  section: Investor bets
+  title: 'Where did most
+
+    of the capital go?'
+  note: We used our tracker of 139 military drones equity rounds announced since January 2024, worth about $21.4B. IPOs, debt and grants are left out
+  src: 167
+  t:
+    6: STRIKE DRONES
+    7: LOITERING MUNITIONS
+    8: ISR DRONES
+    9: '23'
+    10: DEALS
+    11: '10'
+    12: '43'
+    13: $11B
+    14: '
+
+      RAISED ($)'
+    15: $3.6B
+    16: $3B
+    17: Anduril, UFORCE, Mach Industries, Neros, Firestorm Labs
+    18: EXAMPLES OF STARTUPS
+    19: Helsing, STARK Defence, Origin Robotics, HoverIt
+    20: Quantum Systems, Skydio, Performance Drone Works (PDW), XTEND
+    24: SINCE 2024
+- id: ed168p
+  type: invbets
+  section: Investor bets
+  handle: military-drones
+  title: 'Where did military drones investors
+
+    put their money this past year?'
+  note:
+  - We added up every equity round of military drones startups in our tracker over the last twelve months
+  - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Strike drones
+    names:
+    - Anduril
+    - Mach Industries
+    v: $7B
+    pct: 49% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/anduril-industries.png
+    - src: ../../assets/logos/mach-industries.png
+    - src: ../../assets/logos/uforce--symbol.png
+  - name: Loitering munitions
+    names:
+    - Helsing
+    - STARK Defence
+    v: $2.4B
+    pct: 17% of total
+    w: 33.9
+    logos:
+    - src: ../../assets/logos/helsing--symbol.png
+    - src: ../../assets/logos/stark-defence.png
+    - src: ../../assets/logos/hoverit.png
+  - name: ISR drones
+    names:
+    - Quantum Systems
+    - Skydio
+    v: $2.1B
+    pct: 15% of total
+    w: 30.1
+    logos:
+    - src: ../../assets/logos/quantum-systems.png
+    - src: ../../assets/logos/skydio.png
+    - src: ../../assets/logos/performance-drone-works.png
+  - name: Autonomy software
+    names:
+    - Shield AI
+    - AITAN
+    v: $1.9B
+    pct: 14% of total
+    w: 27.8
+    logos:
+    - src: ../../assets/logos/shield-ai--symbol.png
+    - src: ../../assets/logos/aitan.png
+    - src: ../../assets/logos/se3--symbol.png
+  - name: Air defense drones
+    names:
+    - Cambridge Aerospace
+    - Harmattan AI
+    v: $865M
+    pct: 6% of total
+    w: 12.4
+    logos:
+    - src: ../../assets/logos/cambridge-aerospace.png
+    - src: ../../assets/logos/harmattan-ai.png
+    - src: ../../assets/logos/alta-ares.png
+- id: ed169
+  type: x/most_active_investors
+  section: Investor bets
+  title: 'Who are the most
+
+    active investors?'
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 139 rounds
+  src: 169
+  t:
+    7: SEQUOIA
+    8: FOUNDERS FUND
+    9: LIGHTSPEED
+    10: '6'
+    11: DEALS
+    12: '4'
+    13: '3'
+    14: $983M
+    15: FUNDED ($)
+    16: $4.6B
+    17: $1.9B
+    18: Neros, STARK Defence
+    19: EXAMPLES OF STARTUPS
+    20: Anduril (twice)
+    21: Orqa, Vector
+    25: SINCE 2024
+    26: AXON ENTERPRISE
+    27: GENERAL CATALYST
+    28: '3'
+    29: '2'
+    30: $274M
+    31: $587M
+    32: Farsight Vision, Buntar Aerospace
+    33: Helsing, Raphe mPhibr
+- id: ed170
+  type: agenda
+  section: Top players
+  current: 10
+  src: 170
+- id: ed171p
+  type: pp_grid
+  section: Top players
+  title: 'Who are the top players
+
+    in military drones today?'
+  cells:
+  - - []
+    - []
+    - []
+  - - []
+    - []
+    - []
+  - - []
+    - []
+    - []
+  tiles:
+  - src: ../../assets/logos/pp_live/military-drones/s10-00.png
+    x: 367.5
+    y: 278.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-01.png
+    x: 706.9
+    y: 276.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-02.png
+    x: 234.6
+    y: 300.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-03.png
+    x: 293.6
+    y: 291.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-04.png
+    x: 474.6
+    y: 291.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-05.png
+    x: 535.5
+    y: 305.6
+  - src: ../../assets/logos/pp_live/military-drones/s10-06.png
+    x: 595.5
+    y: 303.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-07.png
+    x: 760.1
+    y: 300.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-08.png
+    x: 836.4
+    y: 290.6
+  - src: ../../assets/logos/pp_live/military-drones/s10-09.png
+    x: 526.1
+    y: 371.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-10.png
+    x: 782.8
+    y: 372.9
+  - src: ../../assets/logos/pp_live/military-drones/s10-11.png
+    x: 234.9
+    y: 402.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-12.png
+    x: 292.1
+    y: 378.9
+  - src: ../../assets/logos/pp_live/military-drones/s10-13.png
+    x: 383.4
+    y: 402.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-14.png
+    x: 472.5
+    y: 402.2
+  - src: ../../assets/logos/pp_live/military-drones/s10-15.png
+    x: 592.5
+    y: 398.6
+  - src: ../../assets/logos/pp_live/military-drones/s10-16.png
+    x: 723.2
+    y: 392.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-17.png
+    x: 870.0
+    y: 406.3
+  - src: ../../assets/logos/pp_live/military-drones/s10-18.png
+    x: 238.3
+    y: 473.8
+  - src: ../../assets/logos/pp_live/military-drones/s10-19.png
+    x: 353.8
+    y: 492.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-20.png
+    x: 541.1
+    y: 475.7
+  - src: ../../assets/logos/pp_live/military-drones/s10-21.png
+    x: 772.1
+    y: 488.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-22.png
+    x: 859.9
+    y: 491.4
+  - src: ../../assets/logos/pp_live/military-drones/s10-23.png
+    x: 295.9
+    y: 502.7
+  - src: ../../assets/logos/pp_live/military-drones/s10-24.png
+    x: 490.3
+    y: 509.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-25.png
+    x: 594.6
+    y: 497.1
+  - src: ../../assets/logos/pp_live/military-drones/s10-26.png
+    x: 714.4
+    y: 510.4
+  - src: ../../assets/logos/anduril-industries.png
+    x: 826.0
+    y: 398.0
+  cols:
+  - Early-stage
+  - Growth
+  - Leaders
+  rows:
+  - Spy drones
+  - Strike drones
+  - Autonomy
+  note:
+  - We left out defense primes like General Atomics, AeroVironment and Turkey’s Baykar
+  - We placed each one by its focus, and all the sources are included at the end of the report
+- id: ed172
+  type: x/different_types_startup
+  section: Top players
+  title: What are the different types of startup?
+  note: We use eight mutually descriptive product categories. A company may span categories, and we do not imply that every use is lawful.
+  src: 172
+  t:
+    5: '⏳
+
+      Startups that develop loitering munitions'
+    6: '🎯
+
+      Startups making drones for military strikes'
+    7: '📦
+
+      Startups making military cargo and logistics drones'
+    8: '👁️
+
+      Startups making aircraft for aerial surveillance'
+    9: '💻
+
+      Startups making drone mission and control systems'
+    10: '👥
+
+      Startups making collaborative drone systems'
+    11: '🛡️
+
+      Startups making interceptor drones for defense'
+    12: '📡
+
+      Startups making drones for electronic warfare missions'
+    13: '1'
+    14: '2'
+    15: '3'
+    16: '4'
+    17: '5'
+    18: '6'
+    19: '7'
+    20: '8'
+- id: ed173
+  type: x/owns
+  section: Top players
+  title: Who owns what?
+  note: We compare six leading military drone companies by product line, from company releases and press. YES means a named product sold or in production, NO means none in our sources.
+  src: 173
+  t:
+    6: ANDURIL
+    7: SHIELD AI
+    8: HELSING
+    9: 'YES'
+    10: 'ISR
+
+      DRONES'
+    11: 'YES'
+    12: 'NO'
+    13: 'YES'
+    14: 'STRIKE
+
+      DRONES'
+    15: 'NO'
+    16: 'YES'
+    19: QUANTUM SYSTEMS
+    20: TEKEVER
+    21: 'YES'
+    22: 'YES'
+    23: 'NO'
+    24: 'NO'
+    27: 'YES'
+    28: 'AUTONOMY
+
+      SOFTWARE'
+    29: 'YES'
+    30: 'YES'
+    31: 'YES'
+    32: 'VALUED
+
+      OVER $5B'
+    33: 'YES'
+    34: 'YES'
+    35: 'NO'
+    36: 'NO'
+    37: 'YES'
+    38: 'YES'
+    39: 'YES'
+    40: 'US
+
+      BASED'
+    41: 'YES'
+    42: 'NO'
+    43: 'NO'
+    44: 'NO'
+    46: NEROS
+    47: 'NO'
+    48: 'YES'
+    49: 'NO'
+    50: 'NO'
+    51: 'YES'
+- id: ed174
+  type: x/have_been_different_waves_hot
+  section: Top players
+  title: What have been the different waves of ‘hot’ startups over time?
+  note: We grouped historical financing milestones rather than ranking companies by military capability. The outlook is analytical.
+  src: 174
+  t:
+    6: '2019 - 2022
+
+
+      Shield AI reached unicorn status in 2021. Skydio passed a $1B valuation the same year, before the new wave.'
+    7: '2023 - 2024
+
+
+      Skydio raised $230M in 2023. Its funding followed a shift toward enterprise and public sector customers.'
+    8: '2025
+
+
+      Quantum Systems raised €160M and Mach Industries $100M. Helsing announced its €600M Series D round.'
+    9: 'TODAY
+
+
+      Billion-dollar rounds from Anduril, Helsing and Quantum Systems highlight a new stage of private financing.'
+    10: '?
+
+
+      Future valuations will depend on disclosed financial results, budgets, public accountability and uncertainty about the use of autonomous systems.'
+- id: ed175
+  type: x/startups_stand_out
+  section: Top players
+  title: Which military drones startups stand out?
+  note: We selected companies with major disclosed 2026 financing announcements. These are whole-company values and not military drone sales.
+  src: 175
+  t:
+    18: It raised $5B in May 2026 at a company valuation of $61B
+    19: ANDURIL
+    20: It announced $1B of Series H equity at a $29B valuation
+    21: SHIELD AI
+    22: It announced $1.8B in Series E funding at an $18B valuation
+    23: HELSING
+    24: It raised €500M in June 2026, led by Sequoia and Founders Fund
+    25: STARK
+    26: Axon announced an additional $1.2B investment in 2026
+    27: SKYDIO
+- id: ed176
+  type: x/startups_news_lately
+  section: Top players
+  title: Which startups are in the news lately?
+  page: 1/2
+  note: We used company and regulatory announcements. The Skydio deal concerns public safety and does not measure military drone demand.
+  src: 176
+  t:
+    12: 2026 (NOV)
+    13: XTEND cut about 10% of its staff after its value fell over 75% from its $1.5B stock market debut in 2025, per Calcalist {1|Calcalist}
+    14: 2026 (NOV)
+    15: Shield announced $1B in Series H equity at a $29B rounded post-money valuation as part of a wider financing package {1|Shield}
+    16: 2026 (NOV)
+    17: Axon announced an additional $1.2B investment in Skydio, tied to an expanded public safety partnership in North America {1|Axon}
+    18: 2026 (SEP)
+    19: Mach Industries raised $600M more as an extension of its Series C, three months after a $300M round {1|Mach Industries}
+    20: 2026 (AUG)
+    21: Cambridge Aerospace raised a $300M Series C led by DFJ Growth to build low-cost interceptors that stop hostile drones {1|UKTN}
+    22: 2026 (JUL)
+    23: Helsing announced a $1.8B Series E at an $18B valuation, its biggest private equity financing round so far {1|Helsing}
+- id: ed177
+  type: x/startups_news_lately_2
+  section: Top players
+  title: Which startups are in the news lately?
+  page: 2/2
+  note: We used dated public announcements and reputable reporting. Funding rounds and acquisitions are distinct from aircraft contracts.
+  src: 177
+  t:
+    13: 2026 (JUL)
+    14: Quantum Systems signed a $1.2B Series D financing round, placing the company at about $8B on a post-money basis {1|Quantum Systems}
+    15: 2026 (JUN)
+    16: Mach Industries raised a $300M Series C led by Infinite Capital and Ribbit Capital to scale its drone factories {1|Mach Industries}
+    17: 2026 (MAY)
+    18: Anduril Industries raised $5B, doubling its private company valuation to $61B in a major round reported by Reuters {1|Reuters}
+    19: 2026 (MAR)
+    20: Shield AI announced $2B in new financing and a planned acquisition of the simulation company Aechelon in March {1|Shield AI}
+    21: 2025 (NOV)
+    22: Quantum Systems reported a valuation above €3B following an extension to Series C, according to its legal adviser {1|Taylor Wessing}
+    23: 2025 (JUN)
+    24: Helsing announced a €600M Series D round led by Prima Materia with participation from existing and new investors {1|Helsing}
+- id: ed178
+  type: x/current_market_leaders
+  section: Top players
+  title: Who are the current market leaders?
+  note: We use public financing and broad product positioning as illustrative measures, not a ranking of drone performance or segment revenue.
+  src: 178
+  t:
+    7: Anduril raised $5B at a $61B company valuation in May 2026
+    9: 'PRIVATE
+
+      CAPITAL'
+    10: Helsing announced $1.8B in its 2026 Series E round
+    12: 'AI
+
+      FUNDING'
+    13: Axon announced an additional $1.2B investment in Skydio in 2026
+    15: 'DUAL USE
+
+      INVESTMENT'
+    19: Quantum Systems and Skydio both sell surveillance drones to armies
+    21: 'AERIAL
+
+      SURVEILLANCE'
+    22: Shield AI publicly lists aircraft and autonomy software in its portfolio
+    24: 'AIRCRAFT
+
+      SOFTWARE'
+    25: Helsing and Quantum Systems raised $3B together in July 2026
+    27: EUROPEAN CAPITAL
+- id: ed183
+  note: We selected examples of disclosed regional activity. The evidence covers both company funding and public procurement, not a comparative regional ranking.
+  regions:
+    apac:
+      name: INDIA
+      text: General Catalyst led a $100M round in Raphe mPhibr, an Indian maker of military drones
+    au:
+      name: AUSTRALIA
+      text: Australia reported delivery of 300 drones to its army in 2025 under a domestic industrial development challenge.
+    eu:
+      name: EUROPE
+      text: Europe has several major private drone makers. Helsing, Quantum Systems and Cambridge Aerospace all raised large rounds in 2026.
+    na:
+      name: NORTH AMERICA
+      text: North America includes Anduril, Shield AI and Skydio, each of which announced substantial private financing in 2026.
+  section: Top players
+  title: And at different regions of the world?
+  type: worldmap
+- id: ed184
+  type: x/any_new_disruptive_startups_emerging
+  section: Top players
+  title: Any new disruptive startups emerging recently?
+  note: We selected younger companies with publicly disclosed investments. Financing demonstrates investor interest rather than military sales or disruption.
+  src: 184
+  t:
+    12: 2026 (OCT)
+    13: Monopulse raised €2M for its Danish-Lithuanian reconnaissance drone business, according to Vestbee {1|Vestbee}
+    14: 2026 (OCT)
+    15: Buntar Aerospace closed a $16M financing round, according to its existing investor Sigma Software Labs {1|Sigma}
+    16: 2026 (JUN)
+    17: Copenhagen startup Acodyne raised €2.5M in pre-seed funding for its autonomous cargo aircraft business {1|Tech.eu}
+    18: 2026 (APR)
+    19: Finnish aerial intelligence company Kelluu announced €15M in Series A financing for its business {1|Kelluu}
+    20: 2026 (FEB)
+    21: NATO Innovation Fund and Armira co-led a €30M Series A round backing German startup TYTAN Technologies {1|NIF}
+    22: 2026 (JAN)
+    23: Harmattan AI reached a $1.4B valuation after its $200M Series B led by Dassault Aviation {1|TechCrunch}
+- id: ed188
+  type: x/startups_passed_1b
+  section: Top players
+  title: Which military drone startups passed $1B?
+  note: We use the earliest verified announcement in our sources of a private valuation over $1B or its equivalent, not acquisition consideration.
+  src: 188
+  t:
+    6: Founded in 2024, Harmattan AI raised a $200M Series B in January 2026 at a reported private valuation of $1.4B
+    7: HARMATTAN AI
+    9: Shield AI crossed the billion-dollar private valuation threshold with its Series D financing in 2021
+    11: Skydio reported a private valuation above $1B after announcing its Series D round in 2021
+    12: SKYDIO
+    14: Quantum Systems reported a valuation above €3B after an extension to its Series C financing in 2025
+    15: QUANTUM SYSTEMS
+    17: SHIELD AI
+- id: ed189
+  type: x/long_did_take_them_become
+  section: Top players
+  title: How long did it take them to pass $1B?
+  note: We subtract the founding year from the earliest verified year of a billion-dollar private valuation in our sources. These are approximate year counts.
+  src: 189
+  t:
+    8: '2026'
+    19: '2014'
+    20: 'Harmattan AI: 2 years (2024 - 2026)'
+    21: 'Shield AI: 6 years (2015 - 2021)'
+    22: 'Skydio: 7 years (2014 - 2021)'
+    23: 'Quantum Systems: 10 years (2015 - 2025)'
+- id: ed190
+  type: x/fast_startups_growing
+  section: Top players
+  title: How fast are military drone startups growing?
+  note: We follow the valuations announced or reported at each round, counted from the founding year. Euro rounds are converted to dollars at the rate of the month.
+  src: 190
+  t:
+    8: $0
+    10: $35B
+    12: $70B
+    13: Founding
+    14: Year 2
+    15: Year 4
+    16: Year 6
+    17: Year 8
+    18: Year 10
+    19: Year 12
+    20: Year 14
+    21: Year 16
+    22: YEARS SINCE FOUNDING
+    36: 'ANDURIL
+
+      $61B'
+    37: 'SHIELD AI
+
+      $29B'
+    38: 'HELSING
+
+      $18B'
+    39: 'QUANTUM SYSTEMS
+
+      $8B'
+    41: Steep climbs. {1|Anduril rose from $8.5B in 2022 to $61B in 2026. Shield AI grew tenfold since 2023 to $29B, and Helsing hit $18B in five years.}
+  growth:
+    36:
+      pts:
+      - - 5
+        - 8.5
+      - - 7
+        - 14
+      - - 8
+        - 30.5
+      - - 9
+        - 61
+    37:
+      pts:
+      - - 6
+        - 1
+      - - 7
+        - 2.3
+      - - 8
+        - 2.7
+      - - 10
+        - 5.3
+      - - 11
+        - 12.7
+      - - 11.9
+        - 28.8
+    38:
+      pts:
+      - - 3
+        - 5.4
+      - - 4
+        - 13.6
+      - - 5
+        - 18
+    39:
+      pts:
+      - - 10
+        - 1.1
+      - - 10.5
+        - 3.5
+      - - 11
+        - 8
+- id: ed191
+  type: agenda
+  section: Startup killers
+  current: 11
+  src: 191
+- id: ed192
+  type: x/startups_stumbled_lately
+  section: Startup killers
+  title: Which military drone startups stumbled lately?
+  page: 1/2
+  note: 'We included setbacks across military drone makers, from failed trials and Chinese sanctions to investor losses
+
+    We kept only events we could verify directly in filings, company statements or specialist defense and tech press'
+  src: 192
+  t:
+    12: 2023 (AUG)
+    13: Skydio shut down its consumer drone business to focus fully on enterprise and government buyers {1|TechCrunch}
+    14: 2024 (APR)
+    15: Small drones made by US startups, Skydio included, performed poorly on Ukrainian battlefields {1|WSJ}
+    16: 2024 (OCT)
+    17: China sanctioned Skydio, whose batteries came from China, so it had to ration one battery per drone {1|TechCrunch}
+    18: 2025 (JAN)
+    19: Red Cat shares fell 21.5% in two days after a short seller questioned the value of its Army SRR contract {1|Glancy}
+    20: 2025 (APR)
+    21: China put Shield AI on its unreliable entity list over military technology sales to Taiwan {1|China Daily}
+    22: 2025 (OCT)
+    23: STARK's Virtus drones missed every target in four attempts during UK and German army trials {1|DroneXL}
+- id: ed195
+  type: x/startups_stumbled_lately_2
+  section: Startup killers
+  title: Which military drone startups stumbled lately?
+  page: 2/2
+  note: 'We treated failed field use, lost orders, forecast cuts and layoffs as setbacks even when the company survived
+
+    We excluded rumors and positive-only transactions, and left out warning signs that could not be substantiated'
+  src: 195
+  t:
+    13: 2025 (NOV)
+    14: Red Cat cut its 2025 revenue forecast to $35M to $38M, down from a previous range of $80M to $120M {1|Benzinga}
+    15: 2025 (NOV)
+    16: Ukrainian SBU soldiers found that Anduril's Altius loitering drones crashed and failed to hit their targets {1|TechCrunch}
+    17: 2026 (JAN)
+    18: Ukraine paused further orders of Helsing's HX-2 strike drone after take-off problems in front-line trials {1|Bloomberg}
+    19: 2026 (FEB)
+    20: Easy Aerial had to leave the Brooklyn Navy Yard after the city-owned site chose not to renew its lease {1|DroneXL}
+    21: 2026 (NOV)
+    22: Red Cat withdrew its full-year 2026 revenue target after third-quarter sales grew only 22% from a year before {1|Red Cat}
+    23: 2026 (NOV)
+    24: XTEND laid off about 10% of staff after its market value fell over 75% from its $1.5B NYSE debut {1|Calcalist}
+- id: ed199p
+  type: pp_killers
+  section: Startup killers
+  mode: warning
+  title: Which military drone companies have shown warning signs?
+  signs:
+  - Failed in|the field
+  - China|sanctions
+  - Share|drop
+  - Lost|sales
+  - Staff|cuts
+  rows:
+  - name: Skydio
+    slug: skydio
+    ini: S
+    domain: skydio.com
+    cells:
+    - Poor in|Ukraine 2024
+    - Sanctioned|Oct 2024
+    - ''
+    - ''
+    - ''
+    src: ../../assets/logos/skydio.png
+  - name: Red Cat
+    slug: red-cat
+    ini: R
+    domain: redcat.red
+    cells:
+    - ''
+    - ''
+    - Down 21.5%|Jan 2025
+    - Forecast|cut Nov 2025
+    - ''
+    src: ../../assets/logos/red-cat.png
+  - name: Helsing
+    slug: helsing
+    ini: H
+    domain: helsing.ai
+    cells:
+    - HX-2 issues|Jan 2026
+    - ''
+    - ''
+    - Orders|paused 2026
+    - ''
+    src: ../../assets/logos/helsing--symbol.png
+  - name: Shield AI
+    slug: shield-ai
+    ini: S
+    domain: shield.ai
+    cells:
+    - ''
+    - Blacklisted|Apr 2025
+    - ''
+    - ''
+    - ''
+    src: ../../assets/logos/shield-ai--symbol.png
+  - name: Anduril
+    slug: anduril
+    ini: A
+    domain: anduril.com
+    cells:
+    - Altius|crashes 2025
+    - ''
+    - ''
+    - ''
+    - ''
+    src: ../../assets/logos/anduril-industries.png
+  - name: XTEND
+    slug: xtend
+    ini: X
+    domain: xtend.me
+    cells:
+    - ''
+    - ''
+    - Down 75%|since debut
+    - Round cut|to ~$100M
+    - 10% staff|Nov 2026
+    src: ../../assets/logos/xtend--symbol.png
+  note:
+  - We looked for warning signs among well-known military drone makers, from field failures to sanctions and layoffs
+  - We used company filings and the defense and tech press, and all the sources are included at the end of the report
+- id: ed200
+  type: x/why_startups_fail
+  section: Startup killers
+  title: Why do military drone startups fail?
+  note: We drew on the documented setbacks of Skydio, Red Cat, Helsing, Anduril and Easy Aerial in filings and the press. These are recurring business risks, not a claim that every company faces each one.
+  src: 200
+  t:
+    0: They fail when their drones break down at the front
+    2: 'FIELD
+
+      FAILURES'
+    3: They fail when Chinese suppliers cut off their batteries
+    5: 'CHINESE
+
+      PARTS'
+    6: They fail when short sellers question a big contract
+    8: 'SHORT
+
+      SELLERS'
+    9: They fail when budget delays push army orders back
+    11: 'BUDGET
+
+      DELAYS'
+    12: They fail when investors say factory output was overstated
+    14: 'FACTORY
+
+      CLAIMS'
+    15: They fail when local politics turn against arms makers
+    17: LOCAL POLITICS
+    24: 💀
+    25: 💀
+    26: 💀
+    27: 💀
+    28: 💀
+    29: 💀
+- id: ed203
+  type: agenda
+  section: Startup strategies
+  current: 12
+  src: 203
+- id: ed204
+  type: x/startups_news_lately
+  section: Startup strategies
+  title: Which military drone startups attracted major funding recently?
+  page: 1/2
+  note: We selected major publicly announced 2026 financings. They reflect investor demand for whole companies, not revenues or weapons performance.
+  src: 204
+  t:
+    12: 2026 (MAY)
+    13: Anduril Industries raised $5B in May 2026 and doubled its company valuation to $61B, according to a report by Reuters {1|Reuters}
+    14: 2026 (JUL)
+    15: Quantum Systems announced a July 2026 $1.2B Series D financing at an approximate $8B post-money valuation {1|Quantum Systems}
+    16: 2026 (JUL)
+    17: Helsing announced a $1.8B Series E financing at a valuation of $18B, reflecting large-scale investor interest {1|Helsing}
+    18: 2026 (SEP)
+    19: Mach Industries raised $600M more in September 2026 as an extension of its Series C, after $300M in June {1|Mach Industries}
+    20: 2026 (NOV)
+    21: Axon announced an additional $1.2B investment in Skydio to expand their public safety partnership in North America {1|Axon}
+    22: 2026 (NOV)
+    23: Shield announced $1B in Series H equity at a $29B post-money valuation as part of a broader transaction {1|Shield}
+- id: ed205
+  type: x/rounds_were_announced_last_2
+  section: Startup strategies
+  title: Which military drone startups attracted major funding recently?
+  page: 2/2
+  note: We picked the biggest disclosed rounds of military drones startups since 2024, from our tracker of rounds
+  src: 205
+  t:
+    14: 2024 (AUG)
+    15: Anduril raised a $1.5B late-stage round led by Founders Fund for its autonomous defence systems and weapons {1|Anduril}
+    16: 2025 (JUN)
+    17: Anduril raised a $2.5B late-stage round led by Founders Fund for its strike drones {1|TechCrunch}
+    18: 2026 (MAR)
+    19: Shield AI raised a $1.5B late-stage round led by Advent International for its autonomy software {1|Shield AI}
+    20: 2026 (MAY)
+    21: Anduril raised a $5B late-stage round led by Thrive for its autonomous defence systems and weapons {1|TechCrunch}
+    22: 2026 (JUL)
+    23: Quantum Systems raised a $1.2B late-stage round led by Blackstone for its ISR drones {1|Quantum}
+    24: 2026 (JUL)
+    25: Helsing raised a $1.8B late-stage round led by Dragoneer Investment Group for its loitering munitions {1|Helsing}
+- id: ed206
+  type: x/success_look_like_market
+  section: Startup strategies
+  title: What does commercial evidence look like in this market?
+  note: We distinguish public financial evidence from assumptions about success and include humanitarian accountability.
+  src: 206
+  t:
+    7: A disclosed order is not the same as a trial or demo
+    9: 'PUBLIC
+
+      EVIDENCE'
+    10: A funding round measures capital, not aircraft sales
+    12: 'CAPITAL
+
+      RAISED'
+    13: An announced contract is not yet earned revenue
+    15: 'REAL
+
+      DELIVERY'
+    16: Lawful use remains an essential public obligation
+    18: 'LEGAL
+
+      OVERSIGHT'
+    19: A private valuation cannot show actual cash flow
+    21: 'CASH
+
+      FLOW'
+    22: Civilian protection matters alongside financial results
+    24: PUBLIC TRUST
+    25: 🏆
+    26: 🏆
+    27: 🏆
+    28: 🏆
+    29: 🏆
+    30: 🏆
+- id: ed207
+  type: x/did_leaders_get_where
+  section: Startup strategies
+  title: Which public milestones did these companies reach?
+  page: 1/2
+  note: We report documented public financing milestones. They do not establish why a company succeeded.
+  src: 207
+  t:
+    6: '💼
+
+      Helsing reported a $1.8B Series E financing at an $18B valuation'
+    7: '📊
+
+      Shield AI crossed the billion-dollar valuation mark in 2021'
+    8: '🌍
+
+      Mach Industries raised $600M more in September 2026, its largest round'
+    9: '💰
+
+      Anduril announced its $5B financing round in May 2026'
+    10: '⭐
+
+      Harmattan AI reached a $1.4B valuation in January 2026'
+    11: '📈
+
+      Quantum Systems signed a $1.2B Series D in July 2026'
+    12: '💰
+
+      Raphe mPhibr attracted a $100M round led by General Catalyst'
+    13: '💻
+
+      Skydio reported a $230M financing round in 2023'
+- id: ed208
+  type: x/did_leaders_get_where_2
+  section: Startup strategies
+  title: Which public milestones did these companies reach?
+  page: 2/2
+  note: We report documented public financing milestones, including younger firms. These are not evidence of earned revenue.
+  src: 208
+  t:
+    7: '📈
+
+      Acodyne raised €2.5M in pre-seed funding for its cargo aircraft'
+    8: '💰
+
+      Buntar Aerospace closed a $16M funding round in October 2026'
+    9: '🌍
+
+      Finnish company Kelluu announced a €15M Series A in April 2026'
+    10: '📊
+
+      Monopulse announced €2M in funding for its business in October 2026'
+    11: '📊
+
+      Twentyfour Industries disclosed a $12M seed round in 2026'
+    12: '💰
+
+      FlyFocus raised €4.5M in a financing led by ffVC in 2026'
+    13: '⭐
+
+      Shield AI disclosed a $240M Series F-1 financing in 2025'
+    14: '💼
+
+      TYTAN Technologies attracted a €30M Series A round in 2026'
+- id: ed209p
+  type: pp_winner
+  section: Startup strategies
+  title: 'Why is Baykar winning
+
+    the combat drone market?'
+  companies:
+  - short: Baykar
+    src: ../../assets/logos/pp_live/military-drones/s12-00.png
+  - short: Gen. Atomics
+    src: ../../assets/logos/pp_live/military-drones/s12-01.png
+  - short: TAI
+    src: ../../assets/logos/pp_live/military-drones/s12-02.png
+  - short: AVIC
+    src: ../../assets/logos/pp_live/military-drones/s12-03.png
+  - short: Elbit
+    src: ../../assets/logos/pp_live/military-drones/s12-04.png
+  - short: IAI
+    src: ../../assets/logos/pp_live/military-drones/s12-05.png
+  criteria:
+  - name: Top drone exporter
+    why: $2.2B of exports in 2025
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - name: Buyers in 35+ countries
+    why: TB2 sold to 36 nations
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - name: Low cost per drone
+    why: TB2 a fraction of a Reaper
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 1
+    - 0
+    - 0
+  - name: Jet combat drone flying
+    why: Next gen unmanned fighter
+    ticks:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+  - name: Privately owned
+    why: Fast decisions, own funding
+    ticks:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+  - name: Bought Piaggio Aerospace
+    why: A base inside the EU
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - name: Combat proven
+    why: Battle tested in real wars
+    ticks:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  note:
+  - We compared companies with the same business model on what matters most to customers
+  - We used company reports and public records, and all our sources are at the end of the report
+- id: ed210
+  left: A TYPICAL DRONE STARTUP
+  logo: skydio
+  note:
+  - We used dated public announcements to describe the company’s financing history
+  - The typical startup comes from our tracker of 101 military drone startups and their rounds
+  right: SKYDIO
+  rows:
+  - - Half the drone startups we track were founded since 2022
+    - Skydio was founded in 2014 as an independent drone maker
+  - - Seed and Series A make up about half of the rounds we track
+    - Skydio announced a $100M Series C funding round in 2020
+  - - The median disclosed round in our tracker is $13M
+    - Skydio reported a valuation above $1B in its 2021 round
+  - - Few of the 101 drone startups we track are valued over $1B
+    - Skydio announced a $230M Series E financing in 2023
+  - - Only 29 of the 139 rounds we track reached $100M or more
+    - Skydio reported a valuation above $2.2B after that round
+  - - US startups closed 53 of the 139 rounds we track since 2024
+    - Skydio reported total funding of $562M after the 2023 round
+  - - About one in five of the startups we track is based in Ukraine
+    - Axon announced a further $1.2B Skydio investment in 2026
+  - - Germany, France and the UK host about one in six of them
+    - The Axon announcement put pre-money value at $5.2B
+  section: Startup strategies
+  src: 210
+  title: How Skydio evolved through public milestones
+  type: contrast
+  logo_src: ../../assets/logos/skydio.png
+- id: ed212
+  left: A TYPICAL DRONE STARTUP
+  logo: quantumsystems
+  note:
+  - We used dated public announcements to describe the company’s financing history
+  - The typical startup comes from our tracker of 101 military drone startups and their rounds
+  right: QUANTUM SYSTEMS
+  rows:
+  - - Half the drone startups we track were founded since 2022
+    - Quantum Systems was founded in 2015 by four co-founders
+  - - Seed and Series A make up about half of the rounds we track
+    - Quantum Systems announced a €160M financing in May 2025
+  - - The median disclosed round in our tracker is $13M
+    - Its valuation exceeded €3B after a financing in late 2025
+  - - Few of the 101 drone startups we track are valued over $1B
+    - Quantum Systems had a Series C extension in November 2025
+  - - Only 29 of the 139 rounds we track reached $100M or more
+    - The company signed a $1.2B Series D financing in July 2026
+  - - US startups closed 53 of the 139 rounds we track since 2024
+    - Its post-money valuation was about $8B in the 2026 round
+  - - About one in five of the startups we track is based in Ukraine
+    - Quantum Systems announced expansion into Estonia in 2026
+  - - Germany, France and the UK host about one in six of them
+    - Its public portfolio includes aerial reconnaissance drones
+  section: Startup strategies
+  src: 212
+  title: How Quantum Systems evolved through public milestones
+  type: contrast
+  logo_src: ../../assets/logos/quantum-systems.png
+- id: ed213
+  left: A TYPICAL DRONE STARTUP
+  logo: shieldai
+  note:
+  - We used dated public announcements to describe the company’s financing history
+  - The typical startup comes from our tracker of 101 military drone startups and their rounds
+  right: SHIELD AI
+  rows:
+  - - Half the drone startups we track were founded since 2022
+    - Shield AI was founded in 2015 as a defense technology firm
+  - - Seed and Series A make up about half of the rounds we track
+    - Shield AI crossed the billion-dollar valuation mark in 2021
+  - - The median disclosed round in our tracker is $13M
+    - Shield AI announced $240M in Series F-1 financing in 2025
+  - - Few of the 101 drone startups we track are valued over $1B
+    - Shield AI was valued at $5.3B after that 2025 financing
+  - - Only 29 of the 139 rounds we track reached $100M or more
+    - Shield AI announced $1B in Series H equity in November 2026
+  - - US startups closed 53 of the 139 rounds we track since 2024
+    - The Series H was announced at a rounded valuation of $29B
+  - - About one in five of the startups we track is based in Ukraine
+    - Shield AI publicly discloses an aircraft software portfolio
+  - - Germany, France and the UK host about one in six of them
+    - Shield AI announced a broad new financing package in 2026
+  section: Startup strategies
+  src: 213
+  title: How Shield AI evolved through public milestones
+  type: contrast
+  logo_src: ../../assets/logos/shield-ai--symbol.png
+- id: ed214
+  left: A TYPICAL DRONE STARTUP
+  logo: anduril
+  note:
+  - We used Anduril's funding and factory announcements, Ohio filings and defense press from 2021 to 2026
+  - We treated "a typical drone startup" as a fictional baseline, shown only to make the contrast clear
+  right: ANDURIL
+  rows:
+  - - They raise small rounds and wait for a contract to grow
+    - They raised $5B in 2026, doubling their value to $61B
+  - - They live for years on a few small paid trials with units
+    - They doubled revenue in 2025 to $2.2B, per the company
+  - - They hand production to contract makers to save money
+    - They built Arsenal-1, a $1B and 5 million sq ft plant
+  - - They hire a few dozen people for each new contract won
+    - Their Ohio plant committed to more than 4,000 new jobs
+  - - They sell one drone and hope it turns into a program
+    - They sell Ghost scout drones and the YFQ-44A combat drone
+  - - They build every new aircraft type from scratch in house
+    - They bought Area-I in 2021 to add tube-launched drones
+  - - They keep software inside one drone as a hidden feature
+    - They sell Lattice as its own platform to the US Army
+  - - They stay with one home army before trying export sales
+    - They won a contract from the Dutch defense ministry in 2026
+  section: Startup strategies
+  src: 214
+  title: How Anduril grew from drone startup to a $61B company
+  type: contrast
+  logo_src: ../../assets/logos/anduril-industries.png
+- id: ed215
+  type: x/divider_9
+  src: 215
+  t:
+    3: SOURCES
+    4: MILITARY DRONES
+- id: ed216
+  type: x/divider_10
+  src: 216
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'Shield AI, Echodyne
+
+      deal and Series H'
+    4: Shield’s release on its Series H round and its plan to buy the radar maker Echodyne
+    5: We used it for the $29B valuation and the product range. It also showed how leaders now buy sensor makers.
+    7: 'Reuters, Anduril
+
+      $5B round'
+    8: Reuters’ report, via Investing.com, on Anduril’s $5B round at a $61B value in May 2026
+    9: We used it for the biggest round of the market. It also set the top of our valuation ladder.
+    10: 'Helsing,
+
+      Series E'
+    11: Helsing’s release on its $1.8B Series E at an $18B value in July 2026
+    12: We used it for the round and the value. It also showed how much money now flows to European drone makers.
+    13: 'Quantum Systems,
+
+      Series D'
+    14: Quantum Systems’ release on its $1.2B Series D signed in July 2026
+    15: We used it for the round and the value of about $8B. It also showed the push into land and sea systems.
+    16: 'Axon filing,
+
+      Skydio investment'
+    17: Axon’s SEC filing on its added $1.2B investment in Skydio at a $5.2B pre-money value
+    18: We used it for the deal and its public safety focus. It also reminded us that not all drone money is military.
+  links:
+    3: https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation
+    7: https://www.investing.com/news/stock-market-news/us-defense-firm-anduril-raises-5-billion-doubling-its-valuation-to-61billion-4683315
+    10: https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e
+    13: https://quantum-systems.com/us/news/quantum-systems-raises-1-2bn-series-d-to-accelerate-growth-and-scale-software-defined-autonomous-systems-across-air-land-and-sea
+    16: https://www.sec.gov/Archives/edgar/data/1069183/000162828026071150/axon-20261105xex991xprojec.htm
+  section: Sources
+- id: ed217
+  type: x/divider_10
+  src: 217
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'DIU, Blue UAS
+
+      list moves to DCMA'
+    4: The Defense Innovation Unit’s note on the Blue UAS list of cleared drones and its move to DCMA
+    5: We used it for how US units buy small drones. It also framed the security checks every seller must pass.
+    7: 'US DoD, autonomy
+
+      in weapons directive'
+    8: The Pentagon’s update of its rules on autonomy in weapon systems
+    9: We used it for the human judgment rule. It also framed the limits buyers set on autonomous drones.
+    10: 'Global Market
+
+      Insights, market size'
+    11: A research firm’s estimate of the military drone market by type and region
+    12: We used it for the market size and the split by mission. We compared it with five other estimates.
+    13: 'DefenseScoop,
+
+      FY2027 drone budget'
+    14: DefenseScoop’s report on the Pentagon’s FY2027 request for drones and anti-drone weapons
+    15: We used it for the size of the US request. It also showed how fast drone budgets are climbing.
+    16: 'Ukraine MoD,
+
+      2025 drone deliveries'
+    17: Ukraine’s defence ministry review of 2025, with a record 3 million FPV drones received
+    18: We used it for the scale of drone buying in Ukraine. It also showed why demand is now counted in millions.
+  links:
+    3: https://www.diu.mil/latest/dius-blue-uas-list-to-transition-to-dcma
+    7: https://www.war.gov/News/News-Stories/Article/Article/3278065/dod-updates-autonomy-in-weapons-system-directive
+    10: https://www.gminsights.com/industry-analysis/military-drone-market
+    13: https://defensescoop.com/2026/04/21/dod-plans-largest-ever-investment-drones-anti-drone-weapons/
+    16: https://mod.gov.ua/en/news/45-billion-from-partners-over-3-million-strike-drones-more-ukrainian-weapons-key-ministry-of-defence-highlights
+  section: Sources
+- id: ed218
+  type: x/divider_10
+  src: 218
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'Ukraine MoD,
+
+      Brave1 Market'
+    4: Ukraine’s defence ministry figures on drones ordered by units on the Brave1 Market
+    5: We used it for the 590,000 drones ordered in nine months. It also showed how units now buy for themselves.
+    7: 'AeroVironment,
+
+      Army delivery order'
+    8: AeroVironment’s release on its $288M Army order under a $990M contract
+    9: We used it to tell a funded order from a contract ceiling. It also anchored our view of real demand.
+    10: 'GAO, weapon
+
+      systems assessment'
+    11: The US Government Accountability Office review of cost and schedule in defense programs
+    12: We used it for the delays buyers and sellers face. It also framed the risks of long programs.
+    13: 'UK MoD, defence
+
+      drone strategy'
+    14: The UK defence ministry’s strategy for uncrewed systems, drawn from lessons in Ukraine
+    15: We used it for the range of drone missions. It also showed how allies plan to build an industrial base.
+    16: 'ICRC, autonomous
+
+      weapon systems'
+    17: The Red Cross’s guidance on the law and risks of autonomous weapons
+    18: We used it for the legal limits on these systems. It also framed the risks to civilians in our challenges.
+  links:
+    3: https://mod.gov.ua/en/news/troops-have-ordered-over-590-000-ua-vs-through-brave1-market-since-the-start-of-the-year
+    7: https://investor.avinc.com/news-releases/news-release-details/av-secures-288-million-delivery-order-990-million-contract-us
+    10: https://www.gao.gov/products/gao-26-108457
+    13: https://www.gov.uk/government/publications/defence-drone-strategy-the-uks-approach-to-defence-uncrewed-systems
+    16: https://www.icrc.org/en/article/faq-autonomous-weapon-systems
+  section: Sources
+- id: ed219
+  type: x/divider_10
+  src: 219
+  t:
+    0: SOURCE
+    1: WHY WE TRUST IT
+    2: HOW WE USED IT
+    3: 'UN monitors,
+
+      civilian harm'
+    4: The UN human rights monitoring mission’s report on civilian deaths from short-range drones in Ukraine
+    5: We used it for the cost of these weapons to civilians. It also framed the warning signs of the market.
+    7: 'Shield AI,
+
+      Series F-1'
+    8: Shield AI’s release on its $240M round at a $5.3B value in March 2025
+    9: We used it for the valuation path of an autonomy leader. It also showed money moving into drone software.
+    10: 'Auterion,
+
+      Series B'
+    11: Auterion’s release on its $130M round for drone autonomy software
+    12: We used it to show that software firms raise money too. It also framed the autonomy software segment.
+    13: 'Calcalist,
+
+      XTEND setback'
+    14: Calcalist’s report on XTEND’s job cuts and fall in value after its stock market debut
+    15: We used it for the startup killers chapter. It also showed how fast drone valuations can fall.
+    16: 'AeroVironment,
+
+      quarterly filing'
+    17: AeroVironment’s SEC filing for its first quarter of fiscal 2027, with sales and backlog
+    18: We used it for the funded backlog of a listed drone maker. It also cross-checked demand seen by startups.
+  links:
+    3: https://ukraine.ohchr.org/en/In-Ukraine-Short-Range-Drones-Were-the-Deadliest-Weapon-for-Civilians-in-March-UN-Human-Rights-Monitors-Say
+    7: https://shield.ai/shield-ai-raises-240m-at-5-3b-valuation-to-scale-hivemind-enterprise-an-ai-powered-autonomy-developer-platform
+    10: https://auterion.com/auterion-raises-130-million-series-b-as-their-ai-enabled-software-powering-low-cost-commercial-hardware-at-scale-transforms-warfare/
+    13: https://www.calcalistech.com/ctechnews/article/zgne8yr11
+    16: https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/
+  section: Sources
+- id: src_all_1
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Anduril builds Ghost reconnaissance aircraft
+      pub: Anduril
+      d: '2023-09-29'
+      url: https://www.anduril.com/article/air-force-ghost-selection
+      key: false
+    - t: Black Hornet is a micro reconnaissance drone used by US…
+      pub: Army
+      d: '2025-12-17'
+      url: https://innovation.army.mil/News/Article-View/Article/4362948/166th-rti-instructors-conduct-soldier-borne-sensor-drone-training
+      key: false
+    - t: 'Drone Dominance: about 340,000 small drones over two years,…'
+      pub: Army
+      d: '2025-12-03'
+      url: https://www.army.mil/article/289322/war_department_asks_industry_to_make_more_than_300k_drones_quickly_cheaply
+      key: false
+    - t: Military drones serve multiple roles
+      pub: Army
+      d: '2024-10-22'
+      url: https://researchcentre.army.gov.au/library/occasional-papers/drones-modern-warfare
+      key: false
+    - t: The Defense Department launched a unified procurement…
+      pub: Army
+      d: '2026-08-14'
+      url: https://www.army.mil/article/294637/armys_uas_marketplace_expands_functionality
+      key: false
+    - t: The US Army awarded a contract for initial autonomous…
+      pub: Army
+      d: '2025-12-08'
+      url: https://www.army.mil/article/289433/army_awards_initial_delivery_of_joint_tactical_autonomous_aerial_resupply_systems
+      key: false
+    - t: The US Army buys Skydio X10D short-range reconnaissance drones
+      pub: Army
+      d: '2025-12-16'
+      url: https://www.army.mil/article-amp/289642/army_awards_skydio_inc_contract_for_tranche_2_short_range_reconnaissance_systems
+      key: false
+    - t: US Army reported the first Replicator 2 interceptor drone…
+      pub: Army
+      d: '2026-01-14'
+      url: https://www.army.mil/article/289979/joint_interagency_task_force_announces_first_replicator_2_purchase_to_counter_homeland_drone_threats
+      key: false
+    - t: India bought 31 MQ-9B drones in a $3.5B deal
+      pub: Army Recognition
+      d: '2024-10-15'
+      url: https://www.armyrecognition.com/archives/archives-aerospace-defense/2024/united-states-and-india-conclude-3-5-billion-deal-for-31-mq-9b-drones
+      key: false
+    - t: Auterion raised $130M for autonomy software
+      pub: Auterion
+      d: '2025-09-23'
+      url: https://auterion.com/auterion-raises-130-million-series-b-as-their-ai-enabled-software-powering-low-cost-commercial-hardware-at-scale-transforms-warfare
+      key: true
+    - t: Anduril valued at $30.5 billion in June 2025
+      pub: Aviation Week
+      d: '2025-06-05'
+      url: https://aviationweek.com/defense/supply-chain/anduril-valued-305-billion-after-series-g-funding-round
+      key: false
+    - t: AeroVironment $288M Switchblade order
+      pub: Avinc
+      d: '2025-02-03'
+      url: https://investor.avinc.com/news-releases/news-release-details/av-secures-288-million-delivery-order-990-million-contract-us
+      key: true
+    - t: AeroVironment reported an additional US Army delivery order
+      pub: Avinc
+      d: '2026-02-26'
+      url: https://investor.avinc.com/node/20436
+      key: false
+    - t: Anduril valued at $14B in August 2024
+      pub: Axios
+      d: '2024-08-08'
+      url: https://www.axios.com/2024/08/08/anduril-14-billion-autonomous-weapons
+      key: false
+    - t: Baykar reported 2025 export revenue
+      pub: Baykar
+      d: '2026-01-31'
+      url: https://baykartech.com/en/press/baykar-remains-global-ucav-export-leader-in-2025
+      key: false
+    - t: Red Cat lowered its full-year 2025 revenue guidance from…
+      pub: Benzinga
+      d: '2025-11-13'
+      url: https://benzinga.com/z/48852111
+      key: false
+  - - t: Helsing valued at EUR 5B in July 2024
+      pub: Bloomberg
+      d: '2024-07-11'
+      url: https://www.bloomberg.com/news/articles/2024-07-11/defense-startup-helsing-nets-5-billion-valuation-plans-eastern-flank-expansion
+      key: false
+    - t: Neros shipped 2,400 drones to the Pentagon
+      pub: Breaking Defense
+      d: '2026-06-05'
+      url: https://breakingdefense.com/2026/06/under-drone-dominance-push-pentagon-begins-receiving-small-drones
+      key: false
+    - t: Anduril raised $2.5B at USD 30.5 billion
+      pub: Built In
+      d: '2025-06-06'
+      url: https://builtin.com/articles/anduril-raises-2b-30b-valuation-20250606
+      key: false
+    - t: Germany bought Helsing HX-2, Stark Virtus and Rheinmetall…
+      pub: Bundeswehr
+      d: '2026-06-02'
+      url: https://www.bundeswehr.de/de/meldungen/bundeswehr-beschafft-loitering-munition
+      key: false
+    - t: China added Shield AI to its unreliable entity list over…
+      pub: China Daily
+      d: '2025-04-09'
+      url: https://www.chinadaily.com.cn/a/202504/09/WS67f6586fa3104d9fd381e680.html
+      key: false
+    - t: Early military drone history
+      pub: Congressional Research Service
+      d: '2022-07-19'
+      url: https://www.everycrsreport.com/reports/R47067.html
+      key: false
+    - t: Before 2022, emphasis on expensive platforms
+      pub: CSIS
+      d: '2025-05-28'
+      url: https://www.csis.org/analysis/russia-ukraine-drone-war-innovation-frontlines-and-beyond
+      key: false
+    - t: Drones became widespread after the 2022 invasion
+      pub: CSIS
+      d: '2024-11-12'
+      url: https://www.csis.org/analysis/understanding-military-ai-ecosystem-ukraine
+      key: false
+    - t: XTEND cut about 10% of its workforce
+      pub: CTech
+      d: '2026-11-02'
+      url: https://www.calcalistech.com/ctechnews/article/zgne8yr11
+      key: true
+    - t: Australia reported delivery of 300 general-purpose drones…
+      pub: Defence
+      d: '2025-08-19'
+      url: https://www.defence.gov.au/news-events/releases/2025-08-19/growing-sovereign-industrial-base-300-drones-delivered-defence
+      key: false
+    - t: The Marine Corps contract with Neros covers Archer systems…
+      pub: Defence Industry Europe
+      d: Dec 2025
+      url: https://defence-industry.eu/u-s-marine-corps-awards-neros-multi-million-contract-for-archer-fpv-drone-systems-and-training
+      key: false
+    - t: Blue UAS was launched in 2020 and expanded its commercial…
+      pub: Defense Innovation Unit
+      d: '2023-01-20'
+      url: https://www.diu.mil/latest/blue-uas-2-0-cleared-list-access-to-broader-variety-of-capable-unmanned?_hsmi=215451023
+      key: false
+    - t: Defense drone review covers policy compliance and…
+      pub: Defense Innovation Unit
+      d: '2025-03-03'
+      url: https://www.diu.mil/latest/blue-uas-refresh-list-and-framework-platforms-and-capabilities-selected
+      key: false
+    - t: DIU awarded software development contracts in 2024
+      pub: Defense Innovation Unit
+      d: '2024-11-20'
+      url: https://www.diu.mil/latest/defense-innovation-unit-announces-software-vendors-to-support-replicator
+      key: false
+    - t: DIU broadened approved commercial drone hardware and…
+      pub: Defense Innovation Unit
+      d: '2024-05-30'
+      url: https://www.diu.mil/latest/updates-to-the-defense-innovation-blue-uas-list-framework-supply-chain-and
+      key: false
+- id: src_all_2
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Government vetting reviews supply-chain origins and…
+      pub: Defense Innovation Unit
+      d: Sep 2025
+      url: https://www.diu.mil/latest/diu-seeking-recognized-assessors-to-support-blue-uas-ndaa-compliance
+      key: false
+    - t: Replicator was announced in August 2023 to accelerate…
+      pub: Defense Innovation Unit
+      d: '2023-11-30'
+      url: https://www.diu.mil/latest/implementing-the-department-of-defense-replicator-initiative-to-accelerate
+      key: false
+    - t: Security-vetted catalog and transfer of administration in…
+      pub: Defense Innovation Unit
+      d: '2025-12-03'
+      url: https://www.diu.mil/latest/dius-blue-uas-list-to-transition-to-dcma
+      key: true
+    - t: US government drone vetting and listing
+      pub: Defense Innovation Unit
+      d: '2023-01-20'
+      url: https://www.diu.mil/latest/blue-uas-2-0-cleared-list-access-to-broader-variety-of-capable-unmanned
+      key: false
+    - t: Anduril acquired Area-I, an air-launched drone company, in…
+      pub: Defense News
+      d: '2021-04-01'
+      url: https://defensenews.com/pentagon/2021/04/01/anduril-buys-tube-launched-drone-developer-area-i
+      key: false
+    - t: Anduril was founded in 2017 and valued at $8.48 billion in…
+      pub: Defense News
+      d: '2022-12-02'
+      url: https://www.defensenews.com/industry/2022/12/02/defense-startup-anduril-secures-15-billion-investment
+      key: false
+    - t: Replicator unveiled August 2023
+      pub: Defense News
+      d: '2023-08-28'
+      url: https://www.defensenews.com/pentagon/2023/08/28/pentagon-unveils-replicator-drone-program-to-compete-with-china
+      key: false
+    - t: FY2027 request over $70B for drones and counter-drone
+      pub: DefenseScoop
+      d: '2026-04-21'
+      url: https://defensescoop.com/2026/04/21/dod-plans-largest-ever-investment-drones-anti-drone-weapons
+      key: true
+    - t: 'Hegseth memo: every squad equipped with cheap drones by end…'
+      pub: DefenseScoop
+      d: '2025-07-10'
+      url: https://defensescoop.com/2025/07/10/hegseth-memo-unleashing-us-military-drone-dominance-deadlines
+      key: false
+    - t: Pentagon named 25 vendors for Drone Dominance Phase I
+      pub: DefenseScoop
+      d: '2026-02-03'
+      url: https://defensescoop.com/2026/02/03/drone-dominance-program-hegseth-military-uas-vendors
+      key: false
+    - t: US FY2026 request USD 9.4 billion for unmanned aerial vehicles
+      pub: DefenseScoop
+      d: '2025-06-26'
+      url: https://defensescoop.com/2025/06/26/dod-fy26-budget-request-autonomy-unmanned-systems
+      key: false
+    - t: Germany ordered Quantum Systems Twister reconnaissance drones
+      pub: Dronelife
+      d: '2025-12-12'
+      url: https://dronelife.com/2025/12/12/bundeswehr-reconnaissance-drones-quantum-systems-twister
+      key: false
+    - t: Easy Aerial is leaving the Brooklyn Navy Yard, which did…
+      pub: Dronexl
+      d: '2026-02-18'
+      url: https://dronexl.co/2026/02/18/brooklyn-navy-yard-easy-aerial
+      key: false
+    - t: STARK Virtus failed to hit a single target in four attempts…
+      pub: Dronexl
+      d: '2025-10-31'
+      url: https://dronexl.co/2025/10/31/peter-thiel-backed-stark-defence-fails-all-four-strikes
+      key: false
+    - t: Fortem closed a $50M Series B led by Lockheed Martin
+      pub: Fortem Technologies
+      d: '2026-09-30'
+      url: https://fortemtech.com/press-releases/2026-09-30-fortem-technologies-closes-50m-series-b-financing-led-by-lockheed-martin
+      key: false
+    - t: Fortem disclosed a contract for airspace security at…
+      pub: Fortem Technologies
+      d: '2026-03-19'
+      url: https://fortemtech.com/press-releases/2026-03-19-lockheed-martin-selects-fortem-technologies-to-protect-critical-infrastructure-from-drones
+      key: false
+  - - t: Fortune Business Insights, USD 22.49 billion in 2026, USD…
+      pub: Fortune Business Insights
+      d: '2026-11-16'
+      url: https://www.fortunebusinessinsights.com/military-drone-market-102181
+      key: false
+    - t: Defense acquisition delivery delays have involved…
+      pub: GAO
+      d: '2023-06-08'
+      url: https://www.gao.gov/products/gao-23-106059
+      key: false
+    - t: Defense acquisition still faces cost and schedule problems…
+      pub: GAO
+      d: '2026-07-02'
+      url: https://www.gao.gov/products/gao-26-108457
+      key: true
+    - t: Defense life-cycle costs include maintenance, support…
+      pub: GAO
+      d: '2026-04-23'
+      url: https://www.gao.gov/products/gao-26-108140
+      key: false
+    - t: Longstanding procurement and delivery problems across…
+      pub: GAO
+      d: '2025-06-11'
+      url: https://www.gao.gov/products/gao-25-107569
+      key: false
+    - t: Open interfaces and replaceable equipment are increasingly…
+      pub: GAO
+      d: '2025-01-22'
+      url: https://www.gao.gov/products/gao-25-106931
+      key: false
+    - t: The Defense Department directed adoption of its software…
+      pub: GAO
+      d: '2023-06-07'
+      url: https://www.gao.gov/products/gao-23-105867
+      key: false
+    - t: General Catalyst announced its investment in Raphe mPhibr
+      pub: General Catalyst
+      d: Jun 2025
+      url: https://www.generalcatalyst.com/stories/our-investment-in-raphe-mphibr
+      key: false
+    - t: Red Cat shares fell 21.5% over two days after the…
+      pub: Glancylaw
+      d: '2025-01-17'
+      url: https://www.glancylaw.com/cases/red-cat-holdings-inc
+      key: false
+    - t: Market definition of the NewMarketPitch military drones…
+      pub: Global Market Insights
+      d: Oct 2026
+      url: https://www.gminsights.com/industry-analysis/military-drone-market
+      key: true
+    - t: Grand View USD 47.4 billion in 2025, about USD 54.2 billion…
+      pub: Grand View Research
+      d: Jun 2026
+      url: https://www.grandviewresearch.com/industry-analysis/military-drone-market-report
+      key: false
+    - t: Helsing $1.8B at $18B
+      pub: Helsing
+      d: '2026-07-13'
+      url: https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e
+      key: true
+    - t: Helsing announced additional production for Ukraine in…
+      pub: Helsing
+      d: '2025-02-13'
+      url: https://helsing.ai/newsroom/helsing-to-produce-6000-additional-strike-drones-for-ukraine
+      key: false
+    - t: Helsing reported deployments in 2026
+      pub: Helsing
+      d: '2026-07-15'
+      url: https://helsing.ai/newsroom/helsing-appoints-andriy-shevchenko-as-managing-director-for-ukraine
+      key: false
+    - t: Helsing unveiled HX-2 strike drone (December 2024)
+      pub: Helsing
+      d: '2024-12-02'
+      url: https://helsing.ai/newsroom/helsing-unveils-intelligent-strike-drone-for-mass-and-precision
+      key: false
+- id: src_all_3
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Helsing €600M Series D
+      pub: Helsing
+      d: '2025-06-17'
+      url: https://helsing.ai/newsroom/helsing-raises-eur600m-to-invest-in-european-technological-sovereignty
+      key: false
+    - t: Legal, ethical and humanitarian risks of autonomous weapons
+      pub: Icrc
+      d: '2026-10-08'
+      url: https://www.icrc.org/en/article/faq-autonomous-weapon-systems
+      key: true
+    - t: Anduril $5B at $61B
+      pub: Investing.com
+      d: '2026-05-13'
+      url: https://www.investing.com/news/stock-market-news/us-defense-firm-anduril-raises-5-billion-doubling-its-valuation-to-61billion-4683315
+      key: true
+    - t: First Arsenal-1 products were targeted for 2026
+      pub: Jobsohio
+      d: '2025-01-27'
+      url: https://www.jobsohio.com/newsroom/news-press/ohio-partners-with-anduril-to-rebuild-the-arsenal-for-essential-national-security-needs
+      key: false
+    - t: Kelluu raised EUR 15M in Series A funding
+      pub: Kelluu
+      d: '2026-04-14'
+      url: https://kelluu.com/news/kelluu-raises-15mn-series-a-to-build-europes-persistent-aerial-intelligence-layer-and-strengthen-natos-surveillance-capabilities?hs_amp=true
+      key: false
+    - t: Army of Drones launched July 2022, 3,200 drones in nine months
+      pub: Kyiv Independent
+      d: '2023-04-05'
+      url: https://kyivindependent.com/ukraines-drone-army-procures-3-200-drones-in-first-9-months/amp
+      key: false
+    - t: Unmanned Systems Forces created February 2024
+      pub: Kyiv Independent
+      d: '2024-02-06'
+      url: https://kyivindependent.com/zelensky-to-create-separate-division-of-military-focused-on-drones
+      key: false
+    - t: WSJ reported that small drones from US startups performed…
+      pub: Kyiv Independent
+      d: '2024-04-10'
+      url: https://kyivindependent.com/wsj-drones-from-us-companies-perform-poorly-in-ukraine
+      key: false
+    - t: Investor complaint alleges Red Cat overstated its Salt Lake…
+      pub: Lawyer Monthly
+      d: '2025-06-02'
+      url: https://www.lawyer-monthly.com/2025/06/red-cat-holdings-class-action-update
+      key: false
+    - t: MarketsandMarkets, USD 34.85 billion in 2026
+      pub: Markets and Markets
+      d: '2026-05-22'
+      url: https://www.marketsandmarkets.com/PressReleases/military-drone.asp
+      key: false
+    - t: Anduril builds the YFQ-44A for the US CCA program
+      pub: Military Times
+      d: '2026-07-28'
+      url: https://www.militarytimes.com/industry/techwatch/2026/07/28/first-anduril-yfq-44a-rolls-off-production-line-for-us-cca-program
+      key: false
+    - t: Brave1 Market recorded more than 590,000 UAV orders in nine…
+      pub: Mod
+      d: '2026-09-25'
+      url: https://mod.gov.ua/en/news/troops-have-ordered-over-590-000-ua-vs-through-brave1-market-since-the-start-of-the-year
+      key: true
+    - t: DOT-Chain delivered more than 1.5 million drones and other…
+      pub: Mod
+      d: '2026-11-11'
+      url: https://mod.gov.ua/en/news/dot-chain-defence-1-5-million-items-delivered
+      key: false
+    - t: In the first ten months of 2024 Ukraine contracted 1.6…
+      pub: Mod
+      d: '2024-10-29'
+      url: https://mod.gov.ua/en/news/for-2024-2025-the-ministry-of-defense-in-collaboration-with-the-ministry-of-digital-transformation-has-already-contracted-1-8-million-drones-totaling-nearly-uah-147-billion
+      key: false
+    - t: Ukraine made drone procurement a permanent procedure in…
+      pub: Mod
+      d: '2024-12-24'
+      url: https://mod.gov.ua/en/news/government-decision-enhances-the-efficiency-of-drone-procurement
+      key: false
+    - t: Ukraine procured thousands of drones in 2023
+      pub: Mod
+      d: '2025-03-10'
+      url: https://mod.gov.ua/en/news/glib-kanievskyi-in-2025-the-ministry-of-defence-plans-to-procure-4-5-million-fpv-drones
+      key: false
+  - - t: Ukraine reported over 1.5 million domestically produced FPV…
+      pub: Mod
+      d: '2024-12-28'
+      url: https://mod.gov.ua/en/news/rustem-umerov-ukrainian-made-drones-constituted-96-2-of-all-ua-vs-supplied-to-the-defence-forces-in-2024
+      key: false
+    - t: Ukraine signed UAH 333.6 billion of drone contracts in H1 2026
+      pub: Mod
+      d: '2026-07-17'
+      url: https://mod.gov.ua/en/news/drone-contracts-totaling-more-than-uah-333-billion-signed-for-the-military-in-the-first-half-of-the-year
+      key: false
+    - t: Ukraine signed UAV supply contracts with 76 manufacturers…
+      pub: Mod
+      d: '2025-04-16'
+      url: https://mod.gov.ua/en/news/glib-kanievskyi-in-2024-2025-the-ministry-of-defence-allocated-uah-104-2-billion-to-ukrainian-drone-manufacturers
+      key: false
+    - t: Ukraine's military received 3 million FPV drones in 2025
+      pub: Mod
+      d: '2025-12-27'
+      url: https://mod.gov.ua/en/news/45-billion-from-partners-over-3-million-strike-drones-more-ukrainian-weapons-key-ministry-of-defence-highlights
+      key: true
+    - t: Six 2026 estimates (Precedence USD 18.23 billion, Mordor…
+      pub: Mordor Intelligence
+      d: '2026-10-23'
+      url: https://www.mordorintelligence.com/industry-reports/military-unmanned-aerial-vehicles-market
+      key: false
+    - t: NATO Innovation Fund co-led EUR 30M Series A
+      pub: Nif
+      d: '2026-02-24'
+      url: https://www.nif.fund/news/the-nato-innovation-fund-co-leads-e30m-series-a-for-tytan-to-build-europes-next-generation-air-defence
+      key: false
+    - t: NATO Innovation Fund confirmed TEKEVER valuation above £1B
+      pub: Nif
+      d: '2025-05-07'
+      url: https://www.nif.fund/news/nato-innovation-fund-backed-tekever-becomes-europes-newest-unicorn
+      key: false
+    - t: UN monitors documented civilian deaths from short-range…
+      pub: Ohchr
+      d: '2026-04-10'
+      url: https://ukraine.ohchr.org/en/In-Ukraine-Short-Range-Drones-Were-the-Deadliest-Weapon-for-Civilians-in-March-UN-Human-Rights-Monitors-Say
+      key: true
+    - t: Babka and Sokil are low-cost Ukrainian fixed-wing scout drones
+      pub: Pravda
+      d: '2026-05-27'
+      url: https://www.pravda.com.ua/eng/articles/2026/05/27/8036626
+      key: false
+    - t: Russia can make up to 2,700 Geran-2 drones a month
+      pub: Pravda
+      d: '2025-09-06'
+      url: https://www.pravda.com.ua/eng/news/2025/09/06/7529592
+      key: false
+    - t: Ukraine paused additional Helsing orders after HX-2…
+      pub: Pravda
+      d: '2026-01-19'
+      url: https://www.pravda.com.ua/eng/news/2026/01/19/8016866
+      key: false
+    - t: Precedence Research, USD 18.23 billion in 2026
+      pub: Precedence Research
+      d: '2026-10-21'
+      url: https://www.precedenceresearch.com/military-drones-market
+      key: false
+    - t: German military framework for Vector reconnaissance drones
+      pub: Quantum Systems
+      d: '2023-09-27'
+      url: https://quantum-systems.com/au/news/quantum-systems-wins-falke-tender
+      key: false
+    - t: Quantum Systems announced €160M financing
+      pub: Quantum Systems
+      d: '2025-05-06'
+      url: https://quantum-systems.com/news/quantum-systems-raises-euro160m
+      key: false
+    - t: Quantum Systems expanded into Estonia
+      pub: Quantum Systems
+      d: Jul 2026
+      url: https://quantum-systems.com/news/quantum-systems-expands-estonia
+      key: false
+- id: src_all_4
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Quantum Systems signed a $1.2B financing round
+      pub: Quantum Systems
+      d: '2026-07-02'
+      url: https://quantum-systems.com/us/news/quantum-systems-raises-1-2bn-series-d-to-accelerate-growth-and-scale-software-defined-autonomous-systems-across-air-land-and-sea
+      key: true
+    - t: Quantum Systems was founded in 2015
+      pub: Quantum Systems
+      d: '2025-02-25'
+      url: https://quantum-systems.com/us/news/quantum-systems-10-years-anniversary
+      key: false
+    - t: The US Air Force ordered Red Cat Black Widow systems for an…
+      pub: Red Cat
+      d: '2026-07-30'
+      url: https://ir.redcatholdings.com/news-events/press-releases/detail/235/red-cat-receives-2-49-million-u-s-air-force-order-for-black-widow-systems
+      key: false
+    - t: Red Cat selected for US Army reconnaissance program
+      pub: Redcat
+      d: '2024-11-19'
+      url: https://redcat.red/press_releases/red-cat-announces-production-selection-for-u-s-army-short-range-reconnaissance-program
+      key: false
+    - t: Axon announced $1.2B additional investment in Skydio at…
+      pub: SEC filing
+      d: '2026-11-05'
+      url: https://www.sec.gov/Archives/edgar/data/1069183/000162828026071150/axon-20261105xex991xprojec.htm
+      key: true
+    - t: Shield AI $210M Series D, past $1B
+      pub: Shield
+      d: '2021-08-24'
+      url: https://shield.ai/shield-ai-raises-210-million-series-d-round
+      key: false
+    - t: Shield AI completed a $240M funding round
+      pub: Shield
+      d: '2025-03-06'
+      url: https://shield.ai/shield-ai-raises-240m-at-5-3b-valuation-to-scale-hivemind-enterprise-an-ai-powered-autonomy-developer-platform
+      key: true
+    - t: Shield AI March 2025 financing and valuation
+      pub: Shield
+      d: Mar 2025
+      url: https://shield.ai/shield-ai-appoints-gary-steele-as-ceo-ryan-tseng-named-president
+      key: false
+    - t: Shield AI offers the X-BAT autonomous combat aircraft
+      pub: Shield
+      d: '2026-11-05'
+      url: https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation
+      key: true
+    - t: Shield AI sells surveillance as a service with V-BAT
+      pub: Shield
+      d: '2026-04-20'
+      url: https://shield.ai/shield-ai-selected-by-u-s-navy-to-compete-for-800m-in-isr-services-with-v-bat
+      key: false
+    - t: Shield AI sells V-BAT aircraft and Hivemind autonomy software
+      pub: Shield
+      d: '2026-01-28'
+      url: https://shield.ai/shield-ai-selected-to-provide-v-bat-unmanned-aircraft-systems-and-hivemind-autonomy-software-to-the-indian-army
+      key: false
+    - t: Shield AI V-BAT provides surveillance services
+      pub: Shield
+      d: '2025-07-31'
+      url: https://shield.ai/shield-ais-new-v-bat-passes-operational-evaluation-with-u-s-coast-guard
+      key: false
+    - t: Shield AI valued at USD 12.7 billion
+      pub: Shield
+      d: '2026-03-26'
+      url: https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation
+      key: false
+    - t: Taiwan Coast Guard selected Shield AI aircraft for maritime…
+      pub: Shield
+      d: '2026-10-13'
+      url: https://shield.ai/shield-ai-delivers-first-v-bats-to-taiwan-deepening-its-partnership-with-taiwan-coast-guard-administration
+      key: false
+    - t: Buntar Aerospace closed a $16M financing
+      pub: Sigma
+      d: '2026-10-06'
+      url: https://labs.sigma.software/buntar-aerospace-raises-16m-to-scale-defense-autonomy
+      key: false
+    - t: World military spending $2,887B in 2025
+      pub: Sipri
+      d: '2026-04-27'
+      url: https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge
+      key: false
+  - - t: Skydio announced USAF contracts for X10D
+      pub: Skydio
+      d: '2025-11-13'
+      url: https://www.skydio.com/blog/USAF-Awards-Skydio-Initial-Contracts-to-Bring-Advanced-Autonomy-to-Mission-Critical-specialties
+      key: false
+    - t: Skydio raised $100M Series C
+      pub: Skydio
+      d: Jul 2020
+      url: https://www.skydio.com/blog/skydio-raises-100-million
+      key: false
+    - t: Skydio reported closing $110M in Series F financing
+      pub: Skydio
+      d: '2026-04-23'
+      url: https://www.skydio.com/en-ca/blog/skydio-series-f
+      key: false
+    - t: Skydio reported its $230M 2023 financing
+      pub: Skydio
+      d: '2023-02-27'
+      url: https://www.skydio.com/blog/skydio-raises-230-million-series-e-funding-round
+      key: false
+    - t: Skydio reported its drone ecosystem received Blue UAS…
+      pub: Skydio
+      d: '2026-07-23'
+      url: https://www.skydio.com/blog/skydio-blue-uas-cleared-list-2026
+      key: false
+    - t: Skydio valuation over $1B in March 2021
+      pub: Skydio
+      d: '2021-03-01'
+      url: https://www.skydio.com/blog/autonomous-drone-skydio-announces-170-million-series-d-funding
+      key: false
+    - t: Skydio was started in 2014
+      pub: Skydio
+      d: '2020-07-13'
+      url: https://www.skydio.com/blog/skydio-mission-and-responsible-use-principles
+      key: false
+    - t: Neros Archer is a strike FPV drone ordered by the US Marine…
+      pub: Soldier Systems Daily
+      d: '2025-12-06'
+      url: https://soldiersystems.net/2025/12/06/neros-secures-multi-million-marine-corps-contract-for-archer-strike-fpv-drones
+      key: false
+    - t: Red Cat blamed delays in the US tax and funding bill for…
+      pub: Stocktwits
+      d: '2025-11-14'
+      url: https://stocktwits.com/news-articles/markets/equity/why-is-red-cat-stock-falling-nearly-14-premarket-today/cLPQdadREEs
+      key: false
+    - t: Quantum Systems manufactures surveillance and…
+      pub: Taylor Wessing
+      d: '2025-11-28'
+      url: https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2025/11/taylor-wessing-advises-balderton-capital-on-180-million-financing-round
+      key: false
+    - t: Acodyne raised EUR 2.5M pre-seed for autonomous logistics…
+      pub: Tech.eu
+      d: '2026-06-22'
+      url: https://tech.eu/2026/06/22/acodyne-secures-eur25m-to-develop-next-generation-autonomous-logistics-aircraft
+      key: false
+    - t: FlyFocus raised EUR 4.5M led by ffVC
+      pub: Tech.eu
+      d: '2026-02-26'
+      url: https://tech.eu/2026/02/26/eur45-million-raised-by-flyfocus-to-scale-european-drone-production
+      key: false
+    - t: Helsing founded in 2021 and valued at EUR 12B in June 2025
+      pub: Tech.eu
+      d: '2025-06-17'
+      url: https://tech.eu/2025/06/17/helsing-raises-600-million-elevating-valuation-to-eur12bn
+      key: false
+    - t: Twentyfour Industries announced $12M of financing
+      pub: Tech.eu
+      d: '2026-01-19'
+      url: https://tech.eu/2026/01/19/lakestar-backed-german-drone-maker-twentyfour-industries-emerges-from-stealth
+      key: false
+    - t: Anduril Altius drones crashed and failed to hit targets…
+      pub: TechCrunch
+      d: '2025-11-27'
+      url: https://techcrunch.com/2025/11/27/andurils-autonomous-weapons-stumble-in-tests-and-combat-wsj-reports
+      key: false
+- id: src_all_5
+  type: sources_list
+  section: Sources
+  cols:
+  - - t: Anduril raised $1.5B at $14B in August 2024
+      pub: TechCrunch
+      d: '2024-08-07'
+      url: https://techcrunch.com/2024/08/07/anduril-raises-1-5b-to-hyper-scale-defense-production
+      key: false
+    - t: Anduril sells its Lattice software platform to the US Army
+      pub: TechCrunch
+      d: '2026-05-13'
+      url: https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b
+      key: false
+    - t: China sanctioned Skydio, its batteries came from China,…
+      pub: TechCrunch
+      d: '2024-10-31'
+      url: https://techcrunch.com/2024/10/31/us-drone-maker-skydio-faces-battery-squeeze-after-chinese-sanctions
+      key: false
+    - t: Harmattan AI founded in 2024 and raised $200M at a $1.4B…
+      pub: TechCrunch
+      d: '2026-01-12'
+      url: https://techcrunch.com/2026/01/12/harmattan-ai-raises-200m-series-b-led-by-dassault-aviation-becomes-defense-unicorn
+      key: false
+    - t: Shield AI valued at $2.3B in June 2022
+      pub: TechCrunch
+      d: '2022-06-09'
+      url: https://techcrunch.com/2022/06/09/shield-ai-raises-165m-at-a-2-3b-valuation-to-fuel-development-of-its-military-autonomous-flying-systems
+      key: false
+    - t: Shield AI valued at $2.7B in October 2023
+      pub: TechCrunch
+      d: '2023-10-31'
+      url: https://techcrunch.com/2023/10/31/shield-ai-raises-200m-at-a-2-7b-valuation-to-scale-military-autonomous-flying-tech
+      key: false
+    - t: Skydio shut down its consumer drone business in August 2023…
+      pub: TechCrunch
+      d: '2023-08-10'
+      url: https://techcrunch.com/2023/08/10/skydio-closing-consumer-drone-business
+      key: false
+    - t: TEKEVER announced a Danish presence and investor commitment
+      pub: Tekever
+      d: '2026-11-06'
+      url: https://www.tekever.com/news/tekever-to-establish-its-first-operational-presence-in-denmark-as-eifo-joins-series-d-in-a-new-closing
+      key: false
+    - t: TEKEVER announced first close of $580M Series D
+      pub: Tekever
+      d: '2026-09-23'
+      url: https://www.tekever.com/news/tekever-raises-us580-million-reaching-us6-4-billion-valuation-in-series-d-round-led-by-uc-investments-and-baillie-gifford
+      key: false
+    - t: TEKEVER announced Flowcopter acquisition, no disclosed price
+      pub: Tekever
+      d: '2026-09-01'
+      url: https://www.tekever.com/news/tekever-acquires-flowcopter-to-expand-autonomous-capabilities-through-breakthrough-propulsion-technology
+      key: false
+    - t: TEKEVER founded in 2001 and reached unicorn status in 2025
+      pub: Tekever
+      d: undated
+      url: https://www.tekever.com/about
+      key: false
+    - t: TEKEVER opened a German business
+      pub: Tekever
+      d: '2026-10-13'
+      url: https://www.tekever.com/news/tekever-launches-in-germany-accelerating-its-role-as-europes-prime-autonomy-partner
+      key: false
+    - t: TEKEVER sells AR3 EVO systems to the French armed forces
+      pub: Tekever
+      d: '2026'
+      url: https://www.tekever.com/news/tekever-inaugurates-cahors-factory-and-unveils-the-first-system-to-be-delivered-to-the-french-armed-forces
+      key: false
+    - t: TEKEVER signed the CORVUS battlefield intelligence contract…
+      pub: Tekever
+      d: '2026-09-16'
+      url: https://www.tekever.com/news/tekever-signs-up-to-400-million-corvus-contract-to-deliver-next-generation-battlefield-intelligence-capability-to-the-british-army
+      key: false
+    - t: The US Army orders Switchblade 600 loitering munitions
+      pub: The Defense Post
+      d: '2026-08-27'
+      url: https://thedefensepost.com/2026/08/27/us-aerovironment-switchblade-600-order
+      key: false
+  - - t: Quantum Systems $1.2B Series D
+      pub: The Next Web
+      d: '2026-07-03'
+      url: https://thenextweb.com/news/quantum-systems-1-2bn-series-d-8bn-valuation
+      key: false
+    - t: Quantum Systems valued above EUR 1B in May 2025
+      pub: The Next Web
+      d: '2025-05-06'
+      url: https://thenextweb.com/news/german-dual-use-drone-maker-becomes-unicorn-defence-tech-boom
+      key: false
+    - t: Commercial and military drones are distinct markets
+      pub: UK government
+      d: '2019-10-21'
+      url: https://www.gov.uk/government/publications/uk-counter-unmanned-aircraft-strategy/table
+      key: false
+    - t: UK defense policy promotes industrial scale and integration
+      pub: UK government
+      d: '2024-02-22'
+      url: https://www.gov.uk/government/publications/defence-drone-strategy-the-uks-approach-to-defence-uncrewed-systems/defence-drone-strategy-the-uks-approach-to-defence-uncrewed-systems
+      key: false
+    - t: UK military strategy includes multiple drone missions
+      pub: UK government
+      d: '2024-02-22'
+      url: https://www.gov.uk/government/publications/defence-drone-strategy-the-uks-approach-to-defence-uncrewed-systems
+      key: true
+    - t: UK reported delivery of over 85,000 drones in six months
+      pub: UK government
+      d: '2025-10-14'
+      url: https://www.gov.uk/government/news/uk-and-nato-nations-ramp-up-response-to-putins-aggression-in-ukraine-and-incursions-into-europe
+      key: false
+    - t: UK target of 100,000 drones for Ukraine in 2025
+      pub: UK government
+      d: '2025-06-04'
+      url: https://www.gov.uk/government/news/tenfold-increase-in-uk-drone-deliveries-for-ukraine-at-50-nation-ukraine-summit
+      key: false
+    - t: TEKEVER has a maritime surveillance product portfolio
+      pub: Ulisboa
+      d: '2025-05-20'
+      url: https://tecnico.ulisboa.pt/en/news/campus-community/tecnico-spin-off-achieves-unicorn-company-status
+      key: false
+    - t: UN General Assembly adopted its 2025 resolution on lethal…
+      pub: Un
+      d: '2025-12-05'
+      url: https://digitallibrary.un.org/record/4095989?ln=en
+      key: false
+    - t: A bankruptcy petition was filed in late March 2026 against…
+      pub: United24 Media
+      d: '2026-04-10'
+      url: https://united24media.com/latest-news/russias-flagship-combat-drone-maker-nears-bankruptcy-as-sanctions-bite-17811
+      key: false
+    - t: Shahed-type drones cost about $70,000 each, per Ukrainian…
+      pub: United24 Media
+      d: '2025-08-24'
+      url: https://united24media.com/latest-news/from-300k-to-70k-how-russia-mass-produced-cheaper-shahed-drones-11029
+      key: false
+    - t: TEKEVER surpassed $1B in 2025
+      pub: Up
+      d: '2025-05-08'
+      url: https://uptec.up.pt/en/news-and-media/news/uptec-startup-is-the-new-portuguese-unicorn
+      key: false
+    - t: Monopulse announced a EUR 2M round for its reconnaissance…
+      pub: Vestbee
+      d: '2026-10-12'
+      url: https://www.vestbee.com/insights/articles/danish-lithuanian-defence-tech-startup-monopulse-raises-2-m
+      key: false
+    - t: US policy requires human judgment over force, with…
+      pub: War
+      d: '2023-01-25'
+      url: https://www.war.gov/News/News-Stories/Article/Article/3278065/dod-updates-autonomy-in-weapons-system-directive
+      key: true
+- id: ed221
+  type: x/divider_12
+  src: 221
+  t:
+    0: '
+
+
+
+      Thank you for taking the time to go through this report.
+
+
+      Our intention was to make this work useful. Rigorous, yes, but also clear, structured, and easy to navigate, so that knowledge can actually be absorbed and reused. We truly hope the information was digestible, that you learned something meaningful along the way, and that it will prove useful in your own thinking or decision making.
+
+
+      Behind these documents is a team that works hard to produce them and keep them up to date. This is not a one-off effort, and we take the craft seriously.
+
+
+      If you are interested in other markets, we invite you to visit our homepage and explore our other reports. You can use {1|NEWMARKET} for 20% off, or {1|NEWMARKETMAX} for 30% off when purchasing five or more. If a market you care about is not currently in the list, email us and maybe we can cover it.'
+    3: THANK YOU FOR YOUR TIME

@@ -264,6 +264,62 @@ ed168p:
   note:
   - We added up every equity round of military drones startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Strike drones
+    names:
+    - Anduril
+    - Mach Industries
+    v: $7B
+    pct: 49% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/anduril-industries.png
+    - src: ../../assets/logos/mach-industries.png
+    - src: ../../assets/logos/uforce--symbol.png
+  - name: Loitering munitions
+    names:
+    - Helsing
+    - STARK Defence
+    v: $2.4B
+    pct: 17% of total
+    w: 33.9
+    logos:
+    - src: ../../assets/logos/helsing--symbol.png
+    - src: ../../assets/logos/stark-defence.png
+    - src: ../../assets/logos/hoverit.png
+  - name: ISR drones
+    names:
+    - Quantum Systems
+    - Skydio
+    v: $2.1B
+    pct: 15% of total
+    w: 30.1
+    logos:
+    - src: ../../assets/logos/quantum-systems.png
+    - src: ../../assets/logos/skydio.png
+    - src: ../../assets/logos/performance-drone-works.png
+  - name: Autonomy software
+    names:
+    - Shield AI
+    - AITAN
+    v: $1.9B
+    pct: 14% of total
+    w: 27.8
+    logos:
+    - src: ../../assets/logos/shield-ai--symbol.png
+    - src: ../../assets/logos/aitan.png
+    - src: ../../assets/logos/se3--symbol.png
+  - name: Air defense drones
+    names:
+    - Cambridge Aerospace
+    - Harmattan AI
+    v: $865M
+    pct: 6% of total
+    w: 12.4
+    logos:
+    - src: ../../assets/logos/cambridge-aerospace.png
+    - src: ../../assets/logos/harmattan-ai.png
+    - src: ../../assets/logos/alta-ares.png
 ed171p:
   title: 'Who are the top players
 
@@ -372,7 +428,7 @@ ed171p:
   - Strike drones
   - Autonomy
   note:
-  - We left out defense primes like General Atomics, AeroVironment and Baykar
+  - We left out defense primes like General Atomics, AeroVironment and Turkey’s Baykar
   - We placed each one by its focus, and all the sources are included at the end of the report
 ed209p:
   title: 'Why is Baykar winning
@@ -524,8 +580,7 @@ ed039p:
 
     in late 2024 at 9 times their usual level'
   date: From late 2021 to mid-2025.
-  expl: Searches jumped when Russia invaded Ukraine, rose again as both sides used drones by the million, and peaked in December 2024 when mystery drone sightings over New Jersey made
-    headlines.
+  expl: Searches jumped when Russia invaded Ukraine, rose again as both sides used drones by the million, and peaked in December 2024 when mystery drone sightings over New Jersey made headlines.
   term: military drones
   note:
   - We tracked how often people worldwide googled this term from late 2021 to July 2025
@@ -539,8 +594,7 @@ ed052p:
 
     military drones get?'
   lead: ''
-  condition: To get that big, armies must keep buying drones in bulk after the war in Ukraine, as standard kit for every unit, not as an emergency. The market must also fix its supply
-    chains, with motors, magnets, and batteries made outside China at prices armies can afford.
+  condition: To get that big, armies must keep buying drones in bulk after the war in Ukraine, as standard kit for every unit, not as an emergency. The market must also fix its supply chains, with motors, magnets, and batteries made outside China at prices armies can afford.
   note:
   - We compared forecasts from Fortune Business Insights, MarketsandMarkets, Global Market Insights and Precedence
   - We adjusted each one to our market definition and built a realistic range, with all the sources at the end of the report

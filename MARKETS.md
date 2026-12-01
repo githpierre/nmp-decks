@@ -90,3 +90,5 @@ pass or in one background run after delivery (one build after the other).
   `build_sources.py` names ~100 more publishers (medical device IR hosts, FDA, trade press).
 - 1 Dec 2026 (eVTOL): `import_research.py` contrast logos map JOBY -> Joby Aviation and VOLANT -> Volant Aerotech; NO_FAVICON adds
   volocopter.com; `build_sources.py` names ~60 aviation publishers. Other decks: no change expected at their next rebuild.
+
+- Military Drones (uuid 55, decks/military-drones): delivered 1 Dec 2026, 174 slides, Q4 2026. Research: Pierre's 7 files + 4 agent files (02, 11, 12, 13-gaps). Pain-point deep dives by unit dropped (operational detail, not market data); TEKEVER (non-startup) kept off the startup slides. Base rounds to 13 Nov 2026.
