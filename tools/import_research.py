@@ -541,7 +541,7 @@ def main():
             if len(x.get('rows') or []) != 8: print('CONTRAST ROWS', x['id'], len(x.get('rows') or []), '(8 expected)')
     for x in S:                                  # contrast slides: the logo of the company on the right, found like every other logo (12 Nov 2026)
         if x.get('type') == 'contrast' and x.get('right'):
-            nm = {'FIGURE': 'Figure AI', 'AGILITY ROBOTICS': 'Agility Robotics', 'UNITREE': 'Unitree Robotics', '1X': '1X Technologies'}.get(x['right'].upper(), x['right'].title())
+            nm = {'FIGURE': 'Figure AI', 'AGILITY ROBOTICS': 'Agility Robotics', 'UNITREE': 'Unitree Robotics', '1X': '1X Technologies', 'JOBY': 'Joby Aviation', 'VOLANT': 'Volant Aerotech'}.get(x['right'].upper(), x['right'].title())
             x['logo_src'] = logo(nm)
     for x in S:                  # segment dividers carry no slide title (Pierre, 14 Nov 2026: « Pain points: Hospitals… » sat over the arrows)
         if x.get('type') == 'x/divider_3': x.pop('title', None)

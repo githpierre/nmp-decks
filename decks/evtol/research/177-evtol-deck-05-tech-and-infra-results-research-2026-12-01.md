@@ -644,7 +644,7 @@ t:
   17: ELROY AIR
   15: They fly a hybrid cargo aircraft from the ground, with no crew on board
   33: EHANG
-  31: They sell paid passenger flights in China with a pilotless two-seater
+  31: They may sell rides in China with a pilotless two-seater, still in trial runs
 sources:
   - claim: AutoFlight is the first customer for CATL 350 Wh/kg aviation cells
     url: https://www.electrive.com/2026/08/10/catl-tests-350-wh-kg-battery-for-evtols/
@@ -710,8 +710,8 @@ t:
   27: TEST
   24: First customer for a 350 Wh/kg CATL aviation battery
   37: EHANG · AUTONOMOUS
-  38: LIVE
-  34: Paid passenger flights at two Chinese sites
+  38: CERT
+  34: Cleared to sell rides at two sites, still in trial runs
 sources:
   - claim: Vertical Aerospace flew a full piloted transition in the United Kingdom
     url: https://www.ainonline.com/aviation-news/futureflight/2026-04-16/vertical-aerospace-achieves-full-piloted-transition

@@ -18,6 +18,7 @@ and run `python3 tools/stale.py <handle>`.
 | AI in insurance | ai-in-insurance | 123 | Q4 2026 (22 Nov 2026) | 22 Nov 2026 |
 | AI data center | ai-data-center | 61 | Q4 2026 (23 Nov 2026) | 23 Nov 2026 |
 | MedTech | medtech | 57 | Q4 2026 (23 Nov 2026) | 23 Nov 2026 |
+| eVTOL | evtol | 177 | Q4 2026 (1 Dec 2026) | 1 Dec 2026 |
 
 Add a line at each delivery (same commit as the PDF).
 
@@ -87,3 +88,5 @@ pass or in one background run after delivery (one build after the other).
   fails on the reference market name. `import_research.py` prints LOGO AMBIGUOUS when two nmp-logos ids share a domain
   (18 such pairs exist, e.g. intuitive / intuitive-surgical, bostondyn / boston-dynamics: merge them in nmp-logos).
   `build_sources.py` names ~100 more publishers (medical device IR hosts, FDA, trade press).
+- 1 Dec 2026 (eVTOL): `import_research.py` contrast logos map JOBY -> Joby Aviation and VOLANT -> Volant Aerotech; NO_FAVICON adds
+  volocopter.com; `build_sources.py` names ~60 aviation publishers. Other decks: no change expected at their next rebuild.

@@ -57,14 +57,14 @@ t:
   14: 'CARGO AND
 
     RESCUE'
-  17: 'HYBRID AND
+  17: 'HYBRID
 
-    HYDROGEN'
+    EVTOL'
   7: It is in the market when a piloted or self-flying aircraft flies paying riders in a city
   10: It is in the market when an electric aircraft links towns 100 to 250 miles apart
   13: It is in the market when a one or two seat aircraft is sold to a private person
   16: It is in the market when an electric aircraft flies parcels, organs or rescuers
-  19: It is in the market when a fuel cell or an onboard engine powers the electric rotors
+  19: It is in the market when an onboard fuel engine helps power the electric rotors
 ```
 
 ### ed011
@@ -153,7 +153,7 @@ page: 2/2
 note: We focused on myths that come back often in investor, press and city debates. The counters describe what certificates, test flights and company results have shown so far.
 t:
   9: Only small startups believe in flying taxis
-  7: Toyota has committed about $894M to Joby, Stellantis backs Archer, and Boeing fully owns Wisk, which builds a self-flying air taxi
+  7: Toyota has committed about $894M to Joby, Stellantis backs Archer, and Boeing is taking a stake in Archer as it sells it Wisk
   12: eVTOLs are only toys for rich city commuters
   10: Beta Technologies flies its electric aircraft for cargo and medical missions, and Elroy Air builds a self-flying cargo aircraft for logistics
   15: eVTOLs will be as loud as helicopters
@@ -411,7 +411,7 @@ items:
 - d: SINCE 2025
   t: Joby agreed in August 2025 to buy the passenger business of Blade, a helicopter ride service, for up to $125M, gaining routes and riders in New York.
 - d: SINCE 2025
-  t: Beta Technologies listed its shares on the New York Stock Exchange in November 2025, raising about $1B to build its electric aircraft and chargers.
+  t: Beta Technologies listed its shares on the New York Stock Exchange in November 2025, raising $1.2B to build its electric aircraft and chargers.
 - d: SINCE 2025
   t: Toyota completed its $500M commitment to Joby in 2025, bringing its total backing to about $894M to help Joby build its air taxi at scale.
 note:

@@ -471,3 +471,10 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - A live twin label read by OCR can be garbage ("$13n 9148" as the first column of the S10 grid): OCR GARBLE now flags a "$13n"-like token (a dollar figure followed by a lower-case letter). Check: import_research OCR GARBLE.
 - What the startups base holds is never reopened (rule in Content): SpaceX, listed since June 2026, stays a player.
 
+
+## eVTOL, first build (1 Dec 2026, research done in the conversation, Pierre's choice)
+- Research by agents in one turn: the session has a shared budget of about 200 web searches, so 9 chapter agents ran out near the end (ed188-ed189 came back no_data). Plan about 20 searches per chapter and a shared facts file read first.
+- A fact stated by two chapters must say the same thing: the research said EHang flies paying riders (pipeline LIVE, ed096) while its Q2 2026 results still say « routine trial operations ». Before the build, grep every company's status words (LIVE, paid, commercial) across chapters and keep the most recent primary source.
+- Market size of a pre-revenue market: the bottom-up sales of the makers that publish them ($250M, mostly Joby's Blade flights) beat a study's $1.4B; the S03 twin follows ed045, the live S03-01 is replaced at delivery.
+- A donut where only 2 categories have sales is too weak (ed048 has 3 fixed cards, 2 categories leave a hole): ed047p and ed048 are dropped from the deck, the live S03-02 stays online until a better split exists.
+- Contrast slides find their logo from the right-hand name (« JOBY »): a short name maps to the base name in import_research.py, else the slide shows an initials tile.

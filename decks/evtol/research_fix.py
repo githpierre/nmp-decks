@@ -2,6 +2,16 @@
 import glob, re, shutil, os
 for f in glob.glob('research_orig/*.md'): shutil.copy(f, 'research/' + os.path.basename(f))   # always start from the originals
 REP = [
+ ('Toyota led a $394M round in Joby in January 2020.', 'Toyota put $394M into Joby in January 2020.'),
+ ('and Joby is in final FAA flight testing.', 'and Joby is at the last FAA stage.'),
+ ('  31: They sell paid passenger flights in China with a pilotless two-seater', '  31: They may sell rides in China with a pilotless two-seater, still in trial runs'),
+ ('  38: LIVE\n  34: Paid passenger flights at two Chinese sites', '  38: CERT\n  34: Cleared to sell rides at two sites, still in trial runs'),
+ ("  10: Joby began final FAA flight tests in March. In August,", "  10: Joby reached the last stage of FAA approval. In August,"),
+ ('  19: Joby began final FAA flight tests in March 2026', '  19: Joby reached the last stage of FAA approval'),
+ ("  17: 'HYBRID AND\n\n    HYDROGEN'", "  17: 'HYBRID\n\n    EVTOL'"),
+ ('It is in the market when a fuel cell or an onboard engine powers the electric rotors', 'It is in the market when an onboard fuel engine helps power the electric rotors'),
+ ('and Boeing fully owns Wisk, which builds a self-flying air taxi', 'and Boeing is taking a stake in Archer as it sells it Wisk'),
+ ('raising about $1B to build its', 'raising $1.2B to build its'),
  ("- We used ARIDGE's releases and reports from the South China Morning Post, CnEVPost and Euronews", "- We used ARIDGE's releases and the South China Morning Post, CnEVPost and Euronews"),
  ('Flying a prototype is the easy part. Certifying it eats most of the cash and years', 'A test flight is the easy part, while approval eats most of the cash and the years'),
    ('When existing heliports and airport roofs become vertiports without buying new land', 'When old heliports and airport roofs become vertiports with no new land'),

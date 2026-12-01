@@ -127,7 +127,7 @@ t:
   11: TODAY
   6: China gave EHang's operators the first eVTOL air operator certificates, allowing ticket sales. Lilium shut down and Volocopter was sold for €10M.
   8: A US executive order created an eVTOL pilot program. Toyota put $250M into Joby, and Beta raised $1.2B in its November IPO.
-  10: Joby began final FAA flight tests in March. In August, Archer agreed to buy Boeing's Wisk in an all-stock deal worth about $1B.
+  10: Joby reached the last stage of FAA approval. In August, Archer agreed to buy Boeing's Wisk in an all-stock deal worth about $1B.
   12: No US type certificate yet, and Dubai service still awaits approval. Joby holds $2.2B in cash and Archer $1.4B to reach the first fares.
 sources:
   - claim: EHang operators received the first CAAC air operator certificates in March 2025
@@ -255,7 +255,7 @@ t:
   11: The FAA picked eight eVTOL pilot projects in 26 states
   13: Volant raised a record $300M for a Chinese eVTOL maker
   15: Joby holds $2.2B in cash and builds 17 aircraft
-  19: Joby began final FAA flight tests in March 2026
+  19: Joby reached the last stage of FAA approval
 sources:
   - claim: Beta IPO about $1.2B
     url: https://www.tipranks.com/news/company-announcements/beta-technologies-inc-completes-successful-ipo

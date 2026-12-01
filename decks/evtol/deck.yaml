@@ -241,10 +241,10 @@ slides:
 
       RESCUE'
     16: It is in the market when an electric aircraft flies parcels, organs or rescuers
-    17: 'HYBRID AND
+    17: 'HYBRID
 
-      HYDROGEN'
-    19: It is in the market when a fuel cell or an onboard engine powers the electric rotors
+      EVTOL'
+    19: It is in the market when an onboard fuel engine helps power the electric rotors
     21: EVTOL
 - id: ed011
   type: x/some_common_acronyms_i_should
@@ -334,7 +334,7 @@ slides:
   src: 16
   t:
     0: Only US and European companies really count
-    7: Toyota has committed about $894M to Joby, Stellantis backs Archer, and Boeing fully owns Wisk, which builds a self-flying air taxi
+    7: Toyota has committed about $894M to Joby, Stellantis backs Archer, and Boeing is taking a stake in Archer as it sells it Wisk
     9: Only small startups believe in flying taxis
     10: Beta Technologies flies its electric aircraft for cargo and medical missions, and Elroy Air builds a self-flying cargo aircraft for logistics
     12: eVTOLs are only toys for rich city commuters
@@ -582,7 +582,7 @@ slides:
   - d: SINCE 2025
     t: Joby agreed in August 2025 to buy the passenger business of Blade, a helicopter ride service, for up to $125M, gaining routes and riders in New York.
   - d: SINCE 2025
-    t: Beta Technologies listed its shares on the New York Stock Exchange in November 2025, raising about $1B to build its electric aircraft and chargers.
+    t: Beta Technologies listed its shares on the New York Stock Exchange in November 2025, raising $1.2B to build its electric aircraft and chargers.
   - d: SINCE 2025
     t: Toyota completed its $500M commitment to Joby in 2025, bringing its total backing to about $894M to help Joby build its air taxi at scale.
   note:
@@ -643,7 +643,7 @@ slides:
     7: '2025'
     8: A US executive order created an eVTOL pilot program. Toyota put $250M into Joby, and Beta raised $1.2B in its November IPO.
     9: '2026'
-    10: Joby began final FAA flight tests in March. In August, Archer agreed to buy Boeing's Wisk in an all-stock deal worth about $1B.
+    10: Joby reached the last stage of FAA approval. In August, Archer agreed to buy Boeing's Wisk in an all-stock deal worth about $1B.
     11: TODAY
     12: No US type certificate yet, and Dubai service still awaits approval. Joby holds $2.2B in cash and Archer $1.4B to reach the first fares.
     13: 📈
@@ -998,42 +998,6 @@ slides:
     4: '2026'
     6: $250M
     8: We estimate $250 million in 2026, from what makers report. TBRC says $150 million for aircraft sales only, Fortune $1.4 billion and Grand View $5 billion for wider scopes.
-- id: ed047p
-  type: pp_donutv
-  section: Market size
-  variant: B
-  title: 'How is the eVTOL market
-
-    split between its categories?'
-  cats:
-  - name: Passenger air taxis
-    p: 78
-    logos:
-    - ../../assets/logos/joby-aviation.png
-    - ../../assets/logos/archer-aviation.png
-  - name: Regional eVTOL
-    p: 22
-    logos:
-    - ../../assets/logos/beta-technologies.png
-    - ../../assets/logos/autoflight.png
-  note:
-  - We split the 2026 sales of the four makers that publish them across our six categories
-  - The other four categories sell no aircraft yet, and all our sources are at the end
-- id: ed048
-  type: x/behind_these_categories
-  section: Market size
-  title: What is behind these categories?
-  src: 48
-  t:
-    5: PASSENGER AIR TAXIS
-    8: REGIONAL EVTOL
-    4: Piloted or pilotless aircraft that fly a few riders across a city, led by Joby, Archer and EHang, with Joby's Blade flights
-    7: Longer-range aircraft for riders, cargo and medical trips, led by Beta, which booked $18M in its third quarter
-    10: ''
-    9: ''
-    12: 🧭
-    11: 🚗
-  holes_ok: true
 - id: ed050
   type: x/growth_rate_estimates_from_different
   section: Market size
@@ -2468,7 +2432,7 @@ slides:
     27: WISK AERO
     28: They are in the last FAA test stage and flew 523 miles on hydrogen
     30: JOBY
-    31: They sell paid passenger flights in China with a pilotless two-seater
+    31: They may sell rides in China with a pilotless two-seater, still in trial runs
     33: EHANG
     34: 🚀
     35: 🚀
@@ -2502,9 +2466,9 @@ slides:
     24: First customer for a 350 Wh/kg CATL aviation battery
     26: AUTOFLIGHT · CARGO
     27: TEST
-    34: Paid passenger flights at two Chinese sites
+    34: Cleared to sell rides at two sites, still in trial runs
     37: EHANG · AUTONOMOUS
-    38: LIVE
+    38: CERT
 - id: ed099p
   type: pp_tech
   section: Tech and infra
@@ -3751,7 +3715,7 @@ slides:
     7: '2019 - 2020
 
 
-      Air taxis moved from lab to boardroom. Toyota led a $394M round in Joby in January 2020.'
+      Air taxis moved from lab to boardroom. Toyota put $394M into Joby in January 2020.'
     8: '2021 - 2023
 
 
@@ -3763,7 +3727,7 @@ slides:
     10: 'TODAY
 
 
-      Leaders are merging. Archer agreed to buy Wisk from Boeing, and Joby is in final FAA flight testing.'
+      Leaders are merging. Archer agreed to buy Wisk from Boeing, and Joby is at the last FAA stage.'
     11: '2025 - 2026
 
 
@@ -4179,7 +4143,7 @@ slides:
     amt: 200000000
     date: Q1 2026
     stage: Equity
-    src: media/ini/aridge.png
+    src: ../../assets/logos/xpeng-aeroht.png
   - name: Volant Aerotech
     amt: 147000000
     date: Q2 2026
@@ -4204,7 +4168,7 @@ slides:
     amt: 500000000
     date: '2021'
     stage: Series A
-    src: media/ini/aridge.png
+    src: ../../assets/logos/xpeng-aeroht.png
   - name: Beta Technologies
     amt: 422400000
     date: '2025'
@@ -4772,7 +4736,7 @@ slides:
     - Sold for|€10M 2025
     - ''
     - No Paris|Olympics
-    src: media/ini/volocopter.png
+    src: ../../assets/logos/volocopter--symbol.png
   - name: Vertical Aerospace
     slug: vertical-aerospace
     ini: V
@@ -4794,7 +4758,7 @@ slides:
     - ''
     - ''
     - Prototype|ran late
-    src: media/ini/overair.png
+    src: ../../assets/logos/overair.png
   - name: Kittyhawk
     slug: kittyhawk
     ini: K
@@ -5032,7 +4996,7 @@ slides:
   src: 210
   title: How Joby reached the last stage of FAA approval
   type: contrast
-  logo_src: media/ini/joby.png
+  logo_src: ../../assets/logos/joby-aviation.png
 - id: ed211
   left: A REGULAR EVTOL STARTUP
   logo: beta-technologies
@@ -5141,7 +5105,7 @@ slides:
   src: 213
   title: How Volant raised a record $300M for its air taxi
   type: contrast
-  logo_src: media/ini/volant.png
+  logo_src: ../../assets/logos/volant-aerotech.png
 - id: ed214
   left: A REGULAR EVTOL STARTUP
   logo: aridge
@@ -5170,7 +5134,7 @@ slides:
   src: 214
   title: How ARIDGE packed an aircraft into a car
   type: contrast
-  logo_src: media/ini/aridge.png
+  logo_src: ../../assets/logos/xpeng-aeroht.png
 - id: ed215
   type: x/divider_9
   src: 215

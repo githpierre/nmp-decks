@@ -5,11 +5,11 @@
 status: ok
 title: What were the key phases of market acceleration?
 t:
-  7: "2019 - 2020\n\nAir taxis moved from lab to boardroom. Toyota led a $394M round in Joby in January 2020."
+  7: "2019 - 2020\n\nAir taxis moved from lab to boardroom. Toyota put $394M into Joby in January 2020."
   8: "2021 - 2023\n\nBlank-check mergers put Joby, Archer and Lilium on US stock markets. Joby had about $1.6B in cash."
   9: "2024 - 2025\n\nShakeout. Lilium shut down, Volocopter sold for €10M and China gave EHang the first passenger permits."
   11: "2025 - 2026\n\nWashington pushed. A June 2025 order created the eIPP, and eight test projects began flying in 2026."
-  10: "TODAY\n\nLeaders are merging. Archer agreed to buy Wisk from Boeing, and Joby is in final FAA flight testing."
+  10: "TODAY\n\nLeaders are merging. Archer agreed to buy Wisk from Boeing, and Joby is at the last FAA stage."
 note: We grouped the market into broad phases based on financings, listings, failures, permits and public programs. The phase boundaries are judgment-based, but each step is grounded in the sources below.
 sources:
   - claim: Toyota led Joby's Series C with $394M in January 2020

@@ -5,7 +5,7 @@
 - **ed006**: no sources
 - **ed008**: no sources
 - **ed009**: no sources
-- **ed010**: no sources
+- **ed010**: length 17: 12 vs 22; no sources
 - **ed011**: length 28: 31 vs 24; no sources
 - **ed014**: no sources
 - **ed015**: length 7: 138 vs 109; length 16: 144 vs 110; no sources
