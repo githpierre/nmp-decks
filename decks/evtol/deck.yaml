@@ -684,7 +684,7 @@ slides:
   type: x/signals_suggest_market_hot_right
   section: Market opportunity
   title: What signals suggest the market is hot right now?
-  note: We selected seven recent signals that combine sales, deals, investors, a federal program and cash. Each one is shown in detail on the next seven slides.
+  note: We selected seven recent signals that combine sales, deals, investors, a federal program and certification. Each one is shown in detail on the next seven slides.
   src: 32
   t:
     5: Beta’s quarterly sales doubled to $18M
@@ -699,7 +699,7 @@ slides:
     14: '5'
     15: $724M raised by startups in 2026
     16: '6'
-    19: Three US leaders hold $4.9B in cash
+    19: Joby reached the last FAA step
     20: '7'
 - id: xe_beta
   type: x/sig_key_trend
@@ -864,28 +864,38 @@ slides:
   note:
   - We added up every equity round raised by eVTOL startups in our own database, and
   - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
-- id: xe_cash
-  type: sx_stat_strip
-  pill: SIGNAL
+- id: pp_s0203
+  type: pp_frise
   section: Market opportunity
+  pill: SIGNAL
   fresh:
-    period: quarter
-    end: 2026-09
-  title: 'Joby, Archer and Beta held $4.9B in cash
+    period: month
+    end: 2026-11
+  title: 'Joby''s air taxi reached the last
 
-    at the end of September 2026'
-  headline: Cash and short-term investments, September 30, 2026
-  stats:
-  - v: $2.2B
-    l: Joby, which expects to use about $400M in the second half
-  - v: $1.4B
-    l: Archer, with no new share sale in the first nine months
-  - v: $1.3B
-    l: Beta, a year after it raised $1.2B on the NYSE
-  story: The three US leaders hold enough cash to reach certification and first routes, a sign of a hot market. Each still loses over $100M a quarter on operations.
+    step before FAA approval'
+  ax_left: 216
+  ax_width: 528
+  steps:
+  - x: 225.0
+    up: true
+    d: JUN 2025
+    t: Joby flew its air taxi in Dubai with a pilot on board for the first time
+  - x: 340.9
+    up: false
+    d: NOV 2025
+    t: Joby powered on the first aircraft built for the final FAA tests
+  - x: 433.6
+    up: true
+    d: MAR 2026
+    t: The first aircraft built to the final FAA approved design started flying
+  - x: 735.0
+    up: false
+    d: H1 2027
+    t: FAA pilots are expected to start flying Joby aircraft for certification
   note:
-  - We used the third quarter 2026 results of Joby, Archer and Beta, filed in November 2026
-  - Beta’s figure is cash only, while the two others also include short-term investments
+  - Joby press releases and quarterly calls are the main sources we used for this slide
+  - The 2027 point is the date Joby gave in its November 2026 call, sources at the end
 - id: ed039p
   type: pp_trends
   section: Market opportunity

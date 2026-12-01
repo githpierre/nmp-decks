@@ -1,7 +1,9 @@
 import yaml, re, glob
 D='/home/claude/nmp-decks/decks/evtol/'
-X=[x for x in (yaml.safe_load(open(D+'extras.yaml')) or []) if x['slide'].get('id')=='pp_s06']
-for x in X: x['link']='ed104 ROUTES AND PADS, real routes from day one, and how each business model gets paid for them'
+X=[x for x in (yaml.safe_load(open(D+'extras.yaml')) or []) if x['slide'].get('id') in ('pp_s06','pp_s0203')]
+for x in X:
+    if x['slide']['id']=='pp_s0203': x['after']='xe_funding'; x['link']='ed032, signal 7 of the list'; x['slide']['note']=['Joby press releases and quarterly calls are the main sources we used for this slide','The 2027 point is the date Joby gave in its November 2026 call, sources at the end']; continue
+    x['link']='ed104 ROUTES AND PADS, real routes from day one, and how each business model gets paid for them'
 t=open(glob.glob(D+'research/*11-signals*')[0]).read()
 C={int(m.group(1)):yaml.safe_load(m.group(2)) for m in re.finditer(r'## (\d+)\n```yaml\n(.*?)```',t,re.S)}
 def S(n): return [{k:str(v) for k,v in s.items()} for s in C[n]['sources']]
@@ -46,11 +48,6 @@ new=[
          dict(name='2026 SO FAR',hl=True,stats=[dict(v='{db.total_2026}',l='raised in all, in {db.n_2026} rounds'),dict(v='{db.big_2026}',l='rounds of $100M or more')])],
   story='Investors put as much into eVTOL startups in ten and a half months as in all of 2025, with more big checks, a sign of a hot market. Volant and ARIDGE took the largest rounds.',
   note=['We added up every equity round raised by eVTOL startups in our own database, and','we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero'])),
- dict(after='xe_funding',link='ed032, signal 7 of the list',sources=cash_src,slide=dict(id='xe_cash',type='sx_stat_strip',**SIG,fresh={'period':'quarter','end':'2026-09'},
-  title='Joby, Archer and Beta held $4.9B in cash\nat the end of September 2026',headline='Cash and short-term investments, September 30, 2026',
-  stats=[dict(v='$2.2B',l='Joby, which expects to use about $400M in the second half'),dict(v='$1.4B',l='Archer, with no new share sale in the first nine months'),dict(v='$1.3B',l='Beta, a year after it raised $1.2B on the NYSE')],
-  story='The three US leaders hold enough cash to reach certification and first routes, a sign of a hot market. Each still loses over $100M a quarter on operations.',
-  note=['We used the third quarter 2026 results of Joby, Archer and Beta, filed in November 2026','Beta’s figure is cash only, while the two others also include short-term investments'])),
  dict(after='iv_safety',link='iv_safety, MISSED DATES: Joby and Archer once aimed at 2025 and now point to 2027',sources=S(2),slide=dict(id='xe_slip',type='sx_faceoff',section='Market challenges',
   title='Joby’s first passenger date slipped\nfrom 2024 to 2027 in five years',
   cards=[dict(name='FEB 2021',stats=[dict(v='2024',l='passenger service, said at the SPAC deal'),dict(v='2025',l='Dubai service, said in August 2024')]),
@@ -75,5 +72,6 @@ new=[
   story='Even the listed leaders still spend many times what they earn. The sales that exist come mostly from helicopters, airplanes or chargers, not eVTOL rides.',
   note=['We divided the loss from operations by sales for the quarter to September 30, 2026','We used the SEC filings of Archer and Beta, and Zacks for the figures of Joby'])),
 ]
-yaml.safe_dump(X+new,open(D+'extras.yaml','w'),allow_unicode=True,sort_keys=False,width=1000)
-print(len(X+new))
+ALL=[x for x in X if x['slide']['id']!='pp_s0203']+new+[x for x in X if x['slide']['id']=='pp_s0203']
+yaml.safe_dump(ALL,open(D+'extras.yaml','w'),allow_unicode=True,sort_keys=False,width=1000)
+print(len(ALL))

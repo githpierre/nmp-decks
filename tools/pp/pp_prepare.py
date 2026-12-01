@@ -385,3 +385,4 @@ def _warn_cols(s):
     for c in cols: xs.append(x); x += c + 20
     return xs, cols, lx0, lx0 + 44
 PREP['deals'] = lambda s: None   # S06 deals scatter: positions given in the data
+PREP['frise'] = lambda s: None   # S02 dated frise (pages 131-225): positions given in the data, from nmp-product-pages w/m131/frise/build.py (1 Dec 2026)

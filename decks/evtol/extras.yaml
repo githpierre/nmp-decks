@@ -300,44 +300,6 @@
     note:
     - We added up every equity round raised by eVTOL startups in our own database, and
     - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
-- after: xe_funding
-  link: ed032, signal 7 of the list
-  sources:
-  - claim: Joby held $2.2B in cash and short-term investments at September 30, 2026
-    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
-    date: '2026-11-04'
-    quote: $2.2 billion in cash, cash equivalents and short-term investments
-  - claim: Archer held $1,353.6M in cash and short-term investments at September 30, 2026
-    url: https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm
-    date: '2026-11-09'
-    quote: cash, cash equivalents and short-term investments
-  - claim: Beta held $1,343.1M in cash at September 30, 2026
-    url: https://www.sec.gov/Archives/edgar/data/0001784570/000162828026069120/q32026earningsrelease.htm
-    date: '2026-11-03'
-    quote: cash and cash equivalents
-  slide:
-    id: xe_cash
-    type: sx_stat_strip
-    pill: SIGNAL
-    section: Market opportunity
-    fresh:
-      period: quarter
-      end: 2026-09
-    title: 'Joby, Archer and Beta held $4.9B in cash
-
-      at the end of September 2026'
-    headline: Cash and short-term investments, September 30, 2026
-    stats:
-    - v: $2.2B
-      l: Joby, which expects to use about $400M in the second half
-    - v: $1.4B
-      l: Archer, with no new share sale in the first nine months
-    - v: $1.3B
-      l: Beta, a year after it raised $1.2B on the NYSE
-    story: The three US leaders hold enough cash to reach certification and first routes, a sign of a hot market. Each still loses over $100M a quarter on operations.
-    note:
-    - We used the third quarter 2026 results of Joby, Archer and Beta, filed in November 2026
-    - Beta’s figure is cash only, while the two others also include short-term investments
 - after: iv_safety
   link: 'iv_safety, MISSED DATES: Joby and Archer once aimed at 2025 and now point to 2027'
   sources:
@@ -514,3 +476,47 @@
     note:
     - We divided the loss from operations by sales for the quarter to September 30, 2026
     - We used the SEC filings of Archer and Beta, and Zacks for the figures of Joby
+- after: xe_funding
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: Joby is in the fifth and final stage of FAA type certification
+    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
+    date: '2026-11-04'
+    quote: fifth and final stage
+  - claim: Joby and Archer now point to 2027 for early commercial passenger operations
+    url: https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027
+    date: '2026-11-10'
+    quote: now point to 2027 for early commercial passenger operations
+  slide:
+    id: pp_s0203
+    type: pp_frise
+    section: Market opportunity
+    pill: SIGNAL
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'Joby''s air taxi reached the last
+
+      step before FAA approval'
+    ax_left: 216
+    ax_width: 528
+    steps:
+    - x: 225.0
+      up: true
+      d: JUN 2025
+      t: Joby flew its air taxi in Dubai with a pilot on board for the first time
+    - x: 340.9
+      up: false
+      d: NOV 2025
+      t: Joby powered on the first aircraft built for the final FAA tests
+    - x: 433.6
+      up: true
+      d: MAR 2026
+      t: The first aircraft built to the final FAA approved design started flying
+    - x: 735.0
+      up: false
+      d: H1 2027
+      t: FAA pilots are expected to start flying Joby aircraft for certification
+    note:
+    - Joby press releases and quarterly calls are the main sources we used for this slide
+    - The 2027 point is the date Joby gave in its November 2026 call, sources at the end
