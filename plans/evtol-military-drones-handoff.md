@@ -41,10 +41,27 @@ Parler français à Pierre.
 - **Trends : Pierre enverra les CSV plus tard.** Commencer sans.
   - Military drones a déjà une S02 Trends en ligne (ed039p dans live.yaml). On la garde jusqu'aux CSV.
   - eVTOL n'en a pas. Si aucun terme n'est utilisable, pas de slide Trends.
-- **Segments : les proposer à Pierre au démarrage**, avec une recommandation, à partir des catégories de la base.
+- **Segments : c'est toi qui décides** (Pierre, 1er déc. 19 h : « je te fais confiance pour les catégories de clients et tout »). Tu les écris dans le plan et tu les annonces à Pierre en une ligne, sans question. Point de départ conseillé (ajuste si la recherche montre mieux) :
+  - Military drones, douleur : les 5 groupes de la S04 en ligne (ci-dessous). Création de valeur, 6 segments : ISR drones, Strike drones (EW rangé ici), Loitering munitions, Interceptor drones, Autonomy and swarm software (Mission & Control + Swarm), Cargo drones.
+  - eVTOL, douleur : Urban commuters, Airlines, Air ambulance services, Cargo shippers, Armed forces (à recaler sur la S04 en ligne quand tu crées ed058). Création de valeur, 6 segments : Passenger air taxis, Autonomous air taxis, Regional eVTOL, Personal eVTOL, Cargo eVTOL, Hybrid and hydrogen eVTOL (Emergency-response rangé dans Passenger air taxis).
+  - Les noms détaillés ci-dessous restent valables pour `cat_short.yaml`.
   - Military drones : les 5 groupes de douleur de la S04 en ligne sont Infantry squads, Artillery units, Special forces, Border guards et Navy crews. Les garder par cohérence avec la page.
   - Military drones, catégories de la base : ISR Drones, Strike Drones, Loitering Munitions, Cargo & Logistics Drones, Electronic Warfare Drones, Swarm & Collaborative Drones, Drone Mission & Control Systems, Interceptor Drones. Les regrouper en 6 au plus.
   - eVTOL, catégories de la base : Passenger air taxis, Autonomous passenger, Regional passenger, Personal, Cargo and logistics, Hybrid-electric, Hydrogen-electric, Emergency-response. Les regrouper en 6 au plus. Pour la douleur, partir des acheteurs (opérateurs, compagnies aériennes, villes et vertiports, régulateurs, passagers, logisticiens) et de la S04 en ligne.
+
+## Compléments du 1er déc. (19 h, conversation de Pierre)
+
+- **GitHub.** Pierre te donne accès à tous ses dépôts githpierre/… en lecture et en push, sans redemander. Au démarrage : attache nmp-decks (add_repo, access « push »), pousse un `tmp_test_<date>.txt`, supprime-le aussitôt, pousse, et confirme à Pierre que ça marche (testé ici le 1er déc. : OK). Push toujours par `git fetch -q origin main && git rebase -q FETCH_HEAD; git push -q origin HEAD:main`.
+- **Recherche.** Tu la fais toi-même, y compris les vérifications de faits (sa règle « pas de petits WebFetch » est levée pour ces deux decks). Donne l'estimation de tokens en une ligne, puis lance sans attendre de réponse.
+- **Termes Trends demandés à Pierre** (5 ans, monde entier). Il les déposera dans `assets/trends/<handle>/<terme>.csv` ou te les donnera :
+  - Military drones : « military drones » (terme de la S02 en ligne) et « drone warfare » ;
+  - eVTOL : « evtol » et « air taxi » (« flying car » écarté : ambigu, jouets et films). Si les deux sont à 0 la plupart des semaines, pas de slide Trends (règle RULES).
+  - Garder le terme générique qui monte le plus clairement, coupure au 2025-07-27 comme les autres decks.
+- **Base : levées jusqu'au 14/11**, soit 17 jours d'écart au 1er déc. Le dire à Pierre au démarrage.
+- **Bizarreries vues avec `tools/borderline.py`** (à écrire dans une note .md pour la conversation de la base, jamais en question à Pierre) :
+  - eVTOL : AutoFlight, Volocopter, Aerofugia à 0 $ levé dans la base. Volocopter a levé plus de 500 M$ avant sa faillite de fin 2024 et son rachat par Wanfeng en 2025 ; AutoFlight a aussi levé avant 2024. La base n'est exhaustive que depuis 2024 : pas d'impact sur les slides par année, mais les « total levé » de ces sociétés sont faux si une slide les affiche.
+  - eVTOL : les grands acteurs (Joby, Archer, Vertical, Eve, EHang, Wisk) sont hors startups. La seule grosse startup est Beta Technologies (1,9 Md$). Les slides « top startups » vont paraître maigres : c'est normal, la note le dit.
+  - Military drones : TEKEVER et AEVEX sont « non-startup » (gardés en historique, hors slides).
 
 ## Pipeline (celui de RL environments et Space economy, 30 nov. et 1er déc.)
 
