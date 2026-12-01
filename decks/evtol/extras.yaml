@@ -279,15 +279,15 @@
     fresh:
       period: year
       end: 2026-12
-    title: 'eVTOL startups raised {db.total_2026}
+    title: 'eVTOL startups raised {db.total_2026} in 2026
 
-      in 2026, against {db.total_2024} in 2024'
+      so far, close to {db.total_2025} in all of 2025'
     cards:
-    - name: '2024'
+    - name: '2025'
       stats:
-      - v: '{db.total_2024}'
-        l: raised in all, in {db.n_2024} rounds
-      - v: '{db.big_2024}'
+      - v: '{db.total_2025}'
+        l: raised in all, in {db.n_2025} rounds
+      - v: '{db.big_2025}'
         l: rounds of $100M or more
     - name: 2026 SO FAR
       hl: true
@@ -296,7 +296,7 @@
         l: raised in all, in {db.n_2026} rounds
       - v: '{db.big_2026}'
         l: rounds of $100M or more
-    story: Investors now write fewer but bigger checks to eVTOL startups, a sign of a hot market. Volant and ARIDGE took the largest rounds of 2026, both in China.
+    story: Investors put as much into eVTOL startups in ten and a half months as in all of 2025, with more big checks, a sign of a hot market. Volant and ARIDGE took the largest rounds.
     note:
     - We added up every equity round raised by eVTOL startups in our own database, and
     - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
