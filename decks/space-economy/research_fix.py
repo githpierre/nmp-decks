@@ -10,6 +10,8 @@ for f in glob.glob('research/*.md'):
     open(f, 'w').write(s)
 REP = [
  ('    name: ASIA\n', '    name: INDIA\n'),
+ ('The regions are illustrative and Asia is not a comprehensive inventory.', 'The regions are illustrative, not a full inventory of each one.'),
+ ('  14: "ROCKET\\n\\nLAB"\n', '  14: "ROCKET LAB\\n\\n(US)"\n'),
  ("  6: Novaspace\n", '  6: "Novaspace\\n\\n(Paris)"\n'),
  ('FUND AND DESIGN\\n\\nInvestors', 'DESIGN\\n\\nInvestors'),
  ('FLY AND OPERATE\\n\\nOperators', 'OPERATE\\n\\nOperators'),

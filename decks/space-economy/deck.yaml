@@ -967,46 +967,6 @@ slides:
     4: '2026'
     6: $320B
     8: We estimate about $320 billion in 2026 using the SIA commercial satellite total and a published growth forecast. This is a direct-industry proxy, not the revenue of eligible startups alone.
-- id: ed047p
-  type: pp_donutv
-  variant: B
-  section: Market size
-  title: How is the space economy split between its categories?
-  cats:
-  - name: Ground equipment
-    p: 54.5
-    logos: []
-  - name: Satellite services
-    p: 34.7
-    logos: []
-  - name: Launch and spacecraft
-    p: 10.8
-    logos: []
-  note:
-  - We group the four SIA revenue sectors into three buckets using the 2025 commercial satellite total
-  - We show sector revenue shares, not the split of the eight company categories in our startup universe
-- id: ed048
-  type: x/behind_these_categories
-  section: Market size
-  title: What is behind these categories?
-  src: 48
-  t:
-    4: Ground equipment includes the antennas, terminals, receiver hardware and networks that connect satellites to their users
-    5: GROUND EQUIPMENT
-    7: Satellite services cover the sale of communication links, broadcast capacity, broadband connections and remote sensing data
-    8: SATELLITE SERVICES
-    9: Launch and manufacturing include the rockets that carry satellites into orbit and the work of building spacecraft
-    10: LAUNCH AND SPACECRAFT
-    11: 📡
-    12: 🛰️
-    13: 🔀
-    14: ''
-    15: ''
-    16: ''
-    17: ''
-    18: ''
-    19: ''
-  holes_ok: true
 - id: ed050
   type: x/growth_rate_estimates_from_different
   section: Market size
@@ -2153,7 +2113,9 @@ slides:
 - id: ed090
   type: x/where_80_value_sit
   section: Tech and infra
-  title: Where does 80% of space economy value sit?
+  title: 'Where does most of the
+
+    space economy value sit?'
   note: We use SIA’s 2025 commercial satellite revenue groups. Ground equipment and satellite services together represent about 89% of the reported total, including some hardware beyond our product boundary.
   src: 90
   t:
@@ -4058,7 +4020,7 @@ slides:
   section: Investor bets
   title: 'Who are investors backing most
 
-    in the space economy space right now?'
+    in the space economy right now?'
   rounds:
   - name: SpaceSail Technologies
     amt: 1037987988
@@ -4426,9 +4388,9 @@ slides:
     11: 'YES'
     12: 'YES'
     13: 'YES'
-    14: 'ROCKET
+    14: 'ROCKET LAB
 
-      LAB'
+      (US)'
     15: 'YES'
     16: 'NO'
     19: RADAR EARTH DATA
@@ -4598,7 +4560,7 @@ slides:
     19: Impulse Space is building vehicles to move satellites after launch, serving commercial and government demand
     20: ICEYE sells satellite intelligence and is expanding its radar satellite network
 - id: ed183
-  note: We mapped representative companies by their base of operations. The regions are illustrative and Asia is not a comprehensive inventory.
+  note: We mapped representative companies by their base of operations. The regions are illustrative, not a full inventory of each one.
   regions:
     apac:
       name: INDIA

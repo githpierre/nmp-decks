@@ -470,6 +470,8 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 ## Space economy, first build (1 Dec 2026)
 - A live twin label read by OCR can be garbage ("$13n 9148" as the first column of the S10 grid): OCR GARBLE now flags a "$13n"-like token (a dollar figure followed by a lower-case letter). Check: import_research OCR GARBLE.
 - What the startups base holds is never reopened (rule in Content): SpaceX, listed since June 2026, stays a player.
+- The donut ed047p splits the market on OUR value segments, never on a study's sectors (Space economy copied the SIA revenue groups): CATEGORIES MISMATCH donut now blocks the build; no own estimate, then drop ed047p and ed048. Check: import_research CATEGORIES MISMATCH donut.
+- A title never says « 80% » when the slide's own figure is another number (ed090 said 80%, the note 89%): rewrite the title as « most of ».
 
 
 ## eVTOL, first build (1 Dec 2026, research done in the conversation, Pierre's choice)

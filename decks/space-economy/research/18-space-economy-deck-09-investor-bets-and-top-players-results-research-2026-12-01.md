@@ -115,7 +115,7 @@ note: We compare five representative companies. YES includes a publicly disclose
 comment: Rocket Lab is shown before the proposed Iridium acquisition closes. Xona navigation service is under deployment, not yet generally available.
 t:
   10: "SPACEX\n\n(US)"
-  14: "ROCKET\n\nLAB"
+  14: "ROCKET LAB\n\n(US)"
   28: "ICEYE\n\n(FINLAND)"
   32: "NORTHWOOD\n\n(US)"
   40: "XONA\n\n(US)"
@@ -526,7 +526,7 @@ sources:
 status: ok
 section: Top players
 title: And at different regions of the world?
-note: We mapped representative companies by their base of operations. The regions are illustrative and Asia is not a comprehensive inventory.
+note: We mapped representative companies by their base of operations. The regions are illustrative, not a full inventory of each one.
 regions:
   apac:
     name: INDIA

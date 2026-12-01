@@ -564,6 +564,8 @@ def main():
         _lab = [' '.join(str(v).split()).lower() for y in _bh for k, v in sorted((y.get('t') or {}).items(), key=lambda kv: int(kv[0])) if int(k) in (5, 8, 10) and str(v).strip()]
         _cat = [str(c.get('name', '')).strip().lower() for c in _dn['cats']]
         if _lab != _cat: print('CATEGORIES MISMATCH ed048:', _lab, 'vs donut', _cat, ': one card per donut category, same order (3 per page, pages ed048 1/2 + ed048-2 2/2 in extras.yaml)')
+    if _dn and [str(c.get('name', '')).strip().lower() for c in _dn['cats']] != [v.strip().lower() for v in a.value.split(';')][:len(_dn['cats'])] and not set(str(c.get('name', '')).strip().lower() for c in _dn['cats']) <= set(v.strip().lower() for v in a.value.split(';')):
+        print('CATEGORIES MISMATCH donut:', [c.get('name') for c in _dn['cats']], 'are not the value segments', a.value, ': our own split on our segments, or drop ed047p and ed048 (Space economy copied the SIA revenue sectors, 1 Dec 2026)')
     def _two(t):
         w = t.split(); k = min(range(1, len(w)), key=lambda i: abs(len(' '.join(w[:i])) - len(' '.join(w[i:])))); return ' '.join(w[:k]) + '\n' + ' '.join(w[k:])
     for x in S:                  # segment dividers of one chapter: the name always on 2 balanced lines, so every divider of the series has the same number of lines (Pierre, 18 Nov 2026: « soit 3 lignes partout soit 4 »)
