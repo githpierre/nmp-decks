@@ -4,6 +4,7 @@ One line per rule. A rule is here only if Pierre said it or the reference deck s
 the build tells you. Rules without CHECK need the eye. The process is in PROTOCOL.md. Full history: archive/RULES-log-2026-11.md.
 
 ## Content
+- What the startups base holds is decided and never reopened (Pierre, 1 Dec 2026): a company, a round, a status or a category in nmp-seo `data/startups` is kept as it is in the deck, even when it looks odd (SpaceX listed since June 2026 stays a player). Never ask Pierre whether to keep or drop it; signal a doubt only as a note for the base conversation.
 - US English, plain words for a smart non-expert, short sentences, no em dash, no exclamation mark, no semicolon (the import
   writes two sentences).
 - Every figure sourced and dated. A demo video or a CEO target is not a fact about the market.
