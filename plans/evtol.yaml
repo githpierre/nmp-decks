@@ -1,0 +1,132 @@
+name: eVTOL
+handle: evtol
+uuid: 177
+date: '2026-12-01'
+today: 1 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum,
+  sensor, market research, EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, tax, audit, ledger, RL environments,
+  reinforcement learning, frontier labs
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and filings (Joby Aviation, Archer Aviation, Beta Technologies, Vertical Aerospace, Eve Air Mobility, EHang, Wisk, Lilium, Volocopter, AutoFlight, XPeng
+  AeroHT / ARIDGE, TCab Tech, Volant, SkyDrive, Pivotal, Jaunt, Overair, Elroy Air, Horizon Aircraft, Dufour, Plana, AMSL Aero, Supernal, Embraer, Hyundai, Toyota, Stellantis, United
+  Airlines, Delta, American Airlines, ANA, Japan Airlines, Saudia, Abu Dhabi Aviation), SEC filings (10-K, 10-Q, S-1) of listed eVTOL makers, regulators (FAA, EASA, CAAC, JCAB, UAE GCAA,
+  eIPP program, US executive order of June 2025), industry data (SMG Consulting AAM Reality Index, Vertical Flight Society, McKinsey Center for Future Mobility, Roland Berger, Morgan
+  Stanley, Deloitte, PwC, Lufthansa Innovation Hub), and reputable press (Reuters, Bloomberg, Financial Times, Wall Street Journal, CNBC, TechCrunch, Aviation Week, FlightGlobal, AIN
+  FutureFlight, The Air Current, Simple Flying, South China Morning Post, Caixin).
+pain_segments:
+- Air taxi firms
+- Airline operators
+- Airport owners
+- Cargo carriers
+- City planners
+value_segments:
+- Passenger air taxis
+- Regional eVTOL
+- Personal eVTOL
+- Hybrid eVTOL
+- Hydrogen eVTOL
+- Cargo and rescue
+reask: []
+pierre_dropped:
+- ed046
+- ed105p
+- ed220
+live_twins:
+- ed007p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+- ed039p
+retarget:
+  iv_pipeline:
+    title: Which eVTOL aircraft flew or launched recently?
+    brief: 8 rows = 8 real eVTOL aircraft milestones of the last 12 months, across different companies and segments (first piloted transition flight, first passenger flight, first commercial
+      or paid flight, type certificate or operating certificate granted, production aircraft rolled out, start of service in a city such as Dubai or Abu Dhabi, a cargo or medical trial,
+      a hybrid or hydrogen demonstrator). Rows read "aircraft or milestone" + "COMPANY · SEGMENT" + stage (TEST / CERT / LIVE, 6 characters at most, TEST = flight tests, CERT = certificate
+      granted, LIVE = paying passengers or cargo). Only milestones in a company release, a regulator source or reputable press.
+  iv_deals:
+    title: Which deals shaped the eVTOL market?
+    brief: '6 dated deals of eVTOL companies, newest first, with the amount when public: IPOs and listings (Beta Technologies on NYSE in November 2025), acquisitions and asset sales
+      (Lilium and Volocopter assets after insolvency), large strategic investments (Toyota in Joby, Stellantis in Archer), big aircraft orders with deposits, government contracts.'
+  iv_fda:
+    title: What does it take to fly paying passengers?
+    brief: 5 steps from a prototype to paying passengers (for example a design approved for certification, piloted flight tests and transition, type certificate from the FAA, EASA or
+      CAAC, production certificate and factory, then an operating certificate and a vertiport or route). Each step in plain words with who decides and a typical duration or cost.
+  iv_safety:
+    title: Which warning signs have already shown up?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (for example cash burn and insolvencies such as Lilium and Volocopter, certification delays
+      against announced launch dates, battery range and payload limits, crashes during flight tests, noise and public acceptance, vertiport and grid power costs). Real reports or reported
+      cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals
+    on 2 lines, one-line description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals,
+    orders, certificates, flights, factories or first commercial services instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds and valuations of eVTOL startups, IPOs and listings (Beta Technologies), cash and spending reported by listed eVTOL makers (Joby, Archer, Vertical, Eve,
+  EHang), certification steps (FAA type inspection authorization, CAAC type, production and operating certificates), first commercial and passenger flights (Dubai, Abu Dhabi, China),
+  aircraft orders and deliveries, factories and production rates, government programs (eIPP in the US), acquisitions. Never Google searches (Google changed how it counts search terms
+  in mid-2025, so recent search curves are not real interest).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, sales of
+  the company for little, products pulled, lawsuits, regulators'' actions. Scope: companies whose principal product is an electric vertical takeoff and landing aircraft, founded in 2000
+  or later, startups first (for example eVTOL makers that went insolvent such as Lilium and Volocopter, makers that collapsed in value after a SPAC listing, programs cut or sold, fatal
+  or serious test crashes, delayed certifications).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2019 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}.
+  Dates as YYYY (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, shut down, clients stranded, sold cheaply). Each cell is two short
+  lines separated by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why eVTOL startups fail.
+
+
+
+  - survivors (for the slide « What separates eVTOL survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company
+  of ed199p or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: eVTOL
+label: eVTOL
+keep_together:
+- eVTOL
+- air taxi
+- air taxis
+- type certificate
+- vertiport
+- Joby Aviation
+- Archer Aviation
+- Beta Technologies
+examples:
+  jargon_bad: A lift-plus-cruise eVTOL with DEP, a 320 Wh/kg pack and SC-VTOL Enhanced category compliance targeting UAM ops.
+  jargon_good: An electric aircraft that takes off like a helicopter and flies about four people across a city in 15 minutes.
+  jargon_why: the reader is not an aircraft engineer
+  proof_rule: 'Orders, letters of intent and demo flights are not proof that a product sells: say who paid a deposit or a fare, the amount when public, and who reported it.'
+  proof_bad: Company X has 1,000 aircraft on order.
+  proof_good: Company X flew its first paying passengers in Dubai in 2026, per Reuters.
+  proof_why: orders are not sales
+  fresh_bad: Company X raised $15M in 2023
+  fresh_good: Company X raised $300M in October 2026, its biggest round
+  fresh_est: Company X should spend about $600M in 2026, against $500M in 2025
+  fresh_method: latest company releases, SEC filings, regulator announcements and Reuters, industry trackers as a cross-check
+  not_proof: orders are not sales
+trends_csv: assets/trends/evtol/evtol.csv

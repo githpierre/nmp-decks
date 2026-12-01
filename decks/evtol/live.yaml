@@ -94,16 +94,46 @@ ed148p:
     text: Regulators converge on operating frameworks
     impact: 2.0
   note:
-  - We kept the events we believe pushed evtol forward the most
-  - Ratings are our estimates, with all the sources at the end of the report
+  - We kept the events we believe pushed eVTOL forward the most, from company news and filings
+  - Ratings are our own estimates, and you will find all the sources we used at the end of the report
 ed168p:
   handle: evtol
   title: 'Where did eVTOL investors put
 
     their money this past year?'
   note:
-  - We added up every equity round of evtol startups in our tracker over the last twelve months
+  - We added up every equity round of eVTOL startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Regional eVTOL
+    names:
+    - Volant Aerotech
+    v: $447M
+    pct: 59% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/volant-aerotech.png
+  - name: Personal eVTOL
+    names:
+    - Doroni Aerospace
+    - Skyfly Technologies
+    v: $246M
+    pct: 33% of total
+    w: 55.1
+    logos:
+    - src: ../../assets/logos/doroni-aerospace.png
+    - src: ../../assets/logos/skyfly-technologies.png
+    - src: ../../assets/logos/lift-aircraft.png
+  - name: Passenger air taxis
+    names:
+    - Skyla
+    - Sarla Aviation
+    v: $59M
+    pct: 8% of total
+    w: 13.3
+    logos:
+    - src: ../../assets/logos/skyla-blue-vector.png
+    - src: ../../assets/logos/fav/sarla-aviation.png
 ed171p:
   title: 'Who are the leading
 
@@ -172,9 +202,9 @@ ed171p:
   - Challengers
   - Newcomers
   rows:
-  - Air taxi oy)
+  - Air taxi
   - Cargo & EMS
-  - Cargo
+  - Personal
   note:
   - We placed private pure players by main product and stage, from funding news and the press
   - We left out listed companies and incumbents, and all our sources are at the end of the report
@@ -231,7 +261,7 @@ ed209p:
   - We used company reports and public records, and all our sources are at the end of the report
 ed007p:
   type: pp_radar
-  title: 'What Is actually included
+  title: 'What is actually included
 
     in the eVTOL market?'
   TL:
@@ -249,7 +279,7 @@ ed007p:
   BR:
     name: Wisk Aero
     src: ../../assets/logos/pp_live/evtol/s01-10.png
-    text: develops autonomous passenger eVTOL aircraft, but it now Operates as a wholly owned Boeing company
+    text: develops autonomous passenger eVTOL aircraft, but it now operates as a wholly owned Boeing company
   caption:
   - Distance to the center reflects how central each company is to eVTOL
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -293,10 +323,177 @@ ed052p:
 
     can eVTOL get?'
   lead: ''
-  condition: To get that big, certification, battery performance, vertiport access and enough aircraft deliveries must converge to routine and operations.
+  condition: To get that big, certification, battery performance, vertiport access and enough aircraft deliveries must converge to support routine passenger and cargo operations.
   note:
   - We compared forecasts from Grand View Research, Fortune Business Insights and Mordor Intelligence
   - We adjusted each one to our market definition, and all the sources are included at the end of the report
-  size: null
+  size: 1.5
   cagr: 37
-  y0: null
+  y0: 2026
+ed058:
+  type: pp_pains
+  title: 'What are the unsolved
+
+    pain points in eVTOL?'
+  auds:
+  - Air taxi firms
+  - Airline operators
+  - Airport owners
+  - Cargo carriers
+  - City planners
+  pains:
+  - - Certification timelines remain hard to predict
+    - - 3
+      - 3
+      - 1
+      - 1
+      - 1
+  - - Battery limits still constrain range and payload
+    - - 3
+      - 3
+      - 1
+      - 3
+      - 1
+  - - Vertiport power upgrades can cost millions
+    - - 3
+      - 1
+      - 3
+      - 1
+      - 3
+  - - Noise and safety concerns threaten public support
+    - - 3
+      - 1
+      - 3
+      - 1
+      - 3
+  - - Charging standards are still not fully settled
+    - - 3
+      - 3
+      - 3
+      - 3
+      - 1
+  - - Aircraft economics depend on very high utilization
+    - - 3
+      - 3
+      - 1
+      - 3
+      - 1
+  note:
+  - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+ed099p:
+  title: 'Which eVTOL company has
+
+    the most complete tech today?'
+  companies:
+  - name: Joby
+    src: ../../assets/logos/joby-aviation.png
+  - name: Archer
+    src: ../../assets/logos/archer-aviation.png
+  - name: BETA
+    src: ../../assets/logos/beta-technologies.png
+  - name: Wisk
+    src: ../../assets/logos/wisk.png
+  - name: Eve
+    src: ../../assets/logos/eve-air-mobility.png
+  features:
+  - header: Crewed|flight
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 1
+  - header: Auto|flight
+    values:
+    - 0
+    - 0
+    - 0
+    - 1
+    - 0
+  - header: Full|scale
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Wing|borne
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Tilt|prop
+    values:
+    - 1
+    - 1
+    - 0
+    - 1
+    - 0
+  - header: Own|charger
+    values:
+    - 0
+    - 0
+    - 1
+    - 0
+    - 0
+  - header: FAA|testing
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0
+  note:
+  - We checked each company’s website, filings and press releases, feature by feature
+  - A pink mark means the feature is there, with all the sources at the end of the report
+ed142p:
+  title: 'What are the biggest threats
+
+    to the eVTOL market?'
+  events:
+  - odds: 45
+    impact: 3
+    text: Joby, Archer or Vertical misses certification targets again, weakening investor confidence and aircraft order conversion
+  - odds: 45
+    impact: 2
+    text: Battery energy density improves too slowly, limiting payload and range enough to keep many routes uneconomic amid weaker demand
+  - odds: 45
+    impact: 2
+    text: Pilot training and powered-lift staffing rules keep operating costs high during the first years of commercial service
+  - odds: 40
+    impact: 2
+    text: Cities delay vertiport permits over noise and community opposition, blocking dense air taxi networks near demand
+  - odds: 40
+    impact: 2
+    text: Capital markets tighten and force weaker eVTOL developers into restructuring before reaching certified production
+  - odds: 40
+    impact: 2
+    text: Airlines and lessors cancel speculative eVTOL commitments when delivery dates slip and deposits require more cash
+  - odds: 35
+    impact: 2
+    text: Supply shortages in batteries, motors or flight-control hardware slow ramp-up after certification and raise aircraft prices
+  - odds: 25
+    impact: 3
+    text: A fatal eVTOL prototype or passenger accident triggers FAA, EASA or CAAC reviews that delay type certifications
+  note:
+  - We listed the events that could slow eVTOL down, from company news, regulators and analysts
+  - Odds and impact are our own estimates, and all our sources are listed at the end of the report
+ed039p:
+  pill: SIGNAL
+  signal: google-trends
+  window: 5y
+  term: evtol
+  csv: assets/trends/evtol/evtol.csv
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+  title: 'Searches for eVTOL about doubled
+
+    from late 2021 to mid-2025'
+  date: From late 2021 to mid-2025.
+  expl: Interest grew as EHang won the first eVTOL type certificate in China in 2023, the FAA wrote its powered-lift rules in October 2024, and Joby and Archer readied launches in Dubai and Abu Dhabi.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
