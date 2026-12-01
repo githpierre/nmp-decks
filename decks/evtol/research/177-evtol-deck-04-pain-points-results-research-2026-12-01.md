@@ -32,9 +32,9 @@ t:
   5: No aviation rules existed for electric aircraft that lift off vertically
   7: EASA published its special rules for small eVTOL aircraft in 2019, a basis that makers now certify against
   8: No country had ever certified a pilotless passenger aircraft
-  10: China's CAAC certified EHang's two-seat pilotless EH216-S in October 2023
+  10: China's CAAC certified EHang's two-seat pilotless EH216-S in October 2023, a world first
   11: Pilots had no legal path to train for and fly these new aircraft in the US
-  13: The FAA set final rules for powered-lift pilot training and flights in October 2024
+  13: The FAA set its final rules for powered-lift pilot training and flights in October 2024, the first in decades
   14: Airports and cities had no guide for designing a landing site for eVTOLs
   16: The FAA issued its first vertiport design guide in 2022 and updated it at the end of 2024
   17: Battery aircraft looked unable to fly beyond short trips across a city

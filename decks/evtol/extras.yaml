@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104 ROUTES AND PADS, real routes from day one, and how each business model gets paid for them
   slide:
     id: pp_s06
     type: pp_value
@@ -42,3 +42,475 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: Q3 2026 revenue was $17.7M
+    up 98%: None
+    url: https://www.sec.gov/Archives/edgar/data/0001784570/000162828026069120/q32026earningsrelease.htm
+    date: '2026-11-03'
+    quote: Generated record quarterly revenue of $17.7 million, representing 98% year-over-year growth
+  - claim: Q3 2025 revenue was $8.9M
+    url: https://finviz.com/news/413946/beta-technologies-inc-announces-third-quarter-2026-results
+    date: '2026-11-03'
+    quote: compared to $8.9 million for the quarter ended September 30, 2025
+  slide:
+    id: xe_beta
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Beta’s quarterly sales doubled
+
+      to $17.7M in a single year'
+    t:
+      9: $8.9M
+      10: Q3 2025
+      12: $17.7M
+      13: Q3 2026
+      15: ×2
+      16: WHY IT IS HOT
+      17: 'An electric aircraft maker now grows real sales, not only orders, a sign of a hot market. Beta also raised its 2026 guidance.
+
+
+
+        The sales come from its airplanes, chargers and defense work, not from air taxi rides yet.'
+    vbars:
+    - 8.9
+    - 17.7
+    note: We used Beta’s third quarter 2026 results filed with the SEC on November 3, 2026. Growth was 98% year over year
+- after: xe_beta
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: Joby buys Blade's passenger business for up to $125M
+    url: https://www.axios.com/2025/08/04/joby-blade-evtols
+    date: '2025-08-04'
+    quote: Joby Aviation is buying Blade Air Mobility's urban air taxi business for up to $125 million
+  - claim: Archer won Lilium's patent portfolio for 18 million euros
+    url: https://www.businesswire.com/news/home/20251015698118/en/Archer-Wins-Competitive-Bid-Process-to-Acquire-Liliums-Patent-Portfolio
+    date: '2025-10-15'
+    quote: ~300 advanced air mobility patent assets
+  - claim: BETA priced its IPO at $34 a share
+    url: https://www.renaissancecapital.com/IPO-Center/News/114663/electric-aircraft-developer-beta-technologies-prices-upsized-ipo-at-34
+    date: '2025-11-03'
+    quote: at $34, above the range of $27 to $33
+  - claim: Archer paid $126M for Hawthorne Airport
+    url: https://commercialobserver.com/2025/11/archer-aviation-hawthorne-airport-la/
+    date: '2025-11-07'
+    quote: paid $126 million for Hawthorne Municipal Airport in Hawthorne in L.A.'s South Bay
+  - claim: Archer will acquire Boeing's Wisk Aero
+    SkyGrid and Insitu: None
+    url: https://investors.archer.com/news/news-details/2026/Archer-to-Shape-Physical-AI-Future-of-Aerospace-and-Defense-with-Acquisition-of-Boeings-Wisk-Aero-Insitu-and-SkyGrid-Subsidiaries-Boeing-to-Invest-in-Archer-and-Collaborate/default.aspx
+    date: '2026-08-10'
+    quote: Archer will acquire Boeing's Wisk Aero, SkyGrid and Insitu subsidiaries
+  - claim: Boeing is paid in new Archer shares
+    url: https://techcrunch.com/2026/08/10/archer-buys-former-rival-wisk-aero/
+    date: '2026-08-10'
+    quote: 19.75% of Archer's shares outstanding immediately before closing
+  slide:
+    id: xe_deals
+    type: sx_league
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-08
+    big: '5'
+    h0: BUYER AND TARGET
+    h1: NO.
+    h2: WHEN
+    kicker: WHY IT IS HOT
+    title: 'Five deals in a year turned eVTOL
+
+      makers into buyers of whole networks'
+    rows:
+    - n: 1
+      name: Joby + Blade passenger flights
+      src: ../../assets/logos/joby-aviation.png
+      v: Aug 2025
+      what: Routes and riders, up to $125M
+    - n: 2
+      name: Archer + Lilium patents
+      src: ../../assets/logos/archer-aviation.png
+      v: Oct 2025
+      what: About 300 patents, €18M
+    - n: 3
+      name: Beta on the NYSE
+      src: ../../assets/logos/beta-technologies.png
+      v: Nov 2025
+      what: IPO that raised $1.2B
+    - n: 4
+      name: Archer + Hawthorne Airport
+      src: ../../assets/logos/archer-aviation.png
+      v: Nov 2025
+      what: Los Angeles airport, $126M
+    - n: 5
+      name: Archer + Wisk, Insitu, SkyGrid
+      src: ../../assets/logos/wisk.png
+      v: Aug 2026
+      what: Paid in Archer shares to Boeing
+    story: Leaders now buy operators, patents, airports and rivals instead of only raising cash, a sign of a hot market. The Boeing deal was still to close.
+    note:
+    - We listed five deals from August 2025 to August 2026, from company releases and the press
+    - The Beta amount comes from our database, and Boeing is paid in Archer shares, not cash
+- after: xe_deals
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: Boeing gets about a 16.5% stake
+    url: https://techcrunch.com/2026/08/10/archer-buys-former-rival-wisk-aero/
+    date: '2026-08-10'
+    quote: about a 16.5% stake in the company
+  - claim: The deal was nearing close in November 2026
+    url: https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm
+    date: '2026-11-05'
+    quote: Acquisition of Boeing's Wisk, Insitu, and SkyGrid businesses nearing close
+  slide:
+    id: xe_boeing
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Boeing will own about 16.5% of Archer
+
+      after selling it Wisk and two other units'
+    items:
+    - value: ~16.5%
+      label: Share of Archer that Boeing should hold once the Wisk deal closes
+    - value: 19.75%
+      label: New Archer shares for Boeing, counted just before the closing
+    - value: '3'
+      label: 'Boeing units sold to Archer: Wisk air taxis, Insitu drones and SkyGrid'
+    why: This is a sign of a hot market because the biggest US aircraft maker chose to own part of an eVTOL maker rather than go alone. Archer said the deal was nearing close in November.
+    note: We used Archer’s release of August 10, 2026, TechCrunch and Archer’s third quarter 2026 results. The stake is an estimate before closing
+- after: xe_boeing
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: Eight projects span 26 states
+    url: https://www.faa.gov/newsroom/future-aviation-here-trumps-transportation-secretary-sean-p-duffy-and-faa-unveil-eight
+    date: '2026-03-09'
+    quote: The eight selected projects span 26 states and involve leading aircraft manufacturers, operators, and state partners.
+  - claim: More than 30 proposals were received
+    url: https://www.faa.gov/newsroom/future-aviation-here-trumps-transportation-secretary-sean-p-duffy-and-faa-unveil-eight
+    date: '2026-03-09'
+    quote: received more than 30 proposals from across the country
+  - claim: Seven demonstrations completed
+    url: https://www.faa.gov/blog/clearedfortakeoff/faas-evtol-integration-pilot-program-advancing-aviations-next-frontier
+    date: '2026-11-02'
+    quote: The FAA has completed seven demonstrations, ranging from medical transports to cargo deliveries
+  slide:
+    id: xe_eipp
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'The US eVTOL pilot program now
+
+      spans 26 of the 50 states'
+    'on': States with a project
+    'off': Other states
+    unit: states
+    years:
+    - x: MARCH 2026
+      k: 26
+      n: 50
+      p: 52
+    big: '26'
+    kicker: WHY IT IS HOT
+    story: 'Washington opened real airspace to eVTOLs before full approval, a sign of a hot market. The FAA picked eight projects from over 30 proposals.
+
+      Seven test flights had taken place by November 2026.'
+    note:
+    - We used the FAA announcement of March 9, 2026 and the FAA update of November 2, 2026
+    - A state counts when one of the eight eVTOL pilot projects covers a part of its land
+- after: xe_eipp
+  link: ed032, signal 5 of the list
+  sources:
+  - claim: Q3 2026 revenue was $55M
+    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
+    date: '2026-11-04'
+    quote: Q3 2026 revenue of $55 million primarily from Blade
+  - claim: Revenue grew 144% year over year
+    url: https://zacks.com/stock/news/3031385/joby-q3-loss-narrows-y-y-revenues-surge-on-blade-growth
+    date: '2026-11-17'
+    quote: Revenues surged 144% year over year, driven primarily by the Blade passenger business.
+  - claim: 17 aircraft are in production
+    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
+    date: '2026-11-04'
+    quote: Manufacturing output significantly increased, with 17 aircraft now in production.
+  - claim: Blade flew 44
+    000+ passengers: None
+    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
+    date: '2026-11-04'
+    quote: Record quarter for Blade, flying 44,000+ passengers.
+  slide:
+    id: xe_joby
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Joby’s quarterly sales jumped 144% to
+
+      $55M with 17 aircraft in production'
+    items:
+    - value: $55M
+      label: Sales in the third quarter of 2026, up 144% in a year, mostly from Blade
+    - value: '17'
+      label: Aircraft in production at the end of September 2026, for service and tests
+    - value: 44,000+
+      label: Riders flown by Blade in the quarter, before Joby’s own aircraft join
+    why: This is a sign of a hot market because the leader now runs a real passenger network while it builds its own aircraft. Most sales still come from helicopters and seaplanes.
+    note: We used Joby’s third quarter 2026 results of November 4, 2026, and Zacks for the growth rate
+- after: xe_joby
+  link: ed032, signal 6 of the list
+  sources: []
+  slide:
+    id: xe_funding
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-12
+    title: 'eVTOL startups raised {db.total_2026}
+
+      in 2026, against {db.total_2024} in 2024'
+    cards:
+    - name: '2024'
+      stats:
+      - v: '{db.total_2024}'
+        l: raised in all, in {db.n_2024} rounds
+      - v: '{db.big_2024}'
+        l: rounds of $100M or more
+    - name: 2026 SO FAR
+      hl: true
+      stats:
+      - v: '{db.total_2026}'
+        l: raised in all, in {db.n_2026} rounds
+      - v: '{db.big_2026}'
+        l: rounds of $100M or more
+    story: Investors now write fewer but bigger checks to eVTOL startups, a sign of a hot market. Volant and ARIDGE took the largest rounds of 2026, both in China.
+    note:
+    - We added up every equity round raised by eVTOL startups in our own database, and
+    - we left out IPOs, debt and grants. 2026 runs to mid-November, undisclosed rounds count as zero
+- after: xe_funding
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: Joby held $2.2B in cash and short-term investments at September 30, 2026
+    url: https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results
+    date: '2026-11-04'
+    quote: $2.2 billion in cash, cash equivalents and short-term investments
+  - claim: Archer held $1,353.6M in cash and short-term investments at September 30, 2026
+    url: https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm
+    date: '2026-11-09'
+    quote: cash, cash equivalents and short-term investments
+  - claim: Beta held $1,343.1M in cash at September 30, 2026
+    url: https://www.sec.gov/Archives/edgar/data/0001784570/000162828026069120/q32026earningsrelease.htm
+    date: '2026-11-03'
+    quote: cash and cash equivalents
+  slide:
+    id: xe_cash
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Joby, Archer and Beta held $4.9B in cash
+
+      at the end of September 2026'
+    headline: Cash and short-term investments, September 30, 2026
+    stats:
+    - v: $2.2B
+      l: Joby, which expects to use about $400M in the second half
+    - v: $1.4B
+      l: Archer, with no new share sale in the first nine months
+    - v: $1.3B
+      l: Beta, a year after it raised $1.2B on the NYSE
+    story: The three US leaders hold enough cash to reach certification and first routes, a sign of a hot market. Each still loses over $100M a quarter on operations.
+    note:
+    - We used the third quarter 2026 results of Joby, Archer and Beta, filed in November 2026
+    - Beta’s figure is cash only, while the two others also include short-term investments
+- after: iv_safety
+  link: 'iv_safety, MISSED DATES: Joby and Archer once aimed at 2025 and now point to 2027'
+  sources:
+  - claim: In 2021 Joby expected passenger service in 2024
+    url: https://techcrunch.com/2021/02/24/joby-aviation-takes-flight-into-the-public-markets-via-a-spac-merger
+    date: '2021-02-24'
+    quote: fund the launch of passenger service, which is expected to begin in 2024
+  - claim: In August 2024 Joby aimed at Dubai service from late 2025
+    url: https://gulfnews.com/business/aviation/joby-aviation-to-start-commercial-air-taxi-flights-in-dubai-from-late-2025-1.1723107125024
+    date: '2024-08-08'
+    quote: is aiming to start commercial services of its battery-powered air taxis in Dubai from late next year
+  - claim: In February 2026 Joby expected first Dubai passengers later that year
+    url: https://aiaa.org/2026/02/27/uber-joby-aviation-unveil-uber-air-evtol-service-ahead-of-2026-launch
+    date: '2026-02-27'
+    quote: Joby said it expects to carry its first passengers later this year in Dubai, United Arab Emirates
+  - claim: Joby and Archer now point to 2027
+    url: https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027
+    date: '2026-11-10'
+    quote: Joby Aviation and Archer Aviation now point to 2027 for early commercial passenger operations
+  - claim: The timing depends on FAA test pilots
+    url: https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027
+    date: '2026-11-10'
+    quote: For Joby, the timing depends on FAA test pilots beginning certification flight tests.
+  slide:
+    id: xe_slip
+    type: sx_faceoff
+    section: Market challenges
+    title: 'Joby’s first passenger date slipped
+
+      from 2024 to 2027 in five years'
+    cards:
+    - name: FEB 2021
+      stats:
+      - v: '2024'
+        l: passenger service, said at the SPAC deal
+      - v: '2025'
+        l: Dubai service, said in August 2024
+    - name: NOV 2026
+      hl: true
+      stats:
+      - v: '2027'
+        l: early commercial passenger flights
+      - v: '3'
+        l: times the date has moved since 2021
+    story: Each slip means another year of spending before air taxi revenue. The new date depends on FAA test pilots starting the final flight tests.
+    note:
+    - We used Joby’s SPAC news of 2021, Gulf News, AIAA and AIN’s report of November 10, 2026
+    - Dates are Joby’s own public targets for the first flights with paying riders on board
+- after: ed132
+  link: ed132, orders and letters of intent are not sales
+  sources:
+  - claim: The pre-order book shrank to about 2
+    500 aircraft: None
+    url: https://finviz.com/news/417177/eve-holding-beats-on-cost-discipline-as-burn-improves-but-a-shrinking-backlog-and-slipped-flight-milestone-keep-the-funding-clock-in-focus
+    date: '2026-11-05'
+    quote: shrank to about 2,500 aircraft and $12.6 billion, down from about 2,700 and $13.5 billion
+  - claim: Entry into service is targeted for 2028
+    url: https://finviz.com/news/417177/eve-holding-beats-on-cost-discipline-as-burn-improves-but-a-shrinking-backlog-and-slipped-flight-milestone-keep-the-funding-clock-in-focus
+    date: '2026-11-05'
+    quote: entry into service is not targeted until 2028
+  slide:
+    id: xe_eve
+    type: sx_stat_strip
+    section: Market challenges
+    title: 'Eve holds about 2,500 pre-orders
+
+      and has delivered no aircraft yet'
+    headline: Eve’s aircraft order book at the end of September 2026
+    stats:
+    - v: 2,500
+      l: Aircraft in its pre-order book, down from about 2,700
+    - v: '0'
+      l: Aircraft delivered, since none can fly riders before approval
+    - v: '2028'
+      l: Year Eve now targets for its entry into service
+    story: Big order books are letters of intent, not sales, and they can shrink, as Eve’s fell by about 200 aircraft. Buyers pay little until an aircraft is certified and delivered.
+    note:
+    - We used Eve’s third quarter 2026 results, as reported on November 5, 2026
+    - The pre-order book is valued at about $12.6B, a list price figure, not revenue
+- after: ed212
+  link: ed212, EHang holds every certificate in China, and what happened to its sales since
+  sources:
+  - claim: EHang delivered 4 units in Q1 2026 against 11 a year earlier
+    url: https://finviz.com/news/360373/ehang-reports-first-quarter-2026-unaudited-financial-results
+    date: '2026-06-09'
+    quote: compared with 11 units of EH216 series in the first quarter of 2025
+  - claim: EHang delivered 35 EH216 units in Q2 2026
+    url: https://www.financialcontent.com/article/gnwcq-2026-8-25-ehang-reports-second-quarter-2026-unaudited-financial-results
+    date: '2026-08-25'
+    quote: comprising 35 units of the EH216 series
+  - claim: EHang sold 52 units in Q2 2025
+    url: https://www.caixinglobal.com/2026-08-26/ehang-scraps-revenue-target-in-wake-of-fatal-aircraft-crash-102478228.html
+    date: '2026-08-26'
+    quote: sold 35 EH216 eVTOLs (down from 52 in Q2 2025)
+  - claim: EHang withdrew its RMB600M guidance
+    url: https://www.financialcontent.com/article/gnwcq-2026-8-25-ehang-reports-second-quarter-2026-unaudited-financial-results
+    date: '2026-08-25'
+    quote: we have decided to withdraw our previously issued 2026 revenue guidance of RMB600 million
+  slide:
+    id: xe_ehang
+    type: x/sig_key_trend
+    section: Startup strategies
+    title: 'EHang’s first-half deliveries fell
+
+      from 63 to 39 aircraft in a year'
+    t:
+      9: '63'
+      10: H1 2025
+      12: '39'
+      13: H1 2026
+      15: −38%
+      16: WHAT IT MEANS
+      17: 'Even with every certificate in hand, sales depend on how fast China approves new sites and flights, which slowed after a light aircraft crash in June 2026.
+
+
+
+        EHang then withdrew its 2026 sales guidance of RMB600M.'
+    vbars:
+    - 63
+    - 39
+    note: We added EHang’s quarterly deliveries from its first and second quarter 2026 results, which give the year-earlier quarters
+- after: pp_s06
+  link: pp_s06, how each business model gets paid, and what it still costs today
+  sources:
+  - claim: Archer Q3 2026 revenue was $5.1M
+    url: https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm
+    date: '2026-11-05'
+    quote: Our Q3 2026 Revenue was $5.1 million compared to $5.0 million in Q2 2026.
+  - claim: Archer Q3 2026 loss from operations was $289.2M
+    url: https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm
+    date: '2026-11-05'
+    quote: Loss from operations (289.2)
+  - claim: BETA Q3 2026 revenue and loss from operations
+    url: https://www.sec.gov/Archives/edgar/data/0001784570/000162828026069120/q32026earningsrelease.htm
+    date: '2026-11-03'
+    quote: Loss from operations (127,804)
+  - claim: Joby Q3 2026 revenue was $55M
+    url: https://zacks.com/stock/news/3031385/joby-q3-loss-narrows-y-y-revenues-surge-on-blade-growth
+    date: '2026-11-17'
+    quote: Quarterly revenues were $55 million
+  - claim: Joby Q3 2026 loss from operations was $278.10M
+    url: https://zacks.com/stock/news/3031385/joby-q3-loss-narrows-y-y-revenues-surge-on-blade-growth
+    date: '2026-11-17'
+    quote: Loss from operations widened to $278.10 million from $181.67 million in the year-ago quarter.
+  slide:
+    id: xe_loss
+    type: sx_league
+    section: Value creation
+    big: $56.7
+    h0: COMPANY
+    h1: NO.
+    h2: PER $1
+    kicker: WHAT IT MEANS
+    title: 'Archer lost $56.7 on operations for
+
+      every $1 of sales in its third quarter'
+    rows:
+    - n: 1
+      name: Archer
+      src: ../../assets/logos/archer-aviation.png
+      v: $56.7
+      what: $289.2M lost on $5.1M of sales
+    - n: 2
+      name: Beta
+      src: ../../assets/logos/beta-technologies.png
+      v: $7.2
+      what: $127.8M lost on $17.7M of sales
+    - n: 3
+      name: Joby
+      src: ../../assets/logos/joby-aviation.png
+      v: $5.1
+      what: $278.1M lost on $55M of sales
+    story: Even the listed leaders still spend many times what they earn. The sales that exist come mostly from helicopters, airplanes or chargers, not eVTOL rides.
+    note:
+    - We divided the loss from operations by sales for the quarter to September 30, 2026
+    - We used the SEC filings of Archer and Beta, and Zacks for the figures of Joby

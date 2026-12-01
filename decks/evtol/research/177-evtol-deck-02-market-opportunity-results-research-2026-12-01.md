@@ -120,7 +120,7 @@ status: ok
 section: Market opportunity
 title: And what happened since then?
 t:
-  16: 🔬
+  16: 🧭
   5: Early 2025
   7: '2025'
   9: '2026'

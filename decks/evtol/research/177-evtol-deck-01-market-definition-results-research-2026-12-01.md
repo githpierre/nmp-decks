@@ -117,7 +117,7 @@ items:
 - e: 🔁
   t: When each aircraft flies many short trips a day, so its cost is spread over more riders
 - e: 🏗️
-  t: When existing heliports and airport roofs become vertiports without buying new land
+  t: When old heliports and airport roofs become vertiports with no new land
 - e: 🤖
   t: When self-flying aircraft remove the pilot seat and its salary from every trip
 - e: 🚑
@@ -200,7 +200,7 @@ categories:
 - label: 'HYBRID
 
     EVTOL'
-  description: Electric rotors fed by a battery and a small onboard engine
+  description: Electric rotors fed by a battery and a small onboard fuel engine
   e: ⛽
 - label: 'HYDROGEN
 
@@ -360,10 +360,10 @@ title: Which eVTOL truths have flipped?
 note: These are market shifts we see in recent certificates, deals and insolvencies. They are not formal industry rules, but they come back across the evidence.
 t:
   6: Air taxis used to be renderings shown at tech conferences
-  8: Now EHang flies paying tourists in China on a fully certified aircraft
+  8: Now EHang holds every certificate to carry riders in China, a world first
   10: Regulators used to have no rules for these aircraft
   12: Now the FAA has a powered-lift rule and a US pilot program
-  14: Europe used to look like the leading region
+  14: Europe once looked like the region that would lead
   16: Now Lilium and Volocopter have failed, and China flies first
   18: Startups used to plan to sell aircraft to many operators
   20: Now Joby and Archer also plan to run their own air taxi services

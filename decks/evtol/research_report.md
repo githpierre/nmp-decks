@@ -1,0 +1,94 @@
+# Research import re, jsonport
+
+148 answers parsed, 0 YAML errors, 90 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: no sources
+- **ed010**: no sources
+- **ed011**: length 28: 31 vs 24; no sources
+- **ed014**: no sources
+- **ed015**: length 7: 138 vs 109; length 16: 144 vs 110; no sources
+- **ed016**: length 12: 44 vs 35; length 10: 141 vs 108; length 13: 140 vs 109; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed032**: length 9: 61 vs 44; length 11: 54 vs 41; length 13: 54 vs 39
+- **ed041**: no sources
+- **ed044**: length 6: 48 vs 74
+- **ed049**: status no_data: No source splits eVTOL revenue by region. Fortune gives only North America (38.74% in 2025) and Grand View only North America (40.0% in 2025), w
+- **ed049**: dropped: no data
+- **ed054**: no sources
+- **ed055**: length 7: 106 vs 65; length 10: 88 vs 58; length 13: 109 vs 67; length 16: 89 vs 67; length 19: 102 vs 59; length 22: 99 vs 60; no sources
+- **ed056**: length 8: 23 vs 32; length 29: 17 vs 23; length 27: 23 vs 34; length 33: 22 vs 30; length 31: 23 vs 31; length 14: 18 vs 25; length 37: 20 vs 33; no sources
+- **ed057**: length 8: 24 vs 34; length 6: 19 vs 32; length 33: 21 vs 33; length 37: 25 vs 34; length 20: 24 vs 33; length 18: 21 vs 30; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 14: 13 vs 20; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 17: 13 vs 21; no sources
+- **ed064-s2**: no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 17: 15 vs 21; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 17: 13 vs 21; no sources
+- **ed064-s4**: no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 17: 15 vs 21; no sources
+- **ed064-s5**: length 15: 48 vs 65; no sources
+- **ed065-s5**: no sources
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 7: 94 vs 72; length 15: 90 vs 63; no sources
+- **ed104**: length 9: 12 vs 22; length 7: 97 vs 63; length 10: 91 vs 68; length 15: 89 vs 67; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 12: 30 vs 41; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 12 vs 20; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 8: 36 vs 26; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 14 vs 20; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 8: 33 vs 26; length 12: 25 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 8: 14 vs 20; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 9: 30 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 14 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 7: 29 vs 39; length 6: 29 vs 40; length 8: 37 vs 26; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 12: 30 vs 41; no sources
+- **ed136**: length 10: 73 vs 57; length 11: 72 vs 57; length 12: 75 vs 55; length 13: 71 vs 45
+- **ed143**: length 22: 12 vs 22; length 18: 13 vs 20; length 10: 14 vs 21
+- **ed144**: length 22: 13 vs 22; length 14: 11 vs 21; length 10: 14 vs 20
+- **ed145**: length 31: 16 vs 22
+- **ed149**: length 9: 50 vs 38; length 11: 57 vs 45
+- **ed153**: no sources
+- **ed154**: no sources
+- **ed172**: length 10: 60 vs 44; length 11: 63 vs 50
+- **ed188**: status no_data: Only two dated valuations above $1B could be sourced in this run (Beta valued at $7.4B at its November 2025 IPO, TechCrunch, and Archer non-affi
+- **ed188**: dropped: no data
+- **ed189**: status no_data: Depends on ed188. The year each company first passed a $1B valuation (not the listing year) could not be verified for four companies with quoted
+- **ed189**: dropped: no data
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3

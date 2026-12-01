@@ -138,14 +138,14 @@ section: Startup strategies
 title: How Joby reached the last stage of FAA approval
 left: A REGULAR EVTOL STARTUP
 right: JOBY
-logo: joby
+logo: joby-aviation
 logo_src: <logo>
 logos:
   - name: Joby Aviation
     domain: jobyaviation.com
 rows:
 - - They build prototypes in a small shop with no car partner
-  - Toyota agreed to invest $894M and to help with mass production
+  - Toyota agreed to invest $894M and help mass production
 - - They plan a two-seat craft that struggles to pay its way
   - Their aircraft is built to carry a pilot and four passengers
 - - They fly slowly over short hops inside a single city
@@ -153,16 +153,16 @@ rows:
 - - They wait for US approval before looking for a launch city
   - Dubai gave them the sole right to fly air taxis for six years
 - - They hope to find riders once the aircraft is certified
-  - They bought Blade, which flew 44,000+ passengers in one quarter
+  - They bought Blade, which flew 44,000+ riders in a quarter
 - - They stall in the early paperwork with the US regulator
   - They are in the fifth and final stage of FAA type certification
 - - They build one or two test aircraft by hand at a time
-  - They had 17 aircraft in production at the end of September 2026
+  - They had 17 aircraft in production by September 2026
 - - They run low on cash long before they reach certification
-  - They held $2.2B in cash and investments at September 30, 2026
+  - They held $2.2B of cash and investments in Q3 2026
 note:
 - We used Joby's releases, its third quarter 2026 results and Toyota's investment news
-- We treated “a regular eVTOL startup” as a fictional baseline, shown here only for the contrast
+- We treated “a regular eVTOL startup” as a fictional baseline, shown only for the contrast
 sources:
   - claim: Toyota's total investment in Joby reaches $894M, with a manufacturing alliance.
     url: https://www.jobyaviation.com/news/toyota-to-invest-500-million-in-joby-aviation
@@ -226,10 +226,10 @@ rows:
 - - They count letters of intent and book almost no revenue
   - They booked $17.7M of revenue in Q3 2026, up 98% in one year
 - - They stay private and fund each step one round at a time
-  - They listed on the New York Stock Exchange in November 2025
+  - They listed on the NYSE in November 2025, raising $1.2B
 note:
 - We used Beta's releases, its third quarter 2026 results and US Air Force and press reports
-- We treated “a regular eVTOL startup” as a fictional baseline, shown here only for the contrast
+- We treated “a regular eVTOL startup” as a fictional baseline, shown only for the contrast
 sources:
   - claim: Beta builds the Alia CX300 conventional plane and the Alia A250 eVTOL.
     url: https://techcrunch.com/2025/11/04/beta-technologies-ends-first-day-on-nyse-in-the-green-and-1b-raised
@@ -296,7 +296,7 @@ rows:
   - Their EH216-S made its first public flight in Hong Kong in 2026
 note:
 - We used EHang's releases and quarterly results, and Chinese and aviation press reports
-- We treated “a regular eVTOL startup” as a fictional baseline, shown here only for the contrast
+- We treated “a regular eVTOL startup” as a fictional baseline, shown only for the contrast
 comment: "EHang is a listed company since 2019 and its 2026 was harder: ticketed passenger service had not started by June 2026 and it withdrew its 2026 guidance in August 2026 after a light aircraft crash slowed approvals."
 sources:
   - claim: The EH216-S is a two-seat aircraft that operates with no pilot on board.
@@ -346,10 +346,10 @@ logos:
   - name: Volant Aerotech
     domain: volant-aero.com
 rows:
-- - They are led by founders who never worked in the aircraft trade
+- - They are led by founders from outside the aviation trade
   - Their CEO Dong Ming worked at GE and at aircraft maker Avic
 - - They learn the safety rules only when the regulator says no
-  - Their technical lead once managed aviation systems at the CAAC
+  - Their tech lead once ran aviation systems at the CAAC
 - - They design a two-seat craft with no room left for cargo
   - Their VE25-100 seats up to six or carries 500 kg of cargo
 - - They target short city hops on small battery packs
@@ -363,8 +363,8 @@ rows:
 - - They leave the timing of certification open-ended
   - They expect to finish airworthiness approval in early 2027
 note:
-- We used Volant's funding releases and reports from Aviation Week, AAM International and Bamboo Works
-- We treated “a regular eVTOL startup” as a fictional baseline, shown here only for the contrast
+- We used Volant's releases and reports from Aviation Week, AAM International and Bamboo Works
+- We treated “a regular eVTOL startup” as a fictional baseline, shown only for the contrast
 comment: "Volant reports about 1,900 orders and letters of intent, mostly letters of intent per Bamboo Works, so we left them out. The website domain needs a check by the team."
 sources:
   - claim: Volant's CEO Dong Ming worked at GE and Avic.
@@ -425,14 +425,14 @@ rows:
 - - They show demos in empty test fields far from any buyer
   - They flew the aircraft with a pilot on board in public in Dubai
 - - They sell only at home and leave foreign markets for later
-  - They signed a 600-unit order in the Middle East in October 2025
+  - They signed a 600-unit Middle East order in October 2025
 - - They wait in line for the attention of the aviation regulator
   - China's regulator put them on a proposed first list of 4 makers
 - - They fund each step with small seed and early-stage rounds
   - They raised about $1B in equity and plan a Hong Kong IPO
 note:
-- We used ARIDGE's releases and reports from the South China Morning Post, CnEVPost and Euronews
-- We treated “a regular eVTOL startup” as a fictional baseline, shown here only for the contrast
+- We used ARIDGE's releases and the South China Morning Post, CnEVPost and Euronews
+- We treated “a regular eVTOL startup” as a fictional baseline, shown only for the contrast
 comment: "The 600-unit Middle East deal and the 7,000 pre-orders cited by XPeng are orders, not deliveries. The website domain needs a check by the team."
 sources:
   - claim: The Land Aircraft Carrier is a ground vehicle with a 2-seat aircraft stored inside.

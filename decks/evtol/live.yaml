@@ -94,8 +94,8 @@ ed148p:
     text: Regulators converge on operating frameworks
     impact: 2.0
   note:
-  - We kept the events we believe pushed eVTOL forward the most, from company news and filings
-  - Ratings are our own estimates, and you will find all the sources we used at the end of the report
+  - We kept the events we believe pushed eVTOL forward the most, by year
+  - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
   handle: evtol
   title: 'Where did eVTOL investors put
@@ -256,6 +256,22 @@ ed209p:
     - 0
     - 0
     - 0
+  - name: Piloted transition flown
+    why: Hover to wing flight proven
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 1
+    - 0
+  - name: Flying in the FAA pilot program
+    why: Early US routes and data
+    ticks:
+    - 1
+    - 0
+    - 1
+    - 0
+    - 0
   note:
   - We compared companies with the same business model on what matters most to customers
   - We used company reports and public records, and all our sources are at the end of the report
@@ -277,9 +293,9 @@ ed007p:
     src: ../../assets/logos/pp_live/evtol/s01-09.png
     text: supplies eVTOL avionics and propulsion components, but it does not primarily develop complete eVTOL aircraft
   BR:
-    name: Wisk Aero
-    src: ../../assets/logos/pp_live/evtol/s01-10.png
-    text: develops autonomous passenger eVTOL aircraft, but it now operates as a wholly owned Boeing company
+    name: Hyundai
+    src: ../../assets/logos/hyundai.png
+    text: ran its air taxi program inside Supernal, a carmaker unit that cut most of its staff in 2026, not an independent eVTOL maker
   caption:
   - Distance to the center reflects how central each company is to eVTOL
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -325,9 +341,9 @@ ed052p:
   lead: ''
   condition: To get that big, certification, battery performance, vertiport access and enough aircraft deliveries must converge to support routine passenger and cargo operations.
   note:
-  - We compared forecasts from Grand View Research, Fortune Business Insights and Mordor Intelligence
-  - We adjusted each one to our market definition, and all the sources are included at the end of the report
-  size: 1.5
+  - We built our own size from the 2026 sales of the four makers that publish them
+  - We kept the 37% growth rate of Fortune Business Insights, with sources at the end
+  size: 0.25
   cagr: 37
   y0: 2026
 ed058:
@@ -497,3 +513,23 @@ ed039p:
   note:
   - We tracked how often people worldwide googled this term from late 2021 to July 2025
   - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
+ed047p:
+  type: pp_donutv
+  variant: B
+  title: 'How is the eVTOL market
+
+    split between its categories?'
+  cats:
+  - name: Passenger air taxis
+    p: 78
+    logos:
+    - ../../assets/logos/joby-aviation.png
+    - ../../assets/logos/archer-aviation.png
+  - name: Regional eVTOL
+    p: 22
+    logos:
+    - ../../assets/logos/beta-technologies.png
+    - ../../assets/logos/autoflight.png
+  note:
+  - We split the 2026 sales of the four makers that publish them across our six categories
+  - The other four categories sell no aircraft yet, and all our sources are at the end

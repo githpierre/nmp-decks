@@ -6,11 +6,11 @@ status: ok
 section: Market challenges
 title: What do newcomers often miss here?
 t:
-  17: Flying a prototype is the easy part. Certifying it eats most of the cash and years
+  17: A test flight is the easy part, while approval eats most of the cash and the years
   25: Orders and letters of intent are not sales. No US air taxi has flown a paying rider
   28: Scaling up is hard because each aircraft built must match the approved design exactly
   21: Batteries keep some designs to trips of about 20 miles, so only short routes pay
-  23: A route also needs a landing pad, grid power and a yes from the city
+  23: A route also needs a landing pad, grid power and a yes from the city council
 note: We grouped the recurring issues in FAA and GAO documents, company filings and specialist press. The field has solved flight itself, not the certification, cost and ground-network problems around it.
 sources:
   - claim: Joby and Archer now target 2027 for initial US passenger operations
@@ -232,9 +232,9 @@ title: What does it take to fly paying passengers?
 t:
   7: 'SAFETY RULES\n\n\nThe FAA and the maker agree on the rules the design must meet, with no standard timeline.'
   8: 'COMPANY TESTS\n\n\nThe maker flies prototypes, proves the switch from hover to wing flight and checks parts.'
-  9: 'FAA TEST FLIGHTS\n\n\nFAA pilots fly the final aircraft for credit. Joby, the furthest along, expects it in 2027.'
-  11: 'TYPE CERTIFICATE\n\n\nThe FAA, EASA or CAAC approves the design. China did it first, for EHang in 2023.'
-  10: 'FACTORY AND ROUTES\n\n\nA production approval, operator license and landing sites follow. EHang had all three.'
+  9: 'FAA FLIGHTS\n\n\nFAA pilots fly the final aircraft for credit. Joby is the furthest along in this stage.'
+  11: 'TYPE APPROVAL\n\n\nThe FAA, EASA or CAAC approves the design. China did it first, for EHang in 2023.'
+  10: 'FIRST ROUTES\n\n\nA production approval, operator license and landing sites follow. EHang had all three.'
 note: We used current FAA practice and the paths already taken by Joby, Archer and EHang. Exact steps and durations differ by regulator and by aircraft design.
 sources:
   - claim: FAA has no standardized timeline for the G-1 certification basis issue paper

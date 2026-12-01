@@ -125,7 +125,7 @@ DOMAINS = {}          # company name (lower case) -> website domain, read from t
 _GLOBE = None
 
 
-NO_FAVICON = {'moonpay.com'}   # sites whose favicon is not their logo (MoonPay's is Vercel's triangle, Stablecoin payments, 22 Nov 2026): initials until Pierre sends the logo
+NO_FAVICON = {'moonpay.com', 'volocopter.com'}   # sites whose favicon is not their logo (MoonPay's is Vercel's triangle, Stablecoin payments, 22 Nov 2026): initials until Pierre sends the logo
 def fetch_logo(domain, slug):
     """square logo from the site's own favicon (Google favicon service, 256 px), the way the In Vivo logos were checked (12 Nov 2026).
     Only the domain name leaves the machine. The generic globe returned for unknown sites is refused."""

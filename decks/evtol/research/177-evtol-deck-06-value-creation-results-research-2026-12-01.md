@@ -241,7 +241,7 @@ t:
     Chargers are set at both ends'
   8: '💳
 
-    Travelers pay per seat'
+    Travelers pay a fare for each seat'
   13: '🔁
 
     New city pairs are added'
@@ -253,7 +253,7 @@ t:
     Better batteries add range'
   12: '✅
 
-    Towns get fast links'
+    Small towns get fast air links'
 ```
 
 ### ed106-s3
@@ -315,7 +315,7 @@ t:
   14: PERSONAL EVTOL
   9: '🔍
 
-    A buyer picks a model'
+    A private buyer picks a model'
   7: '🎓
 
     The owner gets short training'
