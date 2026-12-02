@@ -1,0 +1,190 @@
+ed156:
+  13: 2026 (NOV)
+  14: LangChain raised a $300M Series C led by CapitalG for its framework and infrastructure for AI agents {1|SiliconANGLE}
+  15: 2026 (NOV)
+  16: Nebuly raised a $21M Series A led by Planven. It analyzes enterprise AI-agent behavior and outcomes {1|Nebuly}
+  17: 2026 (NOV)
+  18: Plurai raised a $13M seed round led by Team8. It simulates agent environments to find failures {1|Plurai}
+  19: 2026 (NOV)
+  20: Larridin raised a $30M Series A led by Pelion. It measures AI-agent usage, spend {1|Larridin}
+  21: 2026 (OCT)
+  22: Crux Labs raised $6M led by Benchstrength for its evals and testing {1|PR Newswire}
+  23: 2026 (SEP)
+  24: Raindrop raised a $35M Series A led by CRV for its monitoring and simulations for AI agents {1|Raindrop}
+  note: We list the latest equity rounds of AI agent observability startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed157:
+  14: 2026 (AUG)
+  15: Lemma raised a $2.3M seed round for its AI agent monitoring and testing {1|GlobeNewswire}
+  16: 2026 (AUG)
+  17: FriskAI raised a $3.6M pre-seed round led by MaC for its monitor agent runtime behavior and anomalies {1|SiliconANGLE}
+  18: 2026 (JUN)
+  19: Patronus AI raised a $50M Series B led by Greenfield for its simulation and evaluation environments {1|Patronus AI}
+  20: 2026 (JUN)
+  21: Coval raised a $28M Series A led by Norwest for its voice agent simulation testing and evaluation {1|PR Newswire}
+  22: 2026 (JUN)
+  23: ChatSee.ai raised a $6.5M seed round led by True for its AI agent observability and governance software {1|PR Newswire}
+  24: 2026 (MAY)
+  25: Judgment Labs raised a $32M Series A led by Lightspeed for its evals and testing {1|Judgment Labs}
+  note: We list the latest equity rounds of AI agent observability startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed158:
+  bars:
+  - x: 2025 H1
+    v: 114
+    ann: Arize AI, $70M top round, in 10 rounds
+  - x: 2025 H2
+    v: 153
+    ann: LangChain, $125M top round, in 6 rounds
+  - x: 2026 H1
+    v: 253
+    ann: Braintrust, $80M top round, in 10 rounds
+  - x: 2026 H2
+    v: 411
+    ann: LangChain, $300M top round, in 8 rounds
+  note:
+  - We add up the disclosed equity rounds of the agent observability startups we track
+  - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
+ed159:
+  type: fundbars
+  t: null
+  bars:
+  - x: '2024'
+    v: 201
+    ann: Galileo, $45M top round, in 16 rounds
+  - x: '2025'
+    v: 267
+    ann: LangChain, $125M top round, in 16 rounds
+  - x: '2026'
+    v: 664
+    ann: LangChain, $300M top round, in 18 rounds
+  note:
+  - We add up the disclosed equity rounds of agent observability startups in our database, complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to mid-November, and undisclosed rounds count as zero
+ed164:
+  type: fundbars
+  unit: pct
+  t: null
+  bars:
+  - x: '2024'
+    v: 22
+    ann: Galileo, $45M top round, out of 16 rounds
+  - x: '2025'
+    v: 47
+    ann: LangChain, $125M top round, out of 16 rounds
+  - x: 2026 (YTD)
+    v: 45
+    ann: LangChain, $300M top round, out of 18 rounds
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
+ed165p:
+  rounds:
+  - name: LangChain
+    amt: 300000000
+    date: Q4 2026
+    stage: Series C
+  - name: Braintrust
+    amt: 80000000
+    date: Q1 2026
+    stage: Series B
+  - name: Patronus AI
+    amt: 50000000
+    date: Q2 2026
+    stage: Series B
+  - name: Raindrop
+    amt: 35000000
+    date: Q3 2026
+    stage: Series A
+  note:
+  - We listed the biggest equity rounds raised by AI agent observability startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+ed166p:
+  rounds:
+  - name: Weights & Biases
+    amt: 135000000
+    date: '2021'
+    stage: Series C
+  - name: LangChain
+    amt: 125000000
+    date: '2025'
+    stage: Series B
+  - name: Arize AI
+    amt: 70000000
+    date: '2025'
+    stage: Series C
+  - name: Comet ML
+    amt: 50000000
+    date: '2021'
+    stage: Series B
+  note:
+  - We listed the biggest equity rounds raised by AI agent observability startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+ed167:
+  6: LIFECYCLE PLATFORMS
+  9: '5'
+  13: $467M
+  17: LangChain, Pydantic, PromptLayer
+  7: EVALS AND TESTING
+  11: '22'
+  15: $352M
+  19: Braintrust, Patronus AI, Galileo
+  8: PRODUCTION MONITORING
+  12: '7'
+  16: $111M
+  20: Raindrop, Fiddler AI, ChatSee.ai
+  note: We used our tracker of 50 AI agent observability equity rounds announced since January 2024, worth about $1.1B. IPOs, debt and grants are left out
+ed169:
+  7: LIGHTSPEED
+  10: '2'
+  14: $47M
+  18: Raindrop, Judgment Labs
+  8: SEQUOIA
+  12: '2'
+  16: $38M
+  20: LangChain, Pydantic
+  9: ELEVATION
+  13: '2'
+  17: $18M
+  21: Maxim AI, Portkey
+  26: MAC
+  28: '2'
+  30: $6.9M
+  32: Coval, FriskAI
+  27: CAPITALG
+  29: '1'
+  31: $300M
+  33: LangChain
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 50 rounds
+ed205:
+  14: 2024 (OCT)
+  15: Galileo raised a $45M Series B led by Scale for its AI evaluation and observability infrastructure {1|PR Newswire}
+  16: 2025 (FEB)
+  17: Arize AI raised a $70M Series C led by Adams Street for its AI model evaluation and failure monitoring {1|Arize AI}
+  18: 2025 (OCT)
+  19: LangChain raised a $125M Series B led by IVP for its framework and infrastructure for AI agents {1|Ghost}
+  20: 2026 (FEB)
+  21: Braintrust raised an $80M Series B led by ICONIQ for its AI evaluation and observability platform {1|Axios}
+  22: 2026 (JUN)
+  23: Patronus AI raised a $50M Series B led by Greenfield for its simulation and evaluation environments {1|Patronus AI}
+  24: 2026 (NOV)
+  25: LangChain raised a $300M Series C led by CapitalG for its framework and infrastructure for AI agents {1|SiliconANGLE}
+  note: We picked the biggest disclosed rounds of AI agent observability startups since 2024, from our tracker of rounds
+ed160:
+  6: Lifecycle platforms took about 41% of the capital raised since 2024, ahead of Evals and testing with about 31%
+  7: 49 of the 50 rounds since 2024 disclosed an amount, and the median disclosed round was $6.1M
+  8: US startups closed 42 of the 50 rounds and took $1.1B, about 95% of all the money raised since 2024
+  9: 2 rounds of $100M or more took 38% of the money, so a few big rounds take most of the capital
+  10: The $300M round of LangChain is the biggest since 2024, ahead of the $125M round of LangChain
+  11: Seed was the most common round, with 19 of the 50 rounds, ahead of Series A with 13 and Series B with 5
+  note: We drew these insights from our tracker of 50 AI agent observability equity rounds announced since January 2024, worth about $1.1B
+ed162:
+  6: 'BEFORE
+
+
+
+    Before 2024, the money went to classic ML monitoring, as Arize, Fiddler and WhyLabs raised early rounds to watch models in production.'
+  7: 'AFTER
+
+
+
+    Since 2024, 50 rounds raised $1.1B. Lifecycle platforms takes the biggest share, ahead of Evals and testing, as agents reach production.'
+  note: We used our tracker of AI agent observability equity rounds, complete from January 2024, and company releases and the press

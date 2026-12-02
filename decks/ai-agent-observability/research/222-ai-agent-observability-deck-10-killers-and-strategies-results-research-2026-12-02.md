@@ -70,7 +70,7 @@ rows:
 - - They sell only to data science teams in large companies
   - They sell to AI engineers, SREs and platform teams alike
 - - They raise money only from generalist venture funds
-  - They added Microsoft's M12, Datadog and PagerDuty as backers
+  - Microsoft's M12, Datadog and PagerDuty invested in them
 - - They stay small, with a few pilot customers and no logos
   - They count Uber, Chime, eBay and Spotify as customers
 - - They build one tool tied to a single model provider
@@ -118,7 +118,7 @@ rows:
   - They added Patterns and a Debugger for failing agents
 - - They raise a small Series A at a modest valuation
   - They raised $36M at about $150M in October 2024
-- - They raise again at a flat valuation a year later
+- - They raise again a year later at a flat or lower valuation
   - They raised $80M at $800M, led by ICONIQ, in February 2026
 note:
 - We used Braintrust's blog, its pricing page and the funding coverage of Axios and SiliconANGLE
@@ -151,11 +151,11 @@ rows:
   - They moved Langfuse v3 onto ClickHouse to handle scale
 - - They stay a small regional project without backers
   - They came out of Y Combinator in 2023 from Berlin
-- - They sell only to other startups and small teams
-  - Intuit, Twilio, 7-Eleven and Merck use Langfuse
+- - They sell only to other startups and small product teams
+  - Intuit, Twilio, 7-Eleven and Merck all use Langfuse today
 - - They pick a buyer with no link to their technology
   - Their buyer already powered Langfuse's own data layer
-- - They lose their community after the sale closes
+- - They lose their open-source community once the sale closes
   - ClickHouse kept Langfuse open source and self-hostable
 note:
 - We used Langfuse's acquisition post, ClickHouse's release and Langfuse's pricing page
@@ -195,7 +195,7 @@ rows:
 - - They raise money without any big strategic backer
   - Alphabet's CapitalG led their $300M Series C in 2026
 note:
-- We used LangChain's funding announcements, its pricing page and coverage by Fortune and Sacra
+- We used LangChain's funding news, its pricing page and coverage by Fortune and Sacra
 - We treated "a regular AI tools startup" as a fictional baseline, shown only for contrast
 ```
 
@@ -212,7 +212,7 @@ logos:
 rows:
 - - They sell evals that only run before a product launch
   - They watch agents live, after launch, in real traffic
-- - They wait for the errors that classic tools report
+- - They wait for the error codes that classic monitoring reports
   - They detect silent failures that throw no error at all
 - - They use one large model to judge every single answer
   - They train small custom models for each AI product

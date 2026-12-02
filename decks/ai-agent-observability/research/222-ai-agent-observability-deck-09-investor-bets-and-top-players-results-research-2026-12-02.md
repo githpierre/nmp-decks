@@ -264,14 +264,14 @@ title: And at different regions of the world?
 note: We mapped leadership by company headquarters and visible customers. Tools are sold worldwide, so regions show centers of activity.
 regions:
   apac:
-    name: ASIA
-    text: Asia buys these tools fast, growing about 34% a year per Mordor, with OpenLIT and RagaAI based in India.
+    name: INDIA
+    text: India is home to OpenLIT and RagaAI, and Asia's spending on these tools grows about 34% a year.
   au:
     name: AUSTRALIA
     text: 'Australia hosts a flagship buyer: Commonwealth Bank runs dozens of AI apps on HoneyHive, serving 17M+ customers.'
   eu:
     name: EUROPE
-    text: Europe produced Langfuse in Berlin, Giskard in Paris and Laminar in the UK, and Langfuse was bought by ClickHouse.
+    text: Europe produced Langfuse in Berlin, Giskard in Paris and Laminar in the UK, and ClickHouse bought Langfuse in January 2026.
   na:
     name: NORTH AMERICA
     text: 'North America is the deepest cluster: LangChain, Braintrust, Arize, Raindrop, Patronus AI and Coval are based there.'

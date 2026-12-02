@@ -202,6 +202,16 @@ def build(slug, png=False, only=None):
     for i, s in enumerate(deck['slides'], 1):          # an exact past year in a note ages fast ("latest 2025 estimates"): say "latest" instead
         nt = ' '.join(s['note']) if isinstance(s.get('note'), list) else str(s.get('note') or '')
         if _re.search(r'\b(latest|recent|newest)\s+(19|20)\d\d\b', nt, _re.I): py_issues.append([i, 'NOTE_YEAR', '', nt[:50]])
+    def _strs(o):
+        if isinstance(o, str): yield o
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ('src', 'logo', 'logos', 'img', 'href', 'url'): yield from _strs(v)
+        elif isinstance(o, list):
+            for v in o: yield from _strs(v)
+    for i, s in enumerate(deck['slides'], 1):          # a lone « | » or « $3 | » in a slide text is a misread dotted line of a live slide (S10 row « Tracing $3 | », AI agent observability, 2 Dec 2026)
+        for t in _strs(s):
+            if _re.search(r'(^|\s)\|(\s|$)|\$\d\s*\|', t): py_issues.append([i, 'STRAY_BAR', str(s.get('type')), t[:50]])
     # one box of a column aligned differently from its siblings (ranking « 4 » left-aligned among centered numbers, a PowerPoint
     # copy defect, Pierre, Natural hydrogen, 21 Nov 2026): same left, width and size, one odd text-align
     from collections import defaultdict as _dd

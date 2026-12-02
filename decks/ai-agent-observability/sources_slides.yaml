@@ -1,0 +1,463 @@
+- after: ed219
+  slide:
+    id: src_all_1
+    type: sources_list
+    section: Sources
+    cols:
+    - - t: Anthropic did not buy Humanloop's assets
+        pub: Ai
+        d: '2026'
+        url: https://ai.engineer/orgs/humanloop
+        key: false
+      - t: HoneyHive supports dozens of AI apps at Commonwealth Bank
+        pub: Ai
+        d: Aug 2026
+        url: https://ai.engineer/orgs/honeyhive
+        key: false
+      - t: WhyLabs hosted SaaS ended 9 March 2025
+        pub: Aicoolies
+        d: '2025'
+        url: https://aicoolies.com/tools/whylabs
+        key: false
+      - t: HoneyHive handles multi-megabyte spans
+        pub: AlleyWatch
+        d: Apr 2025
+        url: https://alleywatch.com/2025/04/honeyhive-ai-observability-platform-mohak-sharma
+        key: false
+      - t: AgentCore Evaluations GA 31 March 2026
+        pub: Amazon
+        d: '2026-03-31'
+        url: https://aws.amazon.com/blogs/aws/amazon-bedrock-agentcore-adds-quality-evaluations-and-policy-controls-for-deploying-trusted-ai-agents
+        key: true
+      - t: AgentCore Observability introduced at AWS Summit New York 2025
+        pub: Amazon
+        d: Jul 2025
+        url: https://aws.amazon.com/blogs/machine-learning/build-trustworthy-ai-agents-with-amazon-bedrock-agentcore-observability
+        key: false
+      - t: CloudWatch generative AI observability GA
+        pub: Amazon
+        d: '2025-10-13'
+        url: https://aws.amazon.com/about-aws/whats-new/2025/10/generative-ai-observability-amazon-cloudwatch
+        key: false
+      - t: Galileo $45M Series B, total $68M
+        pub: Apmdigest
+        d: '2024-10-15'
+        url: https://www.apmdigest.com/galileo-raises-45m-series-b-funding
+        key: false
+      - t: Galileo free Agent Reliability Platform
+        pub: Apmdigest
+        d: '2025-07-16'
+        url: https://www.apmdigest.com/galileo-announces-free-agent-reliability-platform
+        key: false
+      - t: Arize $70M Series C
+        pub: Arize
+        d: '2025-02-20'
+        url: https://arize.com/press/arize-ai-secures-70m-series-c-to-fix-ais-biggest-problem
+        key: false
+      - t: Arize customers Uber, Chime, eBay, Spotify
+        pub: Arize
+        d: '2022-09-07'
+        url: https://arize.com/blog/arize-ais-next-era-of-growth
+        key: false
+      - t: Arize Phoenix open source and Arize AX
+        pub: Arize
+        d: '2025-02-20'
+        url: https://arize.com/?p=21092
+        key: false
+      - t: Datadog bills LLM spans
+        pub: Arize
+        d: '2026'
+        url: https://arize.com/resources/ai-observability-pricing
+        key: false
+      - t: Astute Analytica $0.4B 2025, 33.3% CAGR
+        pub: Astute Analytica
+        d: '2026'
+        url: https://www.astuteanalytica.com/industry-report/ai-agent-observability-market
+        key: true
+      - t: Braintrust $80M Series B at $800M
+        pub: Axios
+        d: '2026-02-17'
+        url: https://www.axios.com/pro/enterprise-software-deals/2026/02/17/ai-observability-braintrust-80-million-800-million
+        key: false
+    - - t: Braintrust built its own database for AI observability
+        pub: Braintrust
+        d: '2026-02-17'
+        url: https://www.braintrust.dev/blog/announcing-series-b
+        key: true
+      - t: Hamming places thousands of phone calls simultaneously
+        pub: Business Wire
+        d: '2024-12-18'
+        url: https://www.businesswire.com/news/home/20241218104943/en
+        key: false
+      - t: TensorZero archived and returned capital
+        pub: ByteIota
+        d: Jun 2026
+        url: https://byteiota.com/tensorzero-shuts-down-what-oss-llmops-cant-survive
+        key: false
+      - t: ServiceNow bought Traceloop for $60M to $80M
+        pub: Calcalist
+        d: '2026-03-02'
+        url: https://www.calcalistech.com/ctechnews/article/sjghwiqf11e
+        key: true
+      - t: Aporia acquired by Coralogix in December 2024
+        pub: CB Insights
+        d: '2026'
+        url: https://www.cbinsights.com/compare/aporia-vs-deepchecks
+        key: false
+      - t: Gentrace total funding $14M
+        pub: CB Insights
+        d: Dec 2024
+        url: https://www.cbinsights.com/investor/pragli
+        key: false
+      - t: Cisco completed the Galileo acquisition
+        pub: Cisco
+        d: '2026-05-22'
+        url: https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo
+        key: true
+      - t: Raindrop Series A, total funding $50M
+        pub: citybiz
+        d: '2026-09-17'
+        url: https://www.citybiz.co/article/905526/raindrop-raises-series-a-bringing-total-funding-to-50-million
+        key: false
+      - t: ClickHouse acquired Langfuse
+        pub: ClickHouse
+        d: '2026-01-16'
+        url: https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability
+        key: true
+      - t: Langfuse enterprise users
+        pub: ClickHouse
+        d: '2026-01-16'
+        url: https://clickhouse.com/fr/blog/clickhouse-acquires-langfuse-open-source-llm-observability
+        key: false
+      - t: Braintrust turns production failures into versioned test…
+        pub: Contrary Research
+        d: '2026-11-10'
+        url: https://research.contrary.com/report/braintrust
+        key: false
+      - t: CoreWeave completed the Weights & Biases acquisition, about…
+        pub: CoreWeave
+        d: '2025-05-05'
+        url: https://coreweave.com/blog/coreweave-completes-acquisition-of-weights-biases-2
+        key: false
+      - t: W&B Weave Online Evaluations
+        pub: CoreWeave
+        d: '2025-06-18'
+        url: https://wf.coreweave.com/news/coreweave-and-weights-biases-announce-new-products-and-capabilities-helping-ai-developers-iterate-faster-on-models-and-agents
+        key: false
+      - t: LangChain Series C led by CapitalG
+        pub: Crypto Briefing
+        d: '2026-11-13'
+        url: https://cryptobriefing.com/langchain-raises-300-million-3-billion-valuation
+        key: false
+      - t: OpenTelemetry GenAI conventions cover model calls, tool…
+        pub: Dash0
+        d: '2026-09-14'
+        url: https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained
+        key: false
+- after: src_all_1
+  slide:
+    id: src_all_2
+    type: sources_list
+    section: Sources
+    cols:
+    - - t: LangChain Series B backers
+        pub: Dataconomy
+        d: '2025-10-21'
+        url: https://dataconomy.com/?p=80897
+        key: false
+      - t: Datadog AI Agent Monitoring generally available June 2025
+        pub: Datadog
+        d: '2025-06-10'
+        url: https://investors.datadoghq.com/news-releases/news-release-details/datadog-expands-llm-observability-new-capabilities-monitor
+        key: true
+      - t: Datadog supports OTel GenAI conventions natively
+        pub: Datadog
+        d: '2025-12-01'
+        url: https://www.datadoghq.com/blog/llm-otel-semantic-convention
+        key: false
+      - t: Deepchecks sold for est. $10M-$20M
+        pub: Dealroom
+        d: '2026-05-19'
+        url: https://dealroom.co/news/131316-check-point-snaps-up-israeli-ai-startup-deepchecks-for-up-to-20m
+        key: false
+      - t: Raindrop monitors signals like user frustration and agent…
+        pub: Dealroom
+        d: '2025'
+        url: https://dealroom.co/companies/raindrop
+        key: false
+      - t: Traceloop team declined 83.3% over the past year
+        pub: Dealroom
+        d: '2026'
+        url: https://dealroom.co/companies/traceloop
+        key: false
+      - t: 89% of organizations have observability, 52% run evals
+        pub: Dev
+        d: '2026'
+        url: https://dev.to/syncsoftai/the-eval-gap-your-agent-has-observability-but-no-idea-if-its-any-good-1551
+        key: false
+      - t: Every gen_ai attribute still at Development status in mid-2026
+        pub: Dev
+        d: '2026-07-16'
+        url: https://dev.to/azena-ai/opentelemetrys-genai-semantic-conventions-are-not-stable-yet-heres-what-actually-shipped-in-2026-3mke
+        key: false
+      - t: Helicone 16,000 organizations, acquired by Mintlify,…
+        pub: Dev
+        d: '2026'
+        url: https://dev.to/deeptishuklatfy/best-helicone-alternatives-in-2026-3l7h
+        key: false
+      - t: Six acquisitions in 2026 (ClickHouse-Langfuse,…
+        pub: Developers Digest
+        d: '2026'
+        url: https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026
+        key: false
+      - t: Raindrop Simulations early access
+        pub: Digg
+        d: '2026-09-17'
+        url: https://digg.com/ai/76umcfdl
+        key: false
+      - t: Dynatrace agreed to acquire Arize for $915M
+        pub: Dynatrace
+        d: '2026-08-13'
+        url: https://www.dynatrace.com/news/press-release/dynatrace-intends-to-acquire-arize
+        key: true
+      - t: Patronus revenue up 15x
+        pub: Enterprise DNA
+        d: Jun 2026
+        url: https://enterprisedna.co/resources/ai-map/company/patronus
+        key: false
+      - t: Traceloop raised $6.1M
+        pub: Entrepreneur Loop
+        d: Mar 2026
+        url: https://entrepreneurloop.com/servicenow-acquires-traceloop-ai-governance-acquisition
+        key: false
+      - t: AI Act in force since 1 August 2024
+        pub: European Parliament
+        d: '2026'
+        url: https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI%282026%29782651_EN.pdf
+        key: false
+    - - t: Coval $28M Series A
+        pub: Fierce Healthcare
+        d: '2026-06-25'
+        url: https://www.fiercehealthcare.com/ai-and-machine-learning/coval-raises-28m-series-address-ai-voice-agent-reliability-compliance
+        key: true
+      - t: Replit agent deleted production database during code freeze
+        pub: Fortune
+        d: '2025-07-23'
+        url: https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure
+        key: false
+      - t: Gartner over 40% of agentic AI projects canceled by end of…
+        pub: Gartner
+        d: '2025-06-25'
+        url: https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
+        key: true
+      - t: Gentrace shut down
+        pub: Github
+        d: '2025-12-09'
+        url: https://github.com/gentrace/gentrace
+        key: false
+      - t: Arize founders join Dynatrace
+        pub: HPCwire
+        d: '2026-08-13'
+        url: https://www.hpcwire.com/bigdatawire/this-just-in/dynatrace-to-acquire-ai-observability-leader-arize
+        key: false
+      - t: Patronus Digital World Models
+        pub: HPCwire
+        d: '2026-06-26'
+        url: https://www.hpcwire.com/bigdatawire/this-just-in/patronus-ai-raises-50m-series-b-and-unveils-1st-digital-world-models-for-ai-agents
+        key: false
+      - t: Humanloop platform sunset 8 September 2025 after Anthropic…
+        pub: Humanloop
+        d: '2025-08-13'
+        url: https://humanloop.com/docs/changelog
+        key: true
+      - t: LangSmith trace overage $2.50 per 1,000
+        pub: Inference.net
+        d: Jun 2026
+        url: https://inference.net/content/langsmith-pricing
+        key: false
+      - t: Promptfoo used by over 25% of Fortune 500
+        pub: Infosecurity Magazine
+        d: '2026-03-10'
+        url: https://infosecurity-magazine.com/news/openai-promptfoo-deal-agentic-ai
+        key: false
+      - t: Langfuse Berlin, MIT, acquired by ClickHouse
+        pub: Invest In
+        d: Jan 2026
+        url: https://www.invest-in.berlin/n/berlins-langfuse-joins-clickhouse
+        key: false
+      - t: Large enterprises cite security as second barrier at 25%
+        pub: Itmedia
+        d: '2025-12-19'
+        url: https://atmarkit.itmedia.co.jp/ait/articles/2512/19/news028.html
+        key: false
+      - t: 57% of organizations have agents in production
+        pub: LangChain
+        d: Dec 2025
+        url: https://www.langchain.com/state-of-agent-engineering
+        key: true
+      - t: LangSmith launched in July 2023
+        pub: Langchain
+        d: '2023-07-18'
+        url: https://blog.langchain.dev/announcing-langsmith
+        key: false
+      - t: Langfuse MIT open source, self-hosting, Core plan $29 and…
+        pub: Langfuse
+        d: '2026'
+        url: https://langfuse.com/compare
+        key: false
+      - t: Langfuse v3 switched data layer to ClickHouse
+        pub: Langfuse
+        d: '2026-01-16'
+        url: https://langfuse.com/blog/joining-clickhouse
+        key: false
+- after: src_all_2
+  slide:
+    id: src_all_3
+    type: sources_list
+    section: Sources
+    cols:
+    - - t: Braintrust Patterns and Debugger public preview
+        pub: Latent Space
+        d: '2026-09-03'
+        url: https://latent.space/wiki/braintrust-539b9f91
+        key: false
+      - t: Raindrop $15M seed Dec 2025, total $50M Sep 2026
+        pub: Lightspeed
+        d: '2026-09-17'
+        url: https://lsvp.com/stories/production-monitoring-for-an-increasingly-agentic-world-announcing-raindrops-series-a
+        key: true
+      - t: Global Industry Analysts $539.4M 2025, 31.4% CAGR
+        pub: MarketResearch.com
+        d: '2026-05-01'
+        url: https://www.marketresearch.com/Market-Glass-Inc-v1039/Agentic-AI-Monitoring-Analytics-Observability-44877166
+        key: true
+      - t: MarketsandMarkets AI observability, 40% CAGR to 2032
+        pub: Markets and Markets
+        d: Sep 2026
+        url: https://www.marketsandmarkets.com/Market-Reports/ai-observability-market-1103999.html
+        key: false
+      - t: Braintrust connects evals and observability in one workflow
+        pub: Microsoft
+        d: '2026'
+        url: https://marketplace.microsoft.com/en-us/product/braintrustdev.b591885a-f8cd-49c4-9f66-fb81342dbcec
+        key: false
+      - t: Mordor $550M in 2025, 30.1% CAGR
+        pub: Mordor Intelligence
+        d: '2025'
+        url: https://www.mordorintelligence.com/industry-reports/agentic-artificial-intelligence-monitoring-analytics-and-observability-tools-market
+        key: true
+      - t: Braintrust Series A $36M at about $150M
+        pub: Multiples
+        d: '2024-10-08'
+        url: https://multiples.vc/private-comps/braintrust
+        key: false
+      - t: High-risk deadlines moved to 2 December 2027
+        pub: Orrick
+        d: '2026-07-29'
+        url: https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes
+        key: false
+      - t: LangSmith Developer plan free, self-hosting on Enterprise only
+        pub: PC Tech Magazine
+        d: '2026'
+        url: https://pctechmag.com/?p=102238
+        key: false
+      - t: EU AI Act high-risk duties incl. record-keeping apply from…
+        pub: Pinsent Masons
+        d: '2026-05-07'
+        url: https://www.pinsentmasons.com/out-law/news/rules-high-risk-ai-delayed-under-eu-omnibus-deal
+        key: false
+      - t: Agent runs can last days with thousands of tool calls
+        pub: Pulse 2.0
+        d: '2026-09-17'
+        url: https://pulse2.com/raindrop-raises-series-a-led-by-crv-bringing-total-funding-to-50-million-for-ai-agent-reliability-platform
+        key: false
+      - t: Research and Markets $1.1B in 2026, 32.4% CAGR
+        pub: Research and Markets
+        d: '2026'
+        url: https://www.researchandmarkets.com/reports/6244028/agentic-ai-monitoring-analytics-observability
+        key: true
+      - t: LangChain $300M Series C at $3B
+        pub: Sacra
+        d: '2026-11-13'
+        url: https://sacra.com/c/langchain
+        key: true
+      - t: ClickHouse raised $400M, acquired Langfuse
+        pub: SiliconANGLE
+        d: '2026-01-16'
+        url: https://siliconangle.com/?p=728064
+        key: false
+      - t: Coval total $31M
+        pub: SiliconANGLE
+        d: '2026-06-25'
+        url: https://siliconangle.com/?p=773355
+        key: false
+    - - t: Arize $70M Series C with Datadog and PagerDuty
+        pub: TechCrunch
+        d: '2025-02-20'
+        url: https://techcrunch.com/2025/02/20/arize-ai-hopes-it-has-first-mover-advantage-in-ai-observability
+        key: false
+      - t: Braintrust raised its first $3M in September 2023
+        pub: TechCrunch
+        d: '2023-09-28'
+        url: https://techcrunch.com/2023/09/28/the-newest-new-thing-continuous-feedback-platforms-that-keep-bad-results-from-ai-created-code-from-making-it-into-production
+        key: false
+      - t: LangChain $125M round, unicorn valuation
+        pub: TechCrunch
+        d: '2025-10-21'
+        url: https://techcrunch.com/2025/10/21/open-source-agentic-startup-langchain-hits-1-25b-valuation
+        key: false
+      - t: LangSmith ARR $12M-$16M mid-2025
+        pub: TechCrunch
+        d: '2025-07-08'
+        url: https://techcrunch.com/2025/07/08/langchain-is-about-to-become-a-unicorn-sources-say
+        key: false
+      - t: Patronus AI $50M Series B
+        pub: TechCrunch
+        d: '2026-06-25'
+        url: https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents
+        key: true
+      - t: Dynatrace $915M for Arize, Arize raised $131M
+        pub: TechTarget
+        d: '2026-08-13'
+        url: https://www.techtarget.com/it-strategy/news/366648773/Dynatrace-acquires-Arize-for-AI-agent-development
+        key: false
+      - t: Coval runs tens of millions of simulated tests on voice agents
+        pub: The Next Web
+        d: '2026-06-25'
+        url: https://thenextweb.com/news/coval-28m-series-a-voice-ai-testing
+        key: false
+      - t: Laminar $3M seed, customers Browser Use and OpenHands
+        pub: The SaaS News
+        d: '2026-03-18'
+        url: https://www.thesaasnews.com/news/laminar-raises-3-million-seed-round
+        key: false
+      - t: 52% run evals
+        pub: Towardsai
+        d: '2026'
+        url: https://pub.towardsai.net/your-ai-agents-have-dashboards-they-dont-have-tests-f61d16ac4f7b
+        key: false
+      - t: GenAI conventions moved to semantic-conventions-genai with…
+        pub: Towardsai
+        d: '2026-06-12'
+        url: https://pub.towardsai.net/tracing-ai-agents-what-otels-genai-spans-actually-capture-560fafc96de2
+        key: false
+      - t: LangChain $300M at $3B, 7,000 organizations on LangSmith
+        pub: Unite.AI
+        d: '2026-11-13'
+        url: https://www.unite.ai/?p=517318
+        key: false
+      - t: Patronus revenue up 15x in a year (company claim)
+        pub: ValueAdd VC
+        d: '2026-06-25'
+        url: https://valueaddvc.com/pulse/patronus-ai-50m-series-b-agent-testing-2026
+        key: false
+      - t: $15B valuation
+        pub: WebProNews
+        d: Jan 2026
+        url: https://www.webpronews.com/clickhouse-acquires-langfuse-raises-400m-at-15b-valuation-for-ai-push
+        key: false
+      - t: Datadog 850+ AI customers
+        pub: Zacks
+        d: '2026-11-04'
+        url: https://www.zacks.com/stock/news/3024643/datadog-q3-earnings-revenues-surpass-estimates-both-rise-y-y
+        key: true

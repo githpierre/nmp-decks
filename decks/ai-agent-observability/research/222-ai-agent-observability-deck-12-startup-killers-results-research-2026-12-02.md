@@ -174,7 +174,7 @@ t:
   11: "TALENT\nRAIDS"
   0: They fail when free users never turn into paying ones
   9: They fail when a lab hires the team away
-  5: BUNDLING
+  5: "PLATFORM\nBUNDLING"
   3: They fail when Datadog or the clouds add the same feature
   14: "THIN\nFEATURES"
   12: They fail when a single feature is all they sell

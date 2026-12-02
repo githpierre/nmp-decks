@@ -94,7 +94,7 @@ ed148p:
     text: Observability becomes agent infrastructure
     impact: 2.0
   note:
-  - We kept the events we believe pushed AI agent observability forward the most
+  - We kept the events we believe pushed agent observability forward most
   - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
   handle: ai-agent-observability
@@ -102,8 +102,66 @@ ed168p:
 
     investors put their money this past year?'
   note:
-  - We added up every equity round of AI agent observability startups in our tracker over the last twelve months
-  - by category of our market definition, and rounds with no public amount count as zero here
+  - We added up every equity round of agent observability startups in our tracker this past year
+  - by category of our market definition, and rounds with no public amount count as zero
+  rows:
+  - name: Lifecycle platforms
+    names:
+    - LangChain
+    v: $300M
+    pct: 45% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/langchain.png
+  - name: Evals and testing
+    names:
+    - Braintrust
+    - Patronus AI
+    v: $184M
+    pct: 28% of total
+    w: 61.4
+    logos:
+    - src: ../../assets/logos/braintrust.png
+    - src: ../../assets/logos/patronus-ai.png
+    - src: ../../assets/logos/fav/plurai.png
+  - name: Production monitoring
+    names:
+    - Raindrop
+    - Fiddler AI
+    v: $77M
+    pct: 12% of total
+    w: 25.8
+    logos:
+    - src: ../../assets/logos/raindrop.png
+    - src: ../../assets/logos/fiddler-ai.png
+    - src: ../../assets/logos/chatsee-ai.png
+  - name: Cost and usage analytics
+    names:
+    - Nebuly
+    - Portkey
+    v: $71M
+    pct: 11% of total
+    w: 23.7
+    logos:
+    - src: ../../assets/logos/fav/nebuly.png
+    - src: ../../assets/logos/portkey.png
+    - src: ../../assets/logos/respan.png
+  - name: Voice and chat QA
+    names:
+    - Coval
+    v: $28M
+    pct: 4% of total
+    w: 9.3
+    logos:
+    - src: ../../assets/logos/coval.png
+  - name: Tracing and replay
+    names:
+    - Laminar
+    v: $3M
+    pct: under 1% of total
+    w: 1.0
+    logos:
+    - src: ../../assets/logos/laminar-2.png
 ed171p:
   title: 'Who are the top companies
 
@@ -178,12 +236,12 @@ ed171p:
   - Challengers
   - Newcomers
   rows:
-  - Tracing $3 |
+  - Tracing
   - Eval & quality
   - Gateway obs
   note:
-  - We placed private pure players by their main product and their stage, from funding news, company websites and the press
-  - We left out listed companies and incumbents like Datadog, Dynatrace, with all the sources at the end of the report
+  - We placed private pure players by main product and stage, from funding news and websites
+  - We left out listed incumbents like Datadog and Dynatrace, with all the sources at the end
 ed209p:
   title: 'Why might Braintrust lead
 
@@ -257,21 +315,21 @@ ed007p:
 
     in AI agent observability?'
   TL:
-    name: Datadog
-    src: ../../assets/logos/pp_live/ai-agent-observability/s01-00.png
-    text: offers agent observability, but most revenue remains general application and infrastructure monitoring
+    name: ServiceNow
+    src: ../../assets/logos/servicenow.png
+    text: bought Traceloop for agent tracing, but it sells IT workflows and AI governance, not observability tools
   TR:
-    name: LangChain
-    src: ../../assets/logos/pp_live/ai-agent-observability/s01-02.png
-    text: builds agent runtimes and orchestration, while observability is only one supporting product in the stack
+    name: OpenAI
+    src: ../../assets/logos/openai.png
+    text: traces agents built with its own SDK and bought Promptfoo, but it is a model lab, not a monitoring vendor
   BL:
-    name: Traceloop
-    src: ../../assets/logos/pp_live/ai-agent-observability/s01-09.png
-    text: provides agent tracing via OpenLLMetry, but now sits inside a broader ServiceNow AI governance platform
+    name: Splunk
+    src: ../../assets/logos/splunk.png
+    text: now sells AI agent monitoring with Galileo, but most of its revenue comes from logs and security
   BR:
-    name: Helicone
-    src: ../../assets/logos/pp_live/ai-agent-observability/s01-10.png
-    text: tracks LLM and agent traffic but also operates as an AI gateway and moved into maintenance mode in 2026
+    name: ClickHouse
+    src: ../../assets/logos/clickhouse.png
+    text: owns Langfuse, but its main business is an analytics database used for every kind of data
   caption:
   - Distance to the center reflects how central each company is to AI agent observability
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -284,6 +342,8 @@ ed007p:
   - ../../assets/logos/pp_live/ai-agent-observability/s01-07.png
   - ../../assets/logos/pp_live/ai-agent-observability/s01-08.png
   - ../../assets/logos/pp_live/ai-agent-observability/s01-11.png
+  - ../../assets/logos/datadog.png
+  - ../../assets/logos/langchain.png
   inside_xy:
   - src: ../../assets/logos/pp_live/ai-agent-observability/s01-01.png
     x: 543.0
@@ -315,11 +375,201 @@ ed052p:
 
     AI agent observability still grow?'
   lead: ''
-  condition: To grow this fast, agent use must expand in production while observability proves it can reduce failures, cost and debugging time across complex
-    workflows.
+  condition: Yes, if agents keep moving into production and monitoring proves it cuts failures, debugging time and token bills. Bundling by big platforms and free open-source tools could slow the growth of paid tools.
   note:
-  - We compared forecasts from Meticulous Research, Research and Markets and Grand View Research
-  - We adjusted each one to our own definition, and all the sources are included at the end of the report
-  size: 1.8
-  cagr: 23
-  y0: null
+  - We applied the realistic 30% growth of the previous slide to our estimate of $700M for the market in 2026
+  - Rates of 40% and 20% would give about $20B and $4.3B in 2036, with all the sources at the end of the report
+  size: 0.7
+  cagr: 30
+  y0: 2026
+ed058:
+  type: pp_pains
+  title: 'Which AI agent observability
+
+    problems are still unsolved?'
+  auds:
+  - Agent developers
+  - AI platform teams
+  - ML engineers
+  - SRE teams
+  - Security teams
+  pains:
+  - - Agent failures hide inside long multi step traces
+    - - 3
+      - 2
+      - 2
+      - 1
+      - 2
+  - - Tool errors look successful at the HTTP layer
+    - - 2
+      - 3
+      - 1
+      - 2
+      - 2
+  - - Evaluation scores vary across judges and prompts
+    - - 2
+      - 1
+      - 3
+      - 2
+      - 1
+  - - Trace volume becomes expensive at production scale
+    - - 1
+      - 2
+      - 2
+      - 3
+      - 2
+  - - Sensitive prompts complicate logging and retention
+    - - 2
+      - 2
+      - 1
+      - 2
+      - 3
+  - - Teams struggle to link quality failures to releases
+    - - 3
+      - 1
+      - 2
+      - 2
+      - 1
+  note:
+  - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+ed099p:
+  title: 'Which AI agent observability players
+
+    can already do the most today?'
+  companies:
+  - name: LangSmith
+    src: ../../assets/logos/langchain.png
+  - name: Langfuse
+    src: ../../assets/logos/langfuse.png
+  - name: Opik
+    src: ../../assets/logos/opik.png
+  - name: Braintrust
+    src: ../../assets/logos/braintrust.png
+  - name: Datadog
+    src: ../../assets/logos/datadog.png
+  features:
+  - header: Agent|traces
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Tool call|view
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Online|evals
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Cost|tracking
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: OTel|ingest
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Self|host
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+  - header: Alerts|SLOs
+    values:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  note:
+  - We checked each company’s website, filings and press releases, feature by feature
+  - A pink mark means the feature is there, with all the sources at the end of the report
+ed142p:
+  title: 'What are the biggest threats
+
+    to the AI agent observability market?'
+  events:
+  - text: OpenAI and other model providers bundle tracing into agent platforms, reducing demand for separate observability products
+    odds: 60
+    impact: 3
+  - text: OpenTelemetry standardizes GenAI traces, making backends easier to switch and reducing lock-in for agent observability vendors
+    odds: 60
+    impact: 2
+  - text: Datadog, Splunk and other APM incumbents absorb agent tracing, pushing specialist vendors into narrower evaluation niches
+    odds: 55
+    impact: 3
+  - text: Customers consolidate evaluation, guardrails and tracing into one platform, forcing stand-alone observability tools to discount
+    odds: 50
+    impact: 2
+  - text: Trace volumes grow faster than budgets, leading teams to sample aggressively and keep only errors instead of full trajectories
+    odds: 50
+    impact: 1
+  - text: Enterprises limit prompt and tool-call logging for privacy reasons, reducing the depth and value of production agent traces
+    odds: 45
+    impact: 2
+  - text: New rules restrict retention of model inputs and outputs, weakening historical analysis for regulated agent deployments
+    odds: 30
+    impact: 1
+  - text: Agent frameworks stabilize and fail less often, lowering debugging intensity and reducing observability spend per deployed agent
+    odds: 25
+    impact: 2
+  note:
+  - We listed the events that could slow agent observability down, from company news and analysts
+  - Odds and impact are our own estimates, and all the sources we used are at the end of the report
+ed047p:
+  type: pp_donutv
+  variant: B
+  title: 'How is the AI agent observability
+
+    market split between its categories?'
+  cats:
+  - name: Lifecycle platforms
+    p: 30
+    logos:
+    - ../../assets/logos/langchain.png
+    - ../../assets/logos/datadog.png
+  - name: Evals and testing
+    p: 24
+    logos:
+    - ../../assets/logos/braintrust.png
+    - ../../assets/logos/patronus-ai.png
+  - name: Tracing and replay
+    p: 16
+    logos:
+    - ../../assets/logos/langfuse.png
+    - ../../assets/logos/laminar-ai.png
+  - name: Production monitoring
+    p: 14
+    logos:
+    - ../../assets/logos/raindrop.png
+    - ../../assets/logos/fiddler-ai.png
+  - name: Cost and usage analytics
+    p: 9
+    logos:
+    - ../../assets/logos/portkey.png
+    - ../../assets/logos/helicone.png
+  - name: Voice and chat QA
+    p: 7
+    logos:
+    - ../../assets/logos/coval.png
+    - ../../assets/logos/hamming-ai.png
+  note:
+  - We weight the companies of our base by the size of the leaders in each category, as no source splits it
+  - Platforms like LangSmith earn the most and evals count the most startups, so these are our estimates

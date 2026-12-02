@@ -20,7 +20,7 @@ title: What are the market size estimates from different sources online?
 rows:
 - firm: "Research and\nMarkets"
   value: $ 1.1 B
-  comment: "Their 2026 figure covers agentic AI monitoring, analytics and observability tools, services included. We treat it as the high end of our range."
+  comment: "Their 2026 figure covers agentic AI monitoring and observability tools, services included. We treat it as our high end."
 - firm: "Mordor\nIntelligence"
   value: $ 715 M
   comment: "They put agentic AI monitoring tools at $550 million in 2025, growing 30.1% a year. We roll it to 2026 and use it as our anchor."

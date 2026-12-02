@@ -1,0 +1,117 @@
+# Research import re, jsonport
+
+163 answers parsed, 0 YAML errors, 113 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 11 vs 20; no sources
+- **ed010**: no sources
+- **ed011**: length 28: 13 vs 24; no sources
+- **ed014**: no sources
+- **ed015**: no sources
+- **ed016**: length 15: 47 vs 35; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed039p**: status no_data: No Google Trends export was provided for this market, and recent search curves are distorted by Google's mid-2025 counting change. The slide is 
+- **ed039p**: dropped: no data
+- **ed041**: no sources
+- **ed044**: length 15: 72 vs 56; length 6: 47 vs 74
+- **ed045**: no sources
+- **ed047p**: cats: 6 items vs 3; no sources
+- **ed048**: status no_data: The layout has three category slots and this market uses six categories. Merging them would contradict the category names used everywhere else i
+- **ed048**: dropped: no data
+- **ed051**: no sources
+- **ed054**: no sources
+- **ed055**: length 7: 107 vs 65; length 10: 92 vs 58; length 13: 101 vs 67; length 16: 99 vs 67; length 19: 101 vs 59; length 22: 104 vs 60; no sources
+- **ed056**: length 6: 20 vs 30; length 27: 25 vs 34; length 31: 23 vs 31; length 16: 21 vs 34; length 37: 24 vs 33; length 35: 22 vs 30; no sources
+- **ed057**: length 23: 21 vs 36; length 8: 23 vs 34; length 6: 21 vs 32; length 29: 19 vs 28; length 12: 20 vs 30; length 33: 18 vs 33; length 18: 21 vs 30; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 17: 13 vs 21; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 10 vs 20; length 17: 15 vs 21; no sources
+- **ed064-s2**: length 15: 46 vs 65; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 14 vs 20; length 17: 14 vs 21; no sources
+- **ed064-s3**: length 15: 47 vs 65; no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: no sources
+- **ed064-s4**: no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 14: 13 vs 20; length 17: 11 vs 21; no sources
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed095**: length 5: 94 vs 71; length 30: 79 vs 60; no sources
+- **ed096**: no sources
+- **ed097**: no sources
+- **iv_pipeline**: length 34: 60 vs 44
+- **ed101**: length 18: 65 vs 87; no sources
+- **ed102**: no sources
+- **ed103**: no sources
+- **ed104**: length 9: 11 vs 22; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 9: 27 vs 41; length 6: 29 vs 40; length 12: 28 vs 41; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 13 vs 20; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 6: 28 vs 40; length 10: 25 vs 35; length 12: 26 vs 41; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 9: 26 vs 41; length 7: 24 vs 39; length 12: 26 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 8: 14 vs 20; length 16: 88 vs 118; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 9: 29 vs 41; length 7: 26 vs 39; length 13: 25 vs 34; length 12: 26 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 7: 98 vs 131; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 6: 26 vs 40; length 8: 33 vs 26; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: length 7: 95 vs 131; no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 9: 30 vs 41; length 8: 34 vs 26; no sources
+- **ed133**: no sources
+- **ed140**: no sources
+- **ed141**: no sources
+- **ed143**: length 22: 13 vs 22; length 18: 14 vs 20; no sources
+- **ed144**: length 22: 13 vs 22; length 14: 12 vs 21; no sources
+- **ed145**: no sources
+- **ed149**: no sources
+- **ed151**: no sources
+- **ed152**: no sources
+- **ed153**: length 11: 56 vs 79; no sources
+- **ed154**: no sources
+- **ed172**: no sources
+- **ed174**: no sources
+- **ed175**: no sources
+- **ed177**: no sources
+- **ed178**: no sources
+- **ed182**: no sources
+- **ed184**: no sources
+- **ed186**: no sources
+- **ed188**: status no_data: Only LangChain ($3B round) and Weights & Biases (about $1.7B buyout) clearly passed $1B among the companies of this market, and Datadog is a lis
+- **ed188**: dropped: no data
+- **ed189**: status no_data: Same reason as ed188, too few companies passed $1B to fill the timeline.
+- **ed189**: dropped: no data
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3; no sources
+- **ed200**: no sources
+- **ed206**: no sources
+- **ed213**: no sources
+- **ed214**: no sources

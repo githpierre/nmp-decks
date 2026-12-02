@@ -7,11 +7,11 @@ section: Market challenges
 title: What do newcomers often miss here?
 note: We grouped recurring issues from vendor news, buyer surveys and acquisitions. Agent observability grows fast, but much of its value is being bundled into larger platforms.
 t:
-  17: Tracing is easy to copy, so money sits in evals and alerts that catch real errors
+  17: Anyone can copy tracing, so the money sits in evals and alerts that catch errors
   25: 'Free open-source tools set the price floor: Langfuse costs nothing to self-host'
   28: Buyers already pay Datadog or Dynatrace, and both now sell agent monitoring too
   21: Most traces hold customer data, so privacy reviews slow every large enterprise deal
-  23: Model labs ship free tracing and evals in their own consoles for agents
+  23: Model labs now ship free tracing and evals in their own consoles
 sources:
   - claim: "Langfuse remains MIT open source and self-hostable"
     url: https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability
@@ -140,9 +140,9 @@ note: We used published pricing and documentation from LangSmith, Braintrust, La
 t:
   7: "ADD TRACING\n\n\nAn engineer adds an SDK or OpenTelemetry in an afternoon. Free tiers cover about 5,000 traces a month."
   8: "BUILD EVALS\n\n\nThe team turns real traces into test sets and scores each change before release, over a few weeks."
-  9: "SECURITY REVIEW\n\n\nSecurity and legal check where traces live. Big buyers often want self-hosting or a private cloud."
+  9: "REVIEW\n\n\nSecurity and legal check where traces live. Big buyers often want self-hosting or a private cloud."
   11: "PAID CONTRACT\n\n\nThe team signs seats or usage plans, from $39 a seat or $249 a month up to custom enterprise deals."
-  10: "SHORTCUTS\n\n\nTeams already on Datadog or AWS can switch on agent monitoring there, but pay by span volume."
+  10: "ADD-ONS\n\n\nTeams already on Datadog or AWS can switch on agent monitoring there, but pay by span volume."
 sources:
   - claim: "LangSmith Developer 5k traces free, Plus $39 per seat"
     url: https://inference.net/content/langsmith-pricing/

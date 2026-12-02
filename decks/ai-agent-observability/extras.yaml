@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: ed104, one platform for every team, which changes how vendors charge
   slide:
     id: pp_s06
     type: pp_value
@@ -16,22 +16,337 @@
     - fee
     groups:
     - name: Usage-based traces
-      x: 0.2
-      y: 0.2
+      x: 0.22
+      y: 0.25
       logos:
       - src: ../../assets/logos/pp_live/ai-agent-observability/s06-03.png
       - src: ../../assets/logos/pp_live/ai-agent-observability/s06-04.png
     - name: Seats plus usage
-      x: 0.5
+      x: 0.45
       y: 0.5
       logos:
       - src: ../../assets/logos/pp_live/ai-agent-observability/s06-02.png
     - name: Enterprise contract
-      x: 0.82
-      y: 0.85
+      x: 0.68
+      y: 0.78
       logos:
       - src: ../../assets/logos/pp_live/ai-agent-observability/s06-00.png
       - src: ../../assets/logos/pp_live/ai-agent-observability/s06-01.png
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: Consolidation list
+    url: https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026
+    date: '2026'
+    quote: Langfuse is part of ClickHouse, Promptfoo is part of OpenAI, Galileo is part of Cisco
+  - claim: Dynatrace-Arize $915M
+    url: https://www.dynatrace.com/news/press-release/dynatrace-intends-to-acquire-arize/
+    date: '2026-08-13'
+    quote: acquire Arize in a cash and stock transaction valued at $915 million
+  - claim: Traceloop $60M-$80M
+    url: https://www.calcalistech.com/ctechnews/article/sjghwiqf11e
+    date: '2026-03-02'
+    quote: ServiceNow buys Traceloop in $60-$80 million deal
+  slide:
+    id: xs_arize
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-08
+    title: 'Dynatrace agreed to pay $915M for Arize,
+
+      about seven times the money it raised'
+    headline: The largest price yet for an agent observability company
+    stats:
+    - v: $915M
+      l: Cash and stock agreed by Dynatrace in August 2026
+    - v: $131M
+      l: Money Arize had raised since its founding in 2020
+    - v: 7x
+      l: Price paid against the funding the company raised
+    story: A listed monitoring group paid a large premium for agent evals and tracing, a sign of a hot market. Buyers now see watching AI agents as core infrastructure.
+    note:
+    - We used the Dynatrace release of August 13, 2026 and Arize funding records
+    - The 7x is $915M divided by $131M, and the deal mixes cash with replacement shares
+- after: xs_arize
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: $300M at $3B
+    7: None
+    000 organizations: None
+    url: https://cryptobriefing.com/langchain-raises-300-million-3-billion-valuation/
+    date: '2026-11-13'
+    quote: LangChain has raised $300 million at a $3 billion valuation.
+  slide:
+    id: xs_langchain
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'LangChain raised $300M at a $3B value
+
+      as 7,000+ groups use LangSmith'
+    items:
+    - value: $300M
+      label: Raised in its Series C in November 2026, led by Alphabet’s CapitalG
+    - value: $3B
+      label: Valuation after the round, 2.4 times its value of October 2025
+    - value: 7,000+
+      label: Organizations that use LangSmith, its paid platform for agents
+    why: This is a sign of a hot market because investors more than doubled the value of the best-known agent platform in about a year, led by Alphabet.
+    note: We used LangChain’s November 2026 announcement and coverage by Sacra. The count of organizations is not a count of paying customers
+- after: xs_langchain
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: Consolidation list
+    url: https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026
+    date: '2026'
+    quote: Langfuse is part of ClickHouse, Promptfoo is part of OpenAI, Galileo is part of Cisco
+  - claim: Dynatrace-Arize $915M
+    url: https://www.dynatrace.com/news/press-release/dynatrace-intends-to-acquire-arize/
+    date: '2026-08-13'
+    quote: acquire Arize in a cash and stock transaction valued at $915 million
+  - claim: Traceloop $60M-$80M
+    url: https://www.calcalistech.com/ctechnews/article/sjghwiqf11e
+    date: '2026-03-02'
+    quote: ServiceNow buys Traceloop in $60-$80 million deal
+  slide:
+    id: xs_deals
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-08
+    title: 'Six agent observability specialists
+
+      were bought by bigger groups in 2026'
+    headline: Acquisitions announced from January to August 2026
+    stats:
+    - v: '6'
+      l: Specialists bought from January to August 2026
+    - v: $915M
+      l: Largest price, paid by Dynatrace for Arize
+    - v: $80M
+      l: Top of the reported price range for Traceloop
+    story: Platforms now pay to own the layer that watches AI agents, a sign of a hot market. Buyers include ClickHouse, ServiceNow, OpenAI, Cisco and Dynatrace.
+    note:
+    - We used the buyers’ releases and the press for six deals announced in 2026
+    - Most prices were not disclosed, so we show only the two that were made public
+- after: xs_deals
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: $150M to $800M
+    url: https://multiples.vc/private-comps/braintrust
+    date: '2026-02-17'
+    quote: grown 5.3x from $150M at its Series A in October 2024 to $800M in February 2026
+  slide:
+    id: xs_braintrust
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-02
+    title: 'Braintrust’s valuation rose from $150M
+
+      to $800M in 16 months'
+    t:
+      9: $150M
+      10: OCT 2024
+      12: $800M
+      13: FEB 2026
+      15: ×5.3
+      16: WHY IT IS HOT
+      17: 'Investors paid five times more for the same company in under a year and a half, a sign of a hot market.
+
+
+
+        Notion, Stripe, Replit and Ramp use it to test and trace their AI agents before and after each release.'
+    vbars:
+    - 150
+    - 800
+    note: We used the post-money values reported for the Series A of October 2024 and the Series B of February 2026
+- after: xs_braintrust
+  link: ed032, signal 5 of the list
+  sources:
+  - claim: $15M seed
+    url: https://raindrop.ai/blog/seed-round
+    date: '2025-12-02'
+    quote: Announcing Our $15M Seed Round
+  - claim: total $50M
+    url: https://www.citybiz.co/article/905526/raindrop-raises-series-a-bringing-total-funding-to-50-million/
+    date: '2026-09-17'
+    quote: bringing total funding for the San Francisco-based AI agent reliability company to $50 million
+  slide:
+    id: xs_raindrop
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-09
+    title: 'Raindrop went from $15M to $50M
+
+      of funding in nine months'
+    t:
+      9: $15M
+      10: DEC 2025
+      12: $50M
+      13: SEP 2026
+      15: ×3.3
+      16: WHY IT IS HOT
+      17: 'Investors came back within a year to fund live monitoring of AI agents, a sign of a hot market.
+
+
+
+        Vercel, Clay and Framer run Raindrop on the live traffic of their own agents to catch silent failures.'
+    vbars:
+    - 15
+    - 50
+    note: We used Raindrop’s seed announcement of December 2025 and its Series A of September 2026, total funding
+- after: xs_raindrop
+  link: ed032, signal 6 of the list
+  sources:
+  - claim: 850 AI customers
+    39 over $1M: None
+    url: https://www.zacks.com/stock/news/3024408/ddog-q3-earnings-call-highlights-ai-growth-and-customer-renewals
+    date: '2026-11-04'
+    quote: Pomel reported more than 850 AI customers, including 39 spending over $1 million annually.
+  - claim: one-third of customers use an AI product
+    url: https://zacks.com/stock/news/3024408/ddog-q3-earnings-call-highlights-ai-growth-and-customer-renewals
+    date: '2026-11-04'
+    quote: Approximately one-third of customers use at least one AI product
+  slide:
+    id: xs_datadog
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Datadog now counts more than
+
+      850 AI customers'
+    items:
+    - value: 850+
+      label: AI customers in late September, against about 750 in late June
+    - value: '39'
+      label: AI customers that each spend more than $1M a year on Datadog
+    - value: 1/3
+      label: Share of all its customers using at least one of its AI products
+    why: This is a sign of a hot market because the largest monitoring company adds AI customers every quarter, and they pay to watch AI in production.
+    note: We used Datadog’s results and earnings call for the third quarter of 2026, published in November 2026
+- after: xs_datadog
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: $50M Series B
+    $70M total: None
+    url: https://thenextweb.com/news/patronus-ai-50m-series-b-agent-simulation
+    date: '2026-06-26'
+    quote: The deal brings Patronus to $70m in total funding.
+  - claim: revenue up 15x
+    url: https://valueaddvc.com/pulse/patronus-ai-50m-series-b-agent-testing-2026
+    date: '2026-06-25'
+    quote: 15x revenue growth and 'nearly insatiable' demand
+  slide:
+    id: xs_patronus
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-06
+    title: 'Patronus AI says its revenue grew
+
+      more than 15 times in a year'
+    cards:
+    - name: FEBRUARY 2025
+      stats:
+      - v: $20M
+        l: raised in all so far
+      - v: '2023'
+        l: year it was founded
+    - name: JUNE 2026
+      hl: true
+      stats:
+      - v: $70M
+        l: raised in all after its Series B
+      - v: 15x
+        l: revenue growth in a year
+    story: Agent testing went from a research topic to a fast-growing budget line, a sign of a hot market. Datadog and Samsung joined its latest round.
+    note:
+    - We used TechCrunch for February 2025 and the June 2026 Patronus AI announcement
+    - The 15x revenue growth is a company claim, not an audited figure for the year
+- after: ed136
+  link: ed136, only about half of agent teams run any evals yet
+  sources:
+  - claim: 89% observability
+    52% evals: None
+    url: https://dev.to/syncsoftai/the-eval-gap-your-agent-has-observability-but-no-idea-if-its-any-good-1551
+    date: '2026'
+    quote: 89% of teams running agents in production have implemented observability, but only 52% have implemented evaluations
+  slide:
+    id: xs_evals
+    type: share_waffle
+    section: Market challenges
+    title: 'Only 52% of organizations test their agents
+
+      with evals, against 89% that trace them'
+    'on': Run evals
+    'off': No evals yet
+    unit: organizations
+    years:
+    - x: LATE 2025
+      k: 52
+      n: 100
+      p: 52
+    big: 52%
+    kicker: WHAT IT MEANS
+    story: Most teams can see what their agents did, but far fewer check whether it was right. That gap slows adoption and is the opening that evals vendors sell into.
+    note:
+    - We used LangChain’s survey of more than 1,300 practitioners, run in November and December 2025
+    - The survey reaches people close to LangChain, so the shares may be higher than in the whole market
+- after: ed206
+  link: 'ed206, strategic exit: they win when a big platform buys them at a premium'
+  sources:
+  - claim: raised $6.1M
+    url: https://www.mexc.com/news/840455
+    date: 2026-03
+    quote: Traceloop previously raised $6.1 million
+  - claim: $60M-$80M
+    url: https://www.calcalistech.com/ctechnews/article/sjghwiqf11e
+    date: '2026-03-02'
+    quote: ServiceNow buys Traceloop in $60-$80 million deal
+  slide:
+    id: xs_traceloop
+    type: sx_faceoff
+    section: Startup strategies
+    title: 'Traceloop sold for up to $80M
+
+      after raising only $6.1M'
+    cards:
+    - name: MONEY RAISED
+      stats:
+      - v: $6.1M
+        l: raised before the sale
+      - v: '2022'
+        l: year it was founded
+    - name: MARCH 2026
+      hl: true
+      stats:
+      - v: $80M
+        l: top of the reported price
+      - v: 13x
+        l: price against money raised
+    story: A tiny team built an open-source standard that a large buyer wanted. Owning a standard can be worth more than a large sales team or big funding.
+    note:
+    - We used Traceloop’s disclosed funding and the price range reported by Calcalist
+    - The 13x uses the top of the $60M to $80M range, the low end gives about 10x
