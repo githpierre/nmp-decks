@@ -169,9 +169,9 @@ title: What signals suggest the market is hot right now?
 note: We picked seven recent signals of money, trials, deals and public funding. Each one is shown in detail on the next seven slides.
 t:
   5: NewLimit raised $435M at a $3.1B value in June
-  7: Retro Bio reached a $1.8B valuation in May
-  9: Life Bio dosed the first cell reset patient
-  11: Q1 2026 funding was 56% above Q1 2025
+  9: Retro Bio reached a $1.8B valuation in May
+  11: Life Bio dosed the first cell reset patient
+  7: Q1 2026 funding was 56% above Q1 2025
   13: ARPA-H put up to $144M into aging trials
   15: Loyal raised $100M near its first FDA approval
   19: Lilly and Novo showed GLP-1 aging clock data

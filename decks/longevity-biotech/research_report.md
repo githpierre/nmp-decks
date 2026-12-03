@@ -82,7 +82,7 @@
 - **ed108-s4**: no sources
 - **ed109-s4**: length 7: 28 vs 39; length 6: 27 vs 40; no sources
 - **ed106-s5**: no sources
-- **ed107-s5**: length 7: 97 vs 131; length 8: 10 vs 20; length 16: 88 vs 118; length 19: 81 vs 111; no sources
+- **ed107-s5**: length 8: 10 vs 20; length 16: 88 vs 118; length 19: 81 vs 111; no sources
 - **ed108-s5**: no sources
 - **ed109-s5**: length 9: 28 vs 41; no sources
 - **ed106-s6**: no sources

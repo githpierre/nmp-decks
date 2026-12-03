@@ -490,3 +490,10 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - A live twin copies the live slide, but not its defects: the live S10 had a blank tile (NewLimit's logo pasted off the tile), three logos piled on one another and OCR garbage as row labels. The twin is corrected (logo in its tile, one tile per logo, row labels read on the image) and the live image is replaced at delivery. Check: OCR GARBLE now flags « =u », 4 short capital words in a row and an S10 row label that does not start with a capital.
 - A short company name that is only digits names nobody (« 199 Biotechnologies » became « 199 » in ed167): co_short keeps the full name. Check: make_db_slides co_short.
 - A live twin risk that a fresh fact contradicts is rewritten (S07 « funding keeps falling » while Q1 2026 was up 56%): the twin says « funding falls back after the 2026 rebound », the live S07 is replaced at delivery.
+
+## Fraud prevention, first build (3 Dec 2026)
+- The signals list (ed032) reads its 7 texts in the order 5, 9, 11, 7, 13, 15, 19 (left to right, then the second row), not in key order. Signal N of the list is the subject of SIGNAL slide N. Check: SIGNAL ORDER now also compares each list text with the title of its SIGNAL slide (it caught Longevity too, fixed and rebuilt).
+- Key sources come in pages of 5: sources_key.yaml has 5, 10, 15 or 20 rows. A part-filled page kept the rows of the reference deck. Check: build_sources.py stops on a row count that is not a multiple of 5.
+- A category name inside a sentence of db_text is in lower case (« ahead of account and identity fraud »). make_db_slides.py lowers {db.catN} when it is not at the start of a sentence.
+- A series whose later page had no data is renumbered (ed192 « 1/2 » alone once ed195 was dropped): import_research.py does it before SERIES MIXED.
+- OCR row labels of a live S10 (« De eT ee ee eee | FF ») are refused: OCR GARBLE checks each row label for real words.

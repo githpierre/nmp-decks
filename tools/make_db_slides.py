@@ -241,8 +241,11 @@ def main():
         ry = [r for r in R if r['date'][:4] == y]; by = [r for r in ry if r['amt'] >= 1e8]
         F[f'n_{y}'] = len(ry); F[f'total_{y}'] = money(sum(r['amt'] for r in ry)); F[f'big_{y}'] = len(by)
     (ROOT / 'decks' / H / 'db_facts.yaml').write_text(yaml.dump(F, allow_unicode=True, sort_keys=False)); print('facts', F)
+    def _mid(x, m, v):   # a category name inside a sentence is lower case: « ahead of account and identity fraud », never « ahead of Account and… » (Fraud prevention, 3 Dec 2026)
+        if not m.group(1).startswith('cat') or not re.fullmatch(r'cat\d', m.group(1)) or re.search(r'(^|[.!?:]\s*|\n\s*)$', v[:m.start()]): return x
+        return ' '.join(w if (w.isupper() or any(c.isupper() for c in w[1:])) else w.lower() for w in x.split())
     def fill(v):
-        if isinstance(v, str): return re.sub(r'\{db\.(\w+)\}', lambda m: str(F[m.group(1)]), v)
+        if isinstance(v, str): return re.sub(r'\{db\.(\w+)\}', lambda m: _mid(str(F[m.group(1)]), m, v), v)
         if isinstance(v, dict): return {k: fill(x) for k, x in v.items()}
         if isinstance(v, list): return [fill(x) for x in v]
         return v

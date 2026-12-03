@@ -1,0 +1,190 @@
+ed156:
+  13: 2026 (OCT)
+  14: Casap raised a $56M Series B led by Base10 for its AI agents for financial operations {1|PR Newswire}
+  15: 2026 (OCT)
+  16: Overwatch Data raised a $15M Series A led by Mouro for its AI fraud and cyber threat intelligence {1|Overwatch Data}
+  17: 2026 (OCT)
+  18: Iridium Credit raised $3M led by Field for its AI fraud detection for consumer lending {1|This Week in Fintech}
+  19: 2026 (OCT)
+  20: Indemni raised a $4M seed round led by Field for its claims and B2B fraud {1|Field Ventures}
+  21: 2026 (SEP)
+  22: Marble raised a $7.4M Series A led by Smartfin for its fraud decisioning {1|Smartfinvc}
+  23: 2026 (SEP)
+  24: Baselayer raised a $35M Series A led by M13 for its account and identity fraud {1|FinTech Futures}
+  note: We list the latest equity rounds of fraud prevention startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed157:
+  14: 2026 (SEP)
+  15: iPiD raised a $16M Series A led by Foundation for its global payee verification infrastructure {1|iPiD}
+  16: 2026 (SEP)
+  17: Reality Defender raised an undisclosed round led by KPMG LLP for its deepfake and document fraud {1|Kpmg}
+  18: 2026 (AUG)
+  19: Apate.AI raised an $8.2M seed round led by Lobby for its AI scam call detection platform {1|Startup Daily}
+  20: 2026 (AUG)
+  21: Socure raised an undisclosed late-stage round led by Summit for its account and identity fraud {1|Socure}
+  22: 2026 (JUL)
+  23: Tangos AI raised a $20M seed round led by Red Dot for its fraud decisioning {1|PR Newswire}
+  24: 2026 (JUL)
+  25: Savi Security raised a $7M seed round led by Acrew for its scam and mule fraud {1|GlobeNewswire}
+  note: We list the latest equity rounds of fraud prevention startups in our tracker, from company releases and the press. Undisclosed means no amount was made public
+ed158:
+  bars:
+  - x: 2025 H1
+    v: 681
+    ann: Persona, $200M top round, in 14 rounds
+  - x: 2025 H2
+    v: 358
+    ann: SEON, $80M top round, in 13 rounds
+  - x: 2026 H1
+    v: 193
+    ann: Memcyco, $37M top round, in 15 rounds
+  - x: 2026 H2
+    v: 172
+    ann: Casap, $56M top round, in 12 rounds
+  note:
+  - We add up the disclosed equity rounds of the fraud prevention startups we track
+  - 2026 H2 runs to mid-November only, and rounds with no public amount count as zero
+ed159:
+  type: fundbars
+  t: null
+  bars:
+  - x: '2024'
+    v: 210
+    ann: Incognia, $31M top round, in 24 rounds
+  - x: '2025'
+    v: 1039
+    ann: Persona, $200M top round, in 27 rounds
+  - x: '2026'
+    v: 365
+    ann: Casap, $56M top round, in 27 rounds
+  note:
+  - We add up the disclosed equity rounds of fraud prevention startups in our database, complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to mid-November, and undisclosed rounds count as zero
+ed164:
+  type: fundbars
+  unit: pct
+  t: null
+  bars:
+  - x: '2024'
+    v: 15
+    ann: Incognia, $31M top round, out of 24 rounds
+  - x: '2025'
+    v: 19
+    ann: Persona, $200M top round, out of 27 rounds
+  - x: 2026 (YTD)
+    v: 15
+    ann: Casap, $56M top round, out of 27 rounds
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to mid-November for now
+ed165p:
+  rounds:
+  - name: Casap
+    amt: 56000000
+    date: Q4 2026
+    stage: Series B
+  - name: Memcyco
+    amt: 37000000
+    date: Q1 2026
+    stage: Series A
+  - name: Codoxo
+    amt: 35000000
+    date: Q4 2025
+    stage: Series C
+  - name: Baselayer
+    amt: 35000000
+    date: Q3 2026
+    stage: Series A
+  note:
+  - We listed the biggest equity rounds raised by fraud prevention startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+ed166p:
+  rounds:
+  - name: Socure
+    amt: 450000000
+    date: '2021'
+    stage: late-stage
+  - name: Forter
+    amt: 300000000
+    date: '2021'
+    stage: late-stage
+  - name: Incode
+    amt: 220000000
+    date: '2021'
+    stage: Series B
+  - name: Shift Technology
+    amt: 220000000
+    date: '2021'
+    stage: late-stage
+  note:
+  - We listed the biggest equity rounds raised by fraud prevention startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+ed167:
+  6: FRAUD DECISIONING
+  9: '18'
+  13: $553M
+  17: Quantexa, SEON, Feedzai, Sardine, Hawk, Tangos AI, Flagright
+  7: ACCOUNT AND IDENTITY FRAUD
+  11: '20'
+  15: $514M
+  19: Persona, Clearspeed, Memcyco, Baselayer, Incognia, MokN
+  8: SCAM AND MULE FRAUD
+  12: '17'
+  16: $242M
+  20: Doppel, Allure Security, Zepo Intelligence, Bolster, Heka
+  note: We used our tracker of 78 fraud prevention equity rounds announced since January 2024, worth about $1.6B. IPOs, debt and grants are left out
+ed169:
+  7: BESSEMER
+  10: '3'
+  14: $136M
+  18: Doppel (twice), Incognia
+  8: FORGEPOINT
+  12: '2'
+  16: $36M
+  20: Verituity, GetReal Security
+  9: ECAPITAL
+  13: '2'
+  17: $29M
+  21: Zepo Intelligence, Cleafy
+  26: FIELD
+  28: '2'
+  30: $7M
+  32: Indemni, Iridium Credit
+  27: FOUNDERS FUND
+  29: '1'
+  31: $200M
+  33: Persona
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 78 rounds
+ed205:
+  14: 2025 (FEB)
+  15: Sardine raised a $70M Series C led by Activant for its unify fraud scoring {1|Sardine}
+  16: 2025 (MAR)
+  17: Quantexa raised a $175M late-stage round led by Teachers Venture Growth for its use graph analytics {1|TechCrunch}
+  18: 2025 (APR)
+  19: Persona raised a $200M late-stage round led by Founders Fund for its account and identity fraud {1|Persona}
+  20: 2025 (SEP)
+  21: SEON raised an $80M Series C led by Sixth Street Growth for its fraud decisioning {1|SEON}
+  22: 2025 (OCT)
+  23: Feedzai raised a $75M growth equity round for its fraud detection and financial crime software {1|Feedzai}
+  24: 2025 (NOV)
+  25: Doppel raised a $70M Series C led by Bessemer for its autonomous brand impersonation detection and takedowns {1|Doppel}
+  note: We picked the biggest disclosed rounds of fraud prevention startups since 2024, from our tracker of rounds
+ed160:
+  6: Fraud decisioning took about 34% of the capital raised since 2024, ahead of account and identity fraud with about 32%
+  7: 71 of the 78 rounds since 2024 disclosed an amount, and the median disclosed round was $12M
+  8: US startups closed 46 of the 78 rounds and took $970M, about 60% of all the money raised since 2024
+  9: 2 rounds of $100M or more took 23% of the money, so a few big rounds take most of the capital
+  10: The $200M round of Persona is the biggest since 2024, ahead of the $175M round of Quantexa
+  11: Seed was the most common round, with 25 of the 78 rounds, ahead of Series A with 22 and Series B with 10
+  note: We drew these insights from our tracker of 78 fraud prevention equity rounds announced since January 2024, worth about $1.6B
+ed162:
+  6: 'BEFORE
+
+
+
+    Before 2024, the money went to a few leaders, as Socure raised $450M at $4.5B and Riskified listed at $3.3B in the 2021 boom.'
+  7: 'AFTER
+
+
+
+    Since 2024, 78 rounds raised $1.6B. Fraud decisioning takes the biggest share, ahead of account and identity fraud.'
+  note: We used our tracker of fraud prevention equity rounds, complete from January 2024, and company releases and the press

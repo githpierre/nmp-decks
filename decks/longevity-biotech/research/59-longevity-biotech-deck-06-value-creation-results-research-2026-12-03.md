@@ -441,7 +441,7 @@ t:
   5: 'HEART
 
     PATIENTS'
-  7: They are people with heart or kidney disease that gene therapies like Rejuvenate Bio's now target
+  7: They are people with heart or kidney disease, the first target of gene therapy firms like Rejuvenate Bio
   8: 'DOG
 
     OWNERS'

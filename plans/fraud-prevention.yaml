@@ -1,0 +1,102 @@
+name: Fraud Prevention
+handle: fraud-prevention
+uuid: 125
+date: '2026-12-03'
+today: 3 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, quantum, market research, EdTech, students,
+  teachers, school, AgriTech, farmers, farms, crops, livestock, bookkeeping, observability, tracing, LangChain, Datadog, aging, senolytics, reprogramming, Altos, NewLimit
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and filings (Forter, Riskified, Signifyd, Sift, SEON, Sardine, Alloy, Socure, Feedzai, Featurespace, BioCatch, Persona, Incode, Reality Defender, Pindrop, Shift Technology,
+  Trustpair, Tookitaki, NICE Actimize, FICO, Visa, Mastercard, Stripe Radar, Adyen), regulators and public data (FTC Consumer Sentinel, FBI IC3, UK Finance, UK PSR APP reimbursement, EBA and ECB payment
+  fraud reports, Nilson Report, CFPB), analyst and industry reports (Juniper Research, LexisNexis True Cost of Fraud, Javelin, Chargebacks911, Merchant Risk Council), and reputable press (Reuters, Bloomberg,
+  Financial Times, TechCrunch, Axios, American Banker, Finextra, PYMNTS, The Information).
+pain_segments:
+- Banks
+- Online merchants
+- Payment firms
+- Fintech apps
+- Insurance firms
+value_segments:
+- Fraud decisioning
+- Payment fraud
+- Account and identity fraud
+- Deepfake and document fraud
+- Scam and mule fraud
+- Claims and B2B fraud
+reask: []
+pierre_dropped: []
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+retarget: {}
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals on 2 lines, one-line
+    description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals, customers, regulation
+    or partnerships instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds and valuations (Sardine, Persona, SEON, Alloy, Reality Defender, Pindrop), acquisitions (Mastercard-Brighterion and Recorded Future, Visa-Featurespace, Experian-NeuroID, Thoma
+  Bravo-Darktrace, Signifyd, Socure-Effectiv), deepfake fraud cases (Arup $25M), regulation (UK APP reimbursement Oct 2024, EU PSR verification of payee, FTC impersonation rule), fraud loss records (FTC
+  $12.5B 2024, FBI IC3 $16.6B), agentic commerce and AI agents paying, bank consortia. Never Google searches (Google changed how it counts search terms in mid-2025).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, lost bank or merchant clients,
+  sales of the company for little, products pulled, lawsuits, regulators'' actions. Scope: fraud prevention companies, startups first (shutdowns, layoffs, down rounds, fire sales, founder fraud, lost bank
+  clients, regulators'' actions).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}. Dates as YYYY
+  (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, founder fraud, shut down, sold for little). Each cell is two short lines separated
+  by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why fraud prevention startups fail.
+
+
+
+  - survivors (for the slide « What separates fraud prevention survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company of ed199p
+  or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: Fraud Prevention
+label: Fraud Prevention
+keep_together:
+- fraud prevention
+- account takeover
+- chargeback
+- Stripe Radar
+- Forter
+examples:
+  jargon_bad: A graph neural network ensemble scoring device fingerprints and velocity features in under 50 ms.
+  jargon_good: Software that checks each payment in a split second and blocks it when the phone, the place or the pattern looks wrong.
+  jargon_why: the reader is not a data scientist
+  proof_rule: 'A vendor saying it "stops 99% of fraud" is not proof: give a measured figure, who measured it (a client, a regulator, an audit) and when.'
+  proof_bad: Company X stops 99% of fraud.
+  proof_good: Company X cut chargebacks by 40% for a named retailer in 2025, per a case study the retailer co-signed.
+  proof_why: a vendor claim is not a measured result
+  fresh_bad: Company X raised $40M in 2022
+  fresh_good: Company X raised $70M in March 2026, its biggest round
+  fresh_est: The sector should raise about $1.5B in 2026, against $1.2B in 2025
+  fresh_method: latest company releases, funding announcements, FTC and FBI fraud data, Finextra and TechCrunch as a cross-check
+  not_proof: a vendor claim is not a measured result
+trends_csv: assets/trends/fraud-prevention/fraud-prevention.csv

@@ -1,0 +1,119 @@
+# Research import re, jsonport
+
+160 answers parsed, 0 YAML errors, 115 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: no sources
+- **ed010**: length 14: 13 vs 20; length 17: 16 vs 22; no sources
+- **ed011**: length 8: 16 vs 25; length 24: 16 vs 25; length 28: 16 vs 24; no sources
+- **ed014**: no sources
+- **ed015**: length 7: 146 vs 109; length 10: 149 vs 118; length 16: 141 vs 110; no sources
+- **ed016**: length 7: 145 vs 114; length 12: 48 vs 35; length 10: 143 vs 108; length 15: 45 vs 35; length 13: 140 vs 109; no sources
+- **ed017**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed021**: no sources
+- **ed022**: no sources
+- **ed023**: no sources
+- **ed024**: no sources
+- **ed025**: no sources
+- **ed032**: length 13: 50 vs 39
+- **ed039p**: status no_data: The Google Trends export will be added when Pierre sends the CSV.
+- **ed039p**: dropped: no data
+- **ed044**: length 15: 71 vs 56; length 6: 53 vs 74
+- **ed045**: no sources
+- **ed047p**: cats: 6 items vs 3; no sources
+- **ed048**: status no_data: The layout has three category slots and this market uses six categories. Merging them would contradict the category names used everywhere else i
+- **ed048**: dropped: no data
+- **ed051**: no sources
+- **ed054**: no sources
+- **ed055**: length 7: 94 vs 65; length 10: 93 vs 58; length 13: 96 vs 67; length 16: 91 vs 67; length 19: 85 vs 59; length 22: 92 vs 60; no sources
+- **ed056**: length 29: 29 vs 23; length 27: 25 vs 34; length 12: 21 vs 31; length 33: 20 vs 30; length 31: 20 vs 31; length 16: 18 vs 34; length 37: 24 vs 33; length 18: 21 vs 29; no sources
+- **ed057**: length 25: 16 vs 31; length 6: 21 vs 32; length 16: 17 vs 27; length 18: 22 vs 30; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: length 10: 74 vs 100; no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 14: 12 vs 20; length 17: 12 vs 21; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 17: 13 vs 21; no sources
+- **ed064-s2**: no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 13 vs 20; length 17: 13 vs 21; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 12 vs 20; no sources
+- **ed064-s4**: no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 14: 13 vs 20; length 17: 13 vs 21; no sources
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed087**: no sources
+- **ed090**: no sources
+- **ed094**: no sources
+- **ed095**: length 30: 80 vs 60
+- **ed097**: no sources
+- **ed098**: length 28: 85 vs 67
+- **iv_pipeline**: status no_data: The pipeline layout lists clinical programs by trial phase, which has no equivalent in fraud prevention software.
+- **iv_pipeline**: dropped: no data
+- **ed099p**: status no_data: taken from the live product page (live.yaml)
+- **ed101**: length 18: 65 vs 87; no sources
+- **ed102**: no sources
+- **ed103**: length 7: 91 vs 72; length 15: 86 vs 63; no sources
+- **ed104**: length 9: 11 vs 22; length 7: 86 vs 63; length 15: 88 vs 67; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: length 8: 12 vs 20; no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 13 vs 20; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 9: 27 vs 41; length 7: 28 vs 39; length 6: 29 vs 40; length 12: 27 vs 41; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 11 vs 20; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 9: 26 vs 41; length 6: 27 vs 40; length 12: 27 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 7: 95 vs 131; length 8: 9 vs 20; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 9: 27 vs 41; length 6: 29 vs 40; length 11: 25 vs 34; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 8: 12 vs 20; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 9: 28 vs 41; length 6: 27 vs 40; length 13: 25 vs 34; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 9: 29 vs 41; length 7: 29 vs 39; length 8: 36 vs 26; length 12: 27 vs 41; length 10: 25 vs 35; no sources
+- **ed136**: length 7: 50 vs 69; no sources
+- **iv_fda**: no sources
+- **ed140**: no sources
+- **ed141**: no sources
+- **ed142p**: status no_data: taken from the live product page (live.yaml)
+- **ed143**: length 22: 14 vs 22; length 18: 14 vs 20; length 10: 15 vs 21
+- **ed144**: length 22: 14 vs 22; length 14: 15 vs 21; no sources
+- **ed148p**: status no_data: taken from the live product page (live.yaml)
+- **ed149**: no sources
+- **ed152**: no sources
+- **ed153**: length 10: 53 vs 76; length 11: 56 vs 79; no sources
+- **ed154**: no sources
+- **ed172**: length 10: 61 vs 44; no sources
+- **ed173**: no sources
+- **ed178**: no sources
+- **ed182**: length 20: 102 vs 80; no sources
+- **ed183**: no sources
+- **ed185**: no sources
+- **ed186**: no sources
+- **ed188**: EdTech words: teachers
+- **ed195**: status no_data: We could verify only six dated setbacks among fraud prevention startups since 2022, all used on the first page.
+- **ed195**: dropped: no data
+- **ed199p**: status no_data: We could not verify five warning signs for six fraud prevention companies in primary sources, so the table is left out.
+- **ed199p**: dropped: no data
+- **ed206**: no sources

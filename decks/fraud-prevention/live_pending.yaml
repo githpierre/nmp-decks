@@ -1,0 +1,95 @@
+ed039p:
+  pill: SIGNAL
+  signal: google-trends
+  window: 5y
+  title: 'Deepfake scam searches exploded as
+
+    fake voices and videos fool people'
+  date: Lately.
+  expl: Cheap AI tools made it easy to clone a voice or a face. Scammers used fake videos of celebrities and fake calls from bosses, one of them cost engineering firm Arup $25M, and people went searching
+    how to spot a deepfake scam.
+  term: deepfake scam
+  note:
+  - We tracked how often people around the world googled this term over the last five years
+  - We used Google Trends, and you will find all the sources we used at the end of the report
+  csv: assets/trends/fraud-prevention/deepfake-scam.csv
+ed201:
+  type: pp_killers
+  mode: dead
+  title: 'What broke these fraud prevention
+
+    startups, and how did they end?'
+  causes:
+  - Founder|fraud
+  - Ran out|of cash
+  - Growth|stalled
+  - Owner pulled|the plug
+  rows:
+  - name: NS8
+    ending: Founder jailed
+    start: '2016'
+    end: '2020'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/fraud-prevention/s11-00.png
+    ini: N
+    slug: ns8
+    domain: ns8.com
+  - name: Fraugster
+    ending: Went insolvent
+    start: '2014'
+    end: '2023'
+    causes:
+    - 0
+    - 1
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/fraud-prevention/s11-01.png
+    ini: F
+    slug: fraugster
+    domain: fraugster.com
+  - name: Harpie
+    ending: Shut down
+    start: '2021'
+    end: '2025'
+    causes:
+    - 0
+    - 1
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/fraud-prevention/s11-02.png
+    ini: H
+    slug: harpie
+    domain: harpie.io
+  - name: goConfirm
+    ending: Shut down
+    start: '2022'
+    end: '2025'
+    causes:
+    - 0
+    - 0
+    - 1
+    - 0
+    src: ../../assets/logos/pp_live/fraud-prevention/s11-03.png
+    ini: g
+    slug: goconfirm
+    domain: goconfirm.com
+  - name: Fakespot
+    ending: Shut by Mozilla
+    start: '2016'
+    end: '2025'
+    causes:
+    - 0
+    - 0
+    - 0
+    - 1
+    src: ../../assets/logos/pp_live/fraud-prevention/s11-04.png
+    ini: F
+    slug: fakespot
+    domain: fakespot.com
+  note:
+  - We tracked the fraud prevention startups that shut down, went bankrupt or were sold for little
+  - We used court filings and the press, and all the sources are included at the end of the report

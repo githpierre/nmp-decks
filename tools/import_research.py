@@ -664,13 +664,20 @@ def main():
         if x.get('id') == 'ed032' and isinstance(x.get('t'), dict):
             got = [str(x['t'].get(k, '')).strip() for k in (6, 10, 12, 8, 14, 16, 20)]
             if any(got) and got != [str(i) for i in range(1, 8)][:len(got)]: print('SIGNAL ORDER ed032 : the numbers read', got, 'left to right, expected 1 to 7')
+            _xf = out / 'extras.yaml'   # the signal N of the list is the subject of the SIGNAL slide N: Socure sat 4th on the list and 2nd in the slides (Fraud prevention, 3 Dec 2026)
+            for _e in ((yaml.safe_load(_xf.read_text()) or []) if _xf.exists() else []):
+                _m = re.search(r'ed032, signal (\d)', str(_e.get('link', '')))
+                if not _m or int(_m.group(1)) > 7: continue
+                _txt = str(x['t'].get((5, 9, 11, 7, 13, 15, 19)[int(_m.group(1)) - 1], ''))
+                _ws = lambda u: {w.strip(',.').lower() for w in u.replace('’s', '').replace("'s", '').split() if (len(w.strip(',.')) >= 4 or any(c.isdigit() for c in w)) and not re.fullmatch(r'(19|20)\d\d', w.strip(',.'))} - {'raised', 'value', 'valuation', 'market', 'their', 'about', 'after', 'which', 'record', 'with', 'from', 'that', 'this', 'than', 'into', 'first', 'year', 'were', 'them', 'more'}
+                if _txt and not (_ws(_txt) & _ws(str(_e['slide'].get('title', '')))): print('SIGNAL ORDER ed032 : signal', _m.group(1), 'reads', repr(_txt[:50]), 'but its slide is', repr(str(_e['slide'].get('title', ''))[:50]))
     for x in S:                  # text read from a live slide image keeps OCR debris (« what it €alls'50/50 », « so it is , on the edge »): AI accounting, 29 Nov 2026
         _twin = str(x.get('id', '')).endswith('p') or str(x.get('id', '')).startswith('pp_')
         for v in _strs(x):
             if re.search(r"€[a-z]|[a-z]'\d| , |‘ |\s[,.;:](?=\s)|\s\d \d\s", v) or (_twin and re.search(r"\b[A-Z][a-z][A-Z]{3}", v)) or re.search(r"\$\d+[a-z]\b", v) or (_twin and (re.search(r"(?:^|\s)=[a-z]", v) or re.search(r"(?:\b[A-Z]{2,5}\b\s+){4}", v))): print('OCR GARBLE', x.get('id'), ':', v[:90])
         if _twin and isinstance(x.get('rows'), list) and all(isinstance(r, str) for r in x['rows']):   # S10 row labels read by OCR: « set », « VUNEE EN EE FEN MAE EEE i, =u » (Longevity biotech, 3 Dec 2026)
             for r in x['rows']:
-                if not r[:1].isupper(): print('OCR GARBLE', x.get('id'), ': row label', repr(r))
+                if not r[:1].isupper() or not re.fullmatch(r"[A-Z][A-Za-z&,'-]*(?: [A-Za-z&,'-]{2,})*", r) or sum(len(w) <= 2 for w in r.split()) >= 2: print('OCR GARBLE', x.get('id'), ': row label', repr(r))   # « De eT ee ee eee | FF » (Fraud prevention, 3 Dec 2026)
     if any(c.isupper() for c in a.name[1:]):  # the market name keeps its capitals (an acronym such as AI, not a capital at the start) in every sentence (« ai accounting » in 3 notes of the prepared twins, 29 Nov 2026)
         _lo = re.compile(r"(?<![\w/.'‘-])" + re.escape(a.name.lower()) + r"(?![\w/.-])")
         for x in S:
@@ -680,6 +687,14 @@ def main():
         if x.get('type') == 'x/likely_each_risk' and x.get('id') == 'iv_pipeline':
             for k, v in (x.get('t') or {}).items():
                 if str(k) in ('3', '7', '11', '15', '19', '23', '27', '31', '38') and isinstance(v, str) and len(v) > 6: print('STAGE LABEL', x['id'], k, repr(v), ': 6 characters at most (PH 1, PERMIT)')
+    for i, x in enumerate(S):    # a series whose later pages were dropped (no_data) is renumbered: ed192 « 1/2 » alone once ed195 had no data (Fraud prevention, 3 Dec 2026)
+        m = re.fullmatch(r'1/(\d)', str(x.get('page') or ''))
+        if not m: continue
+        k = 1
+        while i + k < len(S) and str(S[i + k].get('page') or '') == f'{k + 1}/{m.group(1)}': k += 1
+        if k < int(m.group(1)):
+            for j in range(k): S[i + j]['page'] = f'{j + 1}/{k}' if k > 1 else None
+            if k == 1: S[i].pop('page', None)
     for i, x in enumerate(S):    # the pages of a series (1/3, 2/3, 3/3) share one design and one number of items (Pierre, 14 Nov 2026: 6 rows on 1/3, 4 on 2/3 and 3/3)
         m = re.fullmatch(r'1/(\d)', str(x.get('page') or ''))
         if not m: continue

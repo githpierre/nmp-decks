@@ -102,8 +102,72 @@ ed168p:
 
     put their money this past year?'
   note:
-  - We added up every equity round of fraud prevention startups in our tracker over the last twelve months
-  - by category of our market definition, and rounds with no public amount count as zero here
+  - We added up every equity round of fraud prevention startups in our tracker
+  - over the last twelve months by category, with no public amount counted as zero
+  rows:
+  - name: Account and identity fraud
+    names:
+    - Memcyco
+    - Baselayer
+    v: $150M
+    pct: 31% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/memcyco.png
+    - src: ../../assets/logos/baselayer.png
+    - src: ../../assets/logos/fav/kasada.png
+  - name: Scam and mule fraud
+    names:
+    - Doppel
+    - Allure Security
+    v: $119M
+    pct: 25% of total
+    w: 79.8
+    logos:
+    - src: ../../assets/logos/doppel.png
+    - src: ../../assets/logos/allure-security.png
+    - src: ../../assets/logos/fav/zepo-intelligence.png
+  - name: Fraud decisioning
+    names:
+    - Sardine
+    - Tangos AI
+    v: $85M
+    pct: 18% of total
+    w: 56.9
+    logos:
+    - src: ../../assets/logos/sardine.png
+    - src: ../../assets/logos/fav/tangos-ai.png
+    - src: ../../assets/logos/fav/overwatch-data.png
+  - name: Payment fraud
+    names:
+    - Casap
+    v: $56M
+    pct: 12% of total
+    w: 37.4
+    logos:
+    - src: ../../assets/logos/fav/casap.png
+  - name: Claims and B2B fraud
+    names:
+    - Codoxo
+    - iPiD
+    v: $55M
+    pct: 11% of total
+    w: 36.7
+    logos:
+    - src: ../../assets/logos/codoxo.png
+    - src: ../../assets/logos/ipid.png
+    - src: ../../assets/logos/indemni.png
+  - name: Deepfake and document fraud
+    names:
+    - Finovox
+    - Sensity AI
+    v: $13M
+    pct: 3% of total
+    w: 8.9
+    logos:
+    - src: ../../assets/logos/fav/finovox.png
+    - src: ../../assets/logos/sensity-ai.png
+    - src: ../../assets/logos/fav/neuramancer.png
 ed171p:
   title: 'Who are the top players
 
@@ -174,96 +238,16 @@ ed171p:
     x: 781.9
     y: 500.6
   cols:
-  - C#rntarnns < DDMe. PS
-  - ~~ 7 bd
+  - Leaders
+  - Challengers
   - Newcomers
   rows:
   - Payment Fraud
-  - De eT ee ee eee | FF
+  - Identity Fraud
   - Fraud Decision
   note:
   - We left out listed companies and incumbents like Riskified, ACI Worldwide and FICO
   - We placed each pure player by its main focus, with all the sources at the end of the report
-ed201:
-  type: pp_killers
-  mode: dead
-  title: 'What broke these fraud prevention
-
-    startups, and how did they end?'
-  causes:
-  - Founder|fraud
-  - Ran out|of cash
-  - Growth|stalled
-  - Owner pulled|the plug
-  rows:
-  - name: NS8
-    ending: Founder jailed
-    start: '2016'
-    end: '2020'
-    causes:
-    - 1
-    - 0
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/fraud-prevention/s11-00.png
-    ini: N
-    slug: ns8
-    domain: ns8.com
-  - name: Fraugster
-    ending: Went insolvent
-    start: '2014'
-    end: '2023'
-    causes:
-    - 0
-    - 1
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/fraud-prevention/s11-01.png
-    ini: F
-    slug: fraugster
-    domain: fraugster.com
-  - name: Harpie
-    ending: Shut down
-    start: '2021'
-    end: '2025'
-    causes:
-    - 0
-    - 1
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/fraud-prevention/s11-02.png
-    ini: H
-    slug: harpie
-    domain: harpie.io
-  - name: goConfirm
-    ending: Shut down
-    start: '2022'
-    end: '2025'
-    causes:
-    - 0
-    - 0
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/fraud-prevention/s11-03.png
-    ini: g
-    slug: goconfirm
-    domain: goconfirm.com
-  - name: Fakespot
-    ending: Shut by Mozilla
-    start: '2016'
-    end: '2025'
-    causes:
-    - 0
-    - 0
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/fraud-prevention/s11-04.png
-    ini: F
-    slug: fakespot
-    domain: fakespot.com
-  note:
-  - We tracked the fraud prevention startups that shut down, went bankrupt or were sold for little
-  - We used court filings and the press, and all the sources are included at the end of the report
 ed209p:
   title: 'Why might Forter be winning
 
@@ -339,32 +323,212 @@ ed209p:
   note:
   - We compared companies with the same business model on what matters most to customers
   - We used company reports and public records, and all our sources are at the end of the report
-ed039p:
-  pill: SIGNAL
-  signal: google-trends
-  window: 5y
-  title: 'Deepfake scam searches exploded as
-
-    fake voices and videos fool people'
-  date: Lately.
-  expl: Cheap AI tools made it easy to clone a voice or a face. Scammers used fake videos of celebrities and fake calls from bosses, one of them cost engineering
-    firm Arup $25M, and people went searching how to spot a deepfake scam.
-  term: fraud prevention
-  note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
-  csv: assets/trends/fraud-prevention/fraud-prevention.csv
 ed052p:
   type: pp_cagr
   title: 'What will the fraud prevention
 
     market be worth by 2036?'
   lead: ''
-  condition: To be worth that much, the market must keep pace with AI deepfakes and scams that hit real-time payments, and share fraud signals across banks,
-    merchants and telcos so losses fall instead of just moving elsewhere.
+  condition: To be worth that much, the market must keep pace with AI deepfakes and scams that hit real-time payments, and share fraud signals across banks, merchants and telcos so losses fall instead of
+    just moving elsewhere.
   note:
-  - We compared forecasts from MarketsandMarkets, Fortune Business Insights and Straits and adjusted each one to our market
+  - We compared forecasts from Meticulous, MarketsandMarkets and Fortune Business Insights, adjusted to our market
   - We then built a realistic range from these forecasts, and you will find all the sources we used at the end of the report
-  size: null
+  size: 28
   cagr: 15
   y0: 2026
+ed007p:
+  type: pp_radar
+  title: 'What makes a company
+
+    part of fraud prevention?'
+  TL:
+    name: Okta
+    src: ../../assets/logos/pp_live/fraud-prevention/s01-00.png
+    text: secures workforce and customer logins and blocks account takeover, but does not score fraudulent payments or orders
+  TR:
+    name: CrowdStrike
+    src: ../../assets/logos/pp_live/fraud-prevention/s01-02.png
+    text: protects endpoints from malware and breaches, not primarily fraudulent orders or financial transactions
+  BL:
+    name: Adyen
+    src: ../../assets/logos/pp_live/fraud-prevention/s01-10.png
+    text: operates a payments platform with built-in Protect fraud scoring, so fraud prevention is only one of its services
+  BR:
+    name: Stripe
+    src: ../../assets/logos/pp_live/fraud-prevention/s01-11.png
+    text: sells the Radar fraud platform independently, but most of its broader services support payment and billing flows
+  caption:
+  - Distance to the center reflects how much a product exists to stop fraud as it happens, rather than general security
+  - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
+  inside:
+  - ../../assets/logos/pp_live/fraud-prevention/s01-01.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-03.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-04.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-05.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-06.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-07.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-08.png
+  - ../../assets/logos/pp_live/fraud-prevention/s01-09.png
+  inside_xy:
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-01.png
+    x: 515.6
+    y: 283.5
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-03.png
+    x: 427.1
+    y: 330.2
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-04.png
+    x: 374.8
+    y: 362.6
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-05.png
+    x: 489.0
+    y: 353.4
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-06.png
+    x: 555.0
+    y: 366.6
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-07.png
+    x: 445.3
+    y: 394.9
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-08.png
+    x: 502.9
+    y: 414.2
+  - src: ../../assets/logos/pp_live/fraud-prevention/s01-09.png
+    x: 462.6
+    y: 462.6
+ed058:
+  type: pp_pains
+  title: 'Which problems would fraud prevention
+
+    customers actually pay to solve?'
+  auds:
+  - Fraud teams
+  - Ecommerce brands
+  - Banks
+  - Customers
+  - Payment firms
+  pains:
+  - - They block good customers along with the fraudsters
+    - - 3
+      - 3
+      - 2
+      - 3
+      - 3
+  - - They face deepfake voices and fake IDs that pass identity checks
+    - - 3
+      - 2
+      - 3
+      - 3
+      - 2
+  - - They lose money to chargebacks long after the sale
+    - - 2
+      - 3
+      - 1
+      - 1
+      - 3
+  - - They see scams that trick customers into paying themselves
+    - - 3
+      - 1
+      - 3
+      - 3
+      - 3
+  - - They cannot share fraud signals with other companies
+    - - 3
+      - 2
+      - 3
+      - 1
+      - 2
+  - - They review too many alerts by hand every day
+    - - 3
+      - 2
+      - 2
+      - 1
+      - 2
+  note:
+  - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+ed099p:
+  title: 'Which fraud prevention player has
+
+    the most complete tech today?'
+  companies:
+  - name: Signifyd
+    src: ../../assets/logos/pp_live/fraud-prevention/s05-00.png
+  - name: Forter
+    src: ../../assets/logos/pp_live/fraud-prevention/s05-01.png
+  - name: Riskified
+    src: ../../assets/logos/pp_live/fraud-prevention/s05-02.png
+  - name: SEON
+    src: ../../assets/logos/pp_live/fraud-prevention/s05-03.png
+  - name: Sift
+    src: ../../assets/logos/pp_live/fraud-prevention/s05-04.png
+  features:
+  - header: Chargeback|guarantee
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+  - header: Return|abuse
+    values:
+    - 1
+    - 1
+    - 1
+    - 0
+    - 0
+  - header: PSP|product
+    values:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+  - header: ID|documents
+    values:
+    - 0
+    - 0
+    - 0
+    - 1
+    - 0
+  - header: Rule|builder
+    values:
+    - 1
+    - 0
+    - 0
+    - 1
+    - 1
+  note:
+  - We checked each company’s website, filings and press releases, feature by feature
+  - A pink mark means the feature is there, with all the sources at the end of the report
+ed142p:
+  title: 'What could go wrong
+
+    for fraud prevention?'
+  events:
+  - odds: 40
+    impact: 3
+    text: Visa, Mastercard and Stripe give advanced fraud tools free with payments, squeezing independent fraud vendors
+  - odds: 30
+    impact: 3
+    text: Deepfake voices and videos beat identity checks at scale, and banks lose trust in current fraud tools
+  - odds: 30
+    impact: 2
+    text: Agentic shopping by AI assistants breaks today's fraud models, which cannot tell good bots from bad ones
+  - odds: 20
+    impact: 2
+    text: Funding for fraud startups falls as Visa, Mastercard and Experian buy leaders and price out the rest
+  - odds: 20
+    impact: 2
+    text: Bank consortia share fraud data among themselves, so they need fewer outside vendors and data providers
+  - odds: 18
+    impact: 2
+    text: Privacy regulators restrict device fingerprinting and behavioral biometrics under GDPR and state privacy laws
+  - odds: 15
+    impact: 2
+    text: A fraud model wrongly blocks thousands of legitimate customers, leading to fines and lawsuits over unfair decisions
+  - odds: 12
+    impact: 2
+    text: The UK FCA lowers the 85,000 pound APP scam refund cap, so banks buy fewer fraud tools
+  note:
+  - We listed the events that could slow fraud prevention down, from company news, regulators and analysts
+  - Odds and impact are our own estimates, and all the sources we used are listed at the end of the report
