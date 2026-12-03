@@ -331,7 +331,8 @@ ed052p:
 
     market be worth by 2036?'
   lead: ''
-  condition: To be worth that much, the market must keep pace with AI deepfakes and scams that hit real-time payments, and share fraud signals across banks, merchants and telcos so losses fall instead of just moving elsewhere.
+  condition: To be worth that much, the market must keep pace with AI deepfakes and scams that hit real-time payments, and share fraud signals across banks, merchants and telcos so losses fall instead of
+    just moving elsewhere.
   note:
   - We compared forecasts from Meticulous, MarketsandMarkets and Fortune Business Insights, adjusted to our market
   - We then built a realistic range from these forecasts, and you will find all the sources we used at the end of the report
@@ -533,3 +534,19 @@ ed142p:
   note:
   - We listed the events that could slow fraud prevention down, from company news, regulators and analysts
   - Odds and impact are our own estimates, and all the sources we used are listed at the end of the report
+ed039p:
+  signal: google-trends
+  pill: SIGNAL
+  window: 5y
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+  date: From late 2021 to mid-2025.
+  term: fraud prevention
+  csv: assets/trends/fraud-prevention/fraud-prevention.csv
+  title: 'Searches for fraud prevention doubled
+
+    from 2022 to mid-2025'
+  expl: Searches rose as scams moved to instant payments and AI tools made fake voices and faces cheap, and as the UK began making banks refund scam victims in October 2024.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025

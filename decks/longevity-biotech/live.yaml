@@ -580,10 +580,27 @@ ed052p:
 
     longevity biotech get?'
   lead: ''
-  condition: To get that big, the market must turn early human results into approved drugs, as pharma licenses aging targets and the first pet lifespan drug reaches vets. It must also agree on ways to measure aging in trials, keep investors patient, and avoid a safety scare with cell reset.
+  condition: To get that big, the market must turn early human results into approved drugs, as pharma licenses aging targets and the first pet lifespan drug reaches vets. It must also agree on ways to measure
+    aging in trials, keep investors patient, and avoid a safety scare with cell reset.
   note:
   - We applied the realistic 20% growth of the previous slide to our estimate of $600M for the market in 2026
   - Rates of 30% and 12% would give about $8.3B and $1.9B in 2036, with all the sources at the end of the report
   size: 0.6
   cagr: 20
   y0: 2026
+ed039p:
+  signal: google-trends
+  pill: SIGNAL
+  window: 5y
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+  date: From late 2021 to mid-2025.
+  term: longevity
+  csv: assets/trends/longevity-biotech/longevity.csv
+  title: 'Searches for longevity more than
+
+    doubled from 2022 to mid-2025'
+  expl: Searches rose as Peter Attia's book Outlive, Bryan Johnson's Don't Die and longevity podcasts brought the topic to millions, and as clinics began selling biological age tests.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025

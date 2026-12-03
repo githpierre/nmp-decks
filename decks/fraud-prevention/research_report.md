@@ -1,6 +1,6 @@
 # Research import re, jsonport
 
-160 answers parsed, 0 YAML errors, 115 slides with remarks.
+160 answers parsed, 0 YAML errors, 114 slides with remarks.
 
 - **ed006**: no sources
 - **ed008**: no sources
@@ -21,7 +21,6 @@
 - **ed025**: no sources
 - **ed032**: length 13: 50 vs 39
 - **ed039p**: status no_data: The Google Trends export will be added when Pierre sends the CSV.
-- **ed039p**: dropped: no data
 - **ed044**: length 15: 71 vs 56; length 6: 53 vs 74
 - **ed045**: no sources
 - **ed047p**: cats: 6 items vs 3; no sources

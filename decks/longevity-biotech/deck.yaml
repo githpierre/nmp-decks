@@ -864,6 +864,24 @@ slides:
   note:
   - We used MIT Technology Review and RTTNews on the data Lilly and Novo showed at ARDD in 2026
   - The data come from people with obesity or diabetes in large drug trials, not from healthy adults
+- id: ed039p
+  type: pp_trends
+  section: Market opportunity
+  signal: google-trends
+  pill: SIGNAL
+  window: 5y
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+  date: From late 2021 to mid-2025.
+  term: longevity
+  csv: assets/trends/longevity-biotech/longevity.csv
+  title: 'Searches for longevity more than
+
+    doubled from 2022 to mid-2025'
+  expl: Searches rose as Peter Attia's book Outlive, Bryan Johnson's Don't Die and longevity podcasts brought the topic to millions, and as clinics began selling biological age tests.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
 - id: ed040
   type: agenda
   section: Market size
