@@ -29,10 +29,12 @@ INV_TAIL = re.compile(r'(\s*,?\s+(Management(\s*&\s*Research)?(\s+Company)?|Priv
 def inv_short(x):   # « Fidelity Management & Research Company » -> « Fidelity », « Lightspeed Venture Partners » -> « Lightspeed »: the name people use (Longevity, 18 Nov 2026: names too long for the investor slide)
     if x.strip() in INV_ALIAS: return INV_ALIAS[x.strip()]
     y = INV_TAIL.sub('', re.sub(r'\s+Municipal(\s+People\'s)?\s+Government$', ' Government', x)).strip(); return y if len(y) >= 3 and y.lower() not in GENERIC_INV else x   # « Hefei Municipal Government » -> « Hefei Government » (Smart glasses, 30 Nov 2026)
-INV_ALIAS = {'QDNL Participations': 'QDNL', 'U.S. Venture Partners': 'USVP', 'RA Capital Management': 'RA Capital', 'Johnson & Johnson Innovation – JJDC': 'J&J Innovation', 'Johnson & Johnson Innovation': 'J&J Innovation', 'Elevage Medical Technologies': 'Elevage'}   # labels on 2 lines (in vivo CAR-T S09, MedTech, 28 Nov 2026)   # « U.S. Venture Partners » became « U.S. » (MedTech, 24 Nov 2026)
+INV_ALIAS = {'QDNL Participations': 'QDNL', 'U.S. Venture Partners': 'USVP', 'RA Capital Management': 'RA Capital', 'Johnson & Johnson Innovation – JJDC': 'J&J Innovation', 'Johnson & Johnson Innovation': 'J&J Innovation', 'Elevage Medical Technologies': 'Elevage', 'Boehringer Ingelheim Venture Fund': 'Boehringer Ingelheim'}   # labels on 2 lines (in vivo CAR-T S09, MedTech, 28 Nov 2026)   # « U.S. Venture Partners » became « U.S. » (MedTech, 24 Nov 2026)
 GENERIC_INV = {'u.s.', 'us', 'blockchain', 'crypto', 'digital', 'global', 'general', 'growth', 'venture', 'first', 'new', 'tech', 'future'}   # « Blockchain Capital » stays whole: « led by Blockchain » reads as a technology (Stablecoin payments, 22 Nov 2026)
 CO_TAIL = re.compile(r'\s+(Biosciences|Pharmaceuticals|Therapeutics|Technologies|Biotechnology|Biotechnologies)$', re.I)
-def co_short(n): return re.sub(r'\s+Biosciences$', ' Bio', n) if ' ' not in n.rsplit(' ', 1)[0] and n.endswith('Biosciences') else (CO_TAIL.sub('', n) or n)   # « Aeovian Pharmaceuticals » -> « Aeovian » on the narrow investor slide
+def co_short(n):   # a short form that is only digits or under 3 letters names nobody: « 199 Biotechnologies » became « 199 » (Longevity biotech, 3 Dec 2026)
+    y = _co_short(n); return n if (y.isdigit() or len(y) < 3) else y
+def _co_short(n): return re.sub(r'\s+Biosciences$', ' Bio', n) if ' ' not in n.rsplit(' ', 1)[0] and n.endswith('Biosciences') else (CO_TAIL.sub('', n) or n)   # « Aeovian Pharmaceuticals » -> « Aeovian » on the narrow investor slide
 
 
 def stage(r):

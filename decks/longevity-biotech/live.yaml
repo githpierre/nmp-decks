@@ -133,7 +133,7 @@ ed142p:
   events:
   - odds: 25
     impact: 2
-    text: Longevity funding keeps falling and rounds concentrate in Altos and Retro, starving smaller startups
+    text: Funding falls back after the 2026 rebound and concentrates in Altos and Retro, starving smaller startups
   - odds: 25
     impact: 3
     text: More aging drugs fail Phase 2 trials like BioAge did, and investors exit the longevity sector
@@ -262,8 +262,70 @@ ed168p:
 
     put their money this past year?'
   note:
-  - We added up every equity round of longevity biotech startups in our tracker over the last twelve months
-  - by category of our market definition, and rounds with no public amount count as zero here
+  - We added up the equity rounds of longevity biotech startups in our tracker over the last year
+  - by category of our market definition, and rounds with no public amount count as zero
+  rows:
+  - name: Cell reprogramming
+    names:
+    - NewLimit
+    - Life Biosciences
+    v: $525M
+    pct: 51% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/newlimit.png
+    - src: ../../assets/logos/life-biosciences.png
+    - src: ../../assets/logos/junevity.png
+  - name: Discovery platforms
+    names:
+    - Cambrian Biopharma
+    - Integrated Biosciences
+    v: $234M
+    pct: 23% of total
+    w: 44.6
+    logos:
+    - src: ../../assets/logos/cambrian-biopharma.png
+    - src: ../../assets/logos/integrated-biosciences.png
+    - src: ../../assets/logos/gero--symbol.png
+  - name: Metabolic therapies
+    names:
+    - Loyal
+    - Revel Pharmaceuticals
+    v: $167M
+    pct: 16% of total
+    w: 31.8
+    logos:
+    - src: ../../assets/logos/loyal.png
+    - src: ../../assets/logos/revel.png
+  - name: Regenerative therapies
+    names:
+    - Juvena Therapeutics
+    - Tolerance Bio
+    v: $75M
+    pct: 7% of total
+    w: 14.2
+    logos:
+    - src: ../../assets/logos/juvena-therapeutics.png
+    - src: ../../assets/logos/tolerance-bio.png
+    - src: ../../assets/logos/tecregen--symbol.png
+  - name: Gene therapies
+    names:
+    - Rejuvenate Bio
+    - Nula Therapeutics
+    v: $20M
+    pct: 2% of total
+    w: 3.9
+    logos:
+    - src: ../../assets/logos/rejuvenate-bio--symbol.png
+    - src: ../../assets/logos/fav/nula-therapeutics.png
+    - src: ../../assets/logos/artan-bio.png
+  - name: Senolytics
+    names:
+    - Liflex Science
+    v: $5M
+    pct: under 1% of total
+    w: 1.0
+    logos: []
 ed171p:
   title: 'Who are the top players in
 
@@ -280,8 +342,8 @@ ed171p:
     - []
   tiles:
   - src: ../../assets/logos/pp_live/longevity-biotech/s10-00.png
-    x: 281.6
-    y: 262.3
+    x: 285.2
+    y: 264.9
   - src: ../../assets/logos/pp_live/longevity-biotech/s10-01.png
     x: 349.7
     y: 271.3
@@ -352,99 +414,25 @@ ed171p:
     x: 542.8
     y: 517.9
   - src: ../../assets/logos/pp_live/longevity-biotech/s10-24.png
-    x: 737.1
-    y: 501.0
+    x: 712.1
+    y: 472.7
+  - src: ../../assets/logos/pp_live/longevity-biotech/s10-25.png
+    x: 770.8
+    y: 477.0
+  - src: ../../assets/logos/pp_live/longevity-biotech/s10-26.png
+    x: 756.2
+    y: 517.9
   cols:
   - Leaders
   - Challengers
   - Newcomers
   rows:
-  - set
+  - Reset
   - Senescence
-  - VUNEE EN EE FEN MAE EEE i, =u
+  - Metabolism
   note:
   - We left out big pharma like Lilly and Novartis, Calico from Alphabet and longevity clinics
   - We placed each pure player by its main focus, with all the sources at the end of the report
-ed201:
-  type: pp_killers
-  mode: dead
-  title: 'What broke these longevity biotech
-
-    startups, and how did they end?'
-  causes:
-  - Trial|failed
-  - Regulator|warning
-  - Ran out|of cash
-  - No buyer or|partner
-  rows:
-  - name: Unity Bio
-    ending: Shut down
-    start: '2011'
-    end: '2025'
-    causes:
-    - 1
-    - 0
-    - 1
-    - 1
-    src: ../../assets/logos/pp_live/longevity-biotech/s11-00.png
-    ini: U
-    slug: unity-biotechnology
-    domain: unitybiotechnology.com
-  - name: resTORbio
-    ending: Merged into Adicet
-    start: '2016'
-    end: '2020'
-    causes:
-    - 1
-    - 0
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/longevity-biotech/s11-01.png
-    ini: r
-    slug: restorbio
-    domain: restorbio.com
-  - name: CohBar
-    ending: Chose to liquidate
-    start: '2007'
-    end: '2023'
-    causes:
-    - 0
-    - 0
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/longevity-biotech/s11-02.png
-    ini: C
-    slug: cohbar
-    domain: cohbar.com
-  - name: Modern Age
-    ending: Shut down
-    start: '2021'
-    end: '2024'
-    causes:
-    - 0
-    - 0
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/longevity-biotech/s11-03.png
-    ini: M
-    slug: modern-age
-    domain: modernage.com
-  - name: Ambrosia
-    ending: Halted after FDA
-    start: '2016'
-    end: '2019'
-    causes:
-    - 0
-    - 1
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/longevity-biotech/s11-04.png
-    ini: A
-    slug: ambrosia
-    domain: ambrosiaplasma.com
-  note:
-  - We tracked the longevity biotech startups that shut down, went bankrupt or were sold for little
-  - We used court filings and the press, and all the sources are included at the end of the report
 ed209p:
   title: 'Why might Retro be winning
 
@@ -522,28 +510,28 @@ ed209p:
   - We used company reports and public records, and all our sources are at the end of the report
 ed007p:
   type: pp_radar
-  title: 'How much bigger can
+  title: 'Who is in longevity biotech,
 
-    sales intelligence get?'
+    and who stays outside?'
   TL:
-    name: ''
+    name: TruDiagnostic
     src: ../../assets/logos/pp_live/longevity-biotech/s01-00.png
-    text: compliant improve
+    text: measures biological age with epigenetic clocks, close to aging biology, but it sells tests rather than therapies
   TR:
-    name: ''
+    name: Fountain Life
     src: ../../assets/logos/pp_live/longevity-biotech/s01-02.png
-    text: $14B $13B
+    text: runs longevity centers built around full-body scans, but it delivers care rather than developing new therapies
   BL:
-    name: 2026 2027 2028
-    src: ../../assets/logos/pp_live/longevity-biotech/s01-10.png
-    text: ''
+    name: Eli Lilly
+    src: ../../assets/logos/eli-lilly-and-company.png
+    text: invests in NewLimit and shows aging data on its GLP-1 drugs, but it is a big pharma group treating named diseases
   BR:
-    name: 2034 2035 2036
+    name: Novo Nordisk
     src: ../../assets/logos/pp_live/longevity-biotech/s01-11.png
-    text: ''
+    text: showed in a large trial that semaglutide cuts kidney and heart risks that rise with age, but it targets diabetes
   caption:
-  - We compared forecasts from Grand View Research, Mordor Intelligence and The Business Research Company
-  - We adjusted each one to our definition of the market, and all the sources are included at the end of the report
+  - Distance to the center reflects how directly a therapy acts on the mechanisms of aging, rather than on one disease
+  - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
   inside:
   - ../../assets/logos/pp_live/longevity-biotech/s01-01.png
   - ../../assets/logos/pp_live/longevity-biotech/s01-03.png
@@ -553,6 +541,7 @@ ed007p:
   - ../../assets/logos/pp_live/longevity-biotech/s01-07.png
   - ../../assets/logos/pp_live/longevity-biotech/s01-08.png
   - ../../assets/logos/pp_live/longevity-biotech/s01-09.png
+  - ../../assets/logos/pp_live/longevity-biotech/s01-10.png
   inside_xy:
   - src: ../../assets/logos/pp_live/longevity-biotech/s01-01.png
     x: 446.4
@@ -578,31 +567,20 @@ ed007p:
   - src: ../../assets/logos/pp_live/longevity-biotech/s01-09.png
     x: 511.5
     y: 457.9
-ed039p:
-  pill: SIGNAL
-  signal: google-trends
-  window: 5y
-  title: 'More and more people ask how fo live
-
-    longer, as longevity goes mainstream'
-  date: Recently.
-  expl: Living longer used to be a question for scientists. Now it is a daily topic on podcasts, TikTok and in gyms, with blood tests, supplements and longevity
-    clinics everywhere. Each new viral routine sends a new wave of people searching how to add healthy years.
-  term: longevity biotech
-  note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
-  csv: assets/trends/longevity-biotech/longevity-biotech.csv
+  - src: ../../assets/logos/pp_live/longevity-biotech/s01-10.png
+    x: 420.0
+    y: 480.0
 ed052p:
   type: pp_cagr
   title: 'How much bigger can
 
-    dietary supplements get?'
+    longevity biotech get?'
   lead: ''
-  condition: To get that big, brands must maintain safety, evidence and regulatory compliance while consumers keep spending on preventive health.
+  condition: To get that big, the market must turn early human results into approved drugs, as pharma licenses aging targets and the first pet lifespan drug reaches vets. It must also agree on ways to measure
+    aging in trials, keep investors patient, and avoid a safety scare with cell reset.
   note:
-  - We compared forecasts from Grand View Research, The Business Research Company and Mordor Intelligence
-  - We adjusted each one to our definition of the market, and all the sources are included at the end of the report
-  size: 10
-  cagr: 8
-  y0: null
+  - We applied the realistic 20% growth of the previous slide to our estimate of $600M for the market in 2026
+  - Rates of 30% and 12% would give about $8.3B and $1.9B in 2036, with all the sources at the end of the report
+  size: 0.6
+  cagr: 20
+  y0: 2026

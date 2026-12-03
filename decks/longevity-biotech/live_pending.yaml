@@ -1,0 +1,95 @@
+ed039p:
+  pill: SIGNAL
+  signal: google-trends
+  window: 5y
+  title: 'More and more people ask how to live
+
+    longer, as longevity goes mainstream'
+  date: Recently.
+  expl: Living longer used to be a question for scientists. Now it is a daily topic on podcasts, TikTok and in gyms, with blood tests, supplements and longevity clinics everywhere. Each new viral routine
+    sends a new wave of people searching how to add healthy years.
+  term: how to live longer
+  note:
+  - We tracked how often people around the world googled this term over the last five years
+  - We used Google Trends, and you will find all the sources we used at the end of the report
+  csv: assets/trends/longevity-biotech/longevity-biotech.csv
+ed201:
+  type: pp_killers
+  mode: dead
+  title: 'What broke these longevity biotech
+
+    startups, and how did they end?'
+  causes:
+  - Trial|failed
+  - Regulator|warning
+  - Ran out|of cash
+  - No buyer or|partner
+  rows:
+  - name: Unity Bio
+    ending: Shut down
+    start: '2011'
+    end: '2025'
+    causes:
+    - 1
+    - 0
+    - 1
+    - 1
+    src: ../../assets/logos/pp_live/longevity-biotech/s11-00.png
+    ini: U
+    slug: unity-biotechnology
+    domain: unitybiotechnology.com
+  - name: resTORbio
+    ending: Merged into Adicet
+    start: '2016'
+    end: '2020'
+    causes:
+    - 1
+    - 0
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/longevity-biotech/s11-01.png
+    ini: r
+    slug: restorbio
+    domain: restorbio.com
+  - name: CohBar
+    ending: Chose to liquidate
+    start: '2007'
+    end: '2023'
+    causes:
+    - 0
+    - 0
+    - 0
+    - 1
+    src: ../../assets/logos/pp_live/longevity-biotech/s11-02.png
+    ini: C
+    slug: cohbar
+    domain: cohbar.com
+  - name: Modern Age
+    ending: Shut down
+    start: '2021'
+    end: '2024'
+    causes:
+    - 0
+    - 0
+    - 1
+    - 0
+    src: ../../assets/logos/pp_live/longevity-biotech/s11-03.png
+    ini: M
+    slug: modern-age
+    domain: modernage.com
+  - name: Ambrosia
+    ending: Halted after FDA
+    start: '2016'
+    end: '2019'
+    causes:
+    - 0
+    - 1
+    - 0
+    - 0
+    src: ../../assets/logos/pp_live/longevity-biotech/s11-04.png
+    ini: A
+    slug: ambrosia
+    domain: ambrosiaplasma.com
+  note:
+  - We tracked the longevity biotech startups that shut down, went bankrupt or were sold for little
+  - We used court filings and the press, and all the sources are included at the end of the report

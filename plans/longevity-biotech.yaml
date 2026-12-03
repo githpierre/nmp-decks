@@ -1,0 +1,120 @@
+# Spec Longevity Biotech, research done by Claude (Pierre 3 Dec 2026: « fais les recherches et tout toi meme »).
+name: Longevity Biotech
+handle: longevity-biotech
+uuid: 59
+date: '2026-12-03'
+today: 3 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum, sensor, market research,
+  EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, tax, ledger, agent, observability, tracing, LangChain, Datadog
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and SEC or exchange filings (Altos Labs, Retro Biosciences, NewLimit, Calico, BioAge Labs, Unity Biotechnology, Loyal, Life Biosciences, Rejuvenate Bio, Juvenescence, Cambrian
+  Bio, Insilico Medicine, Rubedo, Tolerance Bio, Juvena, Junevity, Shift Bioscience, Aeovian, Gero, Turn Biotechnologies, YouthBio), ClinicalTrials.gov, FDA and EMA documents (Loyal LOY-002 conditional
+  approval steps, TAME trial, orphan and IND clearances), peer-reviewed papers (Nature Aging, Cell, Aging Cell, Nature), NIH and National Institute on Aging, ARPA-H PROSPR, Hevolution and XPRIZE Healthspan,
+  longevity media (Longevity.Technology, Lifespan.io, Fight Aging!), investor commentary (a16z, Khosla, Kingdom Capital), and reputable press (Reuters, Bloomberg, Financial Times, STAT News, Endpoints,
+  Fierce Biotech, MIT Technology Review, TechCrunch, Axios).
+pain_segments:
+- Big pharma
+- Older patients
+- Biotech investors
+- Specialist doctors
+- Drug regulators
+value_segments:
+- Senolytics
+- Cell reprogramming
+- Regenerative therapies
+- Metabolic therapies
+- Gene therapies
+- Discovery platforms
+reask: []
+pierre_dropped: []
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+retarget:
+  iv_pipeline:
+    title: Which aging drugs are being tested in people today?
+    brief: 8 rows = 8 real clinical programs of longevity biotech companies (drugs that act on a mechanism of aging, first tested in a named disease). Rows read "drug or program" + "COMPANY · TARGET" +
+      stage (PHASE 1 / PHASE 2 / PHASE 3 / FILED / APPROVED, for dogs say DOGS). Only programs listed on ClinicalTrials.gov, in a filing or in a company release. Not a preclinical program.
+  iv_deals:
+    title: Which deals shaped longevity biotech?
+    brief: 6 dated deals around longevity biotech companies (pharma licensing and partnerships, acquisitions, large strategic rounds, ARPA-H or Hevolution awards, IPOs), newest first, with the amount when
+      public.
+  iv_fda:
+    title: What does it take to bring an aging drug to market?
+    brief: 5 steps from an aging-biology discovery to an approved drug (animal lifespan and healthspan studies, choosing a first disease because regulators do not accept aging as an indication, phase 1
+      safety, phase 2 and 3 efficacy, approval and payer coverage). Each step in plain words with who decides and a typical duration or cost.
+  iv_safety:
+    title: What could go wrong with aging drugs?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (failed trials like Unity Biotechnology or BioAge azelaprag, tumor risk of cell reprogramming, off-label rapamycin
+      use, mouse results that do not carry over, gene therapy safety holds). Real reports, regulator documents or reported cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals on 2 lines, one-line
+    description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals, trials, approvals
+    or partnerships instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding records and valuations (NewLimit, Retro Biosciences, Altos Labs, Cambrian, Juvenescence, Life Biosciences), first human trials of cell reprogramming (Life Biosciences ER-100), Loyal
+  and the first lifespan drug for dogs at FDA, Insilico Medicine IPO and pipeline, pharma deals on aging biology (Novo Nordisk, Eli Lilly, AbbVie-Calico), ARPA-H PROSPR, Hevolution and XPRIZE Healthspan
+  money, OpenAI and Retro protein design, clinical readouts in 2025-2026. Never Google searches (Google changed how it counts search terms in mid-2025).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, failed or stopped clinical
+  trials, sales of the company for little, products pulled, lawsuits, regulators'' actions. Scope: longevity biotech companies (aging-biology drug developers and discovery platforms), startups first (failed
+  trials, shutdowns, reverse mergers, layoffs, programs dropped, valuations that fell).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}. Dates as YYYY
+  (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: trial failed, big layoffs, value fell, shut down, merged or sold). Each cell is two short lines separated by
+  | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why longevity biotech startups fail.
+
+
+
+  - survivors (for the slide « What separates longevity biotech survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company of ed199p
+  or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: Longevity Biotech
+label: Longevity Biotech
+keep_together:
+- longevity biotech
+- cell reprogramming
+- Altos Labs
+- Retro Biosciences
+- NewLimit
+examples:
+  jargon_bad: A partial epigenetic reprogramming AAV vector expressing OSK under a doxycycline-inducible promoter.
+  jargon_good: A gene therapy that switches on a few genes for a short time, so old cells in the eye behave like younger ones again.
+  jargon_why: the reader is not a biologist
+  proof_rule: 'A mouse lifespan study or a lower biological-age score is not proof that a drug adds healthy years: say whether there is a human trial, its phase and its result, and who reported it.'
+  proof_bad: Company X reverses aging in mice.
+  proof_good: Company X dosed its first patients in a phase 1 trial of its eye therapy in 2026, with no efficacy data yet, per its release.
+  proof_why: a mouse result is not a human result
+  fresh_bad: Company X raised $40M in 2023
+  fresh_good: Company X raised $130M in May 2025, its biggest round
+  fresh_est: The sector should raise about $1.5B in 2026, against $1.2B in 2025
+  fresh_method: latest company releases, funding announcements, ClinicalTrials.gov entries, STAT News and Endpoints as a cross-check
+  not_proof: a mouse result is not a human result
+trends_csv: assets/trends/longevity-biotech/longevity-biotech.csv
