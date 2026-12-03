@@ -497,3 +497,4 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - A category name inside a sentence of db_text is in lower case (« ahead of account and identity fraud »). make_db_slides.py lowers {db.catN} when it is not at the start of a sentence.
 - A series whose later page had no data is renumbered (ed192 « 1/2 » alone once ed195 was dropped): import_research.py does it before SERIES MIXED.
 - OCR row labels of a live S10 (« De eT ee ee eee | FF ») are refused: OCR GARBLE checks each row label for real words.
+- S09 « top startups »: a row with fewer than 3 logos is completed with the biggest raisers of the same category since 2024, then the other startups of the category in the base (Payment fraud had Casap alone, Senolytics had no logo at all). The names under the category stay those of the last 12 months, logo or not. s09_from_base.py does it.
