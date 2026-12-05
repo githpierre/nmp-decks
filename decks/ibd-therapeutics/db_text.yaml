@@ -3,8 +3,8 @@ ed160:
   7: '{db.disclosed} of the {db.n} rounds since 2024 disclosed an amount, and the median disclosed round was {db.median}'
   8: US startups closed {db.us_n} of the {db.n} rounds and took {db.ctry1_money}, about {db.us_money_pct}% of all the money raised since 2024
   9: '{db.big_n} rounds of $100M or more took {db.big_pct}% of the money, so a few big rounds take most of the capital'
-  10: The {db.big1_amt} round of {db.big1_name} is the biggest since 2024, ahead of the {db.big2_amt} round of {db.big2_name}
-  11: Seed was the most common round, with {db.seed} of the {db.n} rounds, ahead of Series A with {db.series_a} and Series B with {db.series_b}
+  10: '{db.big1_name} raised the two biggest rounds since 2024, {db.big1_amt} in {db.big1_year} and {db.big2_amt} in {db.big2_year}'
+  11: Series A was the most common round, with {db.series_a} of the {db.n} rounds, ahead of Series B with {db.series_b} and seed with {db.seed}
   note: We drew these insights from our tracker of {db.n} IBD therapeutics equity rounds announced since January 2024, worth about {db.total}
 ed162:
   6: 'BEFORE
@@ -16,7 +16,7 @@ ed162:
 
 
 
-    Since 2024, {db.n} rounds raised {db.total}. {db.cat1} takes the biggest share, ahead of {db.cat2}.'
+    Since 2024, {db.n} rounds raised {db.total}. {db.cat1} takes the biggest share, ahead of {db.cat2}. The top round was {db.big1_amt}.'
   note: We used our tracker of IBD therapeutics equity rounds, complete from January 2024, and company releases and the press
 ed158:
   note:

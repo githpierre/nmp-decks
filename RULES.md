@@ -506,3 +506,8 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - Trends term choice, IBD Therapeutics (5 Dec 2026): « ibd treatment » kept (2022 average 29, 2025 average 43 up to the cut, x1.5). « crohn's disease » falls (49 to 42) and « ulcerative colitis » stays flat (20 to 22) up to the cut. All three fall back near their 2022 level from October 2026, as AgriTech did: the cut at 2025-07-27 stays.
 - check_results « reference market name left » matches CAR-T as a word only: « scar-targeted » held IBD at 1 problem (5 Dec 2026).
 - A live product page can contradict itself: IBD S01 puts Pfizer and Lilly outside, while live S05 and S12 compared AbbVie, Takeda, J&J, Lilly and Pfizer. The twins are rewritten with insiders (Spyre, Caldera, Agomab, NImmune, cAMPfield), as for Stablecoin, and Pierre is told the live slides contradict S01.
+- In a sentence or a title the market name keeps the deck's case (« IBD therapeutics »), never the label case (« IBD Therapeutics » came back in 20 research titles, IBD 5 Dec 2026). CHECK: MARKET CASE « label case » in import_research.
+- A Trends stat is « peak against a typical week »: « rose by half » was written for a ×2 stat. The title uses the slide's multiple (IBD, 5 Dec 2026).
+- iv_fda steps run left to right in time: the research LLM put APPROVAL before PHASE 3 by key order. Look at the drawn order, not the keys.
+- A favicon or logo taken after a buyout is the buyer's (ventyxbio.com shows Eli Lilly): NO_FAVICON, initials until the real logo comes.
+- db_text sentences that rank stages or rounds read the base: « Seed was the most common round » was false for IBD (Series A 8, seed 2). Write the sentence for the order the figures give.

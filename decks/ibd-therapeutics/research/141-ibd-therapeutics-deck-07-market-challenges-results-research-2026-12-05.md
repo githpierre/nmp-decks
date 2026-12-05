@@ -241,11 +241,11 @@ status: ok
 section: Market challenges
 title: What does it take to bring an IBD drug to market?
 t:
-  7: "TARGET AND MODELS\n\nSponsors test lab and animal models. The FDA has 30 days to review the human trial filing."
+  7: "LAB TESTS\n\nSponsors test lab and animal models. The FDA has 30 days to review the human trial filing."
   8: "PHASE 1 SAFETY\n\nResearchers test dose and safety in volunteers or patients over several months."
-  9: "PHASE 2 RESPONSE\n\nSponsors test bowel healing and dose in patients over several months to two years."
-  11: "APPROVAL AND PAYERS\n\nFDA decides on approval. Insurers decide coverage, and step therapy can add weeks."
-  10: "PHASE 3 TRIALS\n\nSponsors test short and lasting benefit in colitis or Crohn's over 1 to 4 years."
+  9: "PHASE 2 EFFECT\n\nSponsors test bowel healing and dose in patients over several months to two years."
+  11: "PHASE 3 TRIALS\n\nSponsors test short and lasting benefit in colitis or Crohn's over 1 to 4 years."
+  10: "APPROVAL\n\nFDA decides on approval. Insurers decide coverage, and step therapy can add weeks."
 note: We used FDA development guidance and observed insurance delays. Colitis can precede Crohn's studies, but the order is not mandatory.
 comment: General FDA stage durations are not IBD-specific averages. Coverage varies by plan.
 sources:
@@ -359,9 +359,9 @@ status: ok
 section: Market challenges
 title: What could go wrong with new IBD drugs?
 t:
-  6: "SAFETY WARNINGS\n\nFDA added boxed warnings for immune-blocking JAK drugs covering serious heart events, cancer, clots and death."
-  7: "PLACEBO RESPONSE\n\nA 2025 report on three phase 2 deucravacitinib trials found high placebo responses and missed primary endpoints."
-  8: "INFECTIONS\n\nA meta-analysis found a 64% higher serious infection risk when anti-TNF drugs were combined with steroids versus anti-TNF alone."
+  6: "WARNINGS\n\nFDA added boxed warnings for immune-blocking JAK drugs covering serious heart events, cancer, clots and death."
+  7: "PLACEBO\n\nA 2025 report on three phase 2 deucravacitinib trials found high placebo responses and missed primary endpoints."
+  8: "INFECTION\n\nA meta-analysis found a 64% higher serious infection risk when anti-TNF drugs were combined with steroids versus anti-TNF alone."
   9: "FAILED TARGETS\n\nVedanta's bacterial medicine VE202 missed its phase 2 goal for improvement on bowel exams in ulcerative colitis in 2025."
   10: "PRICE PRESSURE\n\nA US study found net adalimumab prices per prescription fell 43% in the first year of biosimilar competition."
 note: We used published trial failures, FDA safety notices, a meta-analysis and observed drug pricing. The risks differ by drug class.
@@ -576,18 +576,18 @@ title: Which constraints have largely disappeared today?
 t:
   32: CONSTRAINT
   31: WHY IT HAS EASED
-  5: "Few alternatives if older immune drugs\nfailed to control IBD"
-  7: "Doctors now have several distinct drug\nclasses to choose from"
-  8: "Advanced treatment meant an injection\nor a hospital infusion"
-  10: "Approved once-daily pills offer another\nway to treat IBD"
-  11: "Patients had few choices for how they\nreceived new antibodies"
-  13: "Tremfya offers infusion and under-the-skin\nstarting doses"
-  14: "Large pharma had limited exposure\nto new IBD targets"
-  16: "Large buyouts validated new immune\nand oral targets"
-  17: "Disease trial designs were less\nclearly defined by FDA"
-  19: "FDA issued dedicated draft guidance\nfor both IBD types"
-  20: "Older drugs had little competition\nfrom lower-cost alternatives"
-  22: "Biosimilars put downward pressure on\nadalimumab net prices"
+  5: "Few alternatives if older immune drugs failed to control IBD"
+  7: "Doctors now have several distinct drug classes to choose from"
+  8: "Advanced treatment meant an injection or a hospital infusion"
+  10: "Approved once-daily pills offer another way to treat IBD"
+  11: "Patients had few choices for how they received new antibodies"
+  13: "Tremfya offers infusion and under-the-skin starting doses"
+  14: "Large pharma had limited exposure to new IBD targets"
+  16: "Large buyouts validated new immune and oral targets"
+  17: "Disease trial designs were less clearly defined by FDA"
+  19: "FDA issued dedicated draft guidance for both IBD types"
+  20: "Older drugs had little competition from lower-cost alternatives"
+  22: "Biosimilars put downward pressure on adalimumab net prices"
 note: We selected constraints that have materially eased, not disappeared entirely. Evidence comes from approvals, regulatory guidance, pricing studies and deals.
 sources:
 - claim: UC guidance favors earlier advanced treatment

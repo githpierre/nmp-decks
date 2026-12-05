@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Startup killers
-title: Which IBD Therapeutics startups stumbled lately?
+title: Which IBD therapeutics startups stumbled lately?
 page: 1/2
 note: 'We used company disclosures, regulatory filings and specialist reporting on IBD drug development setbacks.
 
@@ -64,7 +64,7 @@ comment: InDex Pharmaceuticals is NOT A STARTUP under the current listing-age te
 ```yaml
 status: ok
 section: Startup killers
-title: Which IBD Therapeutics startups stumbled lately?
+title: Which IBD therapeutics startups stumbled lately?
 page: 2/2
 note: 'We included clinical setbacks, layoffs and changes in investor confidence rather than only company closures.
 
@@ -150,7 +150,7 @@ comment: The latest verified in-scope event on this slide is June 2026. No later
 ```yaml
 status: ok
 section: Startup killers
-title: 'Which IBD Therapeutics companies
+title: 'Which IBD therapeutics companies
 
   have shown warning signs?'
 signs:
@@ -299,7 +299,7 @@ sources:
 ```yaml
 status: ok
 section: Startup killers
-title: Why do IBD Therapeutics startups fail?
+title: Why do IBD therapeutics startups fail?
 note: We used peer-reviewed reviews of IBD drug development and documented company setbacks. These are recurring risks, not inevitable outcomes for every startup.
 t:
   2: 'PLACEBO

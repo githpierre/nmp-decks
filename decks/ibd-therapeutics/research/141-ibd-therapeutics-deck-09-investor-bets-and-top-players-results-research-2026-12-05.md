@@ -212,13 +212,13 @@ title: Who owns what?
 t:
   10: 'SPYRE
 
-  BIOTECH'
+  TX'
   14: 'CALDERA
 
-  BIOTECH'
+  TX'
   28: 'AGOMAB
 
-  BIOTECH'
+  TX'
   32: 'NIMMUNE
 
   BIOPHARMA'

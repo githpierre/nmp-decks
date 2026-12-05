@@ -2,9 +2,9 @@
 ```yaml
 status: ok
 section: Market size
-title: What counts as IBD Therapeutics, and what doesn’t?
+title: What counts as IBD therapeutics, and what doesn’t?
 t:
-  7: We define IBD Therapeutics as companies developing disease-modifying medicines for Crohn’s disease, ulcerative colitis and their complications.
+  7: We define IBD therapeutics as companies developing disease-modifying medicines for Crohn’s disease, ulcerative colitis and their complications.
   8: We include targeted biologics, immune and gut-selective pills, tissue repair, microbiome medicines, cell therapies and local delivery.
   9: We exclude diagnostics, routine care, monitoring software, generic drug makers, supplements and services without a central IBD asset.
 note: We apply an indication-led definition centered on disease-modifying therapeutic assets, rather than all healthcare spending on IBD.
@@ -42,7 +42,7 @@ rows:
 
     Research'
   value: $25B
-  comment: Its broad IBD treatment definition includes conventional medicines and advanced drugs. We treat it as the lower end of the published range.
+  comment: Its broad definition includes older medicines and advanced drugs. We treat it as the lower end of the published range.
 - firm: 'Mordor
 
     Intelligence'
@@ -158,7 +158,7 @@ sources:
 ```yaml
 status: ok
 section: Market size
-title: How much is IBD Therapeutics worth today?
+title: How much is IBD therapeutics worth today?
 t:
   6: $25B
   8: We estimate $25B in 2026 for advanced and combination IBD drugs. Broader drug spending estimates span roughly $25B to $31B. Our figure excludes first-line treatment using the reported 2025 mix.
@@ -187,7 +187,7 @@ sources:
 ### ed047p
 ```yaml
 status: no_data
-title: How is the IBD Therapeutics market split between its categories?
+title: How is the IBD therapeutics market split between its categories?
 comment: The eight defined categories cannot fit the three-slot layout, and no verified revenue or complete pipeline counts exist for a consistent three-way aggregation of those categories.
 ```
 
@@ -202,7 +202,7 @@ comment: The preceding category split cannot be supported for the eight-category
 ```yaml
 status: ok
 section: Market size
-title: Where in the world is IBD Therapeutics money spent?
+title: Where in the world is IBD therapeutics money spent?
 regions:
   na:
     pct: 47
@@ -295,7 +295,7 @@ sources:
 ```yaml
 status: ok
 section: Market size
-title: What is a realistic CAGR for the IBD Therapeutics market?
+title: What is a realistic CAGR for the IBD therapeutics market?
 t:
   15: BEST CASE ≈ 7%
   17: '≈ 5%

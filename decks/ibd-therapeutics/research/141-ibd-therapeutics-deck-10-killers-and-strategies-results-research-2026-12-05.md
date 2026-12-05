@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Startup strategies
-title: Which IBD Therapeutics startups scored big recently?
+title: Which IBD therapeutics startups scored big recently?
 page: 1/2
 note: We used company announcements and specialist biotech reporting. Amounts are announced deal values or gross financing, not drug sales.
 t:
@@ -161,7 +161,7 @@ rows:
 - - They pursue broad immune suppression without a clear target
   - They chose a drug that selectively blocks α4β7 integrin
 - - They develop one drug for only one subtype of the disease
-  - They ran two phase 2 studies in ulcerative colitis
+  - They ran two separate phase 2 studies in ulcerative colitis
 - - They leave the second major IBD indication unexplored
   - They also took MORF-057 into phase 2 in Crohn’s disease
 - - They build around a single drug with little pipeline depth
@@ -295,7 +295,7 @@ rows:
 - - They develop separate drugs with no plan to combine them
   - They built long-acting antibodies for use in combinations
 - - They start with one target and leave others for later
-  - 'They pursue three targets: α4β7, TL1A and IL-23'
+  - 'They pursue three IBD targets: α4β7, TL1A and IL-23'
 - - They test each drug in a separate clinical trial design
   - They launched a shared phase 2 trial called SKYLINE
 - - They jump into combination testing before studying each drug
@@ -305,7 +305,7 @@ rows:
 - - They use uncontrolled studies to judge the value of a mix
   - They compare the drugs and combinations against placebo
 - - They rely on an isolated development team and small grants
-  - They emerged from a funded spinout of Paragon Therapeutics
+  - They came from a funded spinout of Paragon Therapeutics
 - - They raise cash only when each individual trial is due
   - They priced a $350M stock offering to advance their work
 section: Startup strategies
@@ -360,7 +360,7 @@ status: ok
 left: A REGULAR IBD STARTUP
 logo: agomab
 note:
-- We used Agomab’s IPO announcement, program description and the NOV-ERA and STENOVA study releases.
+- We used Agomab’s IPO release, its program page and its NOV-ERA and STENOVA study news
 - We use a fictional typical IBD startup on the left only to illustrate the strategic contrast.
 right: AGOMAB THERAPEUTICS
 rows:
@@ -377,7 +377,7 @@ rows:
 - - They take only a single dose into their next patient trial
   - They plan to compare three dose levels against placebo
 - - They use symptoms alone to judge the effect on narrowing
-  - They test whether a scope can pass through the bowel at week 24
+  - They test if a scope can pass through the bowel at week 24
 - - They wait for clinical approval before tapping public markets
   - They closed a $200M IPO to support their development work
 section: Startup strategies
@@ -424,7 +424,7 @@ status: ok
 left: A REGULAR IBD STARTUP
 logo: campfield
 note:
-- We used cAMPfield’s launch announcement, its legal adviser and specialist reporting on the financing.
+- We used cAMPfield’s launch announcement, its legal adviser’s note and specialist press reports
 - We use a fictional typical IBD startup on the left only to illustrate the strategic contrast.
 right: CAMPFIELD THERAPEUTICS
 rows:

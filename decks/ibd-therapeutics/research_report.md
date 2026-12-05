@@ -13,7 +13,7 @@
 - **ed047p**: dropped: no data
 - **ed048**: status no_data: The preceding category split cannot be supported for the eight-category taxonomy in the three-slot layout. A matching category explanation would
 - **ed048**: dropped: no data
-- **ed055**: length 19: 82 vs 59
+- **ed055**: length 10: 96 vs 58; length 13: 96 vs 67; length 16: 88 vs 67; length 19: 82 vs 59; length 22: 95 vs 60
 - **ed056**: length 6: 20 vs 30; length 27: 23 vs 34; length 10: 22 vs 30; length 16: 20 vs 34; length 37: 20 vs 33; no sources
 - **ed057**: length 25: 40 vs 31; length 23: 21 vs 36; length 8: 20 vs 34; length 37: 23 vs 34; no sources
 - **ed059**: no sources

@@ -2,7 +2,7 @@
 ```yaml
 status: ok
 section: Market opportunity
-title: When did the IBD Therapeutics market become real?
+title: When did the IBD therapeutics market become real?
 t:
   13: '1998'
   12: In August 1998, the FDA approved Remicade for Crohn’s disease, opening the market for targeted antibody treatments

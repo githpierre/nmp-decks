@@ -1,4 +1,4 @@
-# IBD Therapeutics | Extra slide research
+# IBD therapeutics | Extra slide research
 
 Research date: December 5, 2026. Nine retained candidates, including six current Market opportunity candidates. Ranked by total score out of 20; ties favor market opportunity, then direct clinical or commercial relevance. Older evidence is explicitly identified as structural context, not recent momentum. All money is in USD unless another currency is expressly identified. Public market caps are point-in-time estimates. Large pharmaceutical companies are included as commercial buyers or asset owners, not as startups.
 

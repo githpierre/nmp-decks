@@ -125,7 +125,7 @@ DOMAINS = {}          # company name (lower case) -> website domain, read from t
 _GLOBE = None
 
 
-NO_FAVICON = {'moonpay.com', 'volocopter.com'}   # sites whose favicon is not their logo (MoonPay's is Vercel's triangle, Stablecoin payments, 22 Nov 2026): initials until Pierre sends the logo
+NO_FAVICON = {'moonpay.com', 'volocopter.com', 'ventyxbio.com'}   # ventyxbio.com shows Eli Lilly, its buyer (IBD, 5 Dec 2026). Sites whose favicon is not their logo (MoonPay's is Vercel's triangle, Stablecoin payments, 22 Nov 2026): initials until Pierre sends the logo
 def fetch_logo(domain, slug):
     """square logo from the site's own favicon (Google favicon service, 256 px), the way the In Vivo logos were checked (12 Nov 2026).
     Only the domain name leaves the machine. The generic globe returned for unknown sites is refused."""
@@ -683,6 +683,11 @@ def main():
         for x in S:
             for v in _strs(x):
                 if _lo.search(v) and not v.startswith(('http', '../')) and v != a.name.lower(): print('MARKET CASE', x.get('id'), ':', v[:90])
+    _tc = ' '.join(w[:1].upper() + w[1:] for w in a.name.split())   # « IBD Therapeutics » in titles: the research LLM copied the label case (IBD, 5 Dec 2026)
+    if _tc != a.name:
+        for x in S:
+            for v in _strs(x):
+                if re.search(r"(?<![\w])" + re.escape(_tc) + r"(?![\w])", v) and not v.startswith(('http', '../')) and v.upper() != v: print('MARKET CASE', x.get('id'), ': label case', v[:90])
     for x in S:                  # the stage pill of the pipeline slide holds one short word (« PH 1 », « PERMIT »): « PHASE 1 » wrapped to two lines (Longevity, 18 Nov 2026)
         if x.get('type') == 'x/likely_each_risk' and x.get('id') == 'iv_pipeline':
             for k, v in (x.get('t') or {}).items():

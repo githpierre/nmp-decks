@@ -141,7 +141,7 @@ sources:
 ```yaml
 status: ok
 section: Tech and infra
-title: Where does 80% of IBD Therapeutics value sit?
+title: Where does 80% of IBD therapeutics value sit?
 t:
   9: '💰 💰 💰 💰 💰 💰 💰 💰 💰
 
@@ -650,7 +650,7 @@ sources:
 ```yaml
 status: ok
 section: Tech and infra
-title: Which bold bets could reshape IBD Therapeutics?
+title: Which bold bets could reshape IBD therapeutics?
 t:
   9: ORAL ANTIBODY EFFECT
   12: GUT-ACTIVE PILLS

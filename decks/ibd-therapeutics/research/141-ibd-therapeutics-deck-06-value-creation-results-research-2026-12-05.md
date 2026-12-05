@@ -1,4 +1,4 @@
-# IBD Therapeutics, chapter 06 Value creation (evergreen, written by Claude, 5 Dec 2026)
+# IBD therapeutics, chapter 06 Value creation (evergreen, written by Claude, 5 Dec 2026)
 
 ### ed101
 ```yaml
@@ -313,7 +313,7 @@ t:
     The FDA approves the pill'
   11: '🏷️
 
-    Insurers cover it early'
+    Insurers cover it from the start'
   13: '📈
 
     Crohn’s use is added later'
@@ -616,7 +616,7 @@ t:
   7: A Crohn’s patient with a deep ulcer gets her own gut cells grown in a lab and applied during a scope. The ulcer heals within weeks, it stays closed a year later, and she avoids surgery to remove part of her bowel.
   12: VS
   9: BAD CUSTOMER EXPERIENCE
-  6: The cells heal ulcers in a small trial but each dose is made by hand for one patient. The cost per patient stays very high, insurers refuse to pay, and only a few big hospitals can offer it.
+  6: The cells heal ulcers in a small trial but each dose is made by hand for one patient. The cost per patient stays very high, insurers refuse to pay, and only a few big hospitals can offer it, so most patients never get it.
 ```
 
 ### ed109-s6

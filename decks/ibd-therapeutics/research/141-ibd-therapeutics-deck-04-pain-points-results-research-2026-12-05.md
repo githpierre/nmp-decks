@@ -1,4 +1,4 @@
-# IBD Therapeutics, chapter 04 Pain points (evergreen, written by Claude, 5 Dec 2026)
+# IBD therapeutics, chapter 04 Pain points (evergreen, written by Claude, 5 Dec 2026)
 
 ### ed054
 ```yaml
@@ -92,16 +92,16 @@ note: We treat these as problems that new drugs, money or guidelines have remove
 t:
   5: Advanced IBD drugs were only given as IV drips in a clinic room
   7: Rinvoq and Velsipity pills and Tremfya home injections are now approved for IBD
-  8: Patients had few drugs left after one antibody failed
-  10: Doctors now choose among TNF, integrin, IL-23, JAK and S1P drugs
+  8: Patients had few drugs left after a first antibody failed them
+  10: Doctors now choose among TNF, integrin, IL-23, JAK and S1P drugs, in pills, drips and home shots
   11: Guidelines made patients fail older drugs before newer ones were tried
-  13: US guidelines now suggest advanced drugs early in moderate to severe IBD
+  13: US guidelines now suggest advanced drugs early in moderate to severe colitis and Crohn's disease
   14: Pharma would not pay billions for any unapproved IBD drug
-  16: Merck paid $11B for Prometheus and Roche $7.1B for Telavant in 2023
+  16: Merck paid $11B for Prometheus and Roche $7.1B for Telavant in 2023, before any approval
   17: No oral drug matched the effect of injected antibodies
   19: Abivax's pill kept 51.3% of responders in remission at week 44 vs 10.4% on placebo
   20: Older antibodies kept high prices with no rival products
-  22: Net adalimumab prices fell 43% in the first year of biosimilar competition
+  22: Net adalimumab prices fell 43% in the first year of biosimilar competition in the United States
 sources:
 - claim: Rinvoq first oral product for moderate to severe Crohn’s
   url: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-oral-treatment-moderately-severely-active-crohns-disease
@@ -262,7 +262,7 @@ title: Which problems are startups going after?
 t:
   16: 'Lost
 
-    response'
+    benefit'
   11: 'Oral
 
     drugs'
@@ -1012,7 +1012,7 @@ rows:
   - 2
   - 2
   p: HIGH
-- pain: New drugs keep launching at high list prices
+- pain: New IBD drugs keep launching at very high list prices
   s:
   - 2
   - 3

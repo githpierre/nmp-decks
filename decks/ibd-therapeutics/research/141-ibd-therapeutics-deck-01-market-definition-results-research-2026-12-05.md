@@ -1,4 +1,4 @@
-# IBD Therapeutics, chapter 01 Market definition (evergreen, written by Claude, 5 Dec 2026)
+# IBD therapeutics, chapter 01 Market definition (evergreen, written by Claude, 5 Dec 2026)
 
 ### ed006
 ```yaml
@@ -195,21 +195,21 @@ status: ok
 title: When and where is value created in the market?
 items:
 - e: 🧪
-  t: When a drug beats placebo on remission in a phase 2 trial in colitis
+  t: When a drug beats placebo in a phase 2 trial in colitis
 - e: 💊
   t: When a pill matches the results of injected antibodies
 - e: 🤝
-  t: When a pharma group licenses a program for upfront cash and milestones
+  t: When pharma licenses a program for cash and milestones
 - e: 🏥
-  t: When one drug is approved for both Crohn's disease and colitis
+  t: When one drug is approved in Crohn's disease and colitis
 - e: 🔁
-  t: When maintenance data show that remission lasts for a full year
+  t: When a year of data shows that the remission really lasts
 - e: 🩺
-  t: When guidelines move a new drug class earlier in the treatment path
+  t: When guidelines move a drug class earlier in treatment
 - e: 💰
-  t: When a big round lets a startup fund its phase 2 trials to readout
+  t: When a big round funds a startup to its phase 2 readout
 - e: 📈
-  t: When a buyout like Merck's $11B Prometheus deal lifts every peer
+  t: When a buyout like Prometheus at $11B lifts every peer
 note: We looked at trial readouts, approvals, licensing deals and buyouts to see at which steps the value of an IBD drug jumps.
 sources:
 - claim: Abivax phase 3 maintenance remission
@@ -770,8 +770,8 @@ items:
 - d: SINCE 2026
   t: Caldera Therapeutics launched in January 2026 with $112.5M and an antibody that blocks both TL1A and IL-23, licensed from Qyuns in China.
 note:
-- We kept the milestones that most changed the science, the money and the choice of drugs for patients
-- There is no official timeline, and another analyst could pick a few different milestones
+- We kept the milestones that most changed the science, the money and the drug choices for patients
+- There is no official timeline, and another analyst could reasonably pick a few other milestones
 sources:
 - claim: Omvoh approved for Crohn’s in January 2025 after UC
   url: https://lilly.gcs-web.com/news-releases/news-release-details/fda-approves-lillys-omvohr-mirikizumab-mrkz-crohns-disease
@@ -826,8 +826,8 @@ items:
 - d: SINCE 2026
   t: Johnson & Johnson reported in December 2026 that oral icotrokinra gave 34.9% endoscopic response in Crohn’s at week 12, against 7.6% on placebo.
 note:
-- We kept the milestones that most changed the science, the money and the choice of drugs for patients
-- There is no official timeline, and another analyst could pick a few different milestones
+- We kept the milestones that most changed the science, the money and the drug choices for patients
+- There is no official timeline, and another analyst could reasonably pick a few other milestones
 sources:
 - claim: Abivax phase 3 maintenance remission
   url: https://www.globenewswire.com/news-release/2026/06/01/3304711/0/en/Abivax-Announces-Landmark-Phase-3-ABTECT-Maintenance-Trial-Results-Evaluating-Obefazimod-in-Moderately-to-Severely-Active-Ulcerative-Colitis.html

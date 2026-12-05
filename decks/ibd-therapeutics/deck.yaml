@@ -283,21 +283,21 @@ slides:
 - id: ed014
   items:
   - e: 🧪
-    t: When a drug beats placebo on remission in a phase 2 trial in colitis
+    t: When a drug beats placebo in a phase 2 trial in colitis
   - e: 💊
     t: When a pill matches the results of injected antibodies
   - e: 🤝
-    t: When a pharma group licenses a program for upfront cash and milestones
+    t: When pharma licenses a program for cash and milestones
   - e: 🏥
-    t: When one drug is approved for both Crohn's disease and colitis
+    t: When one drug is approved in Crohn's disease and colitis
   - e: 🔁
-    t: When maintenance data show that remission lasts for a full year
+    t: When a year of data shows that the remission really lasts
   - e: 🩺
-    t: When guidelines move a new drug class earlier in the treatment path
+    t: When guidelines move a drug class earlier in treatment
   - e: 💰
-    t: When a big round lets a startup fund its phase 2 trials to readout
+    t: When a big round funds a startup to its phase 2 readout
   - e: 📈
-    t: When a buyout like Merck's $11B Prometheus deal lifts every peer
+    t: When a buyout like Prometheus at $11B lifts every peer
   section: Market definition
   src: 14
   title: When and where is value created in the market?
@@ -561,8 +561,8 @@ slides:
   - d: SINCE 2026
     t: Caldera Therapeutics launched in January 2026 with $113M and an antibody that blocks both TL1A and IL-23, licensed from Qyuns in China.
   note:
-  - We kept the milestones that most changed the science, the money and the choice of drugs for patients
-  - There is no official timeline, and another analyst could pick a few different milestones
+  - We kept the milestones that most changed the science, the money and the drug choices for patients
+  - There is no official timeline, and another analyst could reasonably pick a few other milestones
   src: 24
 - id: ed025
   type: dated
@@ -583,8 +583,8 @@ slides:
   - d: SINCE 2026
     t: Johnson & Johnson reported in December 2026 that oral icotrokinra gave 34.9% endoscopic response in Crohn’s at week 12, against 7.6% on placebo.
   note:
-  - We kept the milestones that most changed the science, the money and the choice of drugs for patients
-  - There is no official timeline, and another analyst could pick a few different milestones
+  - We kept the milestones that most changed the science, the money and the drug choices for patients
+  - There is no official timeline, and another analyst could reasonably pick a few other milestones
   src: 25
 - id: ed026
   type: agenda
@@ -594,7 +594,7 @@ slides:
 - id: ed027
   type: x/when_did_market_become_real
   section: Market opportunity
-  title: When did the IBD Therapeutics market become real?
+  title: When did the IBD therapeutics market become real?
   note: We chose the first US approval of an antibody for IBD as the start of the modern targeted-treatment market.
   src: 27
   t:
@@ -709,9 +709,9 @@ slides:
   date: From late 2021 to mid-2025.
   term: ibd treatment
   csv: assets/trends/ibd-therapeutics/ibd-treatment.csv
-  title: 'Searches for IBD treatment rose by half
+  title: 'Searches for IBD treatment
 
-    from 2022 to mid-2025'
+    doubled from 2022 to mid-2025'
   expl: Searches rose as the FDA approved new pills and home injections for IBD, from Rinvoq and Velsipity in 2023 to Omvoh and Tremfya for Crohn's disease in early 2025.
   note:
   - We tracked how often people worldwide googled this term from late 2021 to July 2025
@@ -724,11 +724,11 @@ slides:
 - id: ed041
   type: x/counts_as_doesn_t
   section: Market size
-  title: What counts as IBD Therapeutics, and what doesn’t?
+  title: What counts as IBD therapeutics, and what doesn’t?
   note: We apply an indication-led definition centered on disease-modifying therapeutic assets, rather than all healthcare spending on IBD.
   src: 41
   t:
-    7: We define IBD Therapeutics as companies developing disease-modifying medicines for Crohn’s disease, ulcerative colitis and their complications.
+    7: We define IBD therapeutics as companies developing disease-modifying medicines for Crohn’s disease, ulcerative colitis and their complications.
     8: We include targeted biologics, immune and gut-selective pills, tissue repair, microbiome medicines, cell therapies and local delivery.
     9: We exclude diagnostics, routine care, monitoring software, generic drug makers, supplements and services without a central IBD asset.
     12: ✅
@@ -743,7 +743,7 @@ slides:
 
       Research'
     value: $25B
-    comment: Its broad IBD treatment definition includes conventional medicines and advanced drugs. We treat it as the lower end of the published range.
+    comment: Its broad definition includes older medicines and advanced drugs. We treat it as the lower end of the published range.
   - firm: 'Mordor
 
       Intelligence'
@@ -804,7 +804,7 @@ slides:
 - id: ed045
   type: x/much_worth_today
   section: Market size
-  title: How much is IBD Therapeutics worth today?
+  title: How much is IBD therapeutics worth today?
   src: 45
   t:
     4: '2026'
@@ -813,7 +813,7 @@ slides:
 - id: ed049
   type: worldmap
   section: Market size
-  title: Where in the world is IBD Therapeutics money spent?
+  title: Where in the world is IBD therapeutics money spent?
   regions:
     na:
       pct: 47
@@ -875,7 +875,7 @@ slides:
 - id: ed051
   type: x/realistic_cagr_market
   section: Market size
-  title: What is a realistic CAGR for the IBD Therapeutics market?
+  title: What is a realistic CAGR for the IBD therapeutics market?
   note: We use the published drug-market forecasts as anchors for our own scenarios. The 3%, 5% and 7% rates are directional assumptions, not third-party predictions.
   src: 51
   t:
@@ -894,10 +894,10 @@ slides:
   lead: ''
   condition: To get that big, new oral and biologic therapies must deliver deeper remission while payers continue funding premium treatments and biosimilars expand access.
   note:
-  - We compared forecasts from Fortune Business Insights, Mordor Intelligence and Grand View Research
-  - We adjusted each one to our market definition, and all the sources are included at the end of the report
-  size: 29
-  cagr: 4
+  - We compared forecasts from Global Market Insights, Fortune Business Insights, Mordor and Grand View
+  - We kept advanced drugs only, as in our own estimate, and all the sources are included at the end of the report
+  size: 25
+  cagr: 5
 - id: ed053
   type: agenda
   section: Pain points
@@ -939,16 +939,16 @@ slides:
   t:
     5: Advanced IBD drugs were only given as IV drips in a clinic room
     7: Rinvoq and Velsipity pills and Tremfya home injections are now approved for IBD
-    8: Patients had few drugs left after one antibody failed
-    10: Doctors now choose among TNF, integrin, IL-23, JAK and S1P drugs
+    8: Patients had few drugs left after a first antibody failed them
+    10: Doctors now choose among TNF, integrin, IL-23, JAK and S1P drugs, in pills, drips and home shots
     11: Guidelines made patients fail older drugs before newer ones were tried
-    13: US guidelines now suggest advanced drugs early in moderate to severe IBD
+    13: US guidelines now suggest advanced drugs early in moderate to severe colitis and Crohn's disease
     14: Pharma would not pay billions for any unapproved IBD drug
-    16: Merck paid $11B for Prometheus and Roche $7.1B for Telavant in 2023
+    16: Merck paid $11B for Prometheus and Roche $7.1B for Telavant in 2023, before any approval
     17: No oral drug matched the effect of injected antibodies
     19: Abivax's pill kept 51.3% of responders in remission at week 44 vs 10.4% on placebo
     20: Older antibodies kept high prices with no rival products
-    22: Net adalimumab prices fell 43% in the first year of biosimilar competition
+    22: Net adalimumab prices fell 43% in the first year of biosimilar competition in the United States
     23: 🟢
     24: 🟢
     25: 🟢
@@ -1146,7 +1146,7 @@ slides:
       matching'
     16: 'Lost
 
-      response'
+      benefit'
     17: 💥
     18: 'Gut
 
@@ -1895,7 +1895,7 @@ slides:
     - 2
     - 2
     p: HIGH
-  - pain: New drugs keep launching at high list prices
+  - pain: New IBD drugs keep launching at very high list prices
     s:
     - 2
     - 3
@@ -1979,7 +1979,7 @@ slides:
 - id: ed090
   type: x/where_80_value_sit
   section: Tech and infra
-  title: Where does 80% of IBD Therapeutics value sit?
+  title: Where does 80% of IBD therapeutics value sit?
   note: We use 80% as a qualitative emphasis, not a measured share of market value. Our ranking reflects drug differentiation and unmet clinical needs.
   src: 90
   t:
@@ -2217,7 +2217,7 @@ slides:
 - id: ed097
   type: x/bold_bets_could_reshape_learning
   section: Tech and infra
-  title: Which bold bets could reshape IBD Therapeutics?
+  title: Which bold bets could reshape IBD therapeutics?
   note: We ground these speculative bets in current clinical programs and the gaps highlighted in recent IBD research. The horizons are our directional assumptions.
   src: 97
   t:
@@ -2312,7 +2312,7 @@ slides:
     has the most complete tech today?'
   companies:
   - name: Spyre
-    src: ../../assets/logos/spyre-therapeutics.png
+    src: ../../assets/logos/spyre-therapeutics--symbol.png
   - name: Caldera
     src: ../../assets/logos/caldera-therapeutics.png
   - name: Agomab
@@ -2648,7 +2648,7 @@ slides:
       The FDA approves the pill'
     11: '🏷️
 
-      Insurers cover it early'
+      Insurers cover it from the start'
     12: '📊
 
       A year of data confirms it'
@@ -2984,7 +2984,7 @@ slides:
   src: 108
   t:
     5: CELL THERAPIES
-    6: The cells heal ulcers in a small trial but each dose is made by hand for one patient. The cost per patient stays very high, insurers refuse to pay, and only a few big hospitals can offer it.
+    6: The cells heal ulcers in a small trial but each dose is made by hand for one patient. The cost per patient stays very high, insurers refuse to pay, and only a few big hospitals can offer it, so most patients never get it.
     7: A Crohn’s patient with a deep ulcer gets her own gut cells grown in a lab and applied during a scope. The ulcer heals within weeks, it stays closed a year later, and she avoids surgery to remove part of her bowel.
     8: 🤩
     9: BAD CUSTOMER EXPERIENCE
@@ -3167,7 +3167,7 @@ slides:
   note: We used FDA development guidance and observed insurance delays. Colitis can precede Crohn's studies, but the order is not mandatory.
   src: 147
   t:
-    7: 'TARGET AND MODELS
+    7: 'LAB TESTS
 
 
       Sponsors test lab and animal models. The FDA has 30 days to review the human trial filing.'
@@ -3175,18 +3175,18 @@ slides:
 
 
       Researchers test dose and safety in volunteers or patients over several months.'
-    9: 'PHASE 2 RESPONSE
+    9: 'PHASE 2 EFFECT
 
 
       Sponsors test bowel healing and dose in patients over several months to two years.'
-    10: 'PHASE 3 TRIALS
-
-
-      Sponsors test short and lasting benefit in colitis or Crohn''s over 1 to 4 years.'
-    11: 'APPROVAL AND PAYERS
+    10: 'APPROVAL
 
 
       FDA decides on approval. Insurers decide coverage, and step therapy can add weeks.'
+    11: 'PHASE 3 TRIALS
+
+
+      Sponsors test short and lasting benefit in colitis or Crohn''s over 1 to 4 years.'
 - id: ed140
   type: x/where_schools_learners_vendors_clash
   section: Market challenges
@@ -3212,17 +3212,17 @@ slides:
   note: We used published trial failures, FDA safety notices, a meta-analysis and observed drug pricing. The risks differ by drug class.
   src: 54
   t:
-    6: 'SAFETY WARNINGS
+    6: 'WARNINGS
 
 
 
       FDA added boxed warnings for immune-blocking JAK drugs covering serious heart events, cancer, clots and death.'
-    7: 'PLACEBO RESPONSE
+    7: 'PLACEBO
 
 
 
       A 2025 report on three phase 2 deucravacitinib trials found high placebo responses and missed primary endpoints.'
-    8: 'INFECTIONS
+    8: 'INFECTION
 
 
 
@@ -3368,42 +3368,18 @@ slides:
   note: We selected constraints that have materially eased, not disappeared entirely. Evidence comes from approvals, regulatory guidance, pricing studies and deals.
   src: 145
   t:
-    5: 'Few alternatives if older immune drugs
-
-      failed to control IBD'
-    7: 'Doctors now have several distinct drug
-
-      classes to choose from'
-    8: 'Advanced treatment meant an injection
-
-      or a hospital infusion'
-    10: 'Approved once-daily pills offer another
-
-      way to treat IBD'
-    11: 'Patients had few choices for how they
-
-      received new antibodies'
-    13: 'Tremfya offers infusion and under-the-skin
-
-      starting doses'
-    14: 'Large pharma had limited exposure
-
-      to new IBD targets'
-    16: 'Large buyouts validated new immune
-
-      and oral targets'
-    17: 'Disease trial designs were less
-
-      clearly defined by FDA'
-    19: 'FDA issued dedicated draft guidance
-
-      for both IBD types'
-    20: 'Older drugs had little competition
-
-      from lower-cost alternatives'
-    22: 'Biosimilars put downward pressure on
-
-      adalimumab net prices'
+    5: Few alternatives if older immune drugs failed to control IBD
+    7: Doctors now have several distinct drug classes to choose from
+    8: Advanced treatment meant an injection or a hospital infusion
+    10: Approved once-daily pills offer another way to treat IBD
+    11: Patients had few choices for how they received new antibodies
+    13: Tremfya offers infusion and under-the-skin starting doses
+    14: Large pharma had limited exposure to new IBD targets
+    16: Large buyouts validated new immune and oral targets
+    17: Disease trial designs were less clearly defined by FDA
+    19: FDA issued dedicated draft guidance for both IBD types
+    20: Older drugs had little competition from lower-cost alternatives
+    22: Biosimilars put downward pressure on adalimumab net prices
     23: 🟢
     24: 🟢
     25: 🟢
@@ -3553,13 +3529,13 @@ slides:
   t:
     6: Reliance on one class of immune blockers alone
     8: New pathways give doctors more treatment options
-    9: Slow step-up after older drugs fail
+    9: Slow step-up to new drugs after older ones fail
     11: Guidelines favor earlier use of advanced drugs
     12: Infusions as the default for advanced drugs
     14: Oral pills and home injections widen choice
     15: Single antibody targets as the main bet
     17: Dual-target drugs are now drawing capital
-    18: Control of swelling as the only goal
+    18: Control of gut swelling as the only treatment goal
     20: Bowel repair and scar tissue are new targets
     21: Patent-protected biologics at premium prices
     23: Biosimilars put downward pressure on prices
@@ -3799,8 +3775,8 @@ slides:
     7: 23 of the 27 rounds since 2024 disclosed an amount, and the median disclosed round was $40M
     8: US startups closed 11 of the 27 rounds and took $1.3B, about 81% of all the money raised since 2024
     9: 4 rounds of $100M or more took 64% of the money, so a few big rounds take most of the capital
-    10: The $400M round of Mirador Therapeutics is the biggest since 2024, ahead of the $250M round of Mirador Therapeutics
-    11: Seed was the most common round, with 2 of the 27 rounds, ahead of Series A with 8 and Series B with 6
+    10: Mirador Therapeutics raised the two biggest rounds since 2024, $400M in 2024 and $250M in 2026
+    11: Series A was the most common round, with 8 of the 27 rounds, ahead of Series B with 6 and seed with 2
 - id: ed162
   type: x/has_changed_recently
   section: Investor bets
@@ -3817,7 +3793,7 @@ slides:
     7: 'AFTER
 
 
-      Since 2024, 27 rounds raised $1.6B. Oral immune drugs takes the biggest share, ahead of microbiome medicines.'
+      Since 2024, 27 rounds raised $1.6B. Oral immune drugs takes the biggest share, ahead of microbiome medicines. The top round was $400M.'
 - id: ed164
   type: fundbars
   section: Investor bets
@@ -3874,7 +3850,7 @@ slides:
   section: Investor bets
   title: 'Who did investors back the most
 
-    in the IBD therapeutics space in earlier years?'
+    in IBD therapeutics earlier?'
   rounds:
   - name: Mirador Therapeutics
     amt: 400000000
@@ -3934,7 +3910,7 @@ slides:
 
     put their money this past year?'
   note:
-  - We added up every equity round of IBD therapeutics startups in our tracker over the last twelve months
+  - We added up every equity round of IBD therapeutics startups in our tracker over the last year
   - by category of our market definition, and rounds with no public amount count as zero here
   rows:
   - name: Oral immune drugs
@@ -4142,13 +4118,13 @@ slides:
     9: 'YES'
     10: 'SPYRE
 
-      BIOTECH'
+      TX'
     11: 'NO'
     12: 'NO'
     13: 'YES'
     14: 'CALDERA
 
-      BIOTECH'
+      TX'
     15: 'NO'
     16: 'NO'
     19: COLITIS PROGRAM
@@ -4160,7 +4136,7 @@ slides:
     27: 'NO'
     28: 'AGOMAB
 
-      BIOTECH'
+      TX'
     29: 'YES'
     30: 'YES'
     31: 'NO'
@@ -4445,7 +4421,7 @@ slides:
 - id: ed192
   type: x/startups_stumbled_lately
   section: Startup killers
-  title: Which IBD Therapeutics startups stumbled lately?
+  title: Which IBD therapeutics startups stumbled lately?
   page: 1/2
   note: 'We used company disclosures, regulatory filings and specialist reporting on IBD drug development setbacks.
 
@@ -4467,7 +4443,7 @@ slides:
 - id: ed195
   type: x/startups_stumbled_lately_2
   section: Startup killers
-  title: Which IBD Therapeutics startups stumbled lately?
+  title: Which IBD therapeutics startups stumbled lately?
   page: 2/2
   note: 'We included clinical setbacks, layoffs and changes in investor confidence rather than only company closures.
 
@@ -4490,7 +4466,7 @@ slides:
   type: pp_killers
   section: Startup killers
   mode: warning
-  title: Which IBD Therapeutics companies have shown warning signs?
+  title: Which IBD therapeutics companies have shown warning signs?
   signs:
   - Trial|missed
   - Staff|cuts
@@ -4541,7 +4517,7 @@ slides:
     - 20%+ drop|Jul 2024
     - No internal|new trials
     - ''
-    src: ../../assets/logos/ventyx-biosciences.png
+    src: media/ini/ventyx-biosciences.png
   - name: Vedanta Biosciences
     slug: vedanta-biosciences
     ini: V
@@ -4570,7 +4546,7 @@ slides:
 - id: ed200
   type: x/why_startups_fail
   section: Startup killers
-  title: Why do IBD Therapeutics startups fail?
+  title: Why do IBD therapeutics startups fail?
   note: We used peer-reviewed reviews of IBD drug development and documented company setbacks. These are recurring risks, not inevitable outcomes for every startup.
   src: 200
   t:
@@ -4610,7 +4586,7 @@ slides:
 - id: ed204
   type: x/startups_news_lately
   section: Startup strategies
-  title: Which IBD Therapeutics startups scored big recently?
+  title: Which IBD therapeutics startups scored big recently?
   page: 1/2
   note: We used company announcements and specialist biotech reporting. Amounts are announced deal values or gross financing, not drug sales.
   src: 204
@@ -4630,7 +4606,7 @@ slides:
 - id: ed205
   type: x/rounds_were_announced_last_2
   section: Startup strategies
-  title: Which IBD Therapeutics startups scored big recently?
+  title: Which IBD therapeutics startups scored big recently?
   page: 2/2
   note: We picked the biggest disclosed rounds of IBD therapeutics startups since 2024, from our tracker of rounds
   src: 205
@@ -4690,7 +4666,7 @@ slides:
     in IBD combination drugs?'
   companies:
   - short: Spyre
-    src: ../../assets/logos/spyre-therapeutics.png
+    src: ../../assets/logos/spyre-therapeutics--symbol.png
   - short: Caldera
     src: ../../assets/logos/caldera-therapeutics.png
   - short: Agomab
@@ -4748,7 +4724,7 @@ slides:
   - - They pursue broad immune suppression without a clear target
     - They chose a drug that selectively blocks α4β7 integrin
   - - They develop one drug for only one subtype of the disease
-    - They ran two phase 2 studies in ulcerative colitis
+    - They ran two separate phase 2 studies in ulcerative colitis
   - - They leave the second major IBD indication unexplored
     - They also took MORF-057 into phase 2 in Crohn’s disease
   - - They build around a single drug with little pipeline depth
@@ -4804,7 +4780,7 @@ slides:
   - - They develop separate drugs with no plan to combine them
     - They built long-acting antibodies for use in combinations
   - - They start with one target and leave others for later
-    - 'They pursue three targets: α4β7, TL1A and IL-23'
+    - 'They pursue three IBD targets: α4β7, TL1A and IL-23'
   - - They test each drug in a separate clinical trial design
     - They launched a shared phase 2 trial called SKYLINE
   - - They jump into combination testing before studying each drug
@@ -4814,19 +4790,19 @@ slides:
   - - They use uncontrolled studies to judge the value of a mix
     - They compare the drugs and combinations against placebo
   - - They rely on an isolated development team and small grants
-    - They emerged from a funded spinout of Paragon Therapeutics
+    - They came from a funded spinout of Paragon Therapeutics
   - - They raise cash only when each individual trial is due
     - They priced a $350M stock offering to advance their work
   section: Startup strategies
   src: 212
   title: How Spyre built a portfolio for combination treatment
   type: contrast
-  logo_src: ../../assets/logos/fav/spyre-therapeutics.png
+  logo_src: ../../assets/logos/spyre-therapeutics--symbol.png
 - id: ed213
   left: A REGULAR IBD STARTUP
   logo: agomab
   note:
-  - We used Agomab’s IPO announcement, program description and the NOV-ERA and STENOVA study releases.
+  - We used Agomab’s IPO release, its program page and its NOV-ERA and STENOVA study news
   - We use a fictional typical IBD startup on the left only to illustrate the strategic contrast.
   right: AGOMAB THERAPEUTICS
   rows:
@@ -4843,7 +4819,7 @@ slides:
   - - They take only a single dose into their next patient trial
     - They plan to compare three dose levels against placebo
   - - They use symptoms alone to judge the effect on narrowing
-    - They test whether a scope can pass through the bowel at week 24
+    - They test if a scope can pass through the bowel at week 24
   - - They wait for clinical approval before tapping public markets
     - They closed a $200M IPO to support their development work
   section: Startup strategies
@@ -4855,7 +4831,7 @@ slides:
   left: A REGULAR IBD STARTUP
   logo: campfield
   note:
-  - We used cAMPfield’s launch announcement, its legal adviser and specialist reporting on the financing.
+  - We used cAMPfield’s launch announcement, its legal adviser’s note and specialist press reports
   - We use a fictional typical IBD startup on the left only to illustrate the strategic contrast.
   right: CAMPFIELD THERAPEUTICS
   rows:

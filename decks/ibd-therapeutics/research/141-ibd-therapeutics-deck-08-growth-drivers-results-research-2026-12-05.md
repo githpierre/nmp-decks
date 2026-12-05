@@ -61,13 +61,13 @@ title: Which growth engines have run out of steam?
 t:
   6: Reliance on one class of immune blockers alone
   8: New pathways give doctors more treatment options
-  9: Slow step-up after older drugs fail
+  9: Slow step-up to new drugs after older ones fail
   11: Guidelines favor earlier use of advanced drugs
   12: Infusions as the default for advanced drugs
   14: Oral pills and home injections widen choice
   15: Single antibody targets as the main bet
   17: Dual-target drugs are now drawing capital
-  18: Control of swelling as the only goal
+  18: Control of gut swelling as the only treatment goal
   20: Bowel repair and scar tissue are new targets
   21: Patent-protected biologics at premium prices
   23: Biosimilars put downward pressure on prices
