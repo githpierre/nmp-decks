@@ -499,3 +499,7 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 - OCR row labels of a live S10 (« De eT ee ee eee | FF ») are refused: OCR GARBLE checks each row label for real words.
 - S09 « top startups »: a row with fewer than 3 logos is completed with the biggest raisers of the same category since 2024, then the other startups of the category in the base (Payment fraud had Casap alone, Senolytics had no logo at all). The names under the category stay those of the last 12 months, logo or not. s09_from_base.py does it.
 - Trends term choice, Longevity and Fraud prevention (3 Dec 2026): « longevity » kept (x2.5 up to the cut) over « how to live longer » (x1.7), « live longer » (x1.5) and « longevity biotech » (0 most weeks). « fraud prevention » kept (x2.1, steady); « deepfake scam » is at 0 most weeks before the cut, « fraud issue » peaks on a one-off spike in March 2024, « cybersecurity » is outside the market. The live S02 of both markets was replaced with the twin.
+
+## IBD Therapeutics, prep (5 Dec 2026)
+- `model_words` (words of the model markets the LLM must not leave) never lists a word that is normal in the new market. IBD: « T cells », « in vivo » and « agent » (biologic agents) removed, they belong to the field.
+- A segment name is one short word group that fits a pill (« Gastroenterologists » → « Gut doctors »): make_market_prompts warns, rename before sending the prompts.

@@ -1,0 +1,119 @@
+# Spec IBD Therapeutics (Pierre 5 Dec 2026: « en parallèle tu peux préparer ibd therapeutics ? »)
+name: IBD Therapeutics
+handle: ibd-therapeutics
+uuid: 141
+date: '2026-12-05'
+today: 5 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, lentivirus, LNP, viral vectors, myeloma, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum, sensor, market research,
+  EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, tax, ledger, observability, tracing, LangChain, Datadog, Altos, NewLimit, Retro,
+  senolytics, reprogramming, aging, fraud, chargeback, scam
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and SEC or exchange filings (Abivax, Spyre Therapeutics, Prometheus Biosciences, Telavant, Landos, Ventyx, Morphic, Protagonist Therapeutics, Arena, Seres Therapeutics, Vedanta
+  Biosciences, Teva, Roivant, AbbVie, Johnson & Johnson, Eli Lilly, Takeda, Pfizer, Merck, Roche, Sanofi, Gilead), ClinicalTrials.gov, FDA and EMA approval documents (Rinvoq, Skyrizi, Omvoh, Tremfya, Velsipity,
+  Zymfentra, obefazimod filings), peer-reviewed papers (Lancet, NEJM, Gastroenterology, Gut, Journal of Crohn's and Colitis), Crohn's & Colitis Foundation, IQVIA and company sales figures, and reputable
+  press (Reuters, Bloomberg, Financial Times, STAT News, Endpoints, Fierce Biotech, BioPharma Dive, Evaluate).
+pain_segments:
+- Crohn's patients
+- Colitis patients
+- Gut doctors
+- Big pharma
+- Health insurers
+value_segments:
+- Targeted biologics
+- Oral immune drugs
+- Gut-selective drugs
+- Tissue repair
+- Microbiome medicines
+- Cell therapies
+reask: []
+pierre_dropped: []
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+retarget:
+  iv_pipeline:
+    title: Which IBD drugs are being tested in people today?
+    brief: 8 rows = 8 real clinical programs of IBD drug developers (Crohn's disease or ulcerative colitis). Rows read "drug or program" + "COMPANY · TARGET" + stage (PHASE 1 / PHASE 2 / PHASE 3 / FILED
+      / APPROVED). Only programs listed on ClinicalTrials.gov, in a filing or in a company release. Prefer startups and new mechanisms (TL1A, oral IL-23, alpha4beta7 oral, miR-124, microbiome).
+  iv_deals:
+    title: Which deals shaped IBD therapeutics?
+    brief: 6 dated deals around IBD drug developers (acquisitions like Merck-Prometheus or Roche-Telavant, pharma licensing and co-development, large rounds, IPOs), newest first, with the amount when public.
+  iv_fda:
+    title: What does it take to bring an IBD drug to market?
+    brief: 5 steps from a new IBD target to an approved and reimbursed drug (preclinical models, phase 1 safety, phase 2 endoscopic response, phase 3 induction and maintenance trials in UC then Crohn's,
+      approval and payer coverage with step therapy). Each step in plain words with who decides and a typical duration or cost.
+  iv_safety:
+    title: What could go wrong with new IBD drugs?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (FDA boxed warning on JAK inhibitors, placebo rates that sink phase 2 and 3 trials, infections on immune suppressants,
+      failed trials like etrasimod in Crohn's or other public setbacks, biosimilar price erosion). Real reports, regulator documents or reported cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals on 2 lines, one-line
+    description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals, trials, approvals
+    or partnerships instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: record acquisitions and licensing deals for IBD assets (Merck-Prometheus $10.8B, Roche-Telavant $7.1B, Sanofi-Teva TL1A, Lilly-Morphic $3.2B, AbbVie-Landos), Abivax obefazimod phase 3 results
+  and value, Spyre and new TL1A or bispecific programs, approvals of Omvoh, Tremfya and Skyrizi in IBD, oral IL-23 (icotrokinra) results, big rounds for IBD startups in 2025-2026, sales of IBD drugs (Skyrizi,
+  Rinvoq, Entyvio, Stelara biosimilars). Never Google searches (Google changed how it counts search terms in mid-2025).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, failed or stopped clinical
+  trials, sales of the company for little, products pulled, lawsuits, regulators'' actions. Scope: IBD drug developers (Crohn''s disease and ulcerative colitis), startups first (failed trials, shutdowns,
+  reverse mergers, layoffs, programs dropped, valuations that fell).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}. Dates as YYYY
+  (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: trial failed, big layoffs, value fell, shut down, merged or sold). Each cell is two short lines separated by
+  | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why IBD therapeutics startups fail.
+
+
+
+  - survivors (for the slide « What separates IBD therapeutics survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company of ed199p
+  or ed192-ed195 that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: IBD Therapeutics
+label: IBD Therapeutics
+keep_together:
+- IBD therapeutics
+- ulcerative colitis
+- Crohn's disease
+- Abivax
+- TL1A
+examples:
+  jargon_bad: An oral alpha4beta7 integrin antagonist with gut-restricted pharmacokinetics.
+  jargon_good: A pill that stops immune cells from entering the gut wall, so the drug acts mostly in the bowel.
+  jargon_why: the reader is not a gastroenterologist
+  proof_rule: 'A good phase 2 endoscopic score is not proof that a drug works: say the phase, the number of patients, the result against placebo and who reported it.'
+  proof_bad: Company X cures colitis.
+  proof_good: Company X's pill put 29% of patients in clinical remission against 13% on placebo in a phase 3 trial in ulcerative colitis, per its 2025 release.
+  proof_why: remission against placebo is the measure regulators use
+  fresh_bad: Company X raised $40M in 2023
+  fresh_good: Company X raised $150M in March 2026, its biggest round
+  fresh_est: IBD drug sales should reach about $28B in 2026, against $26B in 2025
+  fresh_method: latest company releases, quarterly results, ClinicalTrials.gov entries, Endpoints and Fierce Biotech as a cross-check
+  not_proof: a mouse result is not a human result
+trends_csv: assets/trends/ibd-therapeutics/TO-COME.csv
