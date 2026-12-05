@@ -165,15 +165,20 @@ status: ok
 section: Market size
 title: How is the legal AI market split between its categories?
 cats:
-- name: Research and drafting
-  p: 40
-- name: Litigation and discovery
-  p: 33
-- name: Contracts and deals
-  p: 27
-comment: Three display groups are required. Research and drafting combines Legal Research & Knowledge and Legal Drafting & Automation. Litigation and discovery combines Litigation & Case Intelligence and E-Discovery & Investigations. Contracts and deals combines Contract Review & Intelligence and Due Diligence & Transaction Review. Legal Operations and AI-Native Legal Services are spread across the three by the work they do.
+- name: Legal research
+  p: 28
+- name: Contract review
+  p: 22
+- name: Legal drafting
+  p: 16
+- name: Ediscovery
+  p: 14
+- name: Litigation AI
+  p: 13
+- name: AI law firms
+  p: 7
 note:
-- We start from Mordor's 29% share for legal research, add drafting, and size litigation from plaintiff AI
+- We start from Mordor's 29% share for legal research and size the others from the revenue of their leaders
 - No public source splits this market by our categories, so these shares are our own best estimate, rounded
 sources:
 - claim: Legal research 29.1% of AI software in legal
@@ -187,23 +192,24 @@ sources:
 status: ok
 section: Market size
 title: What is behind these categories?
+page: 1/2
 holes_ok: true
 t:
-  5: RESEARCH AND DRAFTING
-  8: LITIGATION AND DISCOVERY
-  10: CONTRACTS AND DEALS
+  5: LEGAL RESEARCH
+  8: CONTRACT REVIEW
+  10: LEGAL DRAFTING
   11: 🔍
-  4: AI that answers legal questions with cited cases and writes memos and briefs, sold by Harvey, Legora and the big publishers
-  12: ⚖️
-  7: AI that reviews evidence, builds case files and drafts demand letters, led by EvenUp, Eve and the ediscovery platforms
-  9: AI that reviews and negotiates contracts and runs due diligence, from Spellbook and Luminance to AI-run firms
+  4: AI that answers legal questions with cited cases and statutes, sold by Harvey, Legora and the big legal publishers
+  12: 📑
+  7: AI that reads contracts, flags risky clauses and suggests edits, from Spellbook and Luminance to in-house tools
+  9: AI that writes memos, briefs and agreements in Word from the firm's own past deals and templates
   15: ''
   17: ''
   18: ''
   19: ''
   14: ''
   16: ''
-note: We explain three groups and map all eight database categories into them, by the kind of legal work the product does.
+note: We grouped the market's companies into six categories, the same as in the split just before. They differ by the legal work the AI does.
 sources:
 - claim: EvenUp leads personal injury AI
   url: https://www.businesswire.com/news/home/20251007138957/en/EvenUp-Raises-150M-Series-E-at-2B-Valuation-to-Redefine-Personal-Injury-Law-and-Level-the-Playing-Field-for-Injury-Victims

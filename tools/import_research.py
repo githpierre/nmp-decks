@@ -687,7 +687,10 @@ def main():
     if _tc != a.name:
         for x in S:
             for v in _strs(x):
-                if re.search(r"(?<![\w])" + re.escape(_tc) + r"(?![\w])", v) and not v.startswith(('http', '../')) and v.upper() != v: print('MARKET CASE', x.get('id'), ': label case', v[:90])
+                # « Legal AI » opening a sentence is the normal sentence case of « legal AI », not the label case (Legal AI, 5 Dec 2026)
+                _s0 = (a.name[:1].upper() + a.name[1:]) == _tc
+                _hit = [m for m in re.finditer(r"(?<![\w])" + re.escape(_tc) + r"(?![\w])", v) if not (_s0 and (m.start() == 0 or re.search(r'[.!?:\n]\s*$', v[:m.start()])))]
+                if _hit and not v.startswith(('http', '../')) and v.upper() != v: print('MARKET CASE', x.get('id'), ': label case', v[:90])
     for x in S:                  # the stage pill of the pipeline slide holds one short word (« PH 1 », « PERMIT »): « PHASE 1 » wrapped to two lines (Longevity, 18 Nov 2026)
         if x.get('type') == 'x/likely_each_risk' and x.get('id') == 'iv_pipeline':
             for k, v in (x.get('t') or {}).items():

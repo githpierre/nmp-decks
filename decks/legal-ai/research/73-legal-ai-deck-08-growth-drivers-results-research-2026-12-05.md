@@ -48,15 +48,15 @@ note: We paired older growth engines with the newer ones replacing them. The sel
 t:
   6: Single-task contract review tools alone
   8: Platforms now research, draft and review in one place
-  9: Selling only to the biggest law firms
+  9: Selling only to the biggest US and UK law firms
   11: In-house, plaintiff and small firms now buy too
-  12: Chat answers with no sources
+  12: Chat answers that cite no sources at all
   14: Answers now cite checked cases and laws
   15: Training a custom model for each firm
   17: Top general models now work on day one
   18: Seats sold to lawyers for each user
   20: Agents and legal work sold per task or case
-  21: Hype about robot lawyers
+  21: Hype about robot lawyers that replace people
   23: Paid use and revenue now build trust
 sources:
 - claim: In-house 47% use GenAI

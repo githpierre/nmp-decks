@@ -195,7 +195,7 @@ title: Which problems are startups going after?
 t:
   16: 'Fake
 
-    citations'
+    cases'
   11: 'Slow
 
     review'
@@ -275,7 +275,7 @@ t:
   12: Injury and mass claim firms paid a share of the win, so more cases handled means more revenue
   15: 'PEOPLE AND
 
-    SMALL BUSINESSES'
+    SMALL FIRMS'
   14: People and small firms who need legal help but often cannot afford a lawyer by the hour
   17: ''
   16: ''
@@ -495,7 +495,7 @@ icons:
 - 🗂️
 - 🙋
 rows:
-- pain: There is no time to test and compare AI tools
+- pain: There is no time to test and compare the many AI tools
   s:
   - 3
   - 3
@@ -503,7 +503,7 @@ rows:
   - 2
   - 1
   p: HIGH
-- pain: Big law prices for AI seats are out of reach
+- pain: Big law prices for AI seats are far out of their reach
   s:
   - 3
   - 3
@@ -835,7 +835,7 @@ note:
 status: ok
 t:
   6: PAIN POINTS
-  3: PEOPLE AND SMALL BUSINESSES
+  3: PEOPLE AND SMALL FIRMS
   5: People and small firms who need legal help but often cannot afford a lawyer by the hour
 ```
 
@@ -845,7 +845,7 @@ status: ok
 title: Who needs legal AI?
 note: We focus on the five groups inside these buyers that choose, pay for, use and check legal AI tools.
 t:
-  27: PEOPLE AND SMALL BUSINESSES
+  27: PEOPLE AND SMALL FIRMS
   5: 'PRIVATE
 
     PEOPLE'
@@ -884,7 +884,7 @@ status: ok
 title: What are these customers' strongest pain points?
 note: We prioritized problems that recur in law firm surveys, court records, bar guidance and company reports.
 t:
-  13: PEOPLE AND SMALL BUSINESSES
+  13: PEOPLE AND SMALL FIRMS
   14: They cannot afford to pay a lawyer by the hour
   15: They do not know if their problem is a legal one
   16: They fear bad advice from generic AI chatbots
@@ -898,7 +898,7 @@ t:
 ```yaml
 status: ok
 title: Which pains deserve attention first?
-subtitle: People and small businesses
+subtitle: People and small firms
 icons:
 - 🙋
 - 🏠
@@ -938,7 +938,7 @@ rows:
   - 2
   - 1
   p: MAJOR
-- pain: It is hard to find a lawyer people can trust
+- pain: It is hard to find a lawyer that people can really trust
   s:
   - 3
   - 2

@@ -400,13 +400,13 @@ t:
   14: LITIGATION AI
   9: '📞
 
-    A new case is signed'
+    A new injury case is signed'
   7: '📄
 
     The AI reads every record'
   6: '🧭
 
-    A case timeline is built'
+    A timeline of the case is built'
   8: '✍️
 
     A demand letter is drafted'
@@ -483,7 +483,7 @@ t:
   14: EDISCOVERY
   9: '🗂️
 
-    Documents are loaded'
+    All the documents are loaded'
   7: '🤖
 
     The AI ranks what matters'
@@ -581,7 +581,7 @@ t:
     The client pays a fixed fee'
   11: '⏱️
 
-    Work is done in hours'
+    The work is done in a few hours'
   10: '📈
 
     More clients come by word'

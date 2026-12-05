@@ -378,15 +378,15 @@ t:
   5: 'Each AI tool needed months of
 
     training on a firm''s own files'
-  7: 'General models now work on day one
+  7: 'General models now work at once
 
     and learn a firm''s style fast'
   8: 'Lawyers had no ethics guidance
 
     on using generative AI'
-  10: 'The ABA set duties in 2024, and many
+  10: 'The ABA set duties in 2024, and
 
-    state bars added their own'
+    many state bars added rules'
   11: 'Big firms refused to send client
 
     data to any outside AI tool'

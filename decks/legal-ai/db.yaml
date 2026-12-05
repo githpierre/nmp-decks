@@ -1,0 +1,190 @@
+ed156:
+  13: 2026 (NOV)
+  14: Blue J raised an $80M late-stage round led by JMI Equity for its AI-powered tax and legal research {1|Blue J}
+  15: 2026 (OCT)
+  16: Legora raised a $550M late-stage round led by Atreides for its AI-powered legal work platform {1|Legora}
+  17: 2026 (OCT)
+  18: Longeye raised a $20M Series A led by N47 for its AI evidence review for investigators and justice agencies {1|N47}
+  19: 2026 (OCT)
+  20: Chariot Claims raised a $10M Series A led by Silverton for its litigation AI {1|Chariot Claims}
+  21: 2026 (OCT)
+  22: Pandektes raised a $15M Series A led by Alstin for its AI European legal research {1|Pandektes}
+  23: 2026 (OCT)
+  24: Arceus raised $17M led by Greycroft for its AI-native law firm delivering automated legal work {1|Arceus}
+  note: We list the latest equity rounds of $10M or more of legal AI startups in our tracker, from company releases and the press.
+ed157:
+  14: 2026 (SEP)
+  15: Noxtua raised a $114M Series C led by C.H.BECK for its sovereign AI for European lawyers {1|Noxtua}
+  16: 2026 (SEP)
+  17: Chamelio raised a $26M Series A led by Entrée for its AI in-house legal operations {1|PR Newswire}
+  18: 2026 (SEP)
+  19: Harvey raised a $550M late-stage round led by Diffusion for its AI platform for legal professionals {1|Harvey}
+  20: 2026 (AUG)
+  21: Newcode raised a $14M Series A led by OnDean Forward for its legal research {1|Artificial Lawyer}
+  22: 2026 (AUG)
+  23: Wordsmith raised a $14M Series B led by Intact for its AI platform for in-house legal {1|VC Action}
+  24: 2026 (JUL)
+  25: Jusfy raised a $15M Series A led by Quona for its AI operating platform for law firms {1|Quona Capital}
+  note: We list the latest equity rounds of $10M or more of legal AI startups in our tracker, from company releases and the press.
+ed158:
+  bars:
+  - x: 2025 H1
+    v: 1502
+    ann: Harvey, $300M top round, in 55 rounds
+  - x: 2025 H2
+    v: 2114
+    ann: Clio, $500M top round, in 60 rounds
+  - x: 2026 H1
+    v: 1643
+    ann: Legora, $550M top round, in 45 rounds
+  - x: 2026 H2
+    v: 1601
+    ann: Harvey, $550M top round, in 31 rounds
+  note:
+  - We add up the disclosed equity rounds of the legal AI startups we track, by half-year
+  - 2026 H2 runs to early December only, and rounds with no public amount count as zero
+ed159:
+  type: fundbars
+  t: null
+  bars:
+  - x: '2024'
+    v: 899
+    ann: Filevine, $150M top round, in 65 rounds
+  - x: '2025'
+    v: 3617
+    ann: Clio, $500M top round, in 115 rounds
+  - x: '2026'
+    v: 3244
+    ann: Legora, $550M top round, in 76 rounds
+  note:
+  - We add up the disclosed equity rounds of the legal AI startups in our database, which is complete since 2024
+  - IPOs, debt and grants are left out, 2026 runs to early December, and rounds with no public amount count as zero
+ed164:
+  type: fundbars
+  unit: pct
+  t: null
+  bars:
+  - x: '2024'
+    v: 17
+    ann: Filevine, $150M top round, out of 65 rounds
+  - x: '2025'
+    v: 14
+    ann: Clio, $500M top round, out of 115 rounds
+  - x: 2026 (YTD)
+    v: 17
+    ann: Legora, $550M top round, out of 76 rounds
+  note:
+  - We divide, for each year, the largest round by all the disclosed capital in our tracker
+  - IPOs, debt and grants are left out, and 2026 only runs to early December for now
+ed165p:
+  rounds:
+  - name: Legora
+    amt: 550000000
+    date: Q1 2026
+    stage: late-stage
+  - name: Harvey
+    amt: 550000000
+    date: Q3 2026
+    stage: late-stage
+  - name: Legora
+    amt: 550000000
+    date: Q4 2026
+    stage: late-stage
+  - name: Harvey
+    amt: 200000000
+    date: Q1 2026
+    stage: late-stage
+  note:
+  - We listed the biggest equity rounds raised by legal AI startups over the last twelve months
+  - We used company announcements and the press, and all our sources are at the end of the report
+ed166p:
+  rounds:
+  - name: Clio
+    amt: 500000000
+    date: '2025'
+    stage: late-stage
+  - name: Harvey
+    amt: 300000000
+    date: '2025'
+    stage: late-stage
+  - name: Harvey
+    amt: 300000000
+    date: '2025'
+    stage: late-stage
+  - name: Filevine
+    amt: 260000000
+    date: '2025'
+    stage: Growth Equity
+  note:
+  - We listed the biggest equity rounds raised by legal AI startups before the last twelve months
+  - We used our tracker of rounds, company announcements and the press, with sources at the end
+ed167:
+  6: LEGAL RESEARCH
+  9: '118'
+  13: $5.6B
+  17: Legora, Harvey, Clio, Filevine, Blue J, Norm AI, Noxtua
+  7: LITIGATION AI
+  11: '42'
+  15: $855M
+  19: EvenUp, Eve, Enter, Supio, Syllo, Finch Legal, Tavrn
+  8: CONTRACT REVIEW
+  12: '47'
+  16: $679M
+  20: Luminance, Orbital, Ivo, SpotDraft, LegalOn, Summize, Tomorro
+  note: We used our tracker of 256 legal AI equity rounds announced since January 2024, worth about $7.8B. IPOs, debt and grants are left out
+ed169:
+  7: SEQUOIA
+  10: '6'
+  14: $555M
+  18: Harvey (twice), Finch Legal
+  8: INDEX
+  12: '6'
+  16: $200M
+  20: Wordsmith, Crosby (twice)
+  9: COATUE
+  13: '5'
+  17: $397M
+  21: Norm AI, DeepJudge
+  26: GV
+  28: '4'
+  30: $170M
+  32: Lawhive (twice), Harvey
+  27: LIGHTSPEED
+  29: '3'
+  31: $602M
+  33: Noetica AI, Sandstone
+  note: We count rounds each investor led or co-led in our tracker since 2024, with full round sizes, not individual checks. Leads are known for only part of the 256 rounds
+ed205:
+  14: 2025 (FEB)
+  15: Harvey raised a $300M late-stage round led by Sequoia for its AI platform for legal professionals {1|Fortune}
+  16: 2025 (JUN)
+  17: Harvey raised a $300M late-stage round led by Kleiner Perkins for its AI platform for legal professionals {1|Harvey}
+  18: 2025 (NOV)
+  19: Clio raised a $500M late-stage round led by New Enterprise Associates (NEA) for its legal research {1|PR Newswire}
+  20: 2026 (MAR)
+  21: Legora raised a $550M late-stage round led by Accel for its AI-powered legal work platform {1|Legora}
+  22: 2026 (SEP)
+  23: Harvey raised a $550M late-stage round led by Diffusion for its AI platform for legal professionals {1|Harvey}
+  24: 2026 (OCT)
+  25: Legora raised a $550M late-stage round led by Atreides for its AI-powered legal work platform {1|Legora}
+  note: We picked the biggest disclosed rounds of legal AI startups since 2024, from our tracker of rounds
+ed160:
+  6: Legal research took about 72% of the capital raised since 2024, ahead of litigation AI with about 11%
+  7: 249 of the 256 rounds since 2024 disclosed an amount, and the median disclosed round was $6M
+  8: US startups closed 120 of the 256 rounds and took $4B, about 51% of all the money raised since 2024
+  9: 20 rounds of $100M or more took 61% of the money, so most of the money goes to smaller rounds
+  10: The $550M round of Legora is the biggest since 2024, ahead of the $550M round of Harvey
+  11: Seed was the most common round, with 110 of the 256 rounds, ahead of Series A with 52 and Series B with 31
+  note: We drew these insights from our tracker of 256 legal AI equity rounds announced since January 2024, worth about $7.8B
+ed162:
+  6: 'BEFORE
+
+
+
+    Before 2024, legal AI grew on early bets, with Kira and Luminance in contract review, Casetext bought by Thomson Reuters for $650M, and ROSS shut down by a lawsuit.'
+  7: 'AFTER
+
+
+
+    Since 2024, 256 rounds raised $7.8B. Legal research takes the biggest share, ahead of litigation AI, as investors back firm-wide assistants and AI that drafts claims.'
+  note: We used our tracker of legal AI equity rounds, complete from January 2024, and company releases and the press

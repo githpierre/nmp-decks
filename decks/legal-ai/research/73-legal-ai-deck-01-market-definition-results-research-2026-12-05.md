@@ -124,7 +124,7 @@ items:
 - e: ⏱️
   t: When a first draft of a contract, memo or brief takes minutes instead of hours
 - e: 📄
-  t: When AI reviews thousands of documents in a deal or a lawsuit at a fraction of the cost
+  t: When AI reviews thousands of deal or lawsuit documents at a fraction of the cost
 - e: 🔐
   t: When client data stays private and the work meets bar rules on confidentiality
 - e: 🧩
@@ -315,6 +315,11 @@ categories:
     SMALL FIRMS'
   description: People and small businesses who buy legal help from AI-run providers
   e: 👥
+- label: 'COURTS AND
+
+    AGENCIES'
+  description: Courts, legal aid groups and public bodies that test AI on case files
+  e: 🏛️
 sources: []
 ```
 
@@ -351,6 +356,11 @@ categories:
     SERVICES'
   description: AI-run firms that sell the legal work itself at fixed prices
   e: 🏛️
+- label: 'PLATFORM
+
+    BUNDLES'
+  description: AI sold inside wider practice software, like Clio after it bought vLex
+  e: 🧩
 sources: []
 ```
 

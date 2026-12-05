@@ -1,5 +1,5 @@
 - after: ed104
-  link: 'TO WRITE: the phrase of ed104 that leads to how companies charge'
+  link: 'ed104, NEW WAYS TO CHARGE: prices per case instead of seats or hours'
   slide:
     id: pp_s06
     type: pp_value
@@ -47,3 +47,113 @@
     note:
     - We placed each company by how its business model works, from pricing pages and filings
     - Positions are our reading, and you will find all the sources we used at the end of the report
+- after: ed048
+  link: 'ed048, page 1/2: the three other categories of the donut ed047p'
+  slide:
+    id: ed048-2
+    type: x/behind_these_categories
+    section: Market size
+    title: What is behind these categories?
+    page: 2/2
+    t:
+      5: EDISCOVERY
+      8: LITIGATION AI
+      10: AI LAW FIRMS
+      11: 🗂️
+      12: ⚖️
+      13: 🏛️
+      4: AI that sorts millions of emails and files for a lawsuit and finds the key evidence, from Relativity to DISCO and Everlaw
+      7: AI that builds case files, drafts demand letters and predicts outcomes, led by EvenUp, Eve and Supio for plaintiff firms
+      9: Firms run by lawyers with AI doing most of the work, like Crosby and Garfield.law, that sell finished legal work
+      14: ''
+      15: ''
+      16: ''
+      17: ''
+      18: ''
+      19: ''
+    holes_ok: true
+    note: We grouped the market's companies into six categories, the same as in the split just before. They differ by the legal work the AI does.
+- after: ed200
+  link: ed200, the failures that the live product page shows company by company
+  slide:
+    type: pp_killers
+    mode: dead
+    title: 'What broke these legal AI
+
+      startups, and how did they end?'
+    causes:
+    - Regulator or|court action
+    - Ran out|of cash
+    - Funding|round failed
+    - Model or|product flop
+    rows:
+    - name: Atrium
+      ending: Shut down
+      start: '2017'
+      end: '2020'
+      causes:
+      - 0
+      - 0
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/legal-ai/s11-00.png
+      ini: A
+      slug: atrium
+      domain: atrium.co
+    - name: ROSS
+      ending: Shut down
+      start: '2014'
+      end: '2020'
+      causes:
+      - 1
+      - 0
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/legal-ai/s11-01.png
+      ini: R
+      slug: ross
+      domain: rossintelligence.com
+    - name: Gavelytics
+      ending: Shut down
+      start: '2017'
+      end: '2022'
+      causes:
+      - 0
+      - 1
+      - 0
+      - 0
+      src: ../../assets/logos/pp_live/legal-ai/s11-02.png
+      ini: G
+      slug: gavelytics
+      domain: gavelytics.com
+    - name: Robin AI
+      ending: Sold in pieces
+      start: '2019'
+      end: '2025'
+      causes:
+      - 0
+      - 1
+      - 1
+      - 0
+      src: ../../assets/logos/pp_live/legal-ai/s11-03.png
+      ini: R
+      slug: robin-ai
+      domain: robinai.com
+    - name: DoNotPay
+      ending: Paid a fine
+      start: '2015'
+      end: '2025'
+      causes:
+      - 1
+      - 0
+      - 0
+      - 1
+      src: ../../assets/logos/pp_live/legal-ai/s11-04.png
+      ini: D
+      slug: donotpay
+      domain: donotpay.com
+    note:
+    - We tracked the legal AI startups that shut down, went bankrupt or were sold for little
+    - We used court filings and the press, and all the sources are included at the end of the report
+    id: pp_s11
+    section: Startup killers

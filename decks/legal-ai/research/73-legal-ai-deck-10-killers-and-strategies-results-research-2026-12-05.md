@@ -104,19 +104,19 @@ status: ok
 left: A REGULAR LEGAL AI STARTUP
 logo: harvey
 note:
-- We used Harvey releases, A&O and LexisNexis announcements and press reports on its revenue and rounds
+- We used Harvey releases, A&O and LexisNexis news, and press reports on its revenue and rounds
 - We treated "a regular legal AI startup" as a fictional baseline, shown here only for the contrast
 right: HARVEY
 rows:
 - - They launch a chatbot and wait for lawyers to find it
   - They launched with A&O, which gave it to 3,500 lawyers
-- - They try to win small firms one by one with ads
+- - They try to win small firms one at a time with online ads
   - They sold firm-wide to 80 of the top 100 US firms
-- - They build their own law library from public data
+- - They build their own law library from free public data
   - They put LexisNexis case law and citations inside
 - - They run on one model and hope it stays the best
   - They use several models and built their own, Tenet
-- - They sell a single tool for one narrow legal task
+- - They sell one single tool for one narrow kind of legal task
   - They cover research, drafting, review and agents
 - - They stay in one country with only one legal system
   - They sold in more than 60 countries by early 2026
@@ -166,7 +166,7 @@ rows:
   - Their Agent plans, runs and reviews whole legal tasks
 - - They keep their tools inside the law firm walls only
   - Their Portal lets firms share AI workflows with clients
-- - They charge per seat and wait for slow renewals
+- - They charge per seat and then wait for slow renewals
   - They passed about $200M of yearly revenue in 2026
 - - They grow only by hiring more and more salespeople
   - They bought five companies in 2026 to widen the platform
@@ -207,19 +207,19 @@ rows:
 - - They start from scratch the year a new model appears
   - They had built legal research tools since 2013 already
 - - They wait for public access to the newest models
-  - They got early access to GPT-4 before its launch
+  - They got early access to GPT-4 months before its launch
 - - They market a vague idea of AI for lawyers in general
   - They launched CoCounsel, the first legal AI assistant
 - - They claim their AI can pass legal tests with no proof
   - Their team helped show GPT-4 could pass the bar exam
-- - They sell a demo to only a handful of pilot users
+- - They sell a demo to only a small handful of pilot users
   - They sold to over 10,000 firms and legal departments
-- - They grow a large team early and burn cash fast
-  - They had only 104 staff at the time of the sale
+- - They grow a large team early and burn their cash fast
+  - They had only 104 staff members at the time of the sale
 - - They fight the big legal publishers head on for years
   - They sold to Thomson Reuters, the owner of Westlaw
 - - They sell late, once rivals have caught up with them
-  - They sold for $650M in cash months after launch
+  - They sold for $650M in cash a few months after launch
 section: Startup strategies
 title: How Casetext sold its AI assistant for $650M
 logo_src: <logo>
@@ -260,9 +260,9 @@ rows:
   - In-house teams brought about 60% of their revenue
 - - They lose many of their customers after the first year
   - Their net revenue retention reached 130% in 2025
-- - They grow slowly while the larger rivals catch up
+- - They grow slowly while the larger rivals catch up fast
   - They more than tripled their yearly revenue in 2025
-- - They raise at a high price they cannot yet justify
+- - They raise at a high price that they cannot yet justify
   - They raised $50M at a $350M valuation in October 2025
 section: Startup strategies
 title: How Spellbook won 4,000 legal teams inside Word
@@ -292,12 +292,12 @@ status: ok
 left: A REGULAR LEGAL AI STARTUP
 logo: crosby
 note:
-- We used Crosby releases, investor posts and press reports on its rounds and model
+- We used Crosby releases, posts by its investors and press reports on its rounds and its model
 - We treated "a regular legal AI startup" as a fictional baseline, shown here only for the contrast
 right: CROSBY
 rows:
-- - They sell software and leave the work to lawyers
-  - They are a law firm that does the contract work
+- - They sell software and leave all the work to lawyers
+  - They are a real law firm that does the contract work
 - - They avoid any responsibility for their AI mistakes
   - They carry malpractice insurance for every review
 - - They bill by the hour like any normal law firm does
@@ -305,11 +305,11 @@ rows:
 - - They take several days to return a reviewed contract
   - They return most contract reviews in under an hour
 - - They make clients log in to yet another web portal
-  - They work with their clients directly inside Slack
+  - They work with their clients directly inside Slack channels
 - - They hire only lawyers and buy all of their software
   - They pair a former Cooley lawyer with a Ramp engineer
 - - They treat big law firms only as rivals and threats
-  - Cooley invested in them in their Series A round
+  - Cooley, a big law firm, invested in their Series A round
 - - They grow slowly, one partner at a time, like most firms
   - They reached a $400M valuation in under two years
 section: Startup strategies

@@ -140,13 +140,13 @@ rows:
   - ''
   - ''
   - FTC fine|Jan 2025
-- name: LawGeex
-  slug: lawgeex
-  ini: L
-  domain: lawgeex.com
+- name: Everlaw
+  slug: everlaw
+  ini: E
+  domain: everlaw.com
   cells:
+  - 10% of staff|cut 2023
   - ''
-  - Clients sold|Sep 2023
   - ''
 - name: DISCO
   slug: disco
@@ -193,10 +193,10 @@ sources:
   url: https://www.ftc.gov/node/87474
   date: 2025-01
   quote: The final order requires DoNotPay to pay $193,000 in monetary relief
-- claim: LawGeex enterprise clients sold to LegalSifter
-  url: https://www.carrickcapitalpartners.com/news/legalsifter-acquires-lawgeex-enterprise-business
-  date: '2023-09-25'
-  quote: has acquired a strategic group of enterprise clients from LawGeex
+- claim: Everlaw cut 10% of staff
+  url: https://law.com/legaltechnews/2023/05/12/everlaw-lays-off-10-of-global-workforce-to-prepare-for-economic-uncertainty
+  date: '2023-05-12'
+  quote: Everlaw has laid off approximately 50 employees, which represents 10% of the company
 - claim: DISCO cut 62 jobs in January 2023
   url: https://law.com/legaltechnews/2023/01/21/e-discovery-provider-disco-to-lay-off-roughly-9-of-workforce-as-cost-reduction-initiative
   date: '2023-01-21'

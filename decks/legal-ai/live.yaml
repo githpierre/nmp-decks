@@ -255,6 +255,73 @@ ed168p:
   note:
   - We added up every equity round of legal AI startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Legal research
+    names:
+    - Legora
+    - Harvey
+    v: $2.6B
+    pct: 79% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/legora.png
+    - src: ../../assets/logos/harvey--symbol.png
+    - src: ../../assets/logos/norm-ai--symbol.png
+  - name: AI law firms
+    names:
+    - Crosby
+    - Lawhive
+    v: $206M
+    pct: 6% of total
+    w: 7.8
+    logos:
+    - src: ../../assets/logos/crosby.png
+    - src: ../../assets/logos/lawhive.png
+    - src: ../../assets/logos/fav/manifest-os.png
+  - name: Contract review
+    names:
+    - Orbital
+    - Ivo
+    v: $183M
+    pct: 6% of total
+    w: 7.0
+    logos:
+    - src: ../../assets/logos/orbital.png
+    - src: ../../assets/logos/ivo.png
+    - src: ../../assets/logos/summize.png
+  - name: Litigation AI
+    names:
+    - Enter
+    - Stilta
+    v: $155M
+    pct: 5% of total
+    w: 5.9
+    logos:
+    - src: ../../assets/logos/enter.png
+    - src: ../../assets/logos/stilta.png
+    - src: ../../assets/logos/fav/chariot-claims.png
+  - name: Legal drafting
+    names:
+    - Solve Intelligence
+    - DeepIP
+    v: $107M
+    pct: 3% of total
+    w: 4.1
+    logos:
+    - src: ../../assets/logos/solve-intelligence.png
+    - src: ../../assets/logos/deepip.png
+    - src: ../../assets/logos/ankar.png
+  - name: Ediscovery
+    names:
+    - Longeye
+    - Skribe
+    v: $32M
+    pct: under 1% of total
+    w: 1.2
+    logos:
+    - src: ../../assets/logos/fav/longeye.png
+    - src: ../../assets/logos/skribe.png
+    - src: ../../assets/logos/fav/beagle.png
 ed171p:
   title: 'Who are the top companies
 
@@ -360,90 +427,8 @@ ed171p:
   - Contracts
   - Litigation
   note:
-  - We left out publishe ana tise
-  - h like Thomson Reuters, LexisNexis and Google
-  - 'We placed each o: a its foci'
-  - are at the end of the report
-ed201:
-  type: pp_killers
-  mode: dead
-  title: 'What broke these legal AI
-
-    startups, and how did they end?'
-  causes:
-  - Regulator or|court action
-  - Ran out|of cash
-  - Funding|round failed
-  - Model or|product flop
-  rows:
-  - name: Atrium
-    ending: Shut down
-    start: '2017'
-    end: '2020'
-    causes:
-    - 0
-    - 0
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/legal-ai/s11-00.png
-    ini: A
-    slug: atrium
-    domain: atrium.co
-  - name: ROSS
-    ending: Shut down
-    start: '2014'
-    end: '2020'
-    causes:
-    - 1
-    - 0
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/legal-ai/s11-01.png
-    ini: R
-    slug: ross
-    domain: rossintelligence.com
-  - name: Gavelytics
-    ending: Shut down
-    start: '2017'
-    end: '2022'
-    causes:
-    - 0
-    - 1
-    - 0
-    - 0
-    src: ../../assets/logos/pp_live/legal-ai/s11-02.png
-    ini: G
-    slug: gavelytics
-    domain: gavelytics.com
-  - name: Robin AI
-    ending: Sold in pieces
-    start: '2019'
-    end: '2025'
-    causes:
-    - 0
-    - 1
-    - 1
-    - 0
-    src: ../../assets/logos/pp_live/legal-ai/s11-03.png
-    ini: R
-    slug: robin-ai
-    domain: robinai.com
-  - name: DoNotPay
-    ending: Paid a fine
-    start: '2015'
-    end: '2025'
-    causes:
-    - 1
-    - 0
-    - 0
-    - 1
-    src: ../../assets/logos/pp_live/legal-ai/s11-04.png
-    ini: D
-    slug: donotpay
-    domain: donotpay.com
-  note:
-  - We tracked the legal AI startups that shut down, went bankrupt or were sold for little
-  - We used court filings and the press, and all the sources are included at the end of the report
+  - We left out listed companies and incumbents like Thomson Reuters, LexisNexis and Google
+  - We placed each one by its focus, and all our sources are at the end of the report
 ed209p:
   title: 'Why is EvenUp winning
 
@@ -529,17 +514,17 @@ ed007p:
     src: ../../assets/logos/pp_live/legal-ai/s01-00.png
     text: iManage stores the files of many large law firms and is adding AI, but it remains conventional document management software
   TR:
-    name: OpenAT
+    name: OpenAI
     src: ../../assets/logos/pp_live/legal-ai/s01-01.png
     text: is used by many lawyers to draft and summarize documents, but ChatGPT remains a general assistant with no legal focus
   BL:
-    name: Norm Ai
+    name: Norm AI
     src: ../../assets/logos/pp_live/legal-ai/s01-10.png
-    text: builds AI agents that check work against financial rules, which brings it closer to compliance than to legal work
+    text: builds AI agents that check work against legal and financial rules, so it sits on the edge, next to compliance
   BR:
     name: Eudia
     src: ../../assets/logos/pp_live/legal-ai/s01-11.png
-    text: sells legal AI agents to in-house teams, but it also runs its own AI- augmented law firm, so it is half software
+    text: sells legal AI agents to in-house teams, but it also runs its own AI-augmented law firm, so it is half software
   caption:
   - Distance to the center reflects how central AI is to the product and how specifically it is built for legal work
   - The companies shown are a representative sample, not an exhaustive list, chosen to show where the market's boundaries lie
@@ -585,8 +570,7 @@ ed039p:
 
     legal AI tools, and few people noticed'
   date: Lately.
-  expl: Law firms and in-house teams found out AI can read contracts and draft memos in minutes. After a few legal AI startups raised big rounds, lawyers
-    and clients went looking for tools they could try.
+  expl: Law firms and in-house teams found out AI can read contracts and draft memos in minutes. After a few legal AI startups raised big rounds, lawyers and clients went looking for tools they could try.
   term: legal ai
   note:
   - We tracked how often people around the world googled this term over the last five years
@@ -598,8 +582,7 @@ ed052p:
 
     can legal AI get?'
   lead: ''
-  condition: To get that big, the market must turn AI into paid legal work, as firms and legal teams move budgets from hours to software every year. It
-    must also keep AI errors out of courts, win the trust of clients and regulators, and resist cheap general AI tools that do part of the job.
+  condition: To get that big, the market must turn AI into paid legal work, as firms and legal teams move budgets from hours to software every year. It must also keep AI errors out of courts, win the trust of clients and regulators, and resist cheap general AI tools that do part of the job.
   note:
   - We compared forecasts from Technavio, Fortune Business Insights, The Business Research Company and Mordor
   - We adjusted each one to our market definition to build a realistic range, with all the sources at the end of the report

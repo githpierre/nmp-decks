@@ -1,0 +1,88 @@
+# Research import re, jsonport
+
+147 answers parsed, 0 YAML errors, 84 slides with remarks.
+
+- **ed006**: no sources
+- **ed008**: no sources
+- **ed009**: length 10: 14 vs 20; no sources
+- **ed010**: length 14: 12 vs 20; no sources
+- **ed011**: no sources
+- **ed014**: no sources
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
+- **ed022**: no sources
+- **ed032**: length 5: 61 vs 44; length 11: 56 vs 41
+- **ed041**: no sources
+- **ed044**: length 6: 46 vs 74
+- **ed047p**: cats: 6 items vs 3
+- **ed048**: length 10: 14 vs 21
+- **ed056**: length 29: 29 vs 23; length 16: 25 vs 34
+- **ed057**: length 33: 23 vs 33; length 18: 21 vs 30
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 17: 13 vs 21
+- **ed064-s2**: no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 14 vs 20
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 12 vs 20; length 17: 15 vs 21
+- **ed064-s4**: no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 17: 14 vs 21
+- **ed064-s5**: length 15: 48 vs 65; no sources
+- **ed065-s5**: no sources
+- **ed087**: no sources
+- **ed088**: no sources
+- **ed094**: no sources
+- **ed095**: length 30: 82 vs 60; no sources
+- **ed096**: no sources
+- **ed101**: no sources
+- **ed102**: no sources
+- **ed103**: length 12: 14 vs 20; length 15: 91 vs 63; no sources
+- **ed104**: length 9: 15 vs 22; length 10: 90 vs 68; no sources
+- **ed106-s1**: no sources
+- **ed107-s1**: length 8: 12 vs 20; no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 6: 27 vs 40; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 8: 12 vs 20; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 6: 28 vs 40; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 8: 13 vs 20; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 6: 29 vs 40; length 8: 34 vs 26; length 12: 30 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 7: 95 vs 131; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 9: 29 vs 41; length 7: 27 vs 39; length 13: 24 vs 34; length 12: 27 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 16: 86 vs 118; no sources; EdTech words: fraud
+- **ed108-s5**: no sources
+- **ed109-s5**: length 7: 27 vs 39; length 12: 30 vs 41; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 9: 25 vs 41; length 7: 28 vs 39; length 8: 33 vs 26; length 12: 27 vs 41; no sources
+- **ed140**: no sources
+- **ed141**: no sources
+- **ed143**: length 10: 11 vs 21; length 22: 13 vs 22
+- **ed144**: length 10: 11 vs 20; length 22: 13 vs 22; no sources
+- **ed150**: length 21: 91 vs 123
+- **ed152**: no sources
+- **ed153**: no sources
+- **ed154**: no sources
+- **ed172**: no sources
+- **ed188**: length 9: 88 vs 120; length 14: 86 vs 118
+- **ed199p**: rows: 6 items vs 5
+- **ed206**: no sources
