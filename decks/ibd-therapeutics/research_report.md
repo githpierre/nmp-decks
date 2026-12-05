@@ -1,0 +1,75 @@
+# Research import re, jsonport
+
+148 answers parsed, 0 YAML errors, 71 slides with remarks.
+
+- **ed010**: length 14: 12 vs 20
+- **ed011**: length 8: 18 vs 25; length 28: 16 vs 24
+- **ed015**: length 7: 139 vs 109
+- **ed018**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]
+- **ed044**: length 6: 48 vs 74
+- **ed047p**: status no_data: The eight defined categories cannot fit the three-slot layout, and no verified revenue or complete pipeline counts exist for a consistent three-
+- **ed047p**: dropped: no data
+- **ed048**: status no_data: The preceding category split cannot be supported for the eight-category taxonomy in the three-slot layout. A matching category explanation would
+- **ed048**: dropped: no data
+- **ed055**: length 19: 82 vs 59
+- **ed056**: length 6: 20 vs 30; length 27: 23 vs 34; length 10: 22 vs 30; length 16: 20 vs 34; length 37: 20 vs 33; no sources
+- **ed057**: length 25: 40 vs 31; length 23: 21 vs 36; length 8: 20 vs 34; length 37: 23 vs 34; no sources
+- **ed059**: no sources
+- **ed060**: no sources
+- **ed061**: no sources
+- **ed062-s1**: no sources
+- **ed063-s1**: length 17: 14 vs 21; no sources
+- **ed064-s1**: no sources
+- **ed065-s1**: no sources
+- **ed062-s2**: no sources
+- **ed063-s2**: length 14: 14 vs 20; length 17: 14 vs 21; no sources
+- **ed064-s2**: length 15: 47 vs 65; no sources
+- **ed065-s2**: no sources
+- **ed062-s3**: no sources
+- **ed063-s3**: length 14: 14 vs 20; length 17: 15 vs 21; no sources
+- **ed064-s3**: no sources
+- **ed065-s3**: no sources
+- **ed062-s4**: no sources
+- **ed063-s4**: length 14: 13 vs 20; length 17: 12 vs 21; no sources
+- **ed064-s4**: length 15: 47 vs 65; no sources
+- **ed065-s4**: no sources
+- **ed062-s5**: no sources
+- **ed063-s5**: length 14: 13 vs 20; length 17: 15 vs 21; no sources
+- **ed064-s5**: no sources
+- **ed065-s5**: no sources
+- **ed095**: length 5: 94 vs 71; length 30: 78 vs 60
+- **iv_pipeline**: length 34: 56 vs 44
+- **ed101**: no sources
+- **ed103**: length 12: 12 vs 20; length 15: 86 vs 63
+- **ed104**: length 9: 13 vs 22; length 7: 86 vs 63; length 15: 87 vs 67
+- **ed106-s1**: no sources
+- **ed107-s1**: length 7: 94 vs 131; length 8: 11 vs 20; length 16: 87 vs 118; no sources
+- **ed108-s1**: no sources
+- **ed109-s1**: length 9: 30 vs 41; length 6: 25 vs 40; no sources
+- **ed106-s2**: no sources
+- **ed107-s2**: length 7: 97 vs 131; length 8: 14 vs 20; length 13: 84 vs 113; length 19: 83 vs 111; no sources
+- **ed108-s2**: no sources
+- **ed109-s2**: length 9: 26 vs 41; length 7: 25 vs 39; length 6: 27 vs 40; length 12: 28 vs 41; no sources
+- **ed106-s3**: no sources
+- **ed107-s3**: length 7: 94 vs 131; no sources
+- **ed108-s3**: no sources
+- **ed109-s3**: length 12: 26 vs 41; no sources
+- **ed106-s4**: no sources
+- **ed107-s4**: length 7: 98 vs 131; length 8: 14 vs 20; length 13: 83 vs 113; no sources
+- **ed108-s4**: no sources
+- **ed109-s4**: length 9: 28 vs 41; length 12: 27 vs 41; no sources
+- **ed106-s5**: no sources
+- **ed107-s5**: length 7: 95 vs 131; no sources
+- **ed108-s5**: no sources
+- **ed109-s5**: length 9: 29 vs 41; length 12: 27 vs 41; no sources
+- **ed106-s6**: no sources
+- **ed107-s6**: length 7: 96 vs 131; length 16: 87 vs 118; no sources
+- **ed108-s6**: no sources
+- **ed109-s6**: length 9: 29 vs 41; length 7: 28 vs 39; length 6: 29 vs 40; length 12: 30 vs 41; no sources
+- **ed143**: length 22: 13 vs 22; length 10: 13 vs 21
+- **ed144**: length 22: 13 vs 22; length 14: 13 vs 21; length 10: 13 vs 20
+- **ed145**: length 31: 16 vs 22
+- **ed172**: length 10: 56 vs 44
+- **ed199p**: rows: 6 items vs 5; signs: 5 items vs 3

@@ -94,7 +94,7 @@ ed148p:
     text: Treat-to-target raises efficacy expectations
     impact: 1.0
   note:
-  - We kept the events we believe pushed ibd therapeutics forward the most
+  - We kept the events we believe pushed IBD therapeutics forward the most
   - Ratings are our estimates, with all the sources at the end of the report
 ed168p:
   handle: ibd-therapeutics
@@ -102,8 +102,51 @@ ed168p:
 
     put their money this past year?'
   note:
-  - We added up every equity round of ibd therapeutics startups in our tracker over the last twelve months
+  - We added up every equity round of IBD therapeutics startups in our tracker over the last twelve months
   - by category of our market definition, and rounds with no public amount count as zero here
+  rows:
+  - name: Oral immune drugs
+    names:
+    - Mirador Therapeutics
+    - Accro Bioscience
+    v: $300M
+    pct: 49% of total
+    w: 100.0
+    logos:
+    - src: ../../assets/logos/mirador-therapeutics.png
+    - src: ../../assets/logos/accro-bioscience.png
+    - src: ../../assets/logos/odyssey-therapeutics.png
+  - name: Gut-selective drugs
+    names:
+    - cAMPfield Therapeutics
+    v: $180M
+    pct: 29% of total
+    w: 60.0
+    logos:
+    - src: ../../assets/logos/campfield-therapeutics.png
+    - src: ../../assets/logos/oncostellae.png
+    - src: ../../assets/logos/nimmune-biopharma.png
+  - name: Microbiome medicines
+    names:
+    - Microbiotica
+    - Vedanta Biosciences
+    v: $97M
+    pct: 16% of total
+    w: 32.3
+    logos:
+    - src: ../../assets/logos/microbiotica.png
+    - src: ../../assets/logos/vedanta-biosciences.png
+    - src: ../../assets/logos/metagen-therapeutics.png
+  - name: Targeted biologics
+    names:
+    - Caldera Therapeutics
+    v: $38M
+    pct: 6% of total
+    w: 12.5
+    logos:
+    - src: ../../assets/logos/caldera-therapeutics.png
+    - src: ../../assets/logos/truelab-biopharmaceutical.png
+    - src: ../../assets/logos/earendil-labs.png
 ed171p:
   title: 'Who are the top players
 
@@ -170,65 +213,65 @@ ed171p:
   - Newcomers
   rows:
   - Microbiome
-  - Oral small Ww
-  - ''
+  - Oral drugs
+  - TL1A
   note:
   - We placed private pure players by main product and stage, from funding news and the press
   - We left out listed companies and incumbents, and all our sources are at the end of the report
 ed209p:
-  title: 'How did AbbVie take the
+  title: 'How did Spyre take the lead
 
-    lead in advanced IBD drugs?'
+    in IBD combination drugs?'
   companies:
-  - short: AbbVie
-    src: ../../assets/logos/pp_live/ibd-therapeutics/s12-00.png
-  - short: Takeda
-    src: ../../assets/logos/pp_live/ibd-therapeutics/s12-01.png
-  - short: J&J
-    src: ../../assets/logos/pp_live/ibd-therapeutics/s12-02.png
-  - short: Eli Lilly
-    src: ../../assets/logos/pp_live/ibd-therapeutics/s12-03.png
-  - short: Pfizer
-    src: ../../assets/logos/pp_live/ibd-therapeutics/s12-04.png
+  - short: Spyre
+    src: ../../assets/logos/spyre-therapeutics.png
+  - short: Caldera
+    src: ../../assets/logos/caldera-therapeutics.png
+  - short: Agomab
+    src: ../../assets/logos/agomab-therapeutics.png
+  - short: NImmune
+    src: ../../assets/logos/nimmune-biopharma.png
+  - short: cAMPfield
+    src: ../../assets/logos/campfield-therapeutics.png
   criteria:
-  - name: IL-23 drug approved
-    why: Leading new class
+  - name: Three IBD targets
+    why: Combination options
+    ticks:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+  - name: Phase 2 data in IBD
+    why: Human proof
     ticks:
     - 1
     - 0
     - 1
     - 1
     - 0
-  - name: JAK pill approved
-    why: Oral option
+  - name: Placebo-controlled combos
+    why: Clear proof
     ticks:
     - 1
     - 0
     - 0
     - 0
-    - 1
-  - name: Gut-selective integrin
-    why: Safety edge
+    - 0
+  - name: Over $800M raised in 2026
+    why: Long runway
     ticks:
-    - 0
     - 1
     - 0
     - 0
     - 0
-  - name: S1P pill approved
-    why: Oral option
-    ticks:
     - 0
-    - 0
-    - 0
-    - 0
-    - 1
   note:
   - We compared companies with the same business model on what matters most to customers
   - We used company reports and public records, and all our sources are at the end of the report
 ed007p:
   type: pp_radar
-  title: 'Who Is in IBD therapeutics,
+  title: 'Who is in IBD therapeutics,
 
     and who stays outside?'
   TL:
@@ -290,11 +333,167 @@ ed052p:
 
     IBD therapeutics get?'
   lead: ''
-  condition: To get that big, new oral and biologic therapies must deliver deeper remission while payers continue funding premium treatments and biosimilars
-    expand access.
+  condition: To get that big, new oral and biologic therapies must deliver deeper remission while payers continue funding premium treatments and biosimilars expand access.
   note:
   - We compared forecasts from Fortune Business Insights, Mordor Intelligence and Grand View Research
   - We adjusted each one to our market definition, and all the sources are included at the end of the report
   size: 29
   cagr: 4
-  y0: null
+ed058:
+  type: pp_pains
+  title: 'Which IBD therapeutics
+
+    problems are still unsolved?'
+  auds:
+  - Hospital buyers
+  - Specialist doctors
+  - Health insurers
+  - Biopharma partners
+  - Patient groups
+  pains:
+  - - Many patients lose response over time
+    - - 3
+      - 3
+      - 2
+      - 2
+      - 1
+  - - Biologics can require injections or infusions
+    - - 3
+      - 2
+      - 2
+      - 1
+      - 3
+  - - Serious infection risk limits some drugs
+    - - 2
+      - 2
+      - 1
+      - 3
+      - 3
+  - - Payers force step therapy and switches
+    - - 2
+      - 1
+      - 3
+      - 3
+      - 2
+  - - Mucosal healing remains hard to sustain
+    - - 1
+      - 3
+      - 3
+      - 2
+      - 2
+  - - Long-term steroid use still causes harm
+    - - 3
+      - 3
+      - 2
+      - 2
+      - 1
+  note:
+  - We gathered customer complaints from reviews, forums, surveys and analyst reports on this market
+  - Bigger dots mean that group would pay more to fix it, and all our sources are at the end of the report
+ed099p:
+  title: 'Which IBD therapeutics company
+
+    has the most complete tech today?'
+  companies:
+  - name: Spyre
+    src: ../../assets/logos/spyre-therapeutics.png
+  - name: Caldera
+    src: ../../assets/logos/caldera-therapeutics.png
+  - name: Agomab
+    src: ../../assets/logos/agomab-therapeutics.png
+  - name: NImmune
+    src: ../../assets/logos/nimmune-biopharma.png
+  - name: cAMPfield
+    src: ../../assets/logos/campfield-therapeutics.png
+  features:
+  - header: Antibody|drugs
+    values:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+  - header: Oral|drugs
+    values:
+    - 0
+    - 0
+    - 1
+    - 1
+    - 1
+  - header: Gut|restricted
+    values:
+    - 0
+    - 0
+    - 1
+    - 1
+    - 0
+  - header: Colitis|program
+    values:
+    - 1
+    - 1
+    - 0
+    - 1
+    - 1
+  - header: Crohn's|program
+    values:
+    - 0
+    - 1
+    - 1
+    - 1
+    - 1
+  - header: Dual|targets
+    values:
+    - 1
+    - 1
+    - 0
+    - 0
+    - 0
+  note:
+  - We checked each company's website, filings and press releases, feature by feature
+  - A pink mark means the feature is there, with all the sources at the end of the report
+ed142p:
+  title: What are the biggest threats to the IBD therapeutics market?
+  events:
+  - text: FDA extends JAK boxed warnings, pushing Xeljanz and Rinvoq behind safer biologics for more ulcerative colitis patients
+    odds: 45
+    impact: 3
+  - text: Merck tulisokibart Phase 3 maintenance data disappoints, weakening confidence in the heavily funded anti-TL1A drug class
+    odds: 28
+    impact: 3
+  - text: Ustekinumab biosimilars trigger payer step therapy, forcing newer IL-23 drugs to prove larger benefits before broad coverage
+    odds: 60
+    impact: 2
+  - text: Roche afimkibart or Pfizer backed TL1A programs miss Phase 3 endpoints, cutting investment in follow-on IBD mechanisms
+    odds: 22
+    impact: 2
+  - text: A serious infection signal emerges for a leading IL-23 therapy, prompting tighter FDA monitoring and slower first-line uptake
+    odds: 18
+    impact: 3
+  - text: US payers favor cheap infliximab and ustekinumab biosimilars, delaying switches to premium oral and injectable IBD drugs
+    odds: 65
+    impact: 2
+  - text: Crohn disease trials struggle to recruit as many approved mechanisms compete for the same biologic-experienced patients
+    odds: 55
+    impact: 1
+  - text: Patients resist long-term immunosuppression after safety reports, raising discontinuation and slowing advanced therapy use
+    odds: 30
+    impact: 1
+  note:
+  - We listed the events that could slow IBD therapeutics down, from company news, regulators and analysts
+  - Odds and impact are our own estimates, and you will find all the sources we used at the end of the report
+ed039p:
+  signal: google-trends
+  pill: SIGNAL
+  window: 5y
+  cut: '2025-07-27'
+  caption_period: December 2021 to July 2025
+  date: From late 2021 to mid-2025.
+  term: ibd treatment
+  csv: assets/trends/ibd-therapeutics/ibd-treatment.csv
+  title: 'Searches for IBD treatment rose by half
+
+    from 2022 to mid-2025'
+  expl: Searches rose as the FDA approved new pills and home injections for IBD, from Rinvoq and Velsipity in 2023 to Omvoh and Tremfya for Crohn's disease in early 2025.
+  note:
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025

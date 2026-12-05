@@ -49,7 +49,7 @@ for f in sys.argv[2:]:
         # the reference market's name left in a text (MedTech, 23 Nov 2026: « Which bold bets could reshape in vivo CAR-T? »): the import
         # already stops it (MODEL MARKET LEFT), but it must fail here, before the import, not show as a REVIEW line
         flat_nsrc = yaml.dump({k: v for k, v in d.items() if k not in ('sources', 'comment')}, allow_unicode=True)
-        P += [f'{sid} | reference market name left: {w}' for w in ('in vivo CAR-T', 'CAR-T') if w.lower() in flat_nsrc.lower()][:1]
+        P += [f'{sid} | reference market name left: {w}' for w in ('in vivo CAR-T', 'CAR-T') if re.search(r'(?<![A-Za-z])' + re.escape(w.lower()), flat_nsrc.lower())][:1]   # « scar-targeted » is not CAR-T (IBD, 5 Dec 2026)
         R = []
         if d.get('title') and d.get('title') == m.get('title') and _others.get(d['title'], 0) <= 3:
             R.append(f"REVIEW {sid} | title kept from the model, is it about this market? | {d['title']}")
