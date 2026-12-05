@@ -503,3 +503,4 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
 ## IBD Therapeutics, prep (5 Dec 2026)
 - `model_words` (words of the model markets the LLM must not leave) never lists a word that is normal in the new market. IBD: « T cells », « in vivo » and « agent » (biologic agents) removed, they belong to the field.
 - A segment name is one short word group that fits a pill (« Gastroenterologists » → « Gut doctors »): make_market_prompts warns, rename before sending the prompts.
+- Trends term choice, IBD Therapeutics (5 Dec 2026): « ibd treatment » kept (2022 average 29, 2025 average 43 up to the cut, x1.5). « crohn's disease » falls (49 to 42) and « ulcerative colitis » stays flat (20 to 22) up to the cut. All three fall back near their 2022 level from October 2026, as AgriTech did: the cut at 2025-07-27 stays.
