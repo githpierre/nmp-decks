@@ -232,14 +232,14 @@ status: ok
 section: Market opportunity
 title: What signals suggest the market is hot right now?
 t:
-  5: Abivax closed a $920M public offering
-  7: Spyre raised $463.5M in April 2026
-  9: cAMPfield launched with $180M for an IBD pill
-  11: Three TL1A drugs advanced to Phase 3 trials
-  13: Abivax’s pill met its Phase 3 trial goals
-  15: Shattuck began a new Phase 2b Crohn’s trial
-  19: An oral IL-23 drug entered Phase 3 for IBD
-note: We selected seven recent financing and development signals from company releases, trial records and a specialist review.
+  5: Abivax's pill kept 51% of responders in remission
+  7: Spyre is valued at $9.8B and Abivax at $7B
+  9: J&J's IL-23 pill hit 35% endoscopic response
+  11: Three IBD drug deals passed $1B in 2026
+  13: Omvoh sales rose 76% in one year
+  15: Tremfya sales rose 68% to $2.4B a quarter
+  19: Three IBD startups raised $493M in 2026
+note: We selected seven recent trial, deal, valuation and sales signals from company releases, filings and market data.
 sources:
 - claim: Abivax closed a $920M public offering
   url: https://ir.abivax.com/news-releases/news-release-details/abivax-announces-closing-920-million-public-offering/

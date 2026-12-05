@@ -1,0 +1,270 @@
+- after: ed032
+  link: ed032, signal 1 of the list
+  sources:
+  - claim: 51.3% vs 10.4% at week 44
+    url: https://www.sec.gov/Archives/edgar/data/1956827/000119312526252360/d98688dex991.htm
+    date: '2026-06-01'
+    quote: '(25 mg: 50.8%, 50 mg: 51.3% vs placebo 10.4%; p<0.0001)'
+  - claim: 580 responders rerandomized
+    url: https://www.sec.gov/Archives/edgar/data/1956827/000119312526252360/d98688d6k.htm
+    date: '2026-06-01'
+    quote: clinical responders after the 8-week ABTECT-1 and ABTECT-2 induction trials (N=580) were re-randomized
+  - claim: FDA filing planned by year-end
+    url: https://ir.abivax.com/news-releases/news-release-details/abivax-announces-additional-investor-fireside-chat-obefazimod
+    date: '2026-11-24'
+    quote: its planned NDA submission to the FDA by year-end 2026.
+  slide:
+    id: xs_abivax
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-06
+    title: 'Abivax''s pill kept 51% of responders
+
+      in remission at week 44'
+    note:
+    - We used Abivax's June 2026 phase 3 maintenance results in ulcerative colitis
+    - and its November 2026 update on the FDA filing planned for the end of the year
+    cards:
+    - name: PLACEBO
+      stats:
+      - v: 10.4%
+        l: of responders in remission at week 44
+      - v: '580'
+        l: patients chosen again at random after induction
+    - name: OBEFAZIMOD 50 MG
+      hl: true
+      stats:
+      - v: 51.3%
+        l: of responders in remission at week 44
+      - v: ×5
+        l: the remission rate seen on placebo
+    story: A once-daily pill now matches the results of injected drugs in colitis, a sign of a hot market. Abivax plans its FDA filing by the end of 2026.
+- after: xs_abivax
+  link: ed032, signal 2 of the list
+  sources:
+  - claim: 34.9% vs 7.6% endoscopic response
+    url: https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-ICOTYDE-icotrokinra-study-met-primary-endpoint-in-first-Crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-Week-12/default.aspx
+    date: '2026-12-01'
+    quote: 34.9% of patients receiving ICOTYDE achieved endoscopic response compared to 7.6% of those receiving placebo
+  - claim: Phase 3 in UC and Crohn’s
+    url: https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12
+    date: '2026-12-01'
+    quote: Phase 3 clinical trials are underway in patients with moderately to severely active Crohn's disease and ulcerative colitis
+  slide:
+    id: xs_icotro
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-12
+    title: 'J&J''s IL-23 pill hit 35% endoscopic
+
+      response in Crohn''s disease'
+    note:
+    - We used Johnson & Johnson's December 2026 phase 2b readout in Crohn's disease
+    - It is the endoscopic goal on the top dose, not the main clinical goal of the trial
+    cards:
+    - name: PLACEBO
+      stats:
+      - v: 7.6%
+        l: of patients with endoscopic response at week 12
+      - v: Shot
+        l: IL-23 drugs so far are given by injection
+    - name: ICOTROKINRA
+      hl: true
+      stats:
+      - v: 34.9%
+        l: of patients with endoscopic response at week 12
+      - v: Pill
+        l: now in phase 3 in Crohn's disease and colitis
+    story: A pill that blocks the IL-23 signal now shows real healing on the scope in Crohn's disease, a sign of a hot market. J&J runs phase 3 in both IBD types.
+- after: xs_icotro
+  link: ed032, signal 3 of the list
+  sources:
+  - claim: Simcere deal up to $1.26B
+    url: https://www.fiercebiotech.com/biotech/boehringer-pens-eu105b-deal-simceres-preclinical-ibd-bispecific
+    date: '2026-01-27'
+    quote: 1.05 billion euro ($1.26 billion) biobucks deal
+  - claim: Gilead $1.275B upfront
+    url: https://investors.gilead.com/news/news-details/2026/Gilead-to-Acquire-Investigational-Oral-IL-23R-Inhibitor-HCXT-2001-Strengthening-Its-Inflammation-Pipeline-in-IBD/default.aspx
+    date: '2026-10-22'
+    quote: from PepStar for $1.275 billion in upfront cash consideration
+  - claim: Nxera $100M upfront plus up to $1.37B
+    url: https://rss.globenewswire.com/news-release/2026/11/04/3395033/0/en/nxera-pharma-enters-into-global-license-agreement-with-abbvie-for-nxe0033744-a-novel-ep4-receptor-agonist-for-inflammatory-bowel-disease.html
+    date: '2026-11-04'
+    quote: Nxera to receive US$100 million upfront and be eligible for up to US$1.37 billion
+  slide:
+    id: xs_deals
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'Three IBD drug deals passed $1B
+
+      in 2026, two in the last two months'
+    items:
+    - value: $1.3B
+      label: Up to this for Simcere's dual-target antibody, licensed by Boehringer in January
+    - value: $1.3B
+      label: Upfront cash Gilead agreed to pay for PepStar's oral IL-23 receptor drug in October
+    - value: $1.5B
+      label: Up to this for Nxera's gut-acting drug, licensed by AbbVie in November
+    why: This is a sign of a hot market because big drug groups compete again for early IBD assets, often from China, long before any of them is approved.
+    note: We used the company releases of the three deals. Milestones are contingent and the Simcere value is converted from euros
+- after: xs_deals
+  link: ed032, signal 4 of the list
+  sources:
+  - claim: Spyre $9.82B
+    url: https://stockanalysis.com/stocks/syre/market-cap/
+    date: '2026-12-04'
+    quote: Spyre Therapeutics has a market cap or net worth of $9.82 billion as of December 4, 2026.
+  - claim: Abivax $7.04B
+    url: https://stockanalysis.com/stocks/abvx/market-cap/
+    date: '2026-12-04'
+    quote: ABIVAX Société Anonyme has a market cap or net worth of $7.04 billion as of December 4, 2026.
+  - claim: Odyssey $1.08B
+    url: https://stockanalysis.com/stocks/odtx/
+    date: '2026-12-04'
+    quote: Market Cap | 1.08B
+  - claim: Spyre $463.5M in April and $350M in October 2026
+    url: https://ir.spyre.com/news-releases/news-release-details/spyre-therapeutics-announces-pricing-3500-million-public
+    date: '2026-10-05'
+    quote: The gross proceeds to the Company from this offering are expected to be approximately $350.0 million
+  slide:
+    id: xs_caps
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-12
+    title: 'Spyre is valued at $9.8B and Abivax
+
+      at $7B on the stock market'
+    note:
+    - We used Stock Analysis market values at the close of December 4, 2026
+    - They cover each whole company, not only the value of its IBD drugs
+    headline: Investors pay billions for IBD drugs that are still in trials
+    stats:
+    - v: $9.8B
+      l: Market value of Spyre, which tests pairs of long-acting antibodies
+    - v: $7B
+      l: Market value of Abivax, ahead of its FDA filing for a colitis pill
+    - v: $1.1B
+      l: Market value of Odyssey, which has early proof for its colitis pill
+    story: None of these lead drugs is approved yet, so such values show strong investor faith in new IBD medicines, a sign of a hot market. Spyre raised $814M in 2026.
+- after: xs_caps
+  link: ed032, signal 5 of the list
+  sources:
+  - claim: Omvoh $114M vs $65M
+    url: https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full
+    date: '2026-10-29'
+    quote: Omvoh | 114 | 65 | 76%
+  - claim: Omvoh Crohn’s approval
+    url: https://lilly.gcs-web.com/news-releases/news-release-details/fda-approves-lillys-omvohr-mirikizumab-mrkz-crohns-disease
+    date: '2025-01-15'
+    quote: Omvoh is now approved in the U.S. for two types of inflammatory bowel disease (IBD)
+  slide:
+    id: xs_omvoh
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Omvoh sales rose 76% in one year,
+
+      to $114M a quarter'
+    t:
+      9: $65M
+      10: Q3 2025
+      12: $114M
+      13: Q3 2026
+      15: +76%
+      16: WHY IT IS HOT
+      17: 'A drug sold for IBD only grew fast in a crowded field of antibodies and pills, a sign of a hot market.
+
+
+
+
+        Lilly''s antibody won its approval in Crohn''s disease in January 2025, after its approval in colitis in 2023.'
+    vbars:
+    - 65
+    - 114
+    note: We used Eli Lilly's third quarter 2026 results, which give Omvoh's sales for both quarters
+- after: xs_omvoh
+  link: ed032, signal 6 of the list
+  sources:
+  - claim: Tremfya $2,396M vs $1,424M
+    url: https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm
+    date: '2026-10-13'
+    quote: WW | 2,396 | 1,424 | 68.3%
+  slide:
+    id: xs_tremfya
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: quarter
+      end: 2026-09
+    title: 'Tremfya sales rose 68% in one year,
+
+      to $2.4B a quarter'
+    t:
+      9: $1.4B
+      10: Q3 2025
+      12: $2.4B
+      13: Q3 2026
+      15: +68%
+      16: WHY IT IS HOT
+      17: 'The IL-23 antibody keeps growing since its approvals in colitis and Crohn''s disease, a sign of a hot market.
+
+
+
+
+        The figures include its skin and joint uses, as Johnson & Johnson does not split them.'
+    vbars:
+    - 1.424
+    - 2.396
+    note: We used Johnson & Johnson's third quarter 2026 sales schedule, with all uses of Tremfya together
+- after: xs_tremfya
+  link: ed032, signal 7 of the list
+  sources:
+  - claim: Agomab $200M IPO
+    url: https://agomab.gcs-web.com/news-releases/news-release-details/agomab-announces-closing-initial-public-offering
+    date: '2026-02-09'
+    quote: The aggregate gross proceeds to Agomab from the offering were approximately $200.0 million
+  - claim: cAMPfield $180M Series A
+    url: https://campfieldtx.com/news/series-a-launch.html
+    date: '2026-06-18'
+    quote: a $180 million Series A financing to advance prifemilast
+  - claim: Caldera $112.5M
+    url: https://www.fiercebiotech.com/biotech/caldera-launches-112m-former-morphic-ceo-and-ibd-drug-china
+    date: '2026-01-14'
+    quote: $112.5 million in combined series A cash
+  slide:
+    id: xs_launches
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-06
+    title: 'Three IBD startups raised $493M
+
+      in big 2026 launches and an IPO'
+    items:
+    - value: $200M
+      label: Raised by Agomab in its February IPO, for a bowel scar drug
+    - value: $180M
+      label: Raised by cAMPfield in its June Series A, for a once-daily PDE4 pill
+    - value: $113M
+      label: Raised by Caldera at its January launch, for a two-target antibody
+    why: This is a sign of a hot market because new IBD companies now start with rounds large enough to fund their trials all the way to phase 2 data.
+    note: We used the companies' releases and Fierce Biotech. Caldera's $112.5M combines two Series A closes
