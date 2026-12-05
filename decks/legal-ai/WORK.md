@@ -5,4 +5,4 @@ Facts base: decks/legal-ai/facts.md (url + quote). Results go to decks/legal-ai/
 Base: searched_until 14/11 (21 days gap, told Pierre). Borderline: all kept.
 ## Status
 - [ ] facts gathering
-- chapters done: 01, 02, 11, 03 (size 3.2B 2026, 20% = live page)
+- chapters done: 01, 02, 03, 04, 06, 11 (size 3.2B 2026, 20% = live page)
