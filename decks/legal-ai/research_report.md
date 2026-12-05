@@ -12,7 +12,7 @@
 - **ed019**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
 - **ed020**: missing keys [7, 8, 10, 11, 13, 16, 18, 19]; no sources
 - **ed022**: no sources
-- **ed032**: length 5: 61 vs 44; length 11: 56 vs 41
+- **ed032**: length 5: 61 vs 44
 - **ed041**: no sources
 - **ed044**: length 6: 46 vs 74
 - **ed047p**: cats: 6 items vs 3

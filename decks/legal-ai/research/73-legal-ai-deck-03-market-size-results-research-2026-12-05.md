@@ -171,7 +171,7 @@ cats:
   p: 22
 - name: Legal drafting
   p: 16
-- name: Ediscovery
+- name: Ediscovery AI
   p: 14
 - name: Litigation AI
   p: 13

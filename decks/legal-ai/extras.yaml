@@ -56,7 +56,7 @@
     title: What is behind these categories?
     page: 2/2
     t:
-      5: EDISCOVERY
+      5: EDISCOVERY AI
       8: LITIGATION AI
       10: AI LAW FIRMS
       11: 🗂️
@@ -157,3 +157,260 @@
     - We used court filings and the press, and all the sources are included at the end of the report
     id: pp_s11
     section: Startup killers
+- after: ed032
+  link: ed032, signal 1 of the list
+  slide:
+    id: xl_harvey
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-09
+    title: 'Harvey passed $400M of yearly revenue,
+
+      eight times its level of late 2024'
+    t:
+      9: $50M
+      10: DEC 2024
+      12: $400M+
+      13: SEP 2026
+      15: ×8
+      16: WHY IT IS HOT
+      17: 'Law firms now pay for legal AI at scale, a sign of a hot market. Harvey added more than $100M of new yearly revenue in a single quarter of 2026.
+
+
+
+        The bars show annual recurring revenue. The 2024 figure is an estimate by Sacra.'
+    vbars:
+    - 50
+    - 400
+    note: We used the Sacra estimate for the end of 2024 and the press report of September 9, 2026, when Harvey said it passed $400M of annual recurring revenue
+  sources:
+  - claim: About $50M at the end of 2024
+    url: https://sacra.com/research/harvey-at-195m-arr/
+    date: '2026-01-15'
+    quote: growing 290% year-over-year from $50M in 2024
+  - claim: More than $400M in September 2026
+    url: https://www.nonbillable.co.uk/news/harvey-15-billion-valuation-funding-round
+    date: '2026-09-09'
+    quote: The legal AI company has crossed $400 million in annual recurring revenue
+  - claim: More than $100M of new ARR in one quarter
+    url: https://www.lw.com/en/news/2026/07/latham-watkins-advises-harvey-on-acquisition-of-benchmark
+    date: '2026-07-16'
+    quote: Harvey added more than US$100 million in net‑new ARR
+- after: xl_harvey
+  link: ed032, signal 2 of the list
+  slide:
+    id: xl_legora
+    type: sx_faceoff
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-10
+    title: 'Legora’s valuation rose from $1.8B
+
+      to $8.8B in a single year'
+    cards:
+    - name: OCT 2025
+      stats:
+      - v: $1.8B
+        l: valuation after its Series C
+      - v: $150M
+        l: raised in that round
+    - name: OCT 2026
+      hl: true
+      stats:
+      - v: $8.8B
+        l: valuation after its Series E
+      - v: $550M
+        l: raised in that round, led by Atreides
+    story: Investors priced the number two of legal AI almost five times higher in twelve months, a sign of a hot market. They expect more than one winner.
+    note:
+    - We used the post-money valuations that Legora announced for its Series C of October 2025
+    - and its Series E of October 21, 2026, as reported by the company and by TechCrunch
+  sources:
+  - claim: $1.8B in October 2025
+    url: https://techcrunch.com/?p=3100930
+    date: '2026-03-10'
+    quote: its October 2025 $150 million Series C round led at a $1.8 billion valuation
+  - claim: $8.8B in October 2026
+    url: https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth
+    date: '2026-10-21'
+    quote: a $550 million Series E at an $8.8 billion post-money valuation
+- after: xl_legora
+  link: ed032, signal 3 of the list
+  slide:
+    id: xl_rounds
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-10
+    title: 'Three legal AI rounds of $550M each
+
+      closed in 2026 alone'
+    headline: The largest legal AI rounds announced in 2026 so far
+    stats:
+    - v: '3'
+      l: Rounds of $550M each, two by Legora and one by Harvey
+    - v: $1.65B
+      l: Raised in these three rounds alone, within about seven months
+    - v: $16B
+      l: Valuation of Harvey after its round, the highest in legal AI
+    story: Investors now write rounds of half a billion dollars to legal AI leaders, a sign of a hot market. Before 2026, no legal AI startup had raised $550M in one round.
+    note:
+    - We used the releases of Legora of March 10 and October 21, 2026 and of Harvey of
+    - September 9, 2026. Harvey announced a $15.5B valuation, rounded here to $16B
+  sources:
+  - claim: Legora $550M Series D
+    url: https://tech.eu/2026/03/10/legaltech-legora-raises-550m-series-d-at-5-55b-valuation-to-accelerate-us-expansion
+    date: '2026-03-10'
+    quote: raised $550 million at a $5.55 billion valuation in a Series D funding round
+  - claim: Harvey $550M
+    url: https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence
+    date: '2026-09-09'
+    quote: Today, Harvey announced a $550M funding round at a $15.5B valuation
+  - claim: Legora $550M Series E
+    url: https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth
+    date: '2026-10-21'
+    quote: a $550 million Series E at an $8.8 billion post-money valuation
+- after: xl_rounds
+  link: ed032, signal 4 of the list
+  slide:
+    id: xl_evenup
+    type: x/sig_key_trend
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-11
+    title: 'EvenUp doubled to 20,000 injury cases
+
+      a week in about six months'
+    t:
+      9: 10,000
+      10: MAY 2026
+      12: 20,000
+      13: NOV 2026
+      15: ×2
+      16: WHY IT IS HOT
+      17: 'Injury law firms now run their daily case work on AI, a sign of a hot market. EvenUp says it has $150M of recurring revenue under contract.
+
+
+
+        The bars count cases handled each week, as reported by EvenUp. They are not revenue figures.'
+    vbars:
+    - 10000
+    - 20000
+    note: We used the EvenUp release of May 13, 2026 and the Business Insider report of November 9, 2026, both based on figures given by EvenUp
+  sources:
+  - claim: 10,000 cases a week in May 2026
+    url: https://evenuplaw.com/blog/introducing-pre-litigation-as-a-service-plaas/
+    date: '2026-05-13'
+    quote: processes more than 10,000 cases per week
+  - claim: 20,000 cases a week in November 2026
+    url: https://dnyuz.com/?p=326289
+    date: '2026-11-09'
+    quote: EvenUp now serves more than 2,000 personal injury firms and supports 20,000 cases each week.
+- after: xl_evenup
+  link: ed032, signal 5 of the list
+  slide:
+    id: xl_inhouse
+    type: share_waffle
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: year
+      end: 2026-06
+    title: 'GenAI use in company legal teams
+
+      doubled from 23% to 47% in a year'
+    'on': Use GenAI
+    'off': Do not use it yet
+    unit: legal teams
+    years:
+    - x: 2026 SURVEY
+      k: 47
+      n: 100
+      p: 47
+    big: 47%
+    kicker: WHY IT IS HOT
+    story: 'The clients who pay law firms now use AI themselves, a sign of a hot market.
+
+      It was 23% in 2025. Use in law firms rose from 28% to 41%.'
+    note:
+    - We used the Thomson Reuters surveys of legal professionals of 2025 and 2026.
+    - Use is self-reported, and each square stands for one company legal team in 100
+  sources:
+  - claim: 23% to 47% in company legal teams
+    url: https://legal.thomsonreuters.com/blog/how-ai-is-transforming-the-legal-profession/
+    date: '2026-06-01'
+    quote: 41% of law firms and 47% of corporate legal departments say their legal teams are using GenAI, up from 28% and 23%
+- after: xl_inhouse
+  link: ed032, signal 6 of the list
+  slide:
+    id: xl_gcai
+    type: kpis
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: total
+      end: 2026-11
+    title: 'GC AI more than doubled to 2,100
+
+      in-house legal teams in a year'
+    items:
+    - value: 2,100+
+      label: In-house legal teams using it in 50 countries, up from about 1,000 in late 2025
+    - value: 5M+
+      label: Prompts run by its users so far, nearly triple the 1.75M of November 2025
+    - value: $20M
+      label: Yearly revenue estimated by mid-2026, up from $13M in late 2025
+    why: This is a sign of a hot market because company legal teams in fifty countries now buy their own AI tool, without waiting for their law firms to do it.
+    note: We used the GC AI Series B page updated on November 20, 2026 and its release of November 2025. Revenue is a Sacra estimate
+  sources:
+  - claim: 2,100+ legal teams in 50 countries
+    url: https://gc.ai/series-b.md
+    date: '2026-11-20'
+    quote: 2100+ legal teams as customers across 50 countries
+  - claim: 1,000 customers and 1.75M prompts in November 2025
+    url: https://natlawreview.com/press-releases/gc-ai-raises-60-million-series-b-give-every-company-legal-advantage
+    date: '2025-11-18'
+    quote: In-house legal AI platform reaches 1000 customers, 70 NPS, 1.75M prompts
+  - claim: $20M ARR estimate
+    url: https://sacra.com/research/20m-year-replit-for-gcs/
+    date: 2026-07
+    quote: Sacra estimates GC AI hit $20M ARR in June 2026, up from $13M at the end of 2025
+- after: xl_gcai
+  link: ed032, signal 7 of the list
+  slide:
+    id: xl_buys
+    type: sx_stat_strip
+    pill: SIGNAL
+    section: Market opportunity
+    fresh:
+      period: month
+      end: 2026-10
+    title: 'Harvey and Legora bought ten legal AI
+
+      startups between them in 2026'
+    headline: Acquisitions by the two legal AI leaders in 2026
+    stats:
+    - v: '10'
+      l: Startups bought by Harvey and Legora in 2026, five by each
+    - v: '5'
+      l: Bought by Harvey, from Hexus in January to Aida in October
+    - v: '5'
+      l: Bought by Legora, including Walter, Graceview and Cadastral
+    story: The two leaders have so much cash that they buy teams and products instead of building them, a sign of a hot market and of real exits for founders.
+    note:
+    - We used the Non-Billable report of October 30, 2026 on the deals of Harvey
+    - and Legora in 2026. The list does not claim to count every deal of the year
+  sources:
+  - claim: Harvey fifth acquisition, Legora five
+    url: https://www.nonbillable.co.uk/news/harveys-latest-legal-ai-buy-adds-to-acquisition-wave
+    date: '2026-10-30'
+    quote: rival Legora also completing five acquisitions in 2026

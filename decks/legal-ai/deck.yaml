@@ -137,9 +137,9 @@ slides:
 
     market, and what is out?'
   TL:
-    name: ''
+    name: iManage
     src: ../../assets/logos/pp_live/legal-ai/s01-00.png
-    text: iManage stores the files of many large law firms and is adding AI, but it remains conventional document management software
+    text: stores the files of many large law firms and is adding AI, but it remains conventional document management software
   TR:
     name: OpenAI
     src: ../../assets/logos/pp_live/legal-ai/s01-01.png
@@ -680,23 +680,192 @@ slides:
   type: x/signals_suggest_market_hot_right
   section: Market opportunity
   title: What signals suggest the market is hot right now?
-  note: We selected seven recent signals of revenue, valuations, funding, deals and use. Each one is shown in detail on the next seven slides.
+  note: We selected seven recent signals of revenue, valuations, funding, use and deals. Each one is shown in detail on the next seven slides.
   src: 32
   t:
     5: Harvey passed $400M of ARR, eight times its end of 2024 level
     6: '1'
-    7: Legora's valuation rose from $1.8B to $8.8B in one year
+    7: EvenUp doubled to 20,000 injury cases a week in 2026
     8: '4'
-    9: Legal tech funding hit a record of about $6B in 2025
+    9: Legora's valuation rose from $1.8B to $8.8B in one year
     10: '2'
-    11: Clio paid $1B for vLex, the biggest legal tech deal ever
+    11: Three legal AI rounds of $550M each closed in 2026
     12: '3'
     13: GenAI use in company legal teams doubled to 47%
     14: '5'
-    15: Harvey and Legora bought ten startups in 2026
+    15: GC AI more than doubled to 2,100 legal teams
     16: '6'
-    19: EvenUp now handles 10,000 injury cases a week
+    19: Harvey and Legora bought ten startups in 2026
     20: '7'
+- id: xl_harvey
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-09
+  title: 'Harvey passed $400M of yearly revenue,
+
+    eight times its level of late 2024'
+  t:
+    9: $50M
+    10: DEC 2024
+    12: $400M+
+    13: SEP 2026
+    15: ×8
+    16: WHY IT IS HOT
+    17: 'Law firms now pay for legal AI at scale, a sign of a hot market. Harvey added more than $100M of new yearly revenue in a single quarter of 2026.
+
+
+
+      The bars show annual recurring revenue. The 2024 figure is an estimate by Sacra.'
+  vbars:
+  - 50
+  - 400
+  note: We used the Sacra estimate for the end of 2024 and the press report of September 9, 2026, when Harvey said it passed $400M of annual recurring revenue
+- id: xl_legora
+  type: sx_faceoff
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-10
+  title: 'Legora’s valuation rose from $1.8B
+
+    to $8.8B in a single year'
+  cards:
+  - name: OCT 2025
+    stats:
+    - v: $1.8B
+      l: valuation after its Series C
+    - v: $150M
+      l: raised in that round
+  - name: OCT 2026
+    hl: true
+    stats:
+    - v: $8.8B
+      l: valuation after its Series E
+    - v: $550M
+      l: raised in that round, led by Atreides
+  story: Investors priced the number two of legal AI almost five times higher in twelve months, a sign of a hot market. They expect more than one winner.
+  note:
+  - We used the post-money valuations that Legora announced for its Series C of October 2025
+  - and its Series E of October 21, 2026, as reported by the company and by TechCrunch
+- id: xl_rounds
+  type: sx_stat_strip
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-10
+  title: 'Three legal AI rounds of $550M each
+
+    closed in 2026 alone'
+  headline: The largest legal AI rounds announced in 2026 so far
+  stats:
+  - v: '3'
+    l: Rounds of $550M each, two by Legora and one by Harvey
+  - v: $1.7B
+    l: Raised in these three rounds alone, within about seven months
+  - v: $16B
+    l: Valuation of Harvey after its round, the highest in legal AI
+  story: Investors now write rounds of half a billion dollars to legal AI leaders, a sign of a hot market. Before 2026, no legal AI startup had raised $550M in one round.
+  note:
+  - We used the releases of Legora of March 10 and October 21, 2026 and of Harvey of
+  - September 9, 2026. Harvey announced a $15.5B valuation, rounded here to $16B
+- id: xl_evenup
+  type: x/sig_key_trend
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-11
+  title: 'EvenUp doubled to 20,000 injury cases
+
+    a week in about six months'
+  t:
+    9: 10,000
+    10: MAY 2026
+    12: 20,000
+    13: NOV 2026
+    15: ×2
+    16: WHY IT IS HOT
+    17: 'Injury law firms now run their daily case work on AI, a sign of a hot market. EvenUp says it has $150M of recurring revenue under contract.
+
+
+
+      The bars count cases handled each week, as reported by EvenUp. They are not revenue figures.'
+  vbars:
+  - 10000
+  - 20000
+  note: We used the EvenUp release of May 13, 2026 and the Business Insider report of November 9, 2026, both based on figures given by EvenUp
+- id: xl_inhouse
+  type: share_waffle
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: year
+    end: 2026-06
+  title: 'GenAI use in company legal teams
+
+    doubled from 23% to 47% in a year'
+  'on': Use GenAI
+  'off': Do not use it yet
+  unit: legal teams
+  years:
+  - x: 2026 SURVEY
+    k: 47
+    n: 100
+    p: 47
+  big: 47%
+  kicker: WHY IT IS HOT
+  story: 'The clients who pay law firms now use AI themselves, a sign of a hot market.
+
+    It was 23% in 2025. Use in law firms rose from 28% to 41%.'
+  note:
+  - We used the Thomson Reuters surveys of legal professionals of 2025 and 2026.
+  - Use is self-reported, and each square stands for one company legal team in 100
+- id: xl_gcai
+  type: kpis
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: total
+    end: 2026-11
+  title: 'GC AI more than doubled to 2,100
+
+    in-house legal teams in a year'
+  items:
+  - value: 2,100+
+    label: In-house legal teams using it in 50 countries, up from about 1,000 in late 2025
+  - value: 5M+
+    label: Prompts run by its users so far, nearly triple the 1.75M of November 2025
+  - value: $20M
+    label: Yearly revenue estimated by mid-2026, up from $13M in late 2025
+  why: This is a sign of a hot market because company legal teams in fifty countries now buy their own AI tool, without waiting for their law firms to do it.
+  note: We used the GC AI Series B page updated on November 20, 2026 and its release of November 2025. Revenue is a Sacra estimate
+- id: xl_buys
+  type: sx_stat_strip
+  pill: SIGNAL
+  section: Market opportunity
+  fresh:
+    period: month
+    end: 2026-10
+  title: 'Harvey and Legora bought ten legal AI
+
+    startups between them in 2026'
+  headline: Acquisitions by the two legal AI leaders in 2026
+  stats:
+  - v: '10'
+    l: Startups bought by Harvey and Legora in 2026, five by each
+  - v: '5'
+    l: Bought by Harvey, from Hexus in January to Aida in October
+  - v: '5'
+    l: Bought by Legora, including Walter, Graceview and Cadastral
+  story: The two leaders have so much cash that they buy teams and products instead of building them, a sign of a hot market and of real exits for founders.
+  note:
+  - We used the Non-Billable report of October 30, 2026 on the deals of Harvey
+  - and Legora in 2026. The list does not claim to count every deal of the year
 - id: ed039p
   type: pp_trends
   section: Market opportunity
@@ -822,7 +991,7 @@ slides:
   - name: Legal drafting
     p: 16
     logos: []
-  - name: Ediscovery
+  - name: Ediscovery AI
     p: 14
     logos: []
   - name: Litigation AI
@@ -863,7 +1032,7 @@ slides:
   title: What is behind these categories?
   page: 2/2
   t:
-    5: EDISCOVERY
+    5: EDISCOVERY AI
     8: LITIGATION AI
     10: AI LAW FIRMS
     11: 🗂️
@@ -2961,7 +3130,9 @@ slides:
   type: x/divider_3
   src: 106
   t:
-    3: EDISCOVERY
+    3: 'EDISCOVERY
+
+      AI'
     5: Platforms that review millions of documents for lawsuits and probes
     6: VALUE CREATION
 - id: ed107-s5
@@ -2991,14 +3162,14 @@ slides:
 
       PROVIDERS'
     19: They are service firms that sell document review and now resell AI review to their clients
-    21: EDISCOVERY
+    21: EDISCOVERY AI
 - id: ed108-s5
   type: x/maximum_customer_value_look_like
   section: Value creation
   title: What does "maximum customer value" look like in practice?
   src: 108
   t:
-    5: EDISCOVERY
+    5: EDISCOVERY AI
     6: Contract reviewers read emails one by one for months. The bill runs to millions, a privileged document is handed to the other side by mistake, and a key email is found too late to change the case.
     7: A lawsuit brings ten million emails. The AI ranks them by relevance in days, flags privileged ones, and builds a list of key facts and witnesses, so lawyers read only a small share and the client pays a fraction of the old review bill.
     8: 🤩
@@ -3038,7 +3209,7 @@ slides:
     13: '💳
 
       The client pays per gigabyte'
-    14: EDISCOVERY
+    14: EDISCOVERY AI
     22: '1'
     23: '2'
     24: '3'
@@ -4101,7 +4272,7 @@ slides:
     - src: ../../assets/logos/solve-intelligence.png
     - src: ../../assets/logos/deepip.png
     - src: ../../assets/logos/ankar.png
-  - name: Ediscovery
+  - name: Ediscovery AI
     names:
     - Longeye
     - Skribe
@@ -4690,15 +4861,15 @@ slides:
     - ''
     - FTC fine|Jan 2025
     src: ../../assets/logos/donotpay.png
-  - name: LawGeex
-    slug: lawgeex
-    ini: L
-    domain: lawgeex.com
+  - name: Everlaw
+    slug: everlaw
+    ini: E
+    domain: everlaw.com
     cells:
+    - 10% of staff|cut 2023
     - ''
-    - Clients sold|Sep 2023
     - ''
-    src: media/ini/lawgeex.png
+    src: ../../assets/logos/everlaw.png
   - name: DISCO
     slug: disco
     ini: D

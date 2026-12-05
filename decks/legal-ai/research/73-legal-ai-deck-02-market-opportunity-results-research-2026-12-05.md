@@ -219,15 +219,15 @@ sources:
 status: ok
 section: Market opportunity
 title: What signals suggest the market is hot right now?
-note: We selected seven recent signals of revenue, valuations, funding, deals and use. Each one is shown in detail on the next seven slides.
+note: We selected seven recent signals of revenue, valuations, funding, use and deals. Each one is shown in detail on the next seven slides.
 t:
   5: Harvey passed $400M of ARR, eight times its end of 2024 level
-  7: Legora's valuation rose from $1.8B to $8.8B in one year
-  9: Legal tech funding hit a record of about $6B in 2025
-  11: Clio paid $1B for vLex, the biggest legal tech deal ever
+  7: EvenUp doubled to 20,000 injury cases a week in 2026
+  9: Legora's valuation rose from $1.8B to $8.8B in one year
+  11: Three legal AI rounds of $550M each closed in 2026
   13: GenAI use in company legal teams doubled to 47%
-  15: Harvey and Legora bought ten startups in 2026
-  19: EvenUp now handles 10,000 injury cases a week
+  15: GC AI more than doubled to 2,100 legal teams
+  19: Harvey and Legora bought ten startups in 2026
 sources:
 - claim: Harvey over $400M ARR
   url: https://www.nonbillable.co.uk/news/harvey-15-billion-valuation-funding-round
@@ -245,8 +245,16 @@ sources:
   url: https://www.nonbillable.co.uk/news/harveys-latest-legal-ai-buy-adds-to-acquisition-wave
   date: '2026-10-30'
   quote: rival Legora also completing five acquisitions in 2026
-- claim: EvenUp 10,000 cases a week
-  url: https://www.lawnext.com/2025/10/evenup-ai-platform-for-personal-injury-lawyers-raises-150m-at-2b-valuation.html
-  date: '2025-10-07'
-  quote: case volume on our platform nearly doubled to 10,000 cases per week
+- claim: EvenUp 20,000 cases a week
+  url: https://dnyuz.com/?p=326289
+  date: '2026-11-09'
+  quote: EvenUp now serves more than 2,000 personal injury firms and supports 20,000 cases each week.
+- claim: GC AI 2,100 legal teams
+  url: https://gc.ai/series-b.md
+  date: '2026-11-20'
+  quote: 2100+ legal teams as customers across 50 countries
+- claim: Legora $550M in March 2026
+  url: https://tech.eu/2026/03/10/legaltech-legora-raises-550m-series-d-at-5-55b-valuation-to-accelerate-us-expansion
+  date: '2026-03-10'
+  quote: raised $550 million at a $5.55 billion valuation in a Series D funding round
 ```

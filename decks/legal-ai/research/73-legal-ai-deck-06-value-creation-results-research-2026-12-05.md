@@ -429,7 +429,7 @@ t:
 status: ok
 t:
   6: VALUE CREATION
-  3: EDISCOVERY
+  3: EDISCOVERY AI
   5: Platforms that review millions of documents for lawsuits and probes
 ```
 
@@ -439,7 +439,7 @@ status: ok
 title: Who needs it the most?
 note: We focus on five groups where ediscovery creates the clearest value today. These are priority use cases, not a full list of clients.
 t:
-  21: EDISCOVERY
+  21: EDISCOVERY AI
   5: 'LITIGATION
 
     TEAMS'
@@ -467,7 +467,7 @@ t:
 status: ok
 title: What does "maximum customer value" look like in practice?
 t:
-  5: EDISCOVERY
+  5: EDISCOVERY AI
   10: EXCEPTIONAL CUSTOMER EXPERIENCE
   7: A lawsuit brings ten million emails. The AI ranks them by relevance in days, flags privileged ones, and builds a list of key facts and witnesses, so lawyers read only a small share and the client pays a fraction of the old review bill.
   12: VS
@@ -480,7 +480,7 @@ t:
 status: ok
 title: How does the money flow in this case?
 t:
-  14: EDISCOVERY
+  14: EDISCOVERY AI
   9: '🗂️
 
     All the documents are loaded'
