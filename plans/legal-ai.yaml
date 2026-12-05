@@ -1,0 +1,128 @@
+name: Legal AI
+handle: legal-ai
+uuid: 73
+date: '2026-12-05'
+today: 5 December 2026
+model_deck: decks/in-vivo-car-t
+model_name: in vivo CAR-T
+model_words: CAR-T, in vivo, lentivirus, LNP, viral vectors, myeloma, T cells, nuclear, reactor, uranium, longevity, synthetic biology, femtech, fertility, menopause, deepfake, quantum, sensor, market research,
+  EdTech, students, teachers, school, AgriTech, farmers, farms, crops, livestock, accounting, accountants, bookkeeping, ledger, observability, Crohn, colitis, IBD, fraud, chargeback
+definition_file: /home/claude/nmp-seo/data/startups/market_definitions.csv
+categories_file: /home/claude/nmp-seo/data/startups/market_categories.csv
+sources_hint: company releases and filings (Harvey, Legora, Clio, vLex, Thomson Reuters CoCounsel and Casetext, LexisNexis Protege and Lexis+ AI, Wolters Kluwer, Relativity, DISCO, Everlaw, Filevine, EvenUp,
+  Eve, Supio, Spellbook, Ironclad, Luminance, Robin AI, LegalOn, SpotDraft, Ivo, Lawhive, Crosby, Garfield.law, Norm AI, Noxtua, Blue J, DoNotPay), law firm and bar bodies (ABA Formal Opinion 512, ABA TechReport,
+  SRA approval of Garfield.law, state bar guidance, court standing orders on AI), court records on AI hallucinations (Mata v. Avianca, Damien Charlotin AI Hallucination Cases database), studies (Stanford
+  RegLab hallucination study, Thomson Reuters Future of Professionals, Clio Legal Trends Report, Wolters Kluwer Future Ready Lawyer, Goldman Sachs on legal task automation), and reputable press (Reuters,
+  Bloomberg Law, Financial Times, Wall Street Journal, Law.com, Artificial Lawyer, Legal IT Insider, LawSites, TechCrunch, Sifted, Forbes).
+pain_segments:
+- Big law firms
+- Small law firms
+- In-house legal teams
+- Plaintiff lawyers
+- People and small businesses
+value_segments:
+- Legal research
+- Contract review
+- Legal drafting
+- Litigation AI
+- Ediscovery
+- AI law firms
+reask: []
+pierre_dropped:
+- ed046
+- ed105p
+- ed220
+live_twins:
+- ed007p
+- ed039p
+- ed052p
+- ed058
+- ed099p
+- ed142p
+- ed148p
+- ed168p
+- ed171p
+- ed209p
+- pp_s06
+retarget:
+  iv_pipeline:
+    title: Which legal AI products launched recently?
+    brief: 8 rows = 8 real legal AI products of startups or young companies launched or expanded in the last 12 months (a legal research assistant, a contract review agent, a drafting tool in Word, a litigation
+      or demand letter tool, an ediscovery AI review, an AI law firm, a patent drafting tool, an in-house legal agent). Rows read "product" + "COMPANY · USE" + stage (BETA / LAUNCH / SCALE, 6 characters
+      at most, BETA = pilots with a few firms, LAUNCH = sold in the last 12 months, SCALE = used by a named large customer, a named number of firms or a named revenue). Only products named in a company
+      release or reputable press.
+  iv_deals:
+    title: Which corporate deals shaped legal AI?
+    brief: 6 dated deals around legal AI companies (acquisitions such as Thomson Reuters-Casetext, Clio-vLex, DISCO or Relativity moves, mergers, large strategic investments, partnerships with OpenAI, Anthropic
+      or the big law firms), newest first, with the amount when public.
+  iv_fda:
+    title: What does it take to win a law firm?
+    brief: 5 steps from a pilot to software a law firm or legal team relies on every day (for example a pilot with a few partners or one practice group, security and confidentiality review with the firm's
+      IT and risk committee, client consent and ethics check under bar rules such as ABA Formal Opinion 512, training and adoption by associates, then a firm-wide license and renewal). Each step in plain
+      words with who decides and a typical duration or cost.
+  iv_safety:
+    title: What could go wrong for legal AI?
+    brief: 5 risks, each "LABEL" + one sentence with a documented case or a measured figure (for example fake case citations sanctioned by courts such as Mata v. Avianca and the count of AI hallucination
+      cases, error rates measured by the Stanford RegLab study, client confidentiality and privilege, unauthorized practice of law rules and the DoNotPay FTC order, incumbents such as Thomson Reuters and
+      LexisNexis adding the same AI, the billable hour eating the savings). Real studies, filings, court records or reported cases only.
+extra:
+  ed061: The pain points are split into {np} segments ({pains}). Fill the first {np} items with them and leave the others empty ("").
+  ed018: 'This market uses {nv} categories of companies (types of solution): {vals}. The model has 4 slots: answer with a `categories:` list of {nv} items instead (label in capitals on 2 lines, one-line
+    description, one emoji each), keep the line "Here, we categorize by type of solution".'
+  ed032: 'Do not use Google searches as a signal: Google changed how it counts search terms in mid-2025, so a recent rise in searches is not real interest. Use 7 signals of money, deals, users, contracts,
+    revenue or use instead.'
+  ed019: 'Here the second categorization is by type of buyer, with the pain-point segments: {pains}.'
+signal_angles: funding rounds and valuations of legal AI startups (Harvey, Legora, Clio, EvenUp, Eve, Filevine, Supio, Spellbook, Crosby, Norm AI), ARR and customer counts, adoption figures from Thomson
+  Reuters, Clio Legal Trends, ABA and Wolters Kluwer surveys, acquisitions by Thomson Reuters, LexisNexis, Clio and others, AI law firms approved by regulators (Garfield.law), big law firm firm-wide deals.
+  Never Google searches (Google changed how it counts search terms in mid-2025, so recent search curves are not real interest).
+killers_brief: 'This file fills the "Startup killers" chapter. It shows SETBACKS, not only failures: shutdowns, bankruptcies, layoffs, collapses in value after the 2021 boom, sales of the company for little,
+  products pulled, lawsuits, regulators'' actions. Scope: companies whose core product is legal AI (research, contracts, litigation, drafting, ediscovery, AI law firms), startups first (for example DoNotPay
+  and its FTC order, Atrium, Robin AI, Kira, Casetext, ROSS Intelligence, Lawgeex, and any legal AI startup that closed, was sold cheaply or was sanctioned).
+
+
+
+  - ed192 and ed195: 12 dated events in all, 2022 to November 2026, oldest first in ed192, newest in ed195. Each text is one sentence of about 110 characters, ending with {1|Source name}. Dates as YYYY
+  (MON).
+
+
+
+  - ed199p: 6 companies x 5 warning signs. Pick the 5 signs that fit this market (for example: big layoffs, value fell, shut down, clients stranded, sold cheaply). Each cell is two short lines separated
+  by | or empty. Give the website domain of each company.
+
+
+
+  - ed200: why legal AI startups fail.
+
+
+
+  - survivors (for the slide « What separates legal AI survivors from failures? »): 5 rows, each with a lesson (what survivors do, 6 words at most), a one-line explanation, one company of ed199p or ed192-ed195
+  that missed it, and why in 8 words at most, with a source.
+
+
+
+  If you cannot verify enough events for a slide, answer status: no_data for that slide instead of inventing.
+
+  '
+market_title: Legal AI
+label: Legal AI
+keep_together:
+- Legal AI
+- law firms
+- in-house
+- due diligence
+- Thomson Reuters
+- e-discovery
+examples:
+  jargon_bad: An agentic RAG layer over a vector index of case law with citator grounding and clause extraction across the CLM.
+  jargon_good: Software that finds the cases a lawyer needs and checks that every case it cites is real.
+  jargon_why: the reader is not a lawyer or an engineer
+  proof_rule: 'Pilots, waitlists or "lawyers who tried it" are not proof that a product sells: say how many paying firms or legal teams, the revenue or ARR when public, and who reported it.'
+  proof_bad: Company X is used by thousands of lawyers.
+  proof_good: Company X had 1,000 paying customers and $190M of ARR in 2026, per its release.
+  proof_why: free trials and pilots are not buyers
+  fresh_bad: Company X raised $15M in 2024
+  fresh_good: Company X raised $150M in October 2026, its biggest round
+  fresh_est: Company X should reach about $40M of ARR in 2026, against $15M in 2025
+  fresh_method: latest company releases, filings and funding announcements, Thomson Reuters and Clio surveys, press reports as a cross-check
+  not_proof: pilots are not sales
+trends_csv: assets/trends/legal-ai/legal-ai.csv
