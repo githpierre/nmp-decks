@@ -872,15 +872,17 @@ slides:
   pill: SIGNAL
   signal: google-trends
   window: 5y
-  title: 'More and more lawyers look up
+  cut: '2025-07-27'
+  caption_period: November 2021 to July 2025
+  title: 'Searches for legal AI peaked in
 
-    legal AI tools, and few people noticed'
-  date: Lately.
+    mid-2025 at 20 times their usual level'
+  date: From 2023 to mid-2025.
   expl: Law firms and in-house teams found out AI can read contracts and draft memos in minutes. After a few legal AI startups raised big rounds, lawyers and clients went looking for tools they could try.
   term: legal ai
   note:
-  - We tracked how often people around the world googled this term over the last five years
-  - We used Google Trends, and you will find all the sources we used at the end of the report
+  - We tracked how often people worldwide googled this term from late 2021 to July 2025
+  - Google changed how it counts small terms in mid-2025, so the curve stops in July 2025
   csv: assets/trends/legal-ai/legal-ai.csv
 - id: ed040
   type: agenda

@@ -322,6 +322,7 @@ the build tells you. Rules without CHECK need the eye. The process is in PROTOCO
   (AI data center) and the cut in May 2025 (AI in insurance): the options stay in pp_prepare only so old states rebuild. A term
   at 0 or « <1 » most weeks before the cut has no Google slide (MGA). CHECK: pp_prepare.trends applies the cut by default
   and prints TRENDS TEXT (blocks --png) when the date or note still speaks of « the last five years » or « lately ».
+  The line comes from build.py, so rebuild.sh greps the build log for it (it was printed but never seen, Legal AI 6 Dec 2026).
 - A doubtful round is fixed in the base by the base rules (nmp-seo RULES 131: a round sourced only by a database such as Forge
   stays counted, low confidence; a repeat of an earlier round is removed), never hidden from the slides by a deck conversation.
   skip_rounds.yaml is empty and stays for a round the base cannot fix yet. A round already ruled on goes to checked_rounds.yaml

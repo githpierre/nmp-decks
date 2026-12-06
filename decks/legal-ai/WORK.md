@@ -8,4 +8,4 @@ Base: searched_until 14/11 (21 days gap, told Pierre). Borderline: all kept.
 - chapters done: all 12 (05/12), next: import + build (size 3.2B 2026, 20% = live page)
 - 06/12: import + build done, 204 slides, 0 issues / 0 layout (--png). 7 SIGNAL extras (fresh), ed048-2, pp_s06, pp_s11.
 - Review page: https://claude.ai/artifact/WxPNKjsYAudbP6yfw3q24R (slug f294b689-9c52-4fd2-9da5-1c13bac441ca), make: /home/claude/la_review/make.py
-- WAITING: Pierre's answers + Google Trends CSV (term "legal ai") -> assets/trends/legal-ai/legal-ai.csv (placeholder there now, NEVER commit it), then --png and PDF.
+- 06/12: Trends CSV received (legal ai kept, lawyer chatgpt stored), ed039p cut in July 2025 per RULES, --png 0/0. WAITING: Pierre answers on review page (D1-D4), then PDF final.

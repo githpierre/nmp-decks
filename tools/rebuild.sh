@@ -23,6 +23,8 @@ MODE=$2
 if [ "$2" = "--fast" ]; then ONLY=$(python3 tools/changed_slides.py "$H"); if [ "$ONLY" = "ALL" ]; then MODE=--png; elif [ -z "$ONLY" ]; then echo "no slide changed"; exit 0; else MODE="--only $ONLY"; echo "fast: slides $ONLY"; fi; fi
 python3 build.py "$H" $MODE > /tmp/build_$H.log 2>&1 || { tail -5 /tmp/build_$H.log; echo "BUILD FAILED"; exit 1; }
 grep -E "^[0-9]+ \||issues" /tmp/build_$H.log | cut -c1-150
+# TRENDS TEXT is printed by build.py (pp_prepare), not by the import: it was never seen nor blocking (Legal AI, 6 Dec 2026)
+grep "TRENDS TEXT" /tmp/build_$H.log && [ "$2" = "--png" ] && { echo "TRENDS TEXT: fix ed039p before the full build"; exit 1; }
 python3 tools/audit_layout.py "$H" > /tmp/audit_$H.txt; grep -v TEXT_PAD /tmp/audit_$H.txt | cut -c1-170
 grep TEXT_PAD /tmp/audit_$H.txt | awk -F'|' '{print $1}' | sort -n | uniq -c | awk '{printf "PAD slide %s (%s) ", $2, $1} END {if (NR) print ""}'
 [ -d "$D/out/snap" ] && python3 tools/diff_slides.py "$H"
