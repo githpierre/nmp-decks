@@ -715,14 +715,14 @@ slides:
   - name: PLACEBO
     stats:
     - v: 10.4%
-      l: of responders still in remission at week 44
+      l: of responders in remission at week 44
     - v: '580'
       l: patients chosen again at random after induction
   - name: OBEFAZIMOD 50 MG
     hl: true
     stats:
     - v: 51.3%
-      l: of responders still in remission at week 44
+      l: of responders in remission at week 44
     - v: ×5
       l: the remission rate seen on placebo
   story: A once-daily pill now matches the results of injected drugs in colitis, a sign of a hot market. Abivax plans its FDA filing by the end of 2026.
@@ -876,12 +876,13 @@ slides:
   window: 5y
   cut: '2025-07-27'
   caption_period: December 2021 to July 2025
+  stat: ×1.8
   date: From late 2021 to mid-2025.
   term: ibd treatment
   csv: assets/trends/ibd-therapeutics/ibd-treatment.csv
-  title: 'Searches for IBD treatment
+  title: 'Searches for IBD treatment rose
 
-    doubled from 2022 to mid-2025'
+    by about 80% from 2022 to mid-2025'
   expl: Searches rose as the FDA approved new pills and home injections for IBD, from Rinvoq and Velsipity in 2023 to Omvoh and Tremfya for Crohn's disease in early 2025.
   note:
   - We tracked how often people worldwide googled this term from late 2021 to July 2025
@@ -4654,7 +4655,7 @@ slides:
     - ''
     - R&D halted|Mar 2023
     - Cyclo merger|Dec 2023
-    src: media/ini/applied-molecular-transport.png
+    src: ../../assets/logos/applied-molecular-transport.png
   - name: Landos Biopharma
     slug: landos-biopharma
     ini: L
@@ -4665,7 +4666,7 @@ slides:
     - ''
     - NX-13 trial|ended early
     - ''
-    src: media/ini/landos-biopharma.png
+    src: ../../assets/logos/landos-biopharma--symbol.png
   - name: InDex Pharmaceuticals
     slug: index-pharmaceuticals
     ini: I
@@ -4687,7 +4688,7 @@ slides:
     - 20%+ drop|Jul 2024
     - No internal|new trials
     - ''
-    src: media/ini/ventyx-biosciences.png
+    src: ../../assets/logos/ventyx-biosciences--symbol.png
   - name: Vedanta Biosciences
     slug: vedanta-biosciences
     ini: V
@@ -4909,7 +4910,7 @@ slides:
   src: 210
   title: How Morphic turned an oral integrin drug into a $3.2B deal
   type: contrast
-  logo_src: media/ini/morphic-therapeutic.png
+  logo_src: ../../assets/logos/morphic-therapeutic.png
 - id: ed211
   left: A REGULAR IBD STARTUP
   logo: caldera
@@ -4996,7 +4997,7 @@ slides:
   src: 213
   title: How Agomab focused on bowel scarring in Crohn’s disease
   type: contrast
-  logo_src: ../../assets/logos/fav/agomab-therapeutics.png
+  logo_src: ../../assets/logos/agomab-therapeutics--symbol.png
 - id: ed214
   left: A REGULAR IBD STARTUP
   logo: campfield
